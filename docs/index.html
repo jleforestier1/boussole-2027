@@ -517,24 +517,44 @@ table.clist th { font-weight: 700; color: var(--graphite); font-size: .85rem; }
 @keyframes pop { 0% { transform: scale(.4); opacity: 0; } 70% { transform: scale(1.12); opacity: 1; } 100% { transform: none; } }
 h1[tabindex="-1"]:focus { outline: none; }
 
-/* Accueil : l'urne (enveloppes aux couleurs des thèmes) */
+/* Accueil : l'urne transparente (enveloppes aux couleurs des thèmes, compteur, « A voté ! ») */
 .hero { display: grid; grid-template-columns: 1fr auto; gap: 8px 28px; align-items: center; }
 .hero h1 { margin-top: 0; }
-.urn { width: 230px; height: 250px; position: relative; cursor: pointer; }
-.urn svg { width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 16px 26px rgba(30,27,51,.14)); }
-.urn .tilt { transform-box: view-box; transform-origin: 100px 210px; transition: transform .7s cubic-bezier(.3,1.4,.4,1); }
-.urn .body { fill: var(--sheet); fill-opacity: .5; stroke: var(--ink); stroke-width: 3.5; }
-.urn .glass { fill: #fff; opacity: .55; }
-.urn .lid { fill: var(--ink); }
-.urn .uslot { fill: var(--paper); }
-.urn .flap { fill: none; stroke: #fff; stroke-width: 1.6; stroke-linejoin: round; opacity: .85; }
-.urn .pile .pg { transform-box: fill-box; transform-origin: center; animation: pop .5s cubic-bezier(.2,.8,.2,1.3) both; animation-delay: calc(var(--i) * 90ms + 200ms); }
-.urn .env { opacity: 0; animation: drop 7.2s cubic-bezier(.45,0,.4,1) infinite; animation-delay: calc(var(--i) * 1.2s + .9s); }
-.urn .env.now { animation: drop 2.4s cubic-bezier(.45,0,.4,1) 1 both; }
-@keyframes drop { 0% { transform: translateY(-70px); opacity: 0; } 7% { opacity: 1; } 26% { transform: translateY(0); } 34% { transform: translateY(0); } 52% { transform: translateY(104px); opacity: 1; } 58%, 100% { transform: translateY(112px); opacity: 0; } }
+@media (min-width: 1080px) { .hero { margin-right: -150px; } .hero h1 { max-width: 30rem; } }
+.urn { width: 300px; height: 350px; position: relative; cursor: pointer; -webkit-tap-highlight-color: transparent; isolation: isolate; }
+.urn::before { content: ""; position: absolute; left: 4%; right: 4%; top: 22%; bottom: 2%; border-radius: 50%; z-index: -1;
+  background: conic-gradient(from var(--ang), var(--c-eco), var(--c-immi), var(--c-eco_logie), var(--c-monde), var(--c-instit), var(--c-societe), var(--c-eco));
+  filter: blur(42px); opacity: .45; animation: spinB 18s linear infinite; }
+.urn svg { width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 18px 24px rgba(30,27,51,.12)); }
+.urn .lever { transform-box: view-box; transform-origin: 196px 98px; }
+.urn .lever rect { fill: var(--ink); }
+.urn .lever circle { fill: var(--sheet); stroke: var(--ink); stroke-width: 3; }
+.urn .tilt { transform-box: view-box; transform-origin: 120px 268px; transition: transform .8s cubic-bezier(.3,1.4,.4,1); }
+.urn .shadow { fill: var(--ink); opacity: .09; }
+.urn .back { fill: color-mix(in srgb, var(--c-monde) 7%, var(--sheet)); opacity: .85; }
+.urn .front { fill: url(#urnGlass); }
+.urn .refl { fill: #fff; }
+.urn .frame { fill: none; stroke: var(--ink); stroke-width: 3.5; }
+.urn .post { stroke: var(--ink); stroke-opacity: .14; stroke-width: 2; }
+.urn .lid { fill: var(--sheet); stroke: var(--ink); stroke-width: 3.5; }
+.urn .lidtop { fill: var(--ink); opacity: .06; }
+.urn .uslot { fill: var(--ink); }
+.urn .plate { fill: var(--ink); }
+.urn .dig { fill: var(--paper); font-family: var(--display); font-weight: 800; font-size: 13px; text-anchor: middle; font-variant-numeric: tabular-nums; }
+.urn .plab { fill: var(--graphite); font-family: var(--font); font-weight: 700; font-size: 6.5px; letter-spacing: .12em; text-anchor: middle; }
+.urn .flap { fill: none; stroke: #fff; stroke-opacity: .8; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
+.urn .shade { fill: #000; opacity: .08; }
+.urn .bub { opacity: 0; transform-box: fill-box; transform-origin: 0% 100%; }
+.urn .bub rect, .urn .bub path { fill: var(--ink); }
+.urn .bub { filter: drop-shadow(0 6px 10px rgba(30,27,51,.25)); }
+.urn .bub text { fill: var(--paper); font-family: var(--display); font-weight: 800; font-size: 15px; letter-spacing: -.02em; }
+.urn .pile .ev { transform-box: fill-box; }
+:root[data-theme="dark"] .urn .back { opacity: .5; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .urn .back { opacity: .5; } }
 @media (max-width: 640px) {
   .hero { grid-template-columns: 1fr; }
-  .urn { width: 140px; height: 152px; order: -1; margin: -4px 0 14px; }
+  .urn { width: 170px; height: 198px; order: -1; margin: -6px 0 12px; }
+  .urn::before { filter: blur(28px); }
 }
 .fresh { display: inline-flex; align-items: center; gap: 10px; margin: 22px 0 0; font-size: .9rem; color: var(--graphite); background: color-mix(in srgb, var(--sheet) 70%, transparent); padding: 6px 14px 6px 10px; border-radius: 999px; max-width: none; }
 .pulse { width: 9px; height: 9px; border-radius: 50%; background: var(--ink); position: relative; flex: none; }
@@ -1266,35 +1286,86 @@ footer p { max-width: none; }
   window.addEventListener("hashchange", () => { if (/[#&](r|c|q|v)=/.test(location.hash)) location.reload(); });
 
   // ---------- Accueil ----------
-  // L'urne : des enveloppes aux couleurs des thèmes y tombent tour à tour (pure décoration).
+  // L'urne transparente : une enveloppe descend en se balançant, passe la fente, rejoint la pile ;
+  // le compteur avance et « A voté ! » s'affiche. Un clic fait voter tout de suite. Pure décoration.
   (() => {
-    const cols = D.themes.map(t => tColor(t.id));
-    const env = (x, y, c, extra = "") => `<rect x="${x}" y="${y}" width="34" height="23" rx="3" fill="${c}"/><path class="flap" d="M${x + 2} ${y + 3}l15 10l15 -10"/>${extra}`;
-    const pile = [[44, 168, -14], [74, 176, 8], [104, 166, -5], [128, 178, 12], [58, 186, 4], [100, 188, -9]]
-      .map(([x, y, r], i) => `<g transform="rotate(${r} ${x + 17} ${y + 11})"><g class="pg" style="--i:${i}">${env(x, y, cols[i % cols.length])}</g></g>`).join("");
-    const drops = cols.map((c, i) => `<g class="env" style="--i:${i}">${env(83, 48, c)}</g>`).join("");
-    $("urn").innerHTML = `<svg viewBox="0 0 200 230" aria-hidden="true"><ellipse cx="100" cy="214" rx="78" ry="9" fill="var(--ink)" opacity=".08"/>
-      <g class="tilt"><g class="pile">${pile}</g><g class="drops">${drops}</g>
-      <rect class="body" x="28" y="80" width="144" height="128" rx="16"/><rect class="glass" x="40" y="92" width="9" height="100" rx="4.5"/>
-      <rect class="lid" x="20" y="64" width="160" height="20" rx="7"/><rect class="uslot" x="76" y="71" width="48" height="6" rx="3"/></g></svg>`;
-    const el = $("urn"), tilt = el.querySelector(".tilt");
-    if (!reduced && matchMedia("(hover: hover) and (pointer: fine)").matches) {
-      let raf = 0;
-      window.addEventListener("pointermove", e => {
-        if (raf || !$("v-intro").classList.contains("on")) return;
-        raf = requestAnimationFrame(() => { raf = 0; const b = el.getBoundingClientRect(); if (!b.width) return;
-          const dx = Math.max(-1, Math.min(1, (e.clientX - b.left - b.width / 2) / 400)); tilt.style.transform = `rotate(${(dx * 5).toFixed(2)}deg)`; });
-      });
+    const el = $("urn"), NS = "http://www.w3.org/2000/svg";
+    const cols = D.themes.map(t => getComputedStyle(document.documentElement).getPropertyValue(`--c-${t.id}`).trim() || "#888");
+    const envSvg = c => `<rect x="-18" y="-12" width="36" height="24" rx="3.5" fill="${c}"/><path class="shade" d="M-18 8.5h36v-.5a3.5 3.5 0 0 1-3.5 3.5h-29a3.5 3.5 0 0 1-3.5-3.5z"/><path class="flap" d="M-15 -9 0 2.5 15 -9"/>`;
+    el.innerHTML = `<svg viewBox="0 0 240 292" aria-hidden="true">
+      <defs><linearGradient id="urnGlass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".42"/><stop offset=".55" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#fff" stop-opacity=".22"/></linearGradient>
+      <clipPath id="urnIn"><rect x="40" y="112" width="160" height="152" rx="14"/></clipPath></defs>
+      <ellipse class="shadow" cx="120" cy="276" rx="98" ry="10"/>
+      <g class="tilt">
+        <rect class="back" x="40" y="112" width="160" height="152" rx="14"/>
+        <g class="pile" clip-path="url(#urnIn)"></g>
+        <g class="drops"></g>
+        <rect class="front" x="40" y="112" width="160" height="152" rx="14"/>
+        <g clip-path="url(#urnIn)"><path class="refl" opacity=".38" d="M52 112h22l-40 152H12z"/><path class="refl" opacity=".2" d="M86 112h9l-40 152h-9z"/></g>
+        <line class="post" x1="52" y1="116" x2="52" y2="260"/><line class="post" x1="188" y1="116" x2="188" y2="260"/>
+        <rect class="frame" x="40" y="112" width="160" height="152" rx="14"/>
+        <rect class="plate" x="96" y="124" width="48" height="24" rx="6"/>
+        <text class="dig" x="108" y="141">0</text><text class="dig" x="120" y="141">0</text><text class="dig" x="132" y="141">0</text>
+        <text class="plab" x="120" y="159">VOTANTS</text>
+        <rect class="lid" x="28" y="92" width="184" height="24" rx="9"/><rect class="lidtop" x="31" y="95" width="178" height="6" rx="3"/>
+        <rect class="uslot" x="88" y="100" width="64" height="7" rx="3.5"/>
+        <g class="lever"><rect x="193" y="72" width="6" height="26" rx="3"/><circle cx="196" cy="72" r="6"/></g>
+        <g class="bub"><rect x="128" y="26" width="78" height="31" rx="11"/><path d="M137 55l-9 13 18-12z"/><text x="167" y="47" text-anchor="middle">A voté !</text></g>
+      </g></svg>`;
+    const pile = el.querySelector(".pile"), drops = el.querySelector(".drops"), digs = [...el.querySelectorAll(".dig")], bub = el.querySelector(".bub"), tilt = el.querySelector(".tilt");
+    let count = 0, inFlight = 0, timer = 0;
+    const rnd = (a, b) => a + Math.random() * (b - a);
+    const place = (x, y, r, c) => { const g = document.createElementNS(NS, "g"); g.setAttribute("class", "ev"); g.setAttribute("transform", `translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${r.toFixed(1)})`); g.innerHTML = envSvg(c); pile.appendChild(g); return g; };
+    const landing = () => { const n = pile.children.length; return [rnd(64, 176), 251 - Math.min(5, Math.floor(n / 4)) * 6 - rnd(0, 3), rnd(-24, 24)]; };
+    const setCount = (n, anim) => {
+      const s = String(n % 1000).padStart(3, "0");
+      digs.forEach((d, i) => { if (d.textContent !== s[i]) { d.textContent = s[i]; if (anim) d.animate([{ transform: "translateY(-7px)", opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 260, easing: "cubic-bezier(.3,1.5,.5,1)" }); } });
+    };
+    // Pile de départ (même rendu sans animation).
+    for (let i = 0; i < 14; i++) { const [x, y, r] = landing(); place(x, y, r, cols[i % cols.length]); }
+    count = 14; setCount(count, false);
+    const lever = el.querySelector(".lever");
+    function vote() {
+      if (reduced || inFlight > 2) return;
+      inFlight++;
+      const c = cols[Math.floor(Math.random() * cols.length)], [lx, ly, lr] = landing(), sx = rnd(70, 170);
+      const g = document.createElementNS(NS, "g"); g.innerHTML = envSvg(c); drops.appendChild(g);
+      const a = g.animate([
+        { transform: `translate(${sx}px, 0px) rotate(-16deg)`, opacity: 0 },
+        { transform: `translate(${sx + (sx < 120 ? 18 : -18)}px, 26px) rotate(12deg)`, opacity: 1, offset: .2 },
+        { transform: `translate(${120 + (sx < 120 ? -10 : 10)}px, 52px) rotate(-7deg)`, offset: .42, easing: "ease-in-out" },
+        { transform: "translate(120px, 80px) rotate(0deg)", offset: .6, easing: "ease-out" },
+        { transform: "translate(120px, 82px) rotate(0deg)", offset: .68, easing: "cubic-bezier(.5,0,.9,.6)" },
+        { transform: `translate(${lx}px, ${ly}px) rotate(${lr}deg)`, offset: 1 }
+      ], { duration: 2300, easing: "linear", fill: "forwards" });
+      a.onfinish = () => {
+        g.remove(); const p = place(lx, ly, lr, c);
+        p.animate([{ transform: `translate(${lx}px, ${ly - 5}px) rotate(${lr}deg)` }, { transform: `translate(${lx}px, ${ly}px) rotate(${lr}deg)` }], { duration: 220, easing: "cubic-bezier(.3,1.8,.5,1)" });
+        while (pile.children.length > 22) { const old = pile.firstElementChild; old.remove(); }
+        setCount(++count, true);
+        lever.animate([{ transform: "rotate(0deg)" }, { transform: "rotate(-38deg)", offset: .35 }, { transform: "rotate(6deg)", offset: .7 }, { transform: "rotate(0deg)" }], { duration: 600, easing: "ease-out" });
+        bub.animate([{ transform: "scale(.2) rotate(-12deg)", opacity: 0 }, { transform: "scale(1.12) rotate(3deg)", opacity: 1, offset: .18 }, { transform: "scale(1) rotate(0)", opacity: 1, offset: .3 }, { opacity: 1, offset: .8 }, { transform: "scale(.92)", opacity: 0 }], { duration: 1500, easing: "ease-out" });
+        tilt.animate([{ transform: "translateY(0)" }, { transform: "translateY(2px)" }, { transform: "translateY(0)" }], { duration: 260 });
+        inFlight--;
+      };
     }
-    // Un clic glisse une enveloppe de plus dans l'urne.
-    el.addEventListener("click", () => {
-      if (reduced) return;
-      const g = document.createElementNS("http://www.w3.org/2000/svg", "g");
-      g.setAttribute("class", "env now");
-      g.innerHTML = env(83, 48, cols[Math.floor(Math.random() * cols.length)]);
-      el.querySelector(".drops").appendChild(g);
-      setTimeout(() => g.remove(), 2600);
-    });
+    const loop = () => {
+      clearTimeout(timer);
+      if (!document.hidden && $("v-intro").classList.contains("on")) vote();
+      timer = setTimeout(loop, rnd(2600, 3600));
+    };
+    if (!reduced) {
+      setTimeout(loop, 700);
+      el.addEventListener("click", vote);
+      if (matchMedia("(hover: hover) and (pointer: fine)").matches) {
+        let raf = 0;
+        window.addEventListener("pointermove", e => {
+          if (raf || !$("v-intro").classList.contains("on")) return;
+          raf = requestAnimationFrame(() => { raf = 0; const b = el.getBoundingClientRect(); if (!b.width) return;
+            const dx = Math.max(-1, Math.min(1, (e.clientX - b.left - b.width / 2) / 420)); tilt.style.transform = `rotate(${(dx * 4).toFixed(2)}deg)`; });
+        });
+      }
+    }
   })();
   // Accueil : une affirmation tirée au hasard parmi celles de la version express ; y répondre lance la version express.
   (() => {
