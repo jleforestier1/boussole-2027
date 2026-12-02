@@ -9,6 +9,10 @@ CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 "$CHROME" --headless=new --disable-gpu --hide-scrollbars --force-device-scale-factor=1 \
   --window-size=1200,630 --virtual-time-budget=8000 \
   --screenshot="$PWD/docs/og-defi.png" "file://$PWD/tools/og-defi.html"
+# Aperçu des liens de duel (docs/duel/)
+"$CHROME" --headless=new --disable-gpu --hide-scrollbars --force-device-scale-factor=1 \
+  --window-size=1200,630 --virtual-time-budget=8000 \
+  --screenshot="$PWD/docs/og-duel.png" "file://$PWD/tools/og-duel.html"
 # Icônes d'application (manifest, écran d'accueil)
 "$CHROME" --headless=new --disable-gpu --hide-scrollbars --force-device-scale-factor=1 \
   --window-size=512,512 --screenshot="$PWD/docs/icon-512.png" "file://$PWD/tools/icon.html"

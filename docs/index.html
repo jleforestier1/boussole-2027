@@ -337,6 +337,8 @@ p { margin: 0 0 14px; max-width: 38rem; }
 .share { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 10px; }
 .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%) translateY(20px); background: var(--ink); color: var(--paper); padding: 11px 20px; border-radius: 999px; font-size: .95rem; font-weight: 700; opacity: 0; transition: all .25s; pointer-events: none; z-index: 10; }
 .toast.on { opacity: 1; transform: translateX(-50%); }
+.toast { width: max-content; max-width: calc(100vw - 32px); text-align: center; }
+@media (max-width: 520px) { .toast { border-radius: 16px; } }
 
 /* ---------- Navigation ---------- */
 .nav { display: flex; gap: 18px; align-items: center; white-space: nowrap; }
@@ -973,6 +975,20 @@ header.top.scrolled { background: color-mix(in srgb, var(--sheet) 86%, transpare
 .dfintro, .dres { border: var(--bw) solid var(--line); box-shadow: var(--hard-lg); }
 .duel { box-shadow: var(--hard-lg); }
 .dfask.pop { animation: rise .3s cubic-bezier(.2,.8,.2,1) both; }
+.btdefi { margin: 18px auto 4px; max-width: 40rem; text-align: left; border: var(--bw) dashed var(--line); border-radius: 16px; padding: 14px 16px 16px; background: var(--paper); }
+.btdefi .btdh { font-family: var(--display); font-weight: 800; font-size: 1.25rem; margin: 0 0 4px; max-width: none; }
+.btdefi .small { margin: 0 0 10px; max-width: none; }
+.btdefi .dfsteps { margin: 8px 0 12px; }
+.btdefi .dfsteps li { background: var(--sheet); }
+.btdefi .dc2 { display: flex; gap: 10px; align-items: flex-end; flex-wrap: wrap; }
+@media (max-width: 520px) { .btdefi .dc2 > * { flex: 1 1 100%; } .btdefi .nmin input { width: 100%; } .btdefi { padding: 12px 12px 14px; } .btdefi .btn { padding: 12px 14px; font-size: 1rem; } .btend { padding: 22px 14px; } }
+.btintro .bth { font-size: clamp(1.8rem, 6vw, 2.8rem); margin: 6px auto 10px; max-width: 18ch; }
+.btbeat { display: inline-flex; align-items: center; gap: 12px; margin: 4px auto 18px; background: #FFE27A; color: #1E1B33; border: var(--bw) solid var(--line); border-radius: 16px; padding: 8px 18px; box-shadow: var(--hard); }
+.btbeat span { font-weight: 800; }
+.btbeat b { font-family: var(--display); font-size: 2.4rem; line-height: 1; }
+.btbeat small { font-size: .5em; }
+.btbeat-l { margin: 0 0 10px; font-weight: 700; max-width: none; }
+.btbeat-l b { background: #FFE27A; color: #1E1B33; border: 2px solid var(--line); border-radius: 999px; padding: 1px 10px; }
 .sumgrid > div { box-shadow: none; }
 .tryit { border-top: 10px solid var(--tc); }
 .plist, .themes-res li { border-top: 10px solid var(--c); }
@@ -1365,6 +1381,7 @@ footer p { max-width: none; }
     <p>Si vous choisissez un candidat avant de répondre, les 10 affirmations sont tirées, selon la même règle que la version express, parmi celles où sa position est connue : sinon la comparaison serait vide. Vous ne voyez pas ses positions avant d'avoir répondu. Le calcul est le même que pour tous les autres candidats.</p>
     <h3>Le duel</h3>
     <p>Chaque manche est tirée au hasard : une affirmation, puis un candidat qui est d'accord et un candidat qui ne l'est pas, d'après leurs positions sourcées. Un candidat déjà apparu est moins souvent retiré, pour que tous aient leur chance. Après chaque réponse, les deux positions s'affichent avec leur source.</p>
+    <p>Pour défier un ami, le lien envoyé contient vos manches et vos résultats : il rejoue exactement les mêmes, avec votre score à battre. Si une position a changé depuis, la manche concernée est retirée pour vous deux.</p>
     <h3>Le défi entre proches</h3>
     <p>Le lien de défi contient vos réponses et, si vous l'indiquez, votre prénom. La personne qui l'ouvre répond à 10 de vos affirmations (les plus départageantes, comme la version express) et devine votre avis sur chacune. Un pari exact rapporte 1 point, un pari à un cran près un demi-point : c'est le score de complicité. Le taux d'accord se calcule comme pour les candidats. Ces scores ne concernent que vous deux et ne sont envoyés nulle part.</p>
     <h3>Quand un candidat « se détache »</h3>
@@ -1409,7 +1426,7 @@ footer p { max-width: none; }
     <ul class="legal">
       <li><b>Aucune collecte</b> : pas de compte, pas de cookie, pas de mesure d'audience, pas de publicité, aucune revente de données.</li>
       <li><b>Vos réponses</b> restent dans votre navigateur (stockage local), pour reprendre plus tard. « Recommencer à zéro » les efface ; vider les données du site dans votre navigateur aussi.</li>
-      <li><b>Les liens de défi</b> contiennent vos réponses, encodées dans le lien, ainsi que le prénom que vous avez choisi d'indiquer et, pour une réponse à un défi, vos paris : ne les envoyez qu'aux personnes de votre choix. Votre prénom et le tableau de vos défis restent dans votre navigateur.</li>
+      <li><b>Les liens de défi</b> contiennent vos réponses, encodées dans le lien, ainsi que le prénom que vous avez choisi d'indiquer et, pour une réponse à un défi, vos paris ; ceux du duel contiennent vos manches et vos résultats : ne les envoyez qu'aux personnes de votre choix. Votre prénom et le tableau de vos défis restent dans votre navigateur.</li>
       <li><b>Aucun service tiers</b> : les polices de caractères et les photos sont hébergées sur le site ; votre navigateur ne contacte aucun autre serveur. L'hébergeur (GitHub) peut conserver des journaux techniques de connexion pour la sécurité de son service.</li>
       <li><b>Signaler une erreur</b> ouvre un ticket public sur GitHub : n'y mettez pas d'informations personnelles.</li>
     </ul>
@@ -1594,7 +1611,7 @@ footer p { max-width: none; }
   const params = new URLSearchParams(location.hash.slice(1));
   const incoming = (() => { const a = decode(params.get("r")); return a ? { a, n: cleanName(params.get("n")), g: decode(params.get("g")) } : null; })();
   if (location.hash) history.replaceState({ v: "v-intro", d: 0 }, "", location.pathname + location.search);
-  window.addEventListener("hashchange", () => { if (/[#&](r|c|q|v)=/.test(location.hash)) location.reload(); });
+  window.addEventListener("hashchange", () => { if (/[#&](r|c|q|v|b)=/.test(location.hash)) location.reload(); });
 
   // ---------- Accueil ----------
   // L'urne transparente : une enveloppe descend en se balançant, passe la fente, rejoint la pile ;
@@ -2887,7 +2904,7 @@ footer p { max-width: none; }
     const qs = shuffle(Q.filter(q => CANDS.some(c => pos(c, q) > 0) && CANDS.some(c => pos(c, q) < 0))).slice(0, BT_N);
     const seen = {};
     const pick = list => { const m = Math.min(...list.map(c => seen[c.id] || 0)); const c = shuffle(list.filter(x => (seen[x.id] || 0) === m))[0]; seen[c.id] = m + 1; return c; };
-    bt = { i: 0, score: 0, streak: 0, done: false, answered: false, rounds: qs.map(q => {
+    bt = { i: 0, score: 0, streak: 0, done: false, answered: false, ch: null, rounds: qs.map(q => {
       const yes = pick(CANDS.filter(c => pos(c, q) > 0)), no = pick(CANDS.filter(c => pos(c, q) < 0));
       return { q, pair: shuffle([yes, no]), yes: yes.id };
     }) };
@@ -2915,19 +2932,35 @@ footer p { max-width: none; }
       <div class="hpw cpu"><span class="hn">Le jeu</span><div class="hp cpu${cpu <= 30 ? " low" : ""}"><b style="width:${cpu}%"></b><i style="width:${cpu}%"></i></div></div>
     </div>`;
   function renderBattle(fx = "") {
-    const st = $("btStage");
+    const st = $("btStage"), N = bt.rounds.length, step = 100 / N, ch = bt.ch;
     const wrong = bt.rounds.filter(x => x.res === false).length;
     if (bt.done) {
-      const s = bt.score, title = s === BT_N ? "Parfait !" : s >= 6 ? "Victoire !" : s === 5 ? "Match nul" : "K.O. !";
-      const msg = s === BT_N ? "Sans faute : vous connaissez les programmes sur le bout des doigts." : s >= 7 ? "Très bonne connaissance des programmes." : s >= 5 ? "Pas mal, mais les programmes réservent des surprises." : "Le jeu l'emporte cette fois : les programmes réservent bien des surprises. Le questionnaire vous aidera à y voir clair.";
-      st.innerHTML = hud(100 - wrong * 10, 100 - s * 10, "Fin") + `<div class="btend ${s >= 6 ? "win" : s === 5 ? "draw" : "lose"}"><p class="btt">${title}</p><p class="btscore"><span class="nv" data-to="${s}">${s}</span><small> / ${BT_N}</small></p><p>${msg}</p>
-        <div class="actions"><button class="btn" id="btShare">Défier un proche</button><button class="btn ghost" id="btAgain">Revanche</button><button class="btn ghost" id="btQuiz">Faire le questionnaire</button></div></div>`;
-      $("btShare").onclick = () => shareUrl(base() + "#v=duel", `${title} J'ai eu ${s}/${BT_N} au duel des candidats sur « A voté ! ». À toi : qui est d'accord avec quoi ?`, "Lien du duel copié. Envoyez-le à un proche.");
+      const s = bt.score, half = N / 2;
+      const win = ch ? s > ch.s : s > half, draw = ch ? s === ch.s : s === half;
+      const title = !ch && s === N ? "Parfait !" : win ? "Victoire !" : draw ? "Match nul" : "K.O. !";
+      const cn = ch ? chName(ch) : "";
+      const msg = ch ? (win ? `Vous battez ${esc(cn)} ${s} à ${ch.s}.` : draw ? `Égalité avec ${esc(cn)} : ${s} partout.` : `${esc(cap(cn))} l'emporte ${ch.s} à ${s}.`)
+        : s === N ? "Sans faute : vous connaissez les programmes sur le bout des doigts." : s >= 7 ? "Très bonne connaissance des programmes." : s >= 5 ? "Pas mal, mais les programmes réservent des surprises." : "Le jeu l'emporte cette fois : les programmes réservent bien des surprises. Le questionnaire vous aidera à y voir clair.";
+      const share = ch
+        ? `<div class="btdefi"><p class="btdh">${ch.n ? `Envoyez votre score à ${esc(ch.n)}` : "Envoyez votre score"}</p><p class="small">${win ? "Le lien lui propose une revanche sur les mêmes manches." : "Le lien lui montre votre score. Ou défiez quelqu'un d'autre sur ces manches."}</p>
+            <div class="dc2"><label class="nmin">Votre prénom <small>facultatif</small><input class="myname" maxlength="20" autocomplete="given-name" spellcheck="false"></label><button class="btn" id="btShare">${ch.n ? `Envoyer à ${esc(ch.n)}` : "Envoyer mon score"}</button><button class="btn ghost" id="btShare2">Défier quelqu'un d'autre</button></div></div>`
+        : `<div class="btdefi"><p class="btdh">Défiez un ami sur ces ${N} manches</p>
+            <ol class="dfsteps"><li>Envoyez le lien du défi.</li><li>Mêmes manches, même ordre, avec votre score à battre : ${s} / ${N}.</li><li>Après chaque manche, on voit si vous aviez trouvé. À la fin : le vainqueur.</li></ol>
+            <div class="dc2"><label class="nmin">Votre prénom <small>facultatif, affiché à votre ami</small><input class="myname" maxlength="20" autocomplete="given-name" spellcheck="false"></label><button class="btn" id="btShare">Envoyer le défi</button></div></div>`;
+      st.innerHTML = hud(100 - wrong * step, 100 - s * step, "Fin") + `<div class="btend ${win ? "win" : draw ? "draw" : "lose"}"><p class="btt">${title}</p><p class="btscore"><span class="nv" data-to="${s}">${s}</span><small> / ${N}</small></p><p>${msg}</p>
+        ${share}
+        <div class="actions"><button class="btn ghost" id="btAgain">${ch ? "Nouveau duel" : "Revanche"}</button><button class="btn ghost" id="btQuiz">Faire le questionnaire</button></div></div>`;
+      bindNames(st);
+      const txt = ch
+        ? `J'ai relevé ton défi au duel « A voté ! » : ${s}/${N}, contre ${ch.s}/${N} pour toi. ${win ? "Prends ta revanche sur les mêmes manches !" : draw ? "Match nul : on rejoue ?" : "Bien joué. Essaie de faire encore mieux :"}`
+        : `Je te défie au duel « A voté ! » : une affirmation, deux candidats, à toi de trouver lequel est d'accord. J'ai eu ${s}/${N}. Fais mieux que moi sur les mêmes manches !`;
+      $("btShare").onclick = () => shareUrl(duelUrl(), txt, ch && ch.n ? `Lien copié. Envoyez-le à ${ch.n}.` : "Lien du défi copié. Envoyez-le à un ami.");
+      if ($("btShare2")) $("btShare2").onclick = () => shareUrl(duelUrl(), `Je te défie au duel « A voté ! » : une affirmation, deux candidats, à toi de trouver lequel est d'accord. J'ai eu ${s}/${N}. Fais mieux que moi sur les mêmes manches !`, "Lien du défi copié. Envoyez-le à un ami.");
       $("btAgain").onclick = () => { newBattle(); renderBattle("enter"); announce(["Manche 1", "C'est parti !"]); };
       $("btQuiz").onclick = () => { goBack(); setTimeout(() => $("start").click(), 0); };
-      announce([title], s >= 5 ? "good" : "bad");
+      announce([title], win || draw ? "good" : "bad");
       if (!reduced) { const nv = st.querySelector(".nv"); let k = 0; nv.textContent = "0"; const t = setInterval(() => { nv.textContent = ++k; if (k >= s) clearInterval(t); }, 90); if (!s) clearInterval(t); }
-      if (s >= 6 && !reduced) st.querySelector(".btend").insertAdjacentHTML("beforeend", `<div class="confetti" aria-hidden="true">${Array.from({ length: 40 }, (_, i) => `<i style="--c:${tColor(D.themes[i % D.themes.length].id)};--x:${Math.round(Math.random() * 100)}%;--d:${600 + Math.round(Math.random() * 500)}ms;--r:${Math.round(Math.random() * 720 - 360)}deg"></i>`).join("")}</div>`);
+      if (win && !reduced) st.querySelector(".btend").insertAdjacentHTML("beforeend", `<div class="confetti" aria-hidden="true">${Array.from({ length: 40 }, (_, i) => `<i style="--c:${tColor(D.themes[i % D.themes.length].id)};--x:${Math.round(Math.random() * 100)}%;--d:${600 + Math.round(Math.random() * 500)}ms;--r:${Math.round(Math.random() * 720 - 360)}deg"></i>`).join("")}</div>`);
       return;
     }
     const r = bt.rounds[bt.i], q = r.q, rev = bt.answered;
@@ -2936,17 +2969,20 @@ footer p { max-width: none; }
     const cls = c => !rev ? "" : c.id === r.yes ? "ok" : "ko";
     const right = rev && bt.last === r.yes;
     // Les barres partent de leur valeur précédente puis descendent : l'impact se voit.
-    const prevYou = 100 - (wrong - (rev && !right ? 1 : 0)) * 10, prevCpu = 100 - (bt.score - (rev && right ? 1 : 0)) * 10;
-    st.innerHTML = hud(prevYou, prevCpu, `${bt.i + 1}<span>/${BT_N}</span>`) + `
+    const prevYou = 100 - (wrong - (rev && !right ? 1 : 0)) * step, prevCpu = 100 - (bt.score - (rev && right ? 1 : 0)) * step;
+    const theirs = ch ? ch.bits.slice(0, bt.i + (rev ? 1 : 0)).filter(Boolean).length : 0;
+    const count = ch ? `Vous ${bt.score}, ${esc(shortN(cap(chName(ch))))} ${theirs}` : `${plural(bt.score, "point")}${bt.streak >= 2 ? `, combo ×${bt.streak}` : ""}`;
+    const ghost = ch && rev ? ` ${esc(cap(chName(ch)))} avait ${ch.bits[bt.i] ? "trouvé" : "raté"}.` : "";
+    st.innerHTML = (ch ? `<p class="btbeat-l">Score à battre : <b>${ch.s} / ${N}</b>${ch.n ? `, celui ${esc(deN(ch.n))}` : ""}</p>` : "") + hud(prevYou, prevCpu, `${bt.i + 1}<span>/${N}</span>`) + `
       <article class="btcard ${fx}">
-        <div class="band"><span class="tn">${tIcon(q.theme)}<span>${esc(THEMES[q.theme].nom)}</span></span><span class="count">${plural(bt.score, "point")}${bt.streak >= 2 ? `, combo ×${bt.streak}` : ""}</span></div>
+        <div class="band"><span class="tn">${tIcon(q.theme)}<span>${esc(THEMES[q.theme].nom)}</span></span><span class="count">${count}</span></div>
         <p class="btq">${esc(q.texte)}</p>
-        <p class="btask">${rev ? (right ? `<b>Bien vu !</b>${bt.streak >= 2 ? ` Combo ×${bt.streak}.` : ""}` : `<b>Raté :</b> c'est ${esc(CANDS.find(c => c.id === r.yes).nom)} qui est d'accord.`) : "Lequel des deux est d'accord avec cette affirmation ?"}</p>
+        <p class="btask">${rev ? (right ? `<b>Bien vu !</b>${bt.streak >= 2 ? ` Combo ×${bt.streak}.` : ""}` : `<b>Raté :</b> c'est ${esc(CANDS.find(c => c.id === r.yes).nom)} qui est d'accord.`) + ghost : "Lequel des deux est d'accord avec cette affirmation ?"}</p>
         <div class="btpair">${btSide(r.pair[0], q, rev, cls(r.pair[0]) + (rev && bt.last === r.pair[0].id ? " picked" : ""))}<span class="vs" aria-hidden="true">VS</span>${btSide(r.pair[1], q, rev, cls(r.pair[1]) + (rev && bt.last === r.pair[1].id ? " picked" : ""))}</div>
-        ${rev ? `<div class="btnext"><button class="btn" id="btNext">${bt.i < BT_N - 1 ? "Manche suivante" : "Résultat du combat"}</button></div>` : ""}
+        ${rev ? `<div class="btnext"><button class="btn" id="btNext">${bt.i < N - 1 ? "Manche suivante" : "Résultat du combat"}</button></div>` : ""}
       </article>`;
     if (rev) setTimeout(() => {
-      const you = 100 - wrong * 10, cpu = 100 - bt.score * 10;
+      const you = 100 - wrong * step, cpu = 100 - bt.score * step;
       st.querySelectorAll(".hp.you b, .hp.you i").forEach(x => x.style.width = you + "%");
       st.querySelectorAll(".hp.cpu b, .hp.cpu i").forEach(x => x.style.width = cpu + "%");
       st.querySelector(right ? ".hp.cpu" : ".hp.you").classList.add("hit");
@@ -2964,12 +3000,51 @@ footer p { max-width: none; }
     });
     if (rev) $("btNext").onclick = () => {
       bt.answered = false;
-      if (bt.i < BT_N - 1) { bt.i++; renderBattle("enter"); announce([bt.i === BT_N - 1 ? "Dernière manche" : `Manche ${bt.i + 1}`]); }
+      if (bt.i < N - 1) { bt.i++; renderBattle("enter"); announce([bt.i === N - 1 ? "Dernière manche" : `Manche ${bt.i + 1}`]); }
       else { bt.done = true; renderBattle(); }
       window.scrollTo({ top: 0, behavior: reduced ? "auto" : "smooth" });
     };
   }
   const openBattle = () => { newBattle(); renderBattle("enter"); show("v-battle"); aura(Array(3).fill(bt.rounds[0].q.theme)); announce(["Manche 1", "C'est parti !"]); };
+  // Défi au duel : le lien contient les manches (l'affirmation et les deux candidats, dans l'ordre affiché),
+  // le résultat de chaque manche et le prénom facultatif. L'ami rejoue exactement les mêmes manches.
+  // Si les données ont changé depuis (position modifiée, candidat retiré), la manche concernée est écartée.
+  const chName = ch => ch.n || "votre proche";
+  const queN = n => (/^[aeiouyhàâäéèêëîïôöùûü]/i.test(n) ? "qu'" : "que ") + n;
+  function duelUrl() {
+    const p = new URLSearchParams();
+    p.set("b", bt.rounds.map(r => [r.q.id, r.pair[0].id, r.pair[1].id].join(".")).join(","));
+    p.set("k", bt.rounds.map(r => r.res ? "1" : "0").join(""));
+    const n = myName(); if (n) p.set("n", n);
+    return base() + "duel/#" + p.toString();
+  }
+  function duelDecode(b, k) {
+    if (typeof b !== "string" || b.length > 800 || typeof k !== "string" || !/^[01]{1,10}$/.test(k)) return null;
+    const pos = (c, q) => known(c, q.id) ? c.positions[q.id].v : 0, rounds = [], bits = [];
+    b.split(",").slice(0, BT_N).forEach((t, i) => {
+      const [qid, a, z] = t.split("."), q = QBY[qid], A = CANDS.find(c => c.id === a), B = CANDS.find(c => c.id === z);
+      if (!q || !A || !B || A === B || i >= k.length) return;
+      const yes = pos(A, q) > 0 && pos(B, q) < 0 ? A : pos(B, q) > 0 && pos(A, q) < 0 ? B : null;
+      if (!yes) return;
+      rounds.push({ q, pair: [A, B], yes: yes.id }); bits.push(k[i] === "1");
+    });
+    return rounds.length >= 5 ? { rounds, bits } : null;
+  }
+  function openDuelChallenge(dc) {
+    const n = chName(dc), s = dc.bits.filter(Boolean).length, N = dc.rounds.length;
+    $("btStage").innerHTML = `<div class="dfintro btintro">${vsHead({ n: dc.n })}
+      <h2 class="bth">${dc.n ? `${esc(dc.n)} vous défie au duel !` : "On vous défie au duel !"}</h2>
+      <p class="btbeat"><span>Score à battre</span><b>${s}<small> / ${N}</small></b></p>
+      <ol class="dfsteps"><li>Une affirmation, deux candidats : touchez celui qui est d'accord avec elle.</li><li>La réponse s'affiche avec la position sourcée de chaque candidat, et ce ${esc(queN(n))} avait répondu.</li><li>Mêmes ${N} manches ${esc(queN(n))} : faites mieux que ${s} pour gagner.</li></ol>
+      <div class="actions"><button class="btn" id="btGo">Accepter le duel</button><button class="btn ghost" id="btLater">Plus tard</button></div>
+      <p class="small">Le défi est contenu dans le lien. Rien n'est envoyé sur un serveur.</p></div>`;
+    show("v-battle");
+    $("btGo").onclick = () => {
+      bt = { i: 0, score: 0, streak: 0, done: false, answered: false, rounds: dc.rounds.map(r => ({ ...r })), ch: { n: dc.n, bits: dc.bits, s } };
+      renderBattle("enter"); aura(Array(3).fill(bt.rounds[0].q.theme)); announce(["Manche 1", "C'est parti !"]);
+    };
+    $("btLater").onclick = () => { resumeLabel(); show("v-intro"); };
+  }
   $("toBattle").onclick = openBattle; $("toBattle2").onclick = openBattle; $("toBattleNav").onclick = openBattle;
   $("hdrStart").onclick = () => { resumeLabel(); show("v-intro"); setTimeout(() => $("start").focus({ preventScroll: true }), 50); };
 
@@ -2992,11 +3067,12 @@ footer p { max-width: none; }
   })();
 
   // Liens directs : #c=<candidat> (fiche), #q=<affirmation> (qui pense quoi), #v=candidats|methode|express.
-  const dc = params.get("c"), dq = params.get("q"), dv = params.get("v");
+  const dc = params.get("c"), dq = params.get("q"), dv = params.get("v"), dDuel = duelDecode(params.get("b"), params.get("k"));
   if (incoming) openIncoming(incoming);
   else {
     pendingBanner();
-    if (dc && CANDS.some(c => c.id === dc)) { renderCand(dc); show("v-cand", { c: dc }); }
+    if (dDuel) openDuelChallenge({ ...dDuel, n: cleanName(params.get("n")) });
+    else if (dc && CANDS.some(c => c.id === dc)) { renderCand(dc); show("v-cand", { c: dc }); }
     else if (dq && QBY[dq]) { const i = qqOrder().indexOf(dq); renderQQ(i); show("v-qq", { qi: i }); }
     else if (dv === "candidats") openCands();
     else if (dv === "methode") show("v-method");

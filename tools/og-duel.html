@@ -1,0 +1,63 @@
+<!doctype html>
+<!-- Image d'aperçu des liens de duel (docs/og-duel.png, 1200×630). Neutre : aucun candidat, aucun parti.
+     Régénérer : voir tools/og.sh -->
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../docs/fonts/fonts.css">
+<style>
+:root { --paper: #F4F3F8; --sheet: #FFFFFF; --ink: #1E1B33; --graphite: #57546B; --yel: #FFE27A;
+  --c-eco: #F4A62A; --c-immi: #22A196; --c-eco_logie: #58B555; --c-monde: #4C7DF0; --c-instit: #9A67E3; --c-societe: #F0657A; }
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+body { background: var(--paper); color: var(--ink); font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif; position: relative; }
+.stripe { position: absolute; inset: 0 0 auto 0; height: 16px;
+  background: linear-gradient(90deg, var(--c-eco) 0 16.66%, var(--c-immi) 0 33.33%, var(--c-eco_logie) 0 50%, var(--c-monde) 0 66.66%, var(--c-instit) 0 83.33%, var(--c-societe) 0); }
+.left { position: absolute; left: 72px; top: 74px; width: 610px; }
+.brand { display: inline-flex; align-items: center; gap: 14px; font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: 34px; }
+.logo { width: 54px; height: 54px; border-radius: 14px; display: grid; place-items: center; background: var(--sheet); border: 3px solid var(--ink); box-shadow: 4px 4px 0 var(--ink); }
+.logo svg { width: 34px; height: 34px; }
+h1 { font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: 84px; line-height: .95; letter-spacing: -0.045em; margin: 40px 0 26px; }
+p { margin: 0; font-size: 29px; line-height: 1.3; color: var(--graphite); }
+p b { color: var(--ink); }
+.right { position: absolute; left: 700px; top: 92px; width: 440px; height: 470px; }
+.p { position: absolute; width: 168px; height: 168px; border-radius: 50%; border: 5px solid var(--ink); box-shadow: 8px 8px 0 var(--ink);
+  display: grid; place-items: center; font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: 100px; }
+.p.a { left: 0; top: 30px; background: var(--sheet); }
+.p.b { right: 0; top: 30px; background: var(--yel); }
+.cap { position: absolute; top: 216px; font-weight: 800; font-size: 30px; width: 168px; text-align: center; }
+.cap.a { left: 0; } .cap.b { right: 0; }
+.vs { position: absolute; z-index: 3; left: 168px; top: 72px; font-family: "Bricolage Grotesque", sans-serif; font-style: italic; font-weight: 800; font-size: 76px; color: var(--yel);
+  -webkit-text-stroke: 4px var(--ink); paint-order: stroke fill; text-shadow: 5px 5px 0 var(--ink); transform: rotate(-8deg); }
+.card { position: absolute; left: 10px; top: 286px; width: 420px; background: var(--sheet); border: 4px solid var(--ink); border-radius: 18px; box-shadow: 8px 8px 0 var(--ink); padding: 18px 20px; transform: rotate(-2deg); }
+.card .row { display: flex; justify-content: space-between; align-items: center; font-size: 24px; font-weight: 700; }
+.card .row + .row { margin-top: 12px; }
+.tag { border: 3px solid var(--ink); border-radius: 999px; padding: 2px 14px; font-weight: 800; font-size: 22px; }
+.tag.y { background: var(--yel); }
+.score { font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: 40px; }
+.fc { position: absolute; top: 20px; width: 186px; height: 236px; background: var(--sheet); border: 5px solid var(--ink); border-radius: 22px; box-shadow: 8px 8px 0 var(--ink); display: flex; flex-direction: column; align-items: center; padding-top: 26px; gap: 14px; }
+.fc.l { left: 0; transform: rotate(-4deg); } .fc.r { right: 0; transform: rotate(4deg); }
+.sil { width: 96px; height: 96px; border-radius: 50%; border: 4px solid var(--ink); background: radial-gradient(circle at 50% 38%, var(--ink) 0 17px, transparent 18px), radial-gradient(ellipse 40px 30px at 50% 100%, var(--ink) 0 99%, transparent 100%) , #E9E7F2; }
+.ln { width: 120px; height: 14px; border-radius: 9px; background: var(--ink); }
+.ln.s { width: 80px; opacity: .35; }
+.right .vs { left: 168px; top: 96px; }
+.beat { position: absolute; white-space: nowrap; left: 30px; top: 320px; display: flex; align-items: center; gap: 18px; background: var(--yel); border: 5px solid var(--ink); border-radius: 20px; box-shadow: 8px 8px 0 var(--ink); padding: 12px 26px; transform: rotate(-2deg); }
+.beat span { font-weight: 800; font-size: 28px; }
+.beat b { font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: 56px; line-height: 1; }
+</style>
+</head>
+<body>
+<div class="stripe"></div>
+<div class="left">
+  <div class="brand"><span class="logo"><svg viewBox="0 0 24 24"><rect x="8.5" y="2" width="7" height="6.5" rx="1" fill="#F4A62A"/><rect x="3.5" y="9" width="17" height="3.2" rx="1.2" fill="currentColor"/><rect x="5.2" y="12.2" width="13.6" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>A voté !</div>
+  <h1>Bats mon score au duel&nbsp;!</h1>
+  <p><b>Une affirmation, deux candidats :</b> trouve lequel est d'accord. Mêmes 10 manches que moi, réponses sourcées.</p>
+</div>
+<div class="right">
+  <div class="fc l"><span class="sil"></span><span class="ln"></span><span class="ln s"></span></div>
+  <span class="vs">VS</span>
+  <div class="fc r"><span class="sil"></span><span class="ln"></span><span class="ln s"></span></div>
+  <div class="beat"><span>Score à battre</span><b>? / 10</b></div>
+</div>
+</body>
+</html>
