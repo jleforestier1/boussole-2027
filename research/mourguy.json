@@ -1,0 +1,158 @@
+{
+  "id": "mourguy",
+  "nom": "Alain Mourguy",
+  "parti": "Union des gens de bon sens (UDG)",
+  "programme_url": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
+  "positions": {
+    "q1": {
+      "v": null,
+      "note": "Le programme propose d'unifier régimes public et privé (calcul sur les 24 derniers mois) sans se prononcer sur l'âge légal.",
+      "src": null,
+      "date": null
+    },
+    "q2": {
+      "v": 2,
+      "note": "Programme : revalorisation du SMIC et des minima sociaux qui « peut être de l'ordre de 25 % ».",
+      "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
+      "date": "2026"
+    },
+    "q3": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q4": {
+      "v": 0,
+      "note": "Programme : « contrôle et réduction des dépenses publiques » sans « pénaliser le citoyen » ; agents redéployés vers santé, éducation, police.",
+      "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
+      "date": "2026"
+    },
+    "q5": {
+      "v": 2,
+      "note": "Programme : « Nous sommes résolument contre les 35 heures », réservées selon lui au travail de nuit ou pénible.",
+      "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
+      "date": "2026"
+    },
+    "q6": {
+      "v": 1,
+      "note": "Programme : « profonde réforme fiscale, par étapes, pour réduire la pression sur les entreprises ».",
+      "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
+      "date": "2026"
+    },
+    "q7": {
+      "v": null,
+      "note": "Aucun blocage des prix proposé ; le programme prévoit un quota gratuit d'eau, gaz et électricité et une commission des prix et des marges.",
+      "src": null,
+      "date": null
+    },
+    "q8": {
+      "v": 0,
+      "note": "Programme : « une immigration certes limitée » par quota, ouvert « notamment [aux] plus pauvres » ; pas d'objectif de réduction.",
+      "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
+      "date": "2026"
+    },
+    "q9": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q10": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q11": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q12": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q13": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q14": {
+      "v": null,
+      "note": "Le programme souhaite qu'un référendum tranche sur la sortie ou non du nucléaire, sans prendre position.",
+      "src": null,
+      "date": null
+    },
+    "q15": {
+      "v": 1,
+      "note": "Programme : « développer les énergies renouvelables », avec une installation « raisonnée et raisonnable » d'éoliennes et panneaux solaires.",
+      "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
+      "date": "2026"
+    },
+    "q16": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q17": {
+      "v": 2,
+      "note": "Programme : armée européenne commune (y compris nucléaire), politique étrangère commune et harmonisation fiscale, après référendum.",
+      "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
+      "date": "2026"
+    },
+    "q18": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q19": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q20": {
+      "v": -2,
+      "note": "Programme : avec une armée européenne, « la France pourra diminuer considérablement son budget militaire ».",
+      "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
+      "date": "2026"
+    },
+    "q21": {
+      "v": 2,
+      "note": "Programme : « vrai » référendum d'initiative populaire (ou RIC) dès 500 000 signatures citoyennes et 300 de maires.",
+      "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
+      "date": "2026"
+    },
+    "q22": {
+      "v": 2,
+      "note": "Programme : « proportionnelle totale » aux législatives, une fois le vote blanc reconnu.",
+      "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
+      "date": "2026"
+    },
+    "q23": {
+      "v": null,
+      "note": "Le programme veut soumettre l'euthanasie à référendum, sans prendre position.",
+      "src": null,
+      "date": null
+    },
+    "q24": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q25": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    }
+  }
+}

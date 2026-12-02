@@ -1,0 +1,158 @@
+{
+  "id": "herlin",
+  "nom": "Philippe Herlin",
+  "parti": "Sans étiquette",
+  "programme_url": "https://www.herlin27.fr/programme",
+  "positions": {
+    "q1": {
+      "v": null,
+      "note": "Veut sortir progressivement de la répartition vers la capitalisation ; aucun âge de départ précisé.",
+      "src": null,
+      "date": null
+    },
+    "q2": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q3": {
+      "v": -2,
+      "note": "« Déprogramme » : supprimer l'impôt sur les successions et l'IFI.",
+      "src": "https://www.herlin27.fr/programme",
+      "date": "2026"
+    },
+    "q4": {
+      "v": 2,
+      "note": "Prélèvements de 48 % à 35 % du PIB ; nouveaux fonctionnaires embauchés au statut du privé ; primes au départ des agents.",
+      "src": "https://www.herlin27.fr/programme",
+      "date": "2026"
+    },
+    "q5": {
+      "v": 2,
+      "note": "« Suppression des 35 heures et retour aux 40 heures hebdomadaires ».",
+      "src": "https://www.herlin27.fr/programme",
+      "date": "2026"
+    },
+    "q6": {
+      "v": 2,
+      "note": "Supprimer les impôts de production, baisser l'impôt sur les sociétés et les charges.",
+      "src": "https://www.herlin27.fr/programme",
+      "date": "2026"
+    },
+    "q7": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q8": {
+      "v": 2,
+      "note": "Fin du droit du sol et du regroupement familial ; « remigration » des délinquants et des personnes sans ressources.",
+      "src": "https://www.herlin27.fr/programme",
+      "date": "2026"
+    },
+    "q9": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q10": {
+      "v": 2,
+      "note": "« Instauration de la préférence nationale ».",
+      "src": "https://www.herlin27.fr/programme",
+      "date": "2026"
+    },
+    "q11": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q12": {
+      "v": 2,
+      "note": "« Rétablissement des peines planchers » et fin de la confusion des peines.",
+      "src": "https://www.herlin27.fr/programme",
+      "date": "2026"
+    },
+    "q13": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q14": {
+      "v": null,
+      "note": "Le programme en ligne ne traite que de la dissuasion nucléaire, pas de nouveaux réacteurs civils.",
+      "src": null,
+      "date": null
+    },
+    "q15": {
+      "v": -2,
+      "note": "Veut supprimer les subventions et « démanteler les éoliennes et panneaux solaires déjà installés ».",
+      "src": "https://www.herlin27.fr/programme",
+      "date": "2026"
+    },
+    "q16": {
+      "v": -2,
+      "note": "Qualifie le réchauffement climatique de « mensonge » ; abrogation de la loi Hulot, exploitation des hydrocarbures.",
+      "src": "https://www.herlin27.fr/programme",
+      "date": "2026"
+    },
+    "q17": {
+      "v": -2,
+      "note": "Défend une « Europe des nations » ; juge illégitime ce qui a été fait dans l'UE après 2005, tout en écartant le Frexit.",
+      "src": "https://www.herlin27.fr/programme",
+      "date": "2026"
+    },
+    "q18": {
+      "v": null,
+      "note": "Demande le retrait des troupes de Roumanie et d'Estonie (cadre OTAN), sans proposer de quitter l'OTAN.",
+      "src": null,
+      "date": null
+    },
+    "q19": {
+      "v": null,
+      "note": "Veut « agir pour la fin de la guerre » et réintégrer la Russie, sans position explicite sur l'aide militaire.",
+      "src": null,
+      "date": null
+    },
+    "q20": {
+      "v": null,
+      "note": "Veut développer le missile hypersonique, sans engagement sur le budget de la défense.",
+      "src": null,
+      "date": null
+    },
+    "q21": {
+      "v": 2,
+      "note": "« Mise en place du Référendum d'initiative citoyenne (RIC), au niveau national et au niveau local ».",
+      "src": "https://www.herlin27.fr/programme",
+      "date": "2026"
+    },
+    "q22": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q23": {
+      "v": -2,
+      "note": "Propose l'« abrogation de la loi sur l'euthanasie (par référendum) ».",
+      "src": "https://www.herlin27.fr/programme",
+      "date": "2026"
+    },
+    "q24": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q25": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    }
+  }
+}

@@ -1,0 +1,52 @@
+# Boussole 2027
+
+Questionnaire gratuit, indépendant et strictement apolitique : 25 affirmations pour savoir de quels candidats à la présidentielle 2027 on est le plus proche.
+
+## Structure
+
+```
+docs/            ← le site publié (statique, aucune dépendance)
+  index.html     ← page unique : accueil, thèmes, questions, résultats, méthode
+  data.js        ← généré par build.py, ne pas modifier à la main
+data/
+  questions.json ← les 25 affirmations, thèmes et textes d'aide
+research/
+  <candidat>.json ← positions sourcées de chaque candidat (une fiche par candidat)
+  questions.md    ← grille de codage utilisée pour la recherche
+build.py         ← vérifie les fiches et assemble site/data.js
+```
+
+## Mettre à jour les données
+
+1. Modifier ou ajouter une fiche dans `research/` (même format que les autres : `v` de -2 à 2, ou `null` si aucune source ; `src` obligatoire dès qu'il y a une position).
+2. Lancer :
+
+```bash
+python3 build.py
+```
+
+Le script refuse de générer le site si une fiche est incomplète ou si une position n'a pas de source.
+
+## Tester en local
+
+```bash
+python3 -m http.server 8027 --directory docs
+```
+
+puis ouvrir http://localhost:8027
+
+## Héberger gratuitement
+
+Le dossier `docs/` suffit : deux fichiers statiques, aucun serveur.
+
+- **Netlify Drop** (le plus simple, sans compte Git) : glisser le dossier `docs/` sur https://app.netlify.com/drop
+- **GitHub Pages** (en place) : le dossier `docs/` de la branche `main` est publié automatiquement à chaque push. Toujours lancer `python3 build.py` avant de committer.
+- **Cloudflare Pages** : nouveau projet, dossier de sortie `docs`, aucune commande de build.
+
+## Règles de neutralité (à respecter pour toute modification)
+
+- Inclusion des candidats par une règle objective unique, appliquée sans exception (voir la page Méthode).
+- Une position n'est jamais déduite de l'étiquette politique : sans source vérifiable, `null`.
+- Affirmations formulées dans les deux sens ; ordre des thèmes, des questions et des candidats tiré au hasard.
+- Aucune couleur, logo ou photo de parti.
+- Même règle de calcul pour tous, publiée sur la page Méthode.

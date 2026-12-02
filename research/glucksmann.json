@@ -1,0 +1,33 @@
+{
+  "id": "glucksmann",
+  "nom": "Raphaël Glucksmann",
+  "parti": "Place publique",
+  "programme_url": "https://glucks2027.fr/",
+  "positions": {
+    "q1": {"v": 0, "note": "Veut abroger la réforme de 2023 sans fixer d'âge légal ; réforme fondée sur la pénibilité, sans retour général à 60 ans.", "src": "https://www.publicsenat.fr/actualites/politique/reculer-ou-avancer-lage-legal-avec-ou-sans-capitalisation-ce-que-proposent-les-principaux-candidats-a-lelection-presidentielle-sur-les-retraites", "date": "2026-09"},
+    "q2": {"v": 2, "note": "Promet un SMIC à 1 700 € net (le projet « Acte I » de Place publique mentionnait 1 600 € net en deux ans).", "src": "https://www.publicsenat.fr/actualites/economie/presidentielle-que-proposent-les-candidats-pour-augmenter-les-salaires", "date": "2026-10"},
+    "q3": {"v": 2, "note": "Propose une contribution exceptionnelle de 5 % sur les patrimoines de plus de 100 M€, pour une année, affectée à un fonds climat.", "src": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique", "date": "2026-11"},
+    "q4": {"v": -1, "note": "Prévoit 200 Md€ d'investissements publics sur le quinquennat ; l'Acte I prévoit aussi revalorisation des fonctionnaires et audits.", "src": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique", "date": "2026-11"},
+    "q5": {"v": null, "note": "Aucune position trouvée sur la durée légale du travail.", "src": null, "date": null},
+    "q6": {"v": -1, "note": "Acte I : suppression des avantages fiscaux inefficaces profitant aux grandes entreprises, taxation automatique des superprofits des multinationales.", "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view", "date": "2026-10"},
+    "q7": {"v": 1, "note": "Acte I (volet Outre-mer) : « Plafonner les prix des biens de première nécessité et des produits essentiels ».", "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view", "date": "2026-10"},
+    "q8": {"v": null, "note": "Aucune déclaration explicite sur le niveau d'immigration ; l'Acte I prévoit des voies légales d'immigration de travail et l'abrogation de la loi 2024.", "src": null, "date": null},
+    "q9": {"v": null, "note": "Aucune position trouvée.", "src": null, "date": null},
+    "q10": {"v": -2, "note": "Débat LCI du 16 nov. 2026, à M. Le Pen : « Vous proposez le tri dans le logement social ! »", "src": "https://lcp.fr/actualites/logement-associations-jeunesse-ce-qu-il-faut-retenir-du-debat-presidentiel-sur-lci", "date": "2026-11"},
+    "q11": {"v": 2, "note": "Acte I : « Faciliter les démarches de régularisation des travailleurs sans papiers », droit au travail dès la demande d'asile.", "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view", "date": "2026-10"},
+    "q12": {"v": null, "note": "Aucune position trouvée ; l'Acte I met en avant justice de proximité, TIG et justice restaurative.", "src": null, "date": null},
+    "q13": {"v": 0, "note": "Acte I : convention citoyenne sur la politique des drogues, « notamment la question de la légalisation du cannabis », sans trancher.", "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view", "date": "2026-10"},
+    "q14": {"v": 2, "note": "Juge nécessaire de construire de nouveaux EPR (août 2026) ; le livret du 9 nov. 2026, coécrit avec Y. Jadot, ne cite que le parc existant.", "src": "https://lcp.fr/actualites/presidentielle-2027-s-il-gagne-raphael-glucksmann-engagera-les-100-jours-de-la", "date": "2026-08"},
+    "q15": {"v": 2, "note": "Livret « Révolution écologique » : « au moins doubler, d'ici 2035 » les capacités installées de production d'énergie renouvelable.", "src": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf", "date": "2026-11"},
+    "q16": {"v": 2, "note": "Acte I : extension de l'interdiction des vols intérieurs, interdiction du glyphosate, trajectoire de -90 % d'émissions en 2040.", "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view", "date": "2026-10"},
+    "q17": {"v": 2, "note": "Acte I : fonds européen de défense de 500 Md€ par emprunt commun, majorité qualifiée au Conseil, hausse massive du budget de l'UE.", "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view", "date": "2026-10"},
+    "q18": {"v": null, "note": "Aucune position trouvée.", "src": null, "date": null},
+    "q19": {"v": 2, "note": "Acte I : « Augmenter drastiquement l'aide militaire à l'Ukraine » ; a voté pour la résolution du PE sur la défense européenne (mars 2025).", "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view", "date": "2026-10"},
+    "q20": {"v": null, "note": "Aucune position chiffrée trouvée sur le budget national de la défense (l'Acte I porte sur un fonds européen de 500 Md€).", "src": null, "date": null},
+    "q21": {"v": 1, "note": "Acte I : droit d'initiative citoyenne permettant des référendums locaux et nationaux ; le terme RIC n'est pas employé.", "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view", "date": "2026-10"},
+    "q22": {"v": 2, "note": "Acte I : « Instaurer immédiatement la proportionnelle, de préférence par circonscriptions régionales ».", "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view", "date": "2026-10"},
+    "q23": {"v": null, "note": "Aucune position trouvée.", "src": null, "date": null},
+    "q24": {"v": null, "note": "Aucune position trouvée ; l'Acte I évoque la laïcité à l'école sans mention du voile.", "src": null, "date": null},
+    "q25": {"v": null, "note": "Acte I : « Soutenir l'installation », maisons et centres de santé ; aucune position trouvée sur une obligation d'installation.", "src": null, "date": null}
+  }
+}

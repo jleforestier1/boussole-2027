@@ -1,0 +1,158 @@
+{
+  "id": "villepin",
+  "nom": "Dominique de Villepin",
+  "parti": "La France humaniste",
+  "programme_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+  "positions": {
+    "q1": {
+      "v": 0,
+      "note": "Propose une retraite à points où « chacun part à l'âge qu'il souhaite », soumise à référendum en 2028. Disait en 06/2025 être pour l'abrogation des 64 ans.",
+      "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+      "date": "2026-11"
+    },
+    "q2": {
+      "v": 0,
+      "note": "Juge les hausses du SMIC risquées ; propose +100 € net au SMIC via bascule de cotisations vers la CSG et confie le SMIC aux partenaires sociaux.",
+      "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+      "date": "2026-11"
+    },
+    "q3": {
+      "v": 2,
+      "note": "Propose de rétablir l'ISF selon un barème proche de 2016, dans un impôt unique sur le patrimoine visant les 1 % les plus riches.",
+      "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+      "date": "2026-11"
+    },
+    "q4": {
+      "v": -1,
+      "note": "Vise un déficit sous 3 % en 2031 surtout via la fin des niches ; propose de « stabiliser strictement » le nombre de fonctionnaires, pas de le réduire.",
+      "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+      "date": "2026-11"
+    },
+    "q5": {
+      "v": null,
+      "note": "Aucune position sur les 35 heures : le programme confie la durée du travail aux partenaires sociaux, sans orientation.",
+      "src": null,
+      "date": null
+    },
+    "q6": {
+      "v": 1,
+      "note": "Propose de supprimer les impôts de production (intégrés à l'IS) et une bascule de cotisations vers la CSG présentée comme un gain de compétitivité.",
+      "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html",
+      "date": "2026-11"
+    },
+    "q7": {
+      "v": 1,
+      "note": "Propose de plafonner le carburant à 2,50 €/l (plancher 1,75 €) via les accises et d'encadrer le prix du gaz ; rien sur l'alimentation.",
+      "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+      "date": "2026-11"
+    },
+    "q8": {
+      "v": null,
+      "note": "Aucun objectif de niveau : renvoie à un Livre blanc puis une loi de programmation fixant des objectifs annuels par catégorie.",
+      "src": null,
+      "date": null
+    },
+    "q9": {
+      "v": null,
+      "note": "Aucune position trouvée ; le programme (ch. 6) cite l'AME comme donnée de contexte sans proposer de la modifier.",
+      "src": null,
+      "date": null
+    },
+    "q10": {
+      "v": null,
+      "note": "Seule source trouvée : paraphrase d'un site d'information non référencé ; en attente d'une source directe.",
+      "src": null,
+      "date": null
+    },
+    "q11": {
+      "v": null,
+      "note": "Aucune position trouvée ; le programme prévoit des objectifs migratoires annuels par catégorie, sans mesure sur la régularisation.",
+      "src": null,
+      "date": null
+    },
+    "q12": {
+      "v": null,
+      "note": "Aucune position publique trouvée (le programme vise l'exécution de toutes les peines, sans peines minimales).",
+      "src": null,
+      "date": null
+    },
+    "q13": {
+      "v": null,
+      "note": "Aucune position récente ; s'était dit favorable en 2011 à la dépénalisation de l'usage (contravention), sans parler de légalisation.",
+      "src": null,
+      "date": null
+    },
+    "q14": {
+      "v": 2,
+      "note": "Programme : « poursuivre le programme des six EPR2 », en évaluant coûts et options avant de lancer les tranches suivantes.",
+      "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+      "date": "2026-11"
+    },
+    "q15": {
+      "v": 1,
+      "note": "Défend « nucléaire et renouvelable contre les énergies fossiles » et des appels d'offres annuels par technologie, sans cible chiffrée.",
+      "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+      "date": "2026-11"
+    },
+    "q16": {
+      "v": 2,
+      "note": "Propose un prix du carbone, la neutralité 2050 et 2 t CO2/hab. dans la Constitution, et la division par deux des phytosanitaires d'ici 2030.",
+      "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+      "date": "2026-11"
+    },
+    "q17": {
+      "v": 1,
+      "note": "Propose un Pacte de souveraineté et un conseil de sécurité européens, une DARPA européenne ; jugeait les emprunts communs souhaitables (04/2025).",
+      "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+      "date": "2026-11"
+    },
+    "q18": {
+      "v": -1,
+      "note": "Propose de réformer l'OTAN avec un pilier européen membre de l'Alliance ; critique le retour au commandement intégré sans proposer d'en sortir.",
+      "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+      "date": "2026-11"
+    },
+    "q19": {
+      "v": 2,
+      "note": "Propose de pérenniser le soutien financier et de défense à l'Ukraine dans un cadre européen.",
+      "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html",
+      "date": "2026-11"
+    },
+    "q20": {
+      "v": 1,
+      "note": "Veut pérenniser la LPM et viser 3,5 % du PIB pour la défense en 2031-2036, sous condition de croissance et de crédibilité des comptes.",
+      "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+      "date": "2026-11"
+    },
+    "q21": {
+      "v": 1,
+      "note": "Propose un « référendum citoyen » déclenché par pétition, après un an de délibération, hors révision constitutionnelle.",
+      "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+      "date": "2026-11"
+    },
+    "q22": {
+      "v": null,
+      "note": "Aucune position trouvée ; le chapitre institutions du programme ne traite pas du mode de scrutin des députés.",
+      "src": null,
+      "date": null
+    },
+    "q23": {
+      "v": null,
+      "note": "Aucune position publique trouvée (le programme ne traite que des soins palliatifs : une unité par département d'ici 2030).",
+      "src": null,
+      "date": null
+    },
+    "q24": {
+      "v": -1,
+      "note": "S'oppose au projet RN d'interdire le voile dans l'espace public : « Je ne vois pas l'intérêt de détruire la paix sociale » (LCI, 09/2026).",
+      "src": "https://www.tsa-algerie.com/interdiction-du-voile-apres-segolene-royal-dominique-de-villepin-prend-position/",
+      "date": "2026-09"
+    },
+    "q25": {
+      "v": null,
+      "note": "Aucune position publique trouvée (le programme vise un accès rapide aux soins sans mesure sur l'installation).",
+      "src": null,
+      "date": null
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "id": "zemmour",
+  "nom": "Éric Zemmour",
+  "parti": "Reconquête",
+  "programme_url": "https://www.ericzemmour.fr/priorites",
+  "positions": {
+    "q1": {
+      "v": null,
+      "note": "Seule source trouvée : site d'information non référencé ; en attente d'une source directe.",
+      "src": null,
+      "date": null
+    },
+    "q2": {
+      "v": null,
+      "note": "Programme 2022 : hausse du net via baisse de CSG et prime sans charges ; aucune déclaration sourcée sur le SMIC lui-même retrouvée.",
+      "src": null,
+      "date": null
+    },
+    "q3": {
+      "v": -2,
+      "note": "Propose « la fin des droits de succession et de l'impôt sur la fortune » ; a approuvé en 2025 l'exclusion de la taxe Zucman.",
+      "src": "https://www.ericzemmour.fr/priorites",
+      "date": "2026"
+    },
+    "q4": {
+      "v": null,
+      "note": "Seule source trouvée : site d'information non référencé ; en attente d'une source directe.",
+      "src": null,
+      "date": null
+    },
+    "q5": {
+      "v": null,
+      "note": "Pas de position vérifiée sur les 35 heures ; le programme 2022 prévoyait l'exonération totale des heures supplémentaires.",
+      "src": null,
+      "date": null
+    },
+    "q6": {
+      "v": 2,
+      "note": "Programme 2022 : baisse de 30 Md€ supplémentaires des impôts de production ; en 2026, vise 140 Md€ de baisses d'impôts.",
+      "src": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/baisser-les-impots-de-production-de-30-milliards-deuros-supplementaires",
+      "date": "2022"
+    },
+    "q7": {
+      "v": null,
+      "note": "Aucune proposition de blocage des prix ; propose « 40 centimes de baisse de taxes sur les carburants ».",
+      "src": null,
+      "date": null
+    },
+    "q8": {
+      "v": 2,
+      "note": "Propose d'« arrêter l'immigration légale et illégale » et de « remigrer » irréguliers, délinquants et chômeurs de longue durée.",
+      "src": "https://www.ericzemmour.fr/priorites",
+      "date": "2026"
+    },
+    "q9": {
+      "v": 2,
+      "note": "Propose de « supprimer l'AME ».",
+      "src": "https://www.ericzemmour.fr/priorites",
+      "date": "2026"
+    },
+    "q10": {
+      "v": 2,
+      "note": "Propose de réserver aides sociales non contributives, allocations familiales et logement social aux Français.",
+      "src": "https://www.ericzemmour.fr/priorites",
+      "date": "2026"
+    },
+    "q11": {
+      "v": -2,
+      "note": "Tribune (12/2023) : la loi immigration « permet toujours plus de régularisations de travailleurs clandestins » ; 2026 : « remigrer » les irréguliers.",
+      "src": "https://presseagence.fr/paris-eric-zemmour-la-loi-immigration-mieux-que-rien-non-helas-pire-que-rien/",
+      "date": "2023-12"
+    },
+    "q12": {
+      "v": 2,
+      "note": "Propose des « peines plancher » et une loi anti-casseurs, et la fin des aménagements de peine.",
+      "src": "https://www.ericzemmour.fr/priorites",
+      "date": "2026"
+    },
+    "q13": {
+      "v": null,
+      "note": "Avait évoqué en 2021 (CNews, avant sa candidature) une légalisation « organisée » ; aucune position récente vérifiée.",
+      "src": null,
+      "date": null
+    },
+    "q14": {
+      "v": 2,
+      "note": "Programme 2022 : construire 14 nouveaux EPR d'ici 2050 et prolonger le parc existant à 60 ans.",
+      "src": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/investir-dans-le-nucleaire-en-construisant-14-nouveaux-epr-a-lhorizon-2050",
+      "date": "2022"
+    },
+    "q15": {
+      "v": -2,
+      "note": "Programme 2022 : interdire tout nouveau projet éolien et réorienter le soutien à l'éolien et au solaire vers d'autres filières.",
+      "src": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/investir-dans-le-nucleaire-en-construisant-14-nouveaux-epr-a-lhorizon-2050",
+      "date": "2022"
+    },
+    "q16": {
+      "v": null,
+      "note": "Aucune position vérifiable trouvée sur des contraintes climatiques supplémentaires.",
+      "src": null,
+      "date": null
+    },
+    "q17": {
+      "v": -2,
+      "note": "Programme 2022 : « Europe des nations » plutôt qu'une Europe fédérale, fin de l'élargissement, subsidiarité renforcée.",
+      "src": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour",
+      "date": "2022"
+    },
+    "q18": {
+      "v": 2,
+      "note": "Programme 2022 : sortir du commandement intégré de l'OTAN. Rien de contraire trouvé depuis.",
+      "src": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/sortir-la-france-de-lotan",
+      "date": "2022"
+    },
+    "q19": {
+      "v": -1,
+      "note": "Nov. 2025 : la France doit « penser à nous », craint qu'on se batte « jusqu'au dernier Ukrainien », plaide pour la paix.",
+      "src": "https://www.franceinfo.fr/politique/eric-zemmour/cela-fait-a-30-ans-que-je-dis-qu-il-faut-un-grand-rassemblement-des-droites-assure-eric-zemmour-president-du-parti-reconquete_7621697.html",
+      "date": "2025-11"
+    },
+    "q20": {
+      "v": 2,
+      "note": "Programme 2022 : porter le budget de la défense à 70 Md€ en 2030. Rien de contraire trouvé depuis.",
+      "src": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/augmenter-annuellement-le-budget-de-la-defense-jusqua-70-milliards-deuros-en-2030",
+      "date": "2022"
+    },
+    "q21": {
+      "v": null,
+      "note": "Propose des référendums (immigration), mais aucune position vérifiable trouvée sur un référendum d'initiative citoyenne.",
+      "src": null,
+      "date": null
+    },
+    "q22": {
+      "v": null,
+      "note": "Aucune position vérifiable trouvée sur la proportionnelle.",
+      "src": null,
+      "date": null
+    },
+    "q23": {
+      "v": -2,
+      "note": "S'engage à abroger la loi sur l'aide à mourir : « J'abrogerai cette loi qui met fin à tous les garde-fous ».",
+      "src": "https://www.franceinfo.fr/societe/euthanasie/presidentielle-2027-les-candidats-hostiles-a-la-loi-sur-la-fin-de-vie-vont-ils-promettre-de-l-abroger_8108582.html",
+      "date": "2026-07"
+    },
+    "q24": {
+      "v": 2,
+      "note": "Programme 2022 : interdire le port du voile islamique dans l'espace public. Rien de contraire trouvé depuis.",
+      "src": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/interdire-le-voile-dans-lespace-public",
+      "date": "2022"
+    },
+    "q25": {
+      "v": null,
+      "note": "Propose d'« agir contre les déserts médicaux », sans mesure d'obligation d'installation précisée.",
+      "src": null,
+      "date": null
+    }
+  }
+}

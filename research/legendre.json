@@ -1,0 +1,158 @@
+{
+  "id": "legendre",
+  "nom": "Jean-François Legendre",
+  "parti": "À nous maintenant",
+  "programme_url": "https://www.anousmaintenant.fr/",
+  "positions": {
+    "q1": {
+      "v": -1,
+      "note": "Manifeste : le passage de la retraite à 60 ans en 1981 « était irresponsable » ; ailleurs l'âge est à 64, 65 ou 67 ans.",
+      "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+      "date": "2026"
+    },
+    "q2": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q3": {
+      "v": null,
+      "note": "Le manifeste prévoit une hausse d'impôts « uniquement » pour les hauts revenus et une taxe sur la finance, sans impôt sur la fortune.",
+      "src": null,
+      "date": null
+    },
+    "q4": {
+      "v": 1,
+      "note": "Manifeste : budgets votés à l'équilibre, « réduire la voilure », baisse des prestations ; rien sur le nombre de fonctionnaires.",
+      "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+      "date": "2026"
+    },
+    "q5": {
+      "v": 1,
+      "note": "Manifeste : le passage aux « 35 heures payées 39 » était « irresponsable » ; pas de mesure précise sur le temps de travail.",
+      "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+      "date": "2026"
+    },
+    "q6": {
+      "v": 0,
+      "note": "Manifeste : ni impôts ni charges notables pour les entreprises les trois premières années, mais « moins d'aides diverses aux entreprises ».",
+      "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+      "date": "2026"
+    },
+    "q7": {
+      "v": null,
+      "note": "Le manifeste veut « réduire les prix du gaz ou de l'électricité » plutôt que des chèques énergie, sans évoquer de blocage.",
+      "src": null,
+      "date": null
+    },
+    "q8": {
+      "v": 1,
+      "note": "Manifeste : migrants économiques refusés sans demande préalable, clandestins renvoyés, asile temporaire ; « il y aura obligatoirement des limites ».",
+      "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+      "date": "2026"
+    },
+    "q9": {
+      "v": 1,
+      "note": "Manifeste : l'AME est « humanitaire mais incohérente » ; les clandestins « ne bénéficieront pas d'aides ».",
+      "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+      "date": "2026"
+    },
+    "q10": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q11": {
+      "v": -1,
+      "note": "Manifeste : les migrants clandestins « sont voués à être renvoyés dans leur pays d'origine » ; rien sur les métiers en tension.",
+      "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+      "date": "2026"
+    },
+    "q12": {
+      "v": null,
+      "note": "Le manifeste veut des « peines augmentées et surtout appliquées », sans évoquer de peines minimales obligatoires.",
+      "src": null,
+      "date": null
+    },
+    "q13": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q14": {
+      "v": 1,
+      "note": "Manifeste : « Nous sommes résolument en faveur du nucléaire » ; pas d'engagement chiffré sur de nouveaux réacteurs.",
+      "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+      "date": "2026"
+    },
+    "q15": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q16": {
+      "v": 1,
+      "note": "Manifeste : décarbonation, moins de pesticides ; « cela demandera à tout le monde des efforts conséquents ».",
+      "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+      "date": "2026"
+    },
+    "q17": {
+      "v": 0,
+      "note": "Manifeste : supprimer l'unanimité dans l'UE, mais renégocier des directives jugées « trop pénalisantes » (électricité, Mercosur).",
+      "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+      "date": "2026"
+    },
+    "q18": {
+      "v": -2,
+      "note": "Manifeste : les alliances dont l'OTAN « doivent perdurer et être renforcées ».",
+      "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+      "date": "2026"
+    },
+    "q19": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q20": {
+      "v": -1,
+      "note": "Manifeste : l'armée et la dissuasion actuelles « suffisent » ; une « économie de guerre n'est pas une bonne décision ».",
+      "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+      "date": "2026"
+    },
+    "q21": {
+      "v": 2,
+      "note": "Manifeste : RIC (et référendum d'initiative gouvernementale) dont le résultat « deviendra une loi ».",
+      "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+      "date": "2026"
+    },
+    "q22": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q23": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q24": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q25": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    }
+  }
+}

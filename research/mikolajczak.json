@@ -1,0 +1,158 @@
+{
+  "id": "mikolajczak",
+  "nom": "Antoine Mikolajczak",
+  "parti": "Équinoxe",
+  "programme_url": "https://parti-equinoxe.fr/programme-2027/",
+  "positions": {
+    "q1": {
+      "v": null,
+      "note": "Aucune position sur l'âge légal ; le contre-budget 2027 prévoit de « rééquilibrer les hautes pensions » (au-delà de 1 650 € nets).",
+      "src": null,
+      "date": null
+    },
+    "q2": {
+      "v": null,
+      "note": "Aucune position publique vérifiable trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q3": {
+      "v": 2,
+      "note": "Contre-budget 2027 : ISF rétabli sur le patrimoine non professionnel (barème d'avant 2018) et contribution de 0,3 % des très grandes fortunes.",
+      "src": "https://parti-equinoxe.fr/contre-budget-2027/",
+      "date": "2026-11"
+    },
+    "q4": {
+      "v": 0,
+      "note": "Contre-budget : 14 Md€ d'économies (gel des dotations, opérateurs) et baisse des hautes pensions, sans baisse d'effectifs ; hausses d'impôts.",
+      "src": "https://parti-equinoxe.fr/contre-budget-2027/",
+      "date": "2026-11"
+    },
+    "q5": {
+      "v": null,
+      "note": "Aucune position publique vérifiable trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q6": {
+      "v": -1,
+      "note": "Contre-budget : +6,6 Md€ demandés aux grands groupes, recentrage du CIR ; baisse ciblée de la C3S pour l'industrie.",
+      "src": "https://parti-equinoxe.fr/contre-budget-2027/",
+      "date": "2026-11"
+    },
+    "q7": {
+      "v": null,
+      "note": "Aucune position publique vérifiable trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q8": {
+      "v": null,
+      "note": "Le programme synthétique annonce que l'immigration sera traitée dans un programme complet à venir.",
+      "src": null,
+      "date": null
+    },
+    "q9": {
+      "v": null,
+      "note": "Aucune position explicite trouvée sur l'AME.",
+      "src": null,
+      "date": null
+    },
+    "q10": {
+      "v": null,
+      "note": "Aucune position publique vérifiable trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q11": {
+      "v": null,
+      "note": "Aucune position publique vérifiable trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q12": {
+      "v": null,
+      "note": "Aucune position publique vérifiable trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q13": {
+      "v": null,
+      "note": "Aucune position publique vérifiable trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q14": {
+      "v": 1,
+      "note": "Contre-budget : « Nous investissons dans le nucléaire » (0,6 Md€) ; pas de nombre de réacteurs précisé.",
+      "src": "https://parti-equinoxe.fr/contre-budget-2027/",
+      "date": "2026-11"
+    },
+    "q15": {
+      "v": 1,
+      "note": "Contre-budget : « nous soutenons le solaire et l'éolien » (0,8 Md€).",
+      "src": "https://parti-equinoxe.fr/contre-budget-2027/",
+      "date": "2026-11"
+    },
+    "q16": {
+      "v": 2,
+      "note": "Programme : taxe carbone redistributive visant au moins 100 €/tCO2e en 2030, avec hausse assumée des prix des biens carbonés.",
+      "src": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf",
+      "date": "2026-11"
+    },
+    "q17": {
+      "v": null,
+      "note": "Aucune position publique vérifiable trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q18": {
+      "v": null,
+      "note": "Aucune position publique vérifiable trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q19": {
+      "v": null,
+      "note": "Aucune position publique vérifiable trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q20": {
+      "v": 1,
+      "note": "Contre-budget : « inclut l'augmentation des dépenses de défense » prévue par la loi de programmation militaire (+6,4 Md€).",
+      "src": "https://parti-equinoxe.fr/contre-budget-2027/",
+      "date": "2026-11"
+    },
+    "q21": {
+      "v": 1,
+      "note": "Programme : dispositifs de démocratie directe pouvant prendre la forme de « référendums d'initiative citoyenne », entre autres.",
+      "src": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf",
+      "date": "2026-11"
+    },
+    "q22": {
+      "v": 1,
+      "note": "Programme : scrutin mixte, 227 députés élus à la proportionnelle nationale et 350 en circonscription.",
+      "src": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf",
+      "date": "2026-11"
+    },
+    "q23": {
+      "v": null,
+      "note": "Aucune position publique vérifiable trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q24": {
+      "v": null,
+      "note": "Aucune position publique vérifiable trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q25": {
+      "v": 1,
+      "note": "Programme : installations des libéraux conditionnées aux besoins ; contrat d'engagement (zones sous-dotées) par défaut, refusable.",
+      "src": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf",
+      "date": "2026-11"
+    }
+  }
+}

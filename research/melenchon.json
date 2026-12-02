@@ -1,0 +1,158 @@
+{
+  "id": "melenchon",
+  "nom": "Jean-Luc Mélenchon",
+  "parti": "La France insoumise",
+  "programme_url": "https://melenchon2027.fr/programme/livre/",
+  "positions": {
+    "q1": {
+      "v": 2,
+      "note": "Programme 2027 : abroger la réforme des 64 ans puis abaisser l'âge jusqu'à restaurer la retraite à 60 ans à taux plein (40 annuités).",
+      "src": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+      "date": "2026-11"
+    },
+    "q2": {
+      "v": 2,
+      "note": "Programme 2027 : porter immédiatement le SMIC à 1 700 euros net mensuels.",
+      "src": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+      "date": "2026-11"
+    },
+    "q3": {
+      "v": 2,
+      "note": "Programme 2027 : rétablir et renforcer l'ISF avec un volet climatique ; garantie d'impôt de 2 % sur les centimillionnaires (« taxe Zucman »).",
+      "src": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+      "date": "2026-11"
+    },
+    "q4": {
+      "v": -2,
+      "note": "Programme 2027 : revaloriser de 10 % le point d'indice des fonctionnaires, recruter des médecins publics, moratoire sur les fermetures de services publics.",
+      "src": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+      "date": "2026-11"
+    },
+    "q5": {
+      "v": -2,
+      "note": "Programme 2027 : rétablir immédiatement la durée légale à 35 heures et passer aux 32 heures dans les métiers pénibles ou de nuit.",
+      "src": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+      "date": "2026-11"
+    },
+    "q6": {
+      "v": -1,
+      "note": "Programme 2027 : critique les politiques de baisse du coût du travail ; propose de refonder l'impôt sur les sociétés et de réorienter les aides vers les PME.",
+      "src": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+      "date": "2026-11"
+    },
+    "q7": {
+      "v": 2,
+      "note": "Programme 2027 : bloquer et encadrer les prix des produits de première nécessité (alimentation, énergie, carburant).",
+      "src": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+      "date": "2026-11"
+    },
+    "q8": {
+      "v": -2,
+      "note": "Programme 2027 : faciliter l'accès aux visas, carte de séjour de 10 ans comme titre de référence, abroger les dernières lois asile-immigration.",
+      "src": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+      "date": "2026-11"
+    },
+    "q9": {
+      "v": -2,
+      "note": "Programme 2027 : garantir l'accès à l'AME, l'intégrer au régime général et abroger les restrictions d'accès instaurées en 2026.",
+      "src": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+      "date": "2026-11"
+    },
+    "q10": {
+      "v": null,
+      "note": "Aucune déclaration explicite trouvée ; L'Avenir en commun ne mentionne pas la priorité nationale.",
+      "src": null,
+      "date": null
+    },
+    "q11": {
+      "v": 2,
+      "note": "Programme 2027 : régulariser les travailleurs, étudiants et parents d'enfants scolarisés sans papiers.",
+      "src": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+      "date": "2026-11"
+    },
+    "q12": {
+      "v": -2,
+      "note": "Le groupe LFI se dit « fermement opposé au principe des peines planchers » (amendement à la PPL n° 1586, juin 2025). Position du groupe parlementaire.",
+      "src": "https://www.assemblee-nationale.fr/dyn/17/amendements/1586/AN/26.pdf",
+      "date": "2025-06"
+    },
+    "q13": {
+      "v": 2,
+      "note": "Programme 2027 : légaliser et encadrer par un monopole d'État la consommation, la production et la vente de cannabis.",
+      "src": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+      "date": "2026-11"
+    },
+    "q14": {
+      "v": -2,
+      "note": "Programme 2027 : fermeture progressive des centrales, pas de prolongation au-delà de 60 ans, arrêt du programme EPR2.",
+      "src": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+      "date": "2026-11"
+    },
+    "q15": {
+      "v": 2,
+      "note": "Programme 2027 : planifier le passage à 100 % d'énergies renouvelables au plus tard en 2060 (2050 dans le programme 2022).",
+      "src": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+      "date": "2026-11"
+    },
+    "q16": {
+      "v": 2,
+      "note": "Programme 2027 : -65 % d'émissions d'ici 2033, suppression des vols intérieurs si train < 4 h, interdiction de louer les passoires thermiques.",
+      "src": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+      "date": "2026-11"
+    },
+    "q17": {
+      "v": -1,
+      "note": "Programme 2027 : suspendre l'« Europe de la défense », vote du Parlement pour suspendre des règles de l'UE, désobéissance ; BCE finançant les États.",
+      "src": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+      "date": "2026-11"
+    },
+    "q18": {
+      "v": 2,
+      "note": "Programme 2027 : se retirer immédiatement du commandement intégré de l'OTAN puis, par étapes, de l'organisation.",
+      "src": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+      "date": "2026-11"
+    },
+    "q19": {
+      "v": -1,
+      "note": "Groupe LFI contre l'accord de sécurité France-Ukraine (mars 2024). Programme 2027 : cadre diplomatique pour un cessez-le-feu, sans mesure d'aide militaire.",
+      "src": "https://lcp.fr/actualites/l-assemblee-nationale-soutient-largement-l-accord-avec-l-ukraine-sans-le-rn-qui-s",
+      "date": "2024-03"
+    },
+    "q20": {
+      "v": -1,
+      "note": "Programme 2027 : « rejeter le tribut, exigé par les États-Unis, de 5 % du PIB consacré aux dépenses de défense ».",
+      "src": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+      "date": "2026-11"
+    },
+    "q21": {
+      "v": 2,
+      "note": "Programme 2027 : instaurer le RIC (proposer ou abroger une loi, modifier la Constitution, révoquer un élu).",
+      "src": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+      "date": "2026-11"
+    },
+    "q22": {
+      "v": 2,
+      "note": "Programme 2027 : élire l'Assemblée nationale au scrutin proportionnel.",
+      "src": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+      "date": "2026-11"
+    },
+    "q23": {
+      "v": 2,
+      "note": "Programme 2027 : inscrire dans la Constitution le droit de mourir dans la dignité, « y compris avec assistance ».",
+      "src": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+      "date": "2026-11"
+    },
+    "q24": {
+      "v": -2,
+      "note": "Groupe LFI : amendement de suppression de la PPL interdisant le voile des mineures (janv. 2026) ; programme : abroger la loi « séparatisme ».",
+      "src": "https://www.assemblee-nationale.fr/dyn/17/amendements/2167/AN/6.pdf",
+      "date": "2026-01"
+    },
+    "q25": {
+      "v": 1,
+      "note": "Programme 2027 : « réguler l'installation des médecins », recruter des médecins publics salariés ; pas d'obligation explicite pour les jeunes médecins.",
+      "src": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+      "date": "2026-11"
+    }
+  }
+}

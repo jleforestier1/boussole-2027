@@ -1,0 +1,158 @@
+{
+  "id": "roussel",
+  "nom": "Fabien Roussel",
+  "parti": "PCF",
+  "programme_url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+  "positions": {
+    "q1": {
+      "v": 2,
+      "note": "Propose d'abroger la réforme de 2023 et de rétablir la retraite à 60 ans à taux plein.",
+      "src": "https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans",
+      "date": "2026-11"
+    },
+    "q2": {
+      "v": 2,
+      "note": "Propose un SMIC à 2 200 € brut par mois (contre 1 867 € au 1er juin 2026) et l'indexation des salaires sur l'inflation.",
+      "src": "https://www.fabienroussel2027.fr/pages/7HZjytpL7f7QxpXnHWl7xL/smic-a-2-200-eur-brut-par-mois",
+      "date": "2026-11"
+    },
+    "q3": {
+      "v": 2,
+      "note": "A déclaré soutenir la taxe Zucman, « une bonne proposition que nous soutenons » ; défend aussi le rétablissement de l'ISF.",
+      "src": "https://www.franceinfo.fr/economie/budget/taxe-zucman-bernard-arnault-est-un-extreme-financier-c-est-le-champion-de-l-optimisation-fiscale-denonce-fabien-roussel_7505566.html",
+      "date": "2025-09"
+    },
+    "q4": {
+      "v": -2,
+      "note": "Propose de recruter 100 000 personnels de santé et 90 000 enseignants ; s'oppose aux économies budgétaires sur les services publics.",
+      "src": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+      "date": "2026-11"
+    },
+    "q5": {
+      "v": -2,
+      "note": "Programme PCF 2022 : passage à la semaine de 32 heures sans baisse de salaire. Pas de mention trouvée sur le site 2027.",
+      "src": "https://www.pcf.fr/objectif_1",
+      "date": "2022"
+    },
+    "q6": {
+      "v": -2,
+      "note": "Propose de supprimer les exonérations de cotisations sociales et de taxer les revenus financiers des entreprises comme les salaires.",
+      "src": "https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans",
+      "date": "2026-11"
+    },
+    "q7": {
+      "v": 2,
+      "note": "Propose de plafonner le carburant à 1,60 €/litre et de baisser de 30 % les prix du gaz et de l'électricité.",
+      "src": "https://www.fabienroussel2027.fr/pages/29YrHrICZrr1AB76d5s0Bj/plafonnement-a-1-60-eur-du-litre-de-carburant",
+      "date": "2026-11"
+    },
+    "q8": {
+      "v": null,
+      "note": "Aucune position vérifiable trouvée sur le volume de l'immigration pour 2027.",
+      "src": null,
+      "date": null
+    },
+    "q9": {
+      "v": null,
+      "note": "Aucune position vérifiable trouvée sur l'AME.",
+      "src": null,
+      "date": null
+    },
+    "q10": {
+      "v": null,
+      "note": "Aucune position vérifiable trouvée sur la priorité nationale.",
+      "src": null,
+      "date": null
+    },
+    "q11": {
+      "v": 2,
+      "note": "Programme PCF 2022 : « Les travailleuses et travailleurs sans papiers en activité seront régularisés ». Rien de plus récent trouvé.",
+      "src": "https://www.pcf.fr/objectif_6",
+      "date": "2022"
+    },
+    "q12": {
+      "v": null,
+      "note": "Aucune position vérifiable trouvée sur les peines planchers.",
+      "src": null,
+      "date": null
+    },
+    "q13": {
+      "v": null,
+      "note": "Aucune position vérifiable trouvée sur la légalisation du cannabis.",
+      "src": null,
+      "date": null
+    },
+    "q14": {
+      "v": 2,
+      "note": "Propose la construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050.",
+      "src": "https://www.fabienroussel2027.fr/pages/3TcFZTwh09md7Y2CNQEMj2/doublement-de-la-production-d-electricite-decarbonee-d-ici-2050",
+      "date": "2026-11"
+    },
+    "q15": {
+      "v": 1,
+      "note": "Renouvelables et nucléaire présentés comme les deux piliers pour doubler l'électricité décarbonée d'ici 2050 ; pas d'objectif chiffré.",
+      "src": "https://www.fabienroussel2027.fr/pages/3TcFZTwh09md7Y2CNQEMj2/doublement-de-la-production-d-electricite-decarbonee-d-ici-2050",
+      "date": "2026-11"
+    },
+    "q16": {
+      "v": null,
+      "note": "Plan climat « Empreinte 2050 » (neutralité carbone) annoncé, mais pas de position trouvée sur des contraintes supplémentaires.",
+      "src": null,
+      "date": null
+    },
+    "q17": {
+      "v": -1,
+      "note": "Programme PCF 2022 : rupture avec les traités européens actuels, Europe « à géométrie choisie » ; ne propose pas de sortie de l'UE.",
+      "src": "https://www.pcf.fr/moyen_3",
+      "date": "2022"
+    },
+    "q18": {
+      "v": 2,
+      "note": "Propose la sortie de la France de l'OTAN et une sécurité européenne indépendante.",
+      "src": "https://www.fabienroussel2027.fr/pages/2nTpOs6CpWv9pXJo8U5Wg4/sortie-de-l-otan-et-arret-de-l-alignement-sur-les-etats-unis",
+      "date": "2026-11"
+    },
+    "q19": {
+      "v": -1,
+      "note": "A voté contre l'accord de sécurité franco-ukrainien (12/03/2024) ; en 2026, appelle à un accord rapide et refuse l'envoi de militaires.",
+      "src": "https://www.assemblee-nationale.fr/dyn/16/scrutins/3461",
+      "date": "2024-03"
+    },
+    "q20": {
+      "v": -2,
+      "note": "Propose le gel des budgets militaires et critique l'objectif OTAN de 5 % du PIB.",
+      "src": "https://www.fabienroussel2027.fr/pages/1Ni5oujyvBwkMrkTRjSRVv/gel-des-budgets-militaires",
+      "date": "2026-11"
+    },
+    "q21": {
+      "v": 2,
+      "note": "Programme PCF 2022 : référendum déclenché par un million de citoyens, y compris sur la Constitution. Favorable au RIC dès 2019.",
+      "src": "https://www.pcf.fr/moyen_2",
+      "date": "2022"
+    },
+    "q22": {
+      "v": 2,
+      "note": "Programme PCF 2022 : instaurer « la proportionnelle intégrale ». Rien de plus récent trouvé.",
+      "src": "https://www.pcf.fr/moyen_2",
+      "date": "2022"
+    },
+    "q23": {
+      "v": null,
+      "note": "Aucune déclaration vérifiable trouvée (non député lors des votes 2025-2026).",
+      "src": null,
+      "date": null
+    },
+    "q24": {
+      "v": null,
+      "note": "Aucune position vérifiable trouvée sur l'extension de l'interdiction du voile.",
+      "src": null,
+      "date": null
+    },
+    "q25": {
+      "v": 1,
+      "note": "Programme PCF 2022 : en zone dense, installation d'un médecin seulement si un autre part ; pas d'obligation d'exercice en zone sous-dotée.",
+      "src": "https://www.pcf.fr/objectif_2",
+      "date": "2022"
+    }
+  }
+}

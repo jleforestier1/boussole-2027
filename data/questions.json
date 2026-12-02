@@ -1,0 +1,37 @@
+{
+  "themes": [
+    {"id": "eco", "nom": "Économie & travail"},
+    {"id": "immi", "nom": "Immigration & sécurité"},
+    {"id": "eco_logie", "nom": "Écologie & énergie"},
+    {"id": "monde", "nom": "Europe & international"},
+    {"id": "instit", "nom": "Institutions"},
+    {"id": "societe", "nom": "Société & santé"}
+  ],
+  "questions": [
+    {"id": "q1", "theme": "eco", "texte": "L'âge légal de départ à la retraite devrait être ramené à 62 ans ou moins.", "aide": "La réforme de 2023 l'a porté progressivement de 62 à 64 ans."},
+    {"id": "q2", "theme": "eco", "texte": "Le SMIC devrait être augmenté nettement, au-delà de la revalorisation automatique.", "aide": "Le SMIC est revalorisé chaque année selon l'inflation et l'évolution des salaires."},
+    {"id": "q3", "theme": "eco", "texte": "Il faut créer ou renforcer un impôt sur les très grandes fortunes.", "aide": "Par exemple un rétablissement de l'ISF ou un impôt plancher sur les plus hauts patrimoines (« taxe Zucman »)."},
+    {"id": "q4", "theme": "eco", "texte": "La priorité budgétaire doit être de réduire fortement la dépense publique, y compris le nombre de fonctionnaires.", "aide": null},
+    {"id": "q5", "theme": "eco", "texte": "Il faut assouplir ou dépasser les 35 heures pour permettre de travailler davantage.", "aide": null},
+    {"id": "q6", "theme": "eco", "texte": "Il faut baisser les impôts et cotisations des entreprises pour soutenir leur compétitivité.", "aide": null},
+    {"id": "q7", "theme": "eco", "texte": "L'État devrait bloquer les prix de produits de première nécessité (alimentation, énergie).", "aide": null},
+    {"id": "q8", "theme": "immi", "texte": "L'immigration devrait être fortement réduite.", "aide": null},
+    {"id": "q9", "theme": "immi", "texte": "L'Aide médicale d'État devrait être supprimée ou limitée aux soins urgents.", "aide": "L'AME prend en charge les soins des étrangers en situation irrégulière résidant en France depuis plus de 3 mois, sous conditions de ressources."},
+    {"id": "q10", "theme": "immi", "texte": "Les Français devraient être prioritaires sur les étrangers pour l'accès au logement social et à certaines aides.", "aide": "Ce principe est souvent appelé « priorité nationale » ou « préférence nationale »."},
+    {"id": "q11", "theme": "immi", "texte": "Les travailleurs sans papiers employés dans les métiers qui recrutent difficilement devraient pouvoir être régularisés.", "aide": null},
+    {"id": "q12", "theme": "immi", "texte": "Il faut instaurer des peines minimales obligatoires pour certains délits.", "aide": "On parle aussi de « peines planchers ». Elles ont existé en France entre 2007 et 2014."},
+    {"id": "q13", "theme": "immi", "texte": "La consommation de cannabis devrait être légalisée et encadrée.", "aide": null},
+    {"id": "q14", "theme": "eco_logie", "texte": "La France doit construire de nouveaux réacteurs nucléaires.", "aide": null},
+    {"id": "q15", "theme": "eco_logie", "texte": "Il faut continuer à développer fortement l'éolien et le solaire.", "aide": null},
+    {"id": "q16", "theme": "eco_logie", "texte": "La lutte contre le changement climatique justifie des règles plus contraignantes (transports, logement, agriculture), même si cela a un coût.", "aide": null},
+    {"id": "q17", "theme": "monde", "texte": "L'Union européenne devrait avoir davantage de compétences, par exemple une défense commune ou un emprunt commun.", "aide": null},
+    {"id": "q18", "theme": "monde", "texte": "La France devrait quitter l'OTAN ou son commandement militaire intégré.", "aide": "La France a réintégré le commandement intégré de l'OTAN en 2009."},
+    {"id": "q19", "theme": "monde", "texte": "La France doit continuer à soutenir militairement l'Ukraine.", "aide": null},
+    {"id": "q20", "theme": "monde", "texte": "Le budget de la défense doit continuer à augmenter fortement.", "aide": null},
+    {"id": "q21", "theme": "instit", "texte": "Il faut instaurer un référendum d'initiative citoyenne (RIC).", "aide": "Un référendum déclenché par une pétition signée par un nombre défini de citoyens."},
+    {"id": "q22", "theme": "instit", "texte": "Les députés devraient être élus à la proportionnelle.", "aide": "Aujourd'hui, ils sont élus au scrutin majoritaire à deux tours, circonscription par circonscription."},
+    {"id": "q23", "theme": "societe", "texte": "L'aide active à mourir devrait être autorisée, sous conditions strictes.", "aide": null},
+    {"id": "q24", "theme": "societe", "texte": "Le port du voile devrait être interdit dans davantage de lieux (université, compétitions sportives, sorties scolaires…).", "aide": null},
+    {"id": "q25", "theme": "societe", "texte": "Les jeunes médecins devraient être obligés d'exercer, pour un temps, dans les zones qui en manquent.", "aide": null}
+  ]
+}

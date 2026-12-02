@@ -1,0 +1,159 @@
+{
+  "id": "bertrand",
+  "nom": "Xavier Bertrand",
+  "parti": "Nous France",
+  "programme_url": "https://www.nousfrance.fr/",
+  "positions": {
+    "q1": {
+      "v": -2,
+      "note": "« Il faut accepter de travailler plus longtemps, de repousser l'âge légal » ; envisage un départ avant cet âge avec décote (L'Opinion).",
+      "src": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
+      "date": "2026-08"
+    },
+    "q2": {
+      "v": null,
+      "note": "Aucune position trouvée sur le Smic ; proposait en 2021 une « prime au travail » garantissant 1 500 € nets à temps complet.",
+      "src": null,
+      "date": null
+    },
+    "q3": {
+      "v": -2,
+      "note": "Qualifie la taxe Zucman de « connerie fiscale » ; dit préférer un relèvement de la « flat tax » (Le Point).",
+      "src": "https://www.nousfrance.fr/2025/10/que-letat-arrete-de-nous-faire-les-poches-a-saint-quentin-xavier-bertrand-sechauffe-pour-la-presidentielle-le-point/",
+      "date": "2025-10"
+    },
+    "q4": {
+      "v": 2,
+      "note": "Veut réduire la dépense publique de 20 Md€ par an pendant cinq ans et baisser le nombre de fonctionnaires (L'Opinion).",
+      "src": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
+      "date": "2026-08"
+    },
+    "q5": {
+      "v": 1,
+      "note": "Propose que les heures travaillées au-delà de 35 h soient « sans impôt et sans charge sociale » (campagne 2022).",
+      "src": "https://www.nousfrance.fr/2021/10/pour-une-societe-du-travail/",
+      "date": "2021-10"
+    },
+    "q6": {
+      "v": 2,
+      "note": "« Toutes les entreprises bénéficieront d'un allégement de cotisations sociales » (campagne 2022).",
+      "src": "https://www.nousfrance.fr/2021/10/pour-une-societe-du-travail/",
+      "date": "2021-10"
+    },
+    "q7": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q8": {
+      "v": 2,
+      "note": "2021 : diviser par trois l'immigration familiale, réduire d'un tiers les titres « travail » ; prône encore des « quotas migratoires » en 2025.",
+      "src": "https://www.nousfrance.fr/2021/11/immigration-reprenons-le-controle/",
+      "date": "2021-11"
+    },
+    "q9": {
+      "v": 2,
+      "note": "« Il est impératif de supprimer l'aide médicale d'État pour les adultes » et de la limiter aux « soins urgents et vitaux » (2021).",
+      "src": "https://www.nousfrance.fr/2021/11/immigration-reprenons-le-controle/",
+      "date": "2021-11"
+    },
+    "q10": {
+      "v": 1,
+      "note": "Propose de réserver les aides au logement aux étrangers « durablement installés de façon légale » ; pas de priorité selon la nationalité (2021).",
+      "src": "https://www.nousfrance.fr/2021/11/immigration-reprenons-le-controle/",
+      "date": "2021-11"
+    },
+    "q11": {
+      "v": -2,
+      "note": "Veut abroger la circulaire de régularisation de 2012 : « plus aucun étranger entré illégalement » ne serait régularisé (2021).",
+      "src": "https://www.nousfrance.fr/2021/11/immigration-reprenons-le-controle/",
+      "date": "2021-11"
+    },
+    "q12": {
+      "v": null,
+      "note": "Cite les peines planchers parmi les sujets possibles d'un référendum (10/2025), sans position propre exprimée.",
+      "src": null,
+      "date": null
+    },
+    "q13": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q14": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q15": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q16": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q17": {
+      "v": null,
+      "note": "Se dit « Européens convaincus » et souhaite que l'Europe « s'affirme comme puissance », sans proposition précise sur ses compétences.",
+      "src": null,
+      "date": null
+    },
+    "q18": {
+      "v": null,
+      "note": "Aucune déclaration sur une sortie de l'OTAN ; demandait en 01/2026 un sommet de l'Otan sur le Groenland.",
+      "src": null,
+      "date": null
+    },
+    "q19": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q20": {
+      "v": 1,
+      "note": "Appelle à voter la LPM 2024-2030 : « l'effort de défense est indispensable » (tribune de 2023).",
+      "src": "https://www.nousfrance.fr/2023/05/xavier-bertrand-pourquoi-il-faut-voter-la-loi-de-programmation-militaire/",
+      "date": "2023-05"
+    },
+    "q21": {
+      "v": null,
+      "note": "Propose des référendums (quotas, peines planchers) à l'initiative de l'exécutif ; aucune position trouvée sur le RIC.",
+      "src": null,
+      "date": null
+    },
+    "q22": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q23": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q24": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q25": {
+      "v": null,
+      "note": "Rejette des méthodes « punitives » envers la médecine libérale (01/2026), sans position explicite sur une obligation d'installation.",
+      "src": null,
+      "date": null
+    }
+  },
+  "statut": "A annoncé son intention de se présenter ; candidature officielle annoncée pour fin 2026"
+}

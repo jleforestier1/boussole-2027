@@ -1,0 +1,33 @@
+{
+  "id": "attal",
+  "nom": "Gabriel Attal",
+  "parti": "Renaissance",
+  "programme_url": "https://attalpresident.fr/programme",
+  "positions": {
+    "q1": {"v": 0, "note": "Propose de supprimer l'âge légal au profit de la durée de cotisation (décote/surcote) ; refuse de trancher entre 62 et 64 ans.", "src": "https://lcp.fr/actualites/presidentielle-2027-qui-propose-quoi-sur-les-retraites-437864", "date": "2026-05"},
+    "q2": {"v": null, "note": "Aucune position sur le SMIC. Propose plutôt de hausser le net via suppression de cotisations (« droit au brut »).", "src": null, "date": null},
+    "q3": {"v": -2, "note": "A voté contre la proposition de loi d'impôt plancher de 2 % sur les ultra-riches (taxe Zucman) (vote AN 2025). Promet aucune hausse d'impôts.", "src": "https://www.assemblee-nationale.fr/dyn/17/scrutins/881", "date": "2025-02"},
+    "q4": {"v": 2, "note": "Propose 100 000 postes en moins dans l'État et les collectivités et 150 Md€ d'économies, régalien et éducation préservés.", "src": "https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins", "date": "2026-07"},
+    "q5": {"v": 1, "note": "Propose de supprimer le plafond légal d'heures supplémentaires pour permettre de travailler davantage ; ne remet pas en cause les 35 h.", "src": "https://attalpresident.fr/programme/mesures/supprimer-plafond-heures-supplementaires", "date": "2026-09"},
+    "q6": {"v": 2, "note": "S'engage à poursuivre la baisse des impôts de production et à revenir sur plusieurs taxes décidées depuis la dissolution.", "src": "https://attalpresident.fr/programme/mesures/aucune-hausse-impots", "date": "2026-07"},
+    "q7": {"v": 1, "note": "Propose un bouclier tarifaire sur l'eau et la stabilité des prix de l'électricité sur 5 ans ; pas de blocage général des prix.", "src": "https://attalpresident.fr/programme/mesures/bouclier-tarifaire-eau", "date": "2026-08"},
+    "q8": {"v": 1, "note": "Veut réduire l'immigration familiale (« accueillir moins pour accueillir mieux »), quotas votés ; rejette l'« immigration zéro ».", "src": "https://attalpresident.fr/programme/mesures/durcir-regroupement-familial", "date": "2026-05"},
+    "q9": {"v": 0, "note": "Premier ministre, a annoncé une réforme de l'AME par décret sur la base du rapport Evin-Stefanini, sans suppression ni AMU (2024).", "src": "https://www.publicsenat.fr/actualites/politique/reforme-ame-gabriel-attal-a-t-il-vraiment-trahi-la-promesse-gouvernementale", "date": "2024-01"},
+    "q10": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q11": {"v": null, "note": "Aucune position publique trouvée sur les régularisations par le travail (programme : refus des régularisations massives unilatérales).", "src": null, "date": null},
+    "q12": {"v": null, "note": "Aucune position publique trouvée sur les peines planchers (programme : fin des remises de peine automatiques).", "src": null, "date": null},
+    "q13": {"v": null, "note": "Se disait en 2019 « favorable » au principe d'un débat sur la légalisation, sans se prononcer sur le fond ; aucune position récente trouvée.", "src": null, "date": null},
+    "q14": {"v": 2, "note": "Plan « Messmer II » : sécuriser le programme de 14 EPR et construire un réacteur par an.", "src": "https://attalpresident.fr/programme/mesures/plan-messmer-2", "date": "2026-09"},
+    "q15": {"v": 2, "note": "Plan « Messmer II » : accélérer aussi l'hydraulique, le solaire, l'éolien, les gaz verts et la géothermie.", "src": "https://attalpresident.fr/programme/mesures/plan-messmer-2", "date": "2026-09"},
+    "q16": {"v": -1, "note": "Vise -50 % d'émissions en 10 ans par l'investissement, avec une écologie « des solutions plutôt que des punitions ».", "src": "https://attalpresident.fr/programme/mesures/diviser-par-deux-les-emissions", "date": "2026-05"},
+    "q17": {"v": 2, "note": "Propose des « États-Unis d'Europe » : président élu, union bancaire, dette commune climat ; le régalien reste aux États.", "src": "https://attalpresident.fr/programme/mesures/etats-unis-d-europe", "date": "2026-09"},
+    "q18": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q19": {"v": 2, "note": "Premier ministre, a défendu à l'AN l'accord de sécurité franco-ukrainien (jusqu'à 3 Md€ d'aide militaire en 2024).", "src": "https://www.info.gouv.fr/discours/declaration-du-gouvernement-suivie-dun-debat-et-dun-vote-article-50-1-de-la-constitution-sur-laccord-de-securite-franco-ukrainien-et-la-situation-en-ukraine", "date": "2024-03"},
+    "q20": {"v": 2, "note": "A voté pour l'actualisation de la loi de programmation militaire 2024-2030 (+36 Md€) (vote AN 2026).", "src": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7905", "date": "2026-07"},
+    "q21": {"v": null, "note": "Aucune position sur le RIC. Programme : journée référendaire annuelle sur des sujets discutés avec partis et partenaires sociaux, sans initiative citoyenne.", "src": null, "date": null},
+    "q22": {"v": null, "note": "Aucune déclaration personnelle trouvée (programme : 350 députés, mode de scrutin non précisé).", "src": null, "date": null},
+    "q23": {"v": 2, "note": "A voté pour la proposition de loi créant un droit à l'aide à mourir en 1re (2025) et 2e lecture (vote AN 2026).", "src": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5729", "date": "2026-02"},
+    "q24": {"v": 2, "note": "Renaissance, sous sa direction, propose d'interdire le voile dans l'espace public aux moins de 15 ans (2025).", "src": "https://www.publicsenat.fr/actualites/politique/gabriel-attal-propose-dinterdire-le-voile-pour-les-moins-de-15-ans-et-souhaite-une-nouvelle-loi-separatisme", "date": "2025-05"},
+    "q25": {"v": null, "note": "Aucune position explicite trouvée (PM, 04/2024 : déplore que la liberté d'installation soit devenue secondaire ; absent du scrutin PPL Garot, 2025).", "src": null, "date": null}
+  }
+}

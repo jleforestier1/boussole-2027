@@ -1,0 +1,158 @@
+{
+  "id": "kazib",
+  "nom": "Anasse Kazib",
+  "parti": "Révolution permanente",
+  "programme_url": "https://anasse2027.fr/programme",
+  "positions": {
+    "q1": {
+      "v": 2,
+      "note": "Programme : « Retraite à 60 ans et 55 ans pour les métiers pénibles, sans conditions d'annuité ».",
+      "src": "https://anasse2027.fr/programme",
+      "date": "2026"
+    },
+    "q2": {
+      "v": 2,
+      "note": "Programme : « SMIC à 2000 € net », hausse des salaires de 500 € et indexation sur l'inflation.",
+      "src": "https://anasse2027.fr/programme",
+      "date": "2026"
+    },
+    "q3": {
+      "v": null,
+      "note": "Le programme estime que « taxer les riches ne suffit pas » et prône l'expropriation de secteurs ; pas d'impôt sur la fortune explicite.",
+      "src": null,
+      "date": null
+    },
+    "q4": {
+      "v": -2,
+      "note": "Programme : « investissements massifs dans les services publics ».",
+      "src": "https://anasse2027.fr/programme",
+      "date": "2026"
+    },
+    "q5": {
+      "v": -2,
+      "note": "Programme : « semaine de 28h sans baisse de salaire » et interdiction des licenciements.",
+      "src": "https://anasse2027.fr/programme",
+      "date": "2026"
+    },
+    "q6": {
+      "v": -1,
+      "note": "Programme : « suppression des aides publiques aux grandes entreprises » ; pas de mesure explicite sur leur fiscalité.",
+      "src": "https://anasse2027.fr/programme",
+      "date": "2026"
+    },
+    "q7": {
+      "v": null,
+      "note": "Aucune position sur un blocage des prix alimentaires ou de l'énergie ; le programme prévoit un « gel des loyers ».",
+      "src": null,
+      "date": null
+    },
+    "q8": {
+      "v": -2,
+      "note": "Programme : « liberté de circulation et d'installation ».",
+      "src": "https://anasse2027.fr/programme",
+      "date": "2026"
+    },
+    "q9": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q10": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q11": {
+      "v": 2,
+      "note": "Programme : « régularisation de tous les sans-papiers ».",
+      "src": "https://anasse2027.fr/programme",
+      "date": "2026"
+    },
+    "q12": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q13": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q14": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q15": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q16": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q17": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q18": {
+      "v": null,
+      "note": "Aucune déclaration trouvée sur l'OTAN ; le programme demande le « retrait des troupes françaises à l'étranger ».",
+      "src": null,
+      "date": null
+    },
+    "q19": {
+      "v": null,
+      "note": "Aucune position explicite trouvée sur l'Ukraine ; le programme affirme « pas un euro pour la guerre ».",
+      "src": null,
+      "date": null
+    },
+    "q20": {
+      "v": -2,
+      "note": "Programme : « Pas un euro pour la guerre, démantèlement de la machine de guerre française ».",
+      "src": "https://anasse2027.fr/programme",
+      "date": "2026"
+    },
+    "q21": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q22": {
+      "v": null,
+      "note": "Aucune position sur la proportionnelle ; le programme réclame la « fin de la Ve République, du Sénat et de la figure présidentielle ».",
+      "src": null,
+      "date": null
+    },
+    "q23": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    },
+    "q24": {
+      "v": -2,
+      "note": "Programme : abroger les lois « sécuritaires, racistes et islamophobes, à commencer par la loi de 2004 ».",
+      "src": "https://anasse2027.fr/programme",
+      "date": "2026"
+    },
+    "q25": {
+      "v": null,
+      "note": "Aucune position publique trouvée.",
+      "src": null,
+      "date": null
+    }
+  }
+}

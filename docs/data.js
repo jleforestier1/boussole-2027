@@ -1,0 +1,6709 @@
+// Fichier généré par build.py — ne pas modifier à la main.
+window.QUIZ_DATA = {
+ "maj": "2026-12-02",
+ "journal": [
+  {
+   "date": "2026-12-02",
+   "texte": "Première publication : tous les candidats déclarés à ce jour, 25 affirmations, positions sourcées."
+  }
+ ],
+ "themes": [
+  {
+   "id": "eco",
+   "nom": "Économie & travail"
+  },
+  {
+   "id": "immi",
+   "nom": "Immigration & sécurité"
+  },
+  {
+   "id": "eco_logie",
+   "nom": "Écologie & énergie"
+  },
+  {
+   "id": "monde",
+   "nom": "Europe & international"
+  },
+  {
+   "id": "instit",
+   "nom": "Institutions"
+  },
+  {
+   "id": "societe",
+   "nom": "Société & santé"
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "theme": "eco",
+   "texte": "L'âge légal de départ à la retraite devrait être ramené à 62 ans ou moins.",
+   "aide": "La réforme de 2023 l'a porté progressivement de 62 à 64 ans."
+  },
+  {
+   "id": "q2",
+   "theme": "eco",
+   "texte": "Le SMIC devrait être augmenté nettement, au-delà de la revalorisation automatique.",
+   "aide": "Le SMIC est revalorisé chaque année selon l'inflation et l'évolution des salaires."
+  },
+  {
+   "id": "q3",
+   "theme": "eco",
+   "texte": "Il faut créer ou renforcer un impôt sur les très grandes fortunes.",
+   "aide": "Par exemple un rétablissement de l'ISF ou un impôt plancher sur les plus hauts patrimoines (« taxe Zucman »)."
+  },
+  {
+   "id": "q4",
+   "theme": "eco",
+   "texte": "La priorité budgétaire doit être de réduire fortement la dépense publique, y compris le nombre de fonctionnaires.",
+   "aide": null
+  },
+  {
+   "id": "q5",
+   "theme": "eco",
+   "texte": "Il faut assouplir ou dépasser les 35 heures pour permettre de travailler davantage.",
+   "aide": null
+  },
+  {
+   "id": "q6",
+   "theme": "eco",
+   "texte": "Il faut baisser les impôts et cotisations des entreprises pour soutenir leur compétitivité.",
+   "aide": null
+  },
+  {
+   "id": "q7",
+   "theme": "eco",
+   "texte": "L'État devrait bloquer les prix de produits de première nécessité (alimentation, énergie).",
+   "aide": null
+  },
+  {
+   "id": "q8",
+   "theme": "immi",
+   "texte": "L'immigration devrait être fortement réduite.",
+   "aide": null
+  },
+  {
+   "id": "q9",
+   "theme": "immi",
+   "texte": "L'Aide médicale d'État devrait être supprimée ou limitée aux soins urgents.",
+   "aide": "L'AME prend en charge les soins des étrangers en situation irrégulière résidant en France depuis plus de 3 mois, sous conditions de ressources."
+  },
+  {
+   "id": "q10",
+   "theme": "immi",
+   "texte": "Les Français devraient être prioritaires sur les étrangers pour l'accès au logement social et à certaines aides.",
+   "aide": "Ce principe est souvent appelé « priorité nationale » ou « préférence nationale »."
+  },
+  {
+   "id": "q11",
+   "theme": "immi",
+   "texte": "Les travailleurs sans papiers employés dans les métiers qui recrutent difficilement devraient pouvoir être régularisés.",
+   "aide": null
+  },
+  {
+   "id": "q12",
+   "theme": "immi",
+   "texte": "Il faut instaurer des peines minimales obligatoires pour certains délits.",
+   "aide": "On parle aussi de « peines planchers ». Elles ont existé en France entre 2007 et 2014."
+  },
+  {
+   "id": "q13",
+   "theme": "immi",
+   "texte": "La consommation de cannabis devrait être légalisée et encadrée.",
+   "aide": null
+  },
+  {
+   "id": "q14",
+   "theme": "eco_logie",
+   "texte": "La France doit construire de nouveaux réacteurs nucléaires.",
+   "aide": null
+  },
+  {
+   "id": "q15",
+   "theme": "eco_logie",
+   "texte": "Il faut continuer à développer fortement l'éolien et le solaire.",
+   "aide": null
+  },
+  {
+   "id": "q16",
+   "theme": "eco_logie",
+   "texte": "La lutte contre le changement climatique justifie des règles plus contraignantes (transports, logement, agriculture), même si cela a un coût.",
+   "aide": null
+  },
+  {
+   "id": "q17",
+   "theme": "monde",
+   "texte": "L'Union européenne devrait avoir davantage de compétences, par exemple une défense commune ou un emprunt commun.",
+   "aide": null
+  },
+  {
+   "id": "q18",
+   "theme": "monde",
+   "texte": "La France devrait quitter l'OTAN ou son commandement militaire intégré.",
+   "aide": "La France a réintégré le commandement intégré de l'OTAN en 2009."
+  },
+  {
+   "id": "q19",
+   "theme": "monde",
+   "texte": "La France doit continuer à soutenir militairement l'Ukraine.",
+   "aide": null
+  },
+  {
+   "id": "q20",
+   "theme": "monde",
+   "texte": "Le budget de la défense doit continuer à augmenter fortement.",
+   "aide": null
+  },
+  {
+   "id": "q21",
+   "theme": "instit",
+   "texte": "Il faut instaurer un référendum d'initiative citoyenne (RIC).",
+   "aide": "Un référendum déclenché par une pétition signée par un nombre défini de citoyens."
+  },
+  {
+   "id": "q22",
+   "theme": "instit",
+   "texte": "Les députés devraient être élus à la proportionnelle.",
+   "aide": "Aujourd'hui, ils sont élus au scrutin majoritaire à deux tours, circonscription par circonscription."
+  },
+  {
+   "id": "q23",
+   "theme": "societe",
+   "texte": "L'aide active à mourir devrait être autorisée, sous conditions strictes.",
+   "aide": null
+  },
+  {
+   "id": "q24",
+   "theme": "societe",
+   "texte": "Le port du voile devrait être interdit dans davantage de lieux (université, compétitions sportives, sorties scolaires…).",
+   "aide": null
+  },
+  {
+   "id": "q25",
+   "theme": "societe",
+   "texte": "Les jeunes médecins devraient être obligés d'exercer, pour un temps, dans les zones qui en manquent.",
+   "aide": null
+  }
+ ],
+ "candidats": [
+  {
+   "id": "arthaud",
+   "nom": "Nathalie Arthaud",
+   "parti": "Lutte ouvrière",
+   "programme_url": "https://www.nathalie-arthaud.info/",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": 2,
+     "note": "Défend l'abrogation de la « retraite à 64 ans » (éditorial de décembre 2024).",
+     "src": "https://www.lutte-ouvriere.org/portail/editoriaux/seules-luttes-peuvent-etre-dinteret-general-180251.html",
+     "date": "2024-12"
+    },
+    "q2": {
+     "v": 2,
+     "note": "Revendique 2 200 € net minimum, y compris pour retraités et chômeurs, et une hausse de 400 à 500 € de tous les salaires.",
+     "src": "https://www.lutte-ouvriere.org/portail/journal/2-200-euros-serait-luxe-209985.html",
+     "date": "2026-11"
+    },
+    "q3": {
+     "v": 1,
+     "note": "Estime que les ultra-riches peuvent payer la taxe Zucman de 2 % ; prône surtout la réquisition des profits et l'expropriation.",
+     "src": "https://www.lutte-ouvriere.org/portail/editoriaux/budget-guerre-contre-monde-travail-187859.html",
+     "date": "2025-10"
+    },
+    "q4": {
+     "v": -2,
+     "note": "Dénonce les suppressions de postes de fonctionnaires et les coupes budgétaires demandées par le Medef.",
+     "src": "https://www.lutte-ouvriere.org/portail/editoriaux/dette-budget-inflation-capitalistes-encaissent-travailleurs-paient-196520.html",
+     "date": "2026-08"
+    },
+    "q5": {
+     "v": -2,
+     "note": "Prône de « répartir le travail entre tous sans perte de salaire » ; s'oppose à l'allongement du temps de travail.",
+     "src": "https://www.lutte-ouvriere.org/portail/editoriaux/budget-guerre-contre-monde-travail-187859.html",
+     "date": "2025-10"
+    },
+    "q6": {
+     "v": -2,
+     "note": "Range la baisse des impôts et cotisations des entreprises parmi les exigences du Medef qu'elle combat.",
+     "src": "https://www.lutte-ouvriere.org/portail/editoriaux/dette-budget-inflation-capitalistes-encaissent-travailleurs-paient-196520.html",
+     "date": "2026-08"
+    },
+    "q7": {
+     "v": 0,
+     "note": "Estime qu'un blocage des prix des carburants serait compensé aux pétroliers et payé par la population ; prône la hausse des salaires.",
+     "src": "https://www.lutte-ouvriere.org/portail/editoriaux/essence-bas-profiteurs-guerre-augmentation-salaires-193163.html",
+     "date": "2026-03"
+    },
+    "q8": {
+     "v": -2,
+     "note": "Fête de LO, mai 2026 : « liberté de circulation et d'installation pour chaque être humain de cette planète ».",
+     "src": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure_caravane_2026-01_-_couleur.pdf",
+     "date": "2026-05"
+    },
+    "q9": {
+     "v": -2,
+     "note": "Le journal de LO juge « ignobles » les attaques contre l'AME et dénonce deux décrets la restreignant (position du parti).",
+     "src": "https://www.lutte-ouvriere.org/portail/journal/aide-medicale-detat-deux-decrets-scelerats-191415.html",
+     "date": "2026-02"
+    },
+    "q10": {
+     "v": -2,
+     "note": "Classe la « préférence nationale » parmi « les pires pièges » pour les travailleurs (éditorial du 30 novembre 2026).",
+     "src": "https://www.lutte-ouvriere.org/portail/editoriaux/lextreme-droite-danger-travailleurs-210297.html",
+     "date": "2026-11"
+    },
+    "q11": {
+     "v": 2,
+     "note": "Fête de LO, mai 2026 : « Régularisation de tous les sans-papiers ».",
+     "src": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure_caravane_2026-01_-_couleur.pdf",
+     "date": "2026-05"
+    },
+    "q12": {
+     "v": -2,
+     "note": "Brève de LO : les peines planchers « n'ont pas diminué la délinquance » et seraient inapplicables (position du parti).",
+     "src": "https://lutte-ouvriere.org/portail/breves/bas-plancher-184928.html",
+     "date": "2025-06"
+    },
+    "q13": {
+     "v": 0,
+     "note": "2022 : « pour la dépénalisation du cannabis » ; sur la légalisation, « bien difficile de le dire » si ce serait un progrès.",
+     "src": "https://www.lutte-ouvriere.org/medias/presentation/fichiers/2022/03/Drogue-et-societe.pdf",
+     "date": "2022-03"
+    },
+    "q14": {
+     "v": 0,
+     "note": "2022 : poser le problème en termes de « sortir » ou « ne pas sortir » du nucléaire est « au mieux une impasse ».",
+     "src": "https://www.lutte-ouvriere.org/medias/presentation/fichiers/2022/03/Reseau-sortir-du-nucleaire.pdf",
+     "date": "2022-03"
+    },
+    "q15": {
+     "v": null,
+     "note": "Critique les profits tirés des renouvelables (2022), sans position explicite sur leur développement.",
+     "src": null,
+     "date": null
+    },
+    "q16": {
+     "v": null,
+     "note": "Aucune position trouvée sur des contraintes climatiques ; attribue le réchauffement au système capitaliste.",
+     "src": null,
+     "date": null
+    },
+    "q17": {
+     "v": -1,
+     "note": "S'oppose à la mise de l'UE « sur le pied de guerre » et à la défense européenne ; pas de position trouvée sur l'emprunt commun.",
+     "src": "https://www.lutte-ouvriere.org/portail/editoriaux/euro-larmee-homme-guerre-182538.html",
+     "date": "2025-03"
+    },
+    "q18": {
+     "v": 0,
+     "note": "Le journal de LO (2022) estime qu'une sortie de l'OTAN ne changerait pas la politique impérialiste de la France (position du parti).",
+     "src": "https://www.lutte-ouvriere.org/journal/article/2022-03-16-otan-ou-pas-la-france-imperialiste_238626.html",
+     "date": "2022-03"
+    },
+    "q19": {
+     "v": -2,
+     "note": "Dénonce les dirigeants européens qui « alimentent la guerre en argent et en armes » en Ukraine.",
+     "src": "https://www.lutte-ouvriere.org/portail/editoriaux/lordre-capitaliste-mondial-cest-guerre-210117.html",
+     "date": "2026-11"
+    },
+    "q20": {
+     "v": -2,
+     "note": "« Il faut de l'argent pour les hôpitaux, pas pour Dassault » ; s'oppose à la hausse du budget des armées.",
+     "src": "https://www.lutte-ouvriere.org/portail/editoriaux/budget-guerre-contre-monde-travail-187859.html",
+     "date": "2025-10"
+    },
+    "q21": {
+     "v": null,
+     "note": "Aucune position écrite trouvée (extrait vidéo de 2019 « Au sujet du RIC » non consulté).",
+     "src": null,
+     "date": null
+    },
+    "q22": {
+     "v": null,
+     "note": "Aucune position explicite ; LO critique le scrutin majoritaire qui exclut les courants minoritaires (article de 2012).",
+     "src": null,
+     "date": null
+    },
+    "q23": {
+     "v": 2,
+     "note": "Lettre à l'ADMD (déc. 2021) : pour « que la loi permette le suicide assisté » en phase avancée ou terminale, avec garde-fous.",
+     "src": "https://www.lutte-ouvriere.org/medias/presentation/fichiers/2022/03/Mourir-dans-la-dignite.pdf",
+     "date": "2021-12"
+    },
+    "q24": {
+     "v": -1,
+     "note": "Range l'« interdiction du voile dans l'espace public » parmi les mesures de Le Pen visant les immigrés (meeting du 26 sept. 2026).",
+     "src": "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html",
+     "date": "2026-09"
+    },
+    "q25": {
+     "v": 1,
+     "note": "2022 : « réfléchir à un système permettant l'installation de médecins […] en fonction des besoins réels des populations ».",
+     "src": "https://www.lutte-ouvriere.org/medias/presentation/fichiers/2022/03/Deserts-medicaux.pdf",
+     "date": "2022-02"
+    }
+   }
+  },
+  {
+   "id": "asselineau",
+   "nom": "François Asselineau",
+   "parti": "Union populaire républicaine",
+   "programme_url": "https://upr.fr/notre-programme",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": null,
+     "note": "Programme 2022 : maintien de la répartition, fin des réformes « par le bas », sans âge de départ précisé. Programme 2027 non publié.",
+     "src": null,
+     "date": null
+    },
+    "q2": {
+     "v": 2,
+     "note": "Programme UPR 2022 : « augmenter le SMIC brut de +24 % sur le quinquennat » (programme 2027 en cours d'élaboration).",
+     "src": "https://upr.fr/notre-programme/programme-2022",
+     "date": "2022"
+    },
+    "q3": {
+     "v": 1,
+     "note": "Programme UPR 2022 : « impôt exceptionnel de solidarité » sur les quelques dizaines de très grandes fortunes, sans rétablissement de l'ISF.",
+     "src": "https://upr.fr/notre-programme/programme-2022",
+     "date": "2022"
+    },
+    "q4": {
+     "v": 1,
+     "note": "Programme UPR 2022 : « plus grand plan d'économies budgétaires des 50 dernières années » ; pas de baisse du nombre de fonctionnaires annoncée.",
+     "src": "https://upr.fr/notre-programme/programme-2022",
+     "date": "2022"
+    },
+    "q5": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q6": {
+     "v": 1,
+     "note": "Programme UPR 2022 : baisse de 50 % des charges patronales des PME, mais suppression du CICE.",
+     "src": "https://upr.fr/notre-programme/programme-2022",
+     "date": "2022"
+    },
+    "q7": {
+     "v": 1,
+     "note": "Programme UPR 2022 : gel des tarifs de l'électricité et du gaz pendant au moins deux ans ; pas de blocage général des prix.",
+     "src": "https://upr.fr/notre-programme/programme-2022",
+     "date": "2022"
+    },
+    "q8": {
+     "v": 1,
+     "note": "Programme UPR 2022 : sortie de Schengen, contrôle des frontières, 75 % d'expulsions effectives ; pas d'objectif chiffré de baisse.",
+     "src": "https://upr.fr/notre-programme/programme-2022",
+     "date": "2022"
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": null,
+     "note": "Aucune position trouvée sur la régularisation (programme 2022 muet sur le sujet).",
+     "src": null,
+     "date": null
+    },
+    "q12": {
+     "v": 2,
+     "note": "Programme UPR 2022 : rétablissement des peines planchers pour les récidivistes d'infractions violentes.",
+     "src": "https://upr.fr/notre-programme/programme-2022",
+     "date": "2022"
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q15": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q16": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q17": {
+     "v": -2,
+     "note": "Programme UPR 2022 : dénoncer les traités européens, sortir de l'UE et de l'euro (Frexit par l'article 50).",
+     "src": "https://upr.fr/notre-programme/programme-2022",
+     "date": "2022"
+    },
+    "q18": {
+     "v": 2,
+     "note": "Programme UPR 2022 : « Nous engagerons notre retrait de l'OTAN ».",
+     "src": "https://upr.fr/notre-programme/programme-2022",
+     "date": "2022"
+    },
+    "q19": {
+     "v": null,
+     "note": "Aucune source primaire ou de presse de référence trouvée (programme 2022 muet sur l'Ukraine).",
+     "src": null,
+     "date": null
+    },
+    "q20": {
+     "v": 2,
+     "note": "Programme UPR 2022 : porter le budget de la défense à 3 % du PIB en fin de quinquennat.",
+     "src": "https://upr.fr/notre-programme/programme-2022",
+     "date": "2022"
+    },
+    "q21": {
+     "v": 2,
+     "note": "Programme UPR 2022 : proposer aux Français d'adopter le référendum d'initiative citoyenne.",
+     "src": "https://upr.fr/notre-programme/programme-2022",
+     "date": "2022"
+    },
+    "q22": {
+     "v": 1,
+     "note": "Programme UPR 2022 : « introduire un système de proportionnelle partielle aux élections législatives ».",
+     "src": "https://upr.fr/notre-programme/programme-2022",
+     "date": "2022"
+    },
+    "q23": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": null,
+     "note": "Aucune mesure sur le voile ; le programme 2022 évoque seulement des « vêtements neutres » favorisés pour les élèves.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": null,
+     "note": "Programme 2022 : majoration de 20 % pour les médecins en déserts médicaux (incitation) ; pas de position sur une obligation.",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "attal",
+   "nom": "Gabriel Attal",
+   "parti": "Renaissance",
+   "programme_url": "https://attalpresident.fr/programme",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": 0,
+     "note": "Propose de supprimer l'âge légal au profit de la durée de cotisation (décote/surcote) ; refuse de trancher entre 62 et 64 ans.",
+     "src": "https://lcp.fr/actualites/presidentielle-2027-qui-propose-quoi-sur-les-retraites-437864",
+     "date": "2026-05"
+    },
+    "q2": {
+     "v": null,
+     "note": "Aucune position sur le SMIC. Propose plutôt de hausser le net via suppression de cotisations (« droit au brut »).",
+     "src": null,
+     "date": null
+    },
+    "q3": {
+     "v": -2,
+     "note": "A voté contre la proposition de loi d'impôt plancher de 2 % sur les ultra-riches (taxe Zucman) (vote AN 2025). Promet aucune hausse d'impôts.",
+     "src": "https://www.assemblee-nationale.fr/dyn/17/scrutins/881",
+     "date": "2025-02"
+    },
+    "q4": {
+     "v": 2,
+     "note": "Propose 100 000 postes en moins dans l'État et les collectivités et 150 Md€ d'économies, régalien et éducation préservés.",
+     "src": "https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins",
+     "date": "2026-07"
+    },
+    "q5": {
+     "v": 1,
+     "note": "Propose de supprimer le plafond légal d'heures supplémentaires pour permettre de travailler davantage ; ne remet pas en cause les 35 h.",
+     "src": "https://attalpresident.fr/programme/mesures/supprimer-plafond-heures-supplementaires",
+     "date": "2026-09"
+    },
+    "q6": {
+     "v": 2,
+     "note": "S'engage à poursuivre la baisse des impôts de production et à revenir sur plusieurs taxes décidées depuis la dissolution.",
+     "src": "https://attalpresident.fr/programme/mesures/aucune-hausse-impots",
+     "date": "2026-07"
+    },
+    "q7": {
+     "v": 1,
+     "note": "Propose un bouclier tarifaire sur l'eau et la stabilité des prix de l'électricité sur 5 ans ; pas de blocage général des prix.",
+     "src": "https://attalpresident.fr/programme/mesures/bouclier-tarifaire-eau",
+     "date": "2026-08"
+    },
+    "q8": {
+     "v": 1,
+     "note": "Veut réduire l'immigration familiale (« accueillir moins pour accueillir mieux »), quotas votés ; rejette l'« immigration zéro ».",
+     "src": "https://attalpresident.fr/programme/mesures/durcir-regroupement-familial",
+     "date": "2026-05"
+    },
+    "q9": {
+     "v": 0,
+     "note": "Premier ministre, a annoncé une réforme de l'AME par décret sur la base du rapport Evin-Stefanini, sans suppression ni AMU (2024).",
+     "src": "https://www.publicsenat.fr/actualites/politique/reforme-ame-gabriel-attal-a-t-il-vraiment-trahi-la-promesse-gouvernementale",
+     "date": "2024-01"
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": null,
+     "note": "Aucune position publique trouvée sur les régularisations par le travail (programme : refus des régularisations massives unilatérales).",
+     "src": null,
+     "date": null
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune position publique trouvée sur les peines planchers (programme : fin des remises de peine automatiques).",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Se disait en 2019 « favorable » au principe d'un débat sur la légalisation, sans se prononcer sur le fond ; aucune position récente trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": 2,
+     "note": "Plan « Messmer II » : sécuriser le programme de 14 EPR et construire un réacteur par an.",
+     "src": "https://attalpresident.fr/programme/mesures/plan-messmer-2",
+     "date": "2026-09"
+    },
+    "q15": {
+     "v": 2,
+     "note": "Plan « Messmer II » : accélérer aussi l'hydraulique, le solaire, l'éolien, les gaz verts et la géothermie.",
+     "src": "https://attalpresident.fr/programme/mesures/plan-messmer-2",
+     "date": "2026-09"
+    },
+    "q16": {
+     "v": -1,
+     "note": "Vise -50 % d'émissions en 10 ans par l'investissement, avec une écologie « des solutions plutôt que des punitions ».",
+     "src": "https://attalpresident.fr/programme/mesures/diviser-par-deux-les-emissions",
+     "date": "2026-05"
+    },
+    "q17": {
+     "v": 2,
+     "note": "Propose des « États-Unis d'Europe » : président élu, union bancaire, dette commune climat ; le régalien reste aux États.",
+     "src": "https://attalpresident.fr/programme/mesures/etats-unis-d-europe",
+     "date": "2026-09"
+    },
+    "q18": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": 2,
+     "note": "Premier ministre, a défendu à l'AN l'accord de sécurité franco-ukrainien (jusqu'à 3 Md€ d'aide militaire en 2024).",
+     "src": "https://www.info.gouv.fr/discours/declaration-du-gouvernement-suivie-dun-debat-et-dun-vote-article-50-1-de-la-constitution-sur-laccord-de-securite-franco-ukrainien-et-la-situation-en-ukraine",
+     "date": "2024-03"
+    },
+    "q20": {
+     "v": 2,
+     "note": "A voté pour l'actualisation de la loi de programmation militaire 2024-2030 (+36 Md€) (vote AN 2026).",
+     "src": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7905",
+     "date": "2026-07"
+    },
+    "q21": {
+     "v": null,
+     "note": "Aucune position sur le RIC. Programme : journée référendaire annuelle sur des sujets discutés avec partis et partenaires sociaux, sans initiative citoyenne.",
+     "src": null,
+     "date": null
+    },
+    "q22": {
+     "v": null,
+     "note": "Aucune déclaration personnelle trouvée (programme : 350 députés, mode de scrutin non précisé).",
+     "src": null,
+     "date": null
+    },
+    "q23": {
+     "v": 2,
+     "note": "A voté pour la proposition de loi créant un droit à l'aide à mourir en 1re (2025) et 2e lecture (vote AN 2026).",
+     "src": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5729",
+     "date": "2026-02"
+    },
+    "q24": {
+     "v": 2,
+     "note": "Renaissance, sous sa direction, propose d'interdire le voile dans l'espace public aux moins de 15 ans (2025).",
+     "src": "https://www.publicsenat.fr/actualites/politique/gabriel-attal-propose-dinterdire-le-voile-pour-les-moins-de-15-ans-et-souhaite-une-nouvelle-loi-separatisme",
+     "date": "2025-05"
+    },
+    "q25": {
+     "v": null,
+     "note": "Aucune position explicite trouvée (PM, 04/2024 : déplore que la liberté d'installation soit devenue secondaire ; absent du scrutin PPL Garot, 2025).",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "batho",
+   "nom": "Delphine Batho",
+   "parti": "Génération écologie",
+   "programme_url": "https://www.delphinebatho.fr/priorites/",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q2": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q3": {
+     "v": 2,
+     "note": "Proposait le « rétablissement d'un impôt de solidarité sur la fortune au bénéfice de l'écologie » (Reporterre, 2021, non réitéré depuis).",
+     "src": "https://reporterre.net/Delphine-Batho-La-decroissance-est-le-seul-projet-politique-reellement-alternatif",
+     "date": "2021-09"
+    },
+    "q4": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q5": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q6": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune proposition de blocage des prix trouvée ; veut s'attaquer aux causes de la vie chère et interdire le Black Friday.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": -2,
+     "note": "Voulait « un coup d'arrêt » aux six EPR et sortir progressivement du nucléaire (2021). En 2026, dit que le débat sur le mix « occulte l'essentiel ».",
+     "src": "https://reporterre.net/Delphine-Batho-La-decroissance-est-le-seul-projet-politique-reellement-alternatif",
+     "date": "2021-09"
+    },
+    "q15": {
+     "v": 1,
+     "note": "Veut « développer massivement » géothermie et autoconsommation collective ; a fait voter le refus d'éoliennes pour saturation paysagère.",
+     "src": "https://www.delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/",
+     "date": "2026-10"
+    },
+    "q16": {
+     "v": 2,
+     "note": "Appelle à un effort « comparable à la reconstruction » ; retrait immédiat des pesticides CMR, aides agricoles conditionnées au bio en fin de mandat.",
+     "src": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
+     "date": "2026-10"
+    },
+    "q17": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q18": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": null,
+     "note": "Aucune position explicite trouvée sur l'aide militaire à l'Ukraine ; veut une « défense en profondeur » face à la Russie.",
+     "src": null,
+     "date": null
+    },
+    "q20": {
+     "v": 1,
+     "note": "Dit avoir été la « seule écologiste à avoir voté » pour la révision de la loi de programmation militaire.",
+     "src": "https://www.delphinebatho.fr/delphine-batho-en-actes/",
+     "date": "2026-10"
+    },
+    "q21": {
+     "v": null,
+     "note": "Aucune position trouvée sur le RIC ; propose de mettre fin au « présidentialisme » et de faire place à la délibération citoyenne.",
+     "src": null,
+     "date": null
+    },
+    "q22": {
+     "v": null,
+     "note": "Pas de position explicite trouvée ; voulait en 2021 « changer le mode d'élection du Parlement » sans préciser.",
+     "src": null,
+     "date": null
+    },
+    "q23": {
+     "v": 2,
+     "note": "A voté pour la proposition de loi sur le droit à l'aide à mourir en lecture définitive (scrutin n°8280, 15/07/2026).",
+     "src": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8280",
+     "date": "2026-07"
+    },
+    "q24": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": 1,
+     "note": "Porte une loi pour « réguler l'installation des médecins » contre les déserts médicaux (régulation, pas obligation d'installation).",
+     "src": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
+     "date": "2026-10"
+    }
+   }
+  },
+  {
+   "id": "becht",
+   "nom": "Olivier Becht",
+   "parti": "Sans étiquette",
+   "programme_url": null,
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q2": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q3": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q4": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q5": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q6": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": null,
+     "note": "Veut une énergie « 100 % produite en France et 100 % décarbonée » sans nommer le nucléaire (ICI Alsace, 11/2026).",
+     "src": null,
+     "date": null
+    },
+    "q15": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q16": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q17": {
+     "v": null,
+     "note": "Évoque une Europe autour d'un « noyau dur » de six à huit États, sans préciser les compétences visées (Sud Radio).",
+     "src": null,
+     "date": null
+    },
+    "q18": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q20": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q21": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q22": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q23": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "bertrand",
+   "nom": "Xavier Bertrand",
+   "parti": "Nous France",
+   "programme_url": "https://www.nousfrance.fr/",
+   "statut": "A annoncé son intention de se présenter ; candidature officielle annoncée pour fin 2026",
+   "positions": {
+    "q1": {
+     "v": -2,
+     "note": "« Il faut accepter de travailler plus longtemps, de repousser l'âge légal » ; envisage un départ avant cet âge avec décote (L'Opinion).",
+     "src": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
+     "date": "2026-08"
+    },
+    "q2": {
+     "v": null,
+     "note": "Aucune position trouvée sur le Smic ; proposait en 2021 une « prime au travail » garantissant 1 500 € nets à temps complet.",
+     "src": null,
+     "date": null
+    },
+    "q3": {
+     "v": -2,
+     "note": "Qualifie la taxe Zucman de « connerie fiscale » ; dit préférer un relèvement de la « flat tax » (Le Point).",
+     "src": "https://www.nousfrance.fr/2025/10/que-letat-arrete-de-nous-faire-les-poches-a-saint-quentin-xavier-bertrand-sechauffe-pour-la-presidentielle-le-point/",
+     "date": "2025-10"
+    },
+    "q4": {
+     "v": 2,
+     "note": "Veut réduire la dépense publique de 20 Md€ par an pendant cinq ans et baisser le nombre de fonctionnaires (L'Opinion).",
+     "src": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
+     "date": "2026-08"
+    },
+    "q5": {
+     "v": 1,
+     "note": "Propose que les heures travaillées au-delà de 35 h soient « sans impôt et sans charge sociale » (campagne 2022).",
+     "src": "https://www.nousfrance.fr/2021/10/pour-une-societe-du-travail/",
+     "date": "2021-10"
+    },
+    "q6": {
+     "v": 2,
+     "note": "« Toutes les entreprises bénéficieront d'un allégement de cotisations sociales » (campagne 2022).",
+     "src": "https://www.nousfrance.fr/2021/10/pour-une-societe-du-travail/",
+     "date": "2021-10"
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": 2,
+     "note": "2021 : diviser par trois l'immigration familiale, réduire d'un tiers les titres « travail » ; prône encore des « quotas migratoires » en 2025.",
+     "src": "https://www.nousfrance.fr/2021/11/immigration-reprenons-le-controle/",
+     "date": "2021-11"
+    },
+    "q9": {
+     "v": 2,
+     "note": "« Il est impératif de supprimer l'aide médicale d'État pour les adultes » et de la limiter aux « soins urgents et vitaux » (2021).",
+     "src": "https://www.nousfrance.fr/2021/11/immigration-reprenons-le-controle/",
+     "date": "2021-11"
+    },
+    "q10": {
+     "v": 1,
+     "note": "Propose de réserver les aides au logement aux étrangers « durablement installés de façon légale » ; pas de priorité selon la nationalité (2021).",
+     "src": "https://www.nousfrance.fr/2021/11/immigration-reprenons-le-controle/",
+     "date": "2021-11"
+    },
+    "q11": {
+     "v": -2,
+     "note": "Veut abroger la circulaire de régularisation de 2012 : « plus aucun étranger entré illégalement » ne serait régularisé (2021).",
+     "src": "https://www.nousfrance.fr/2021/11/immigration-reprenons-le-controle/",
+     "date": "2021-11"
+    },
+    "q12": {
+     "v": null,
+     "note": "Cite les peines planchers parmi les sujets possibles d'un référendum (10/2025), sans position propre exprimée.",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q15": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q16": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q17": {
+     "v": null,
+     "note": "Se dit « Européens convaincus » et souhaite que l'Europe « s'affirme comme puissance », sans proposition précise sur ses compétences.",
+     "src": null,
+     "date": null
+    },
+    "q18": {
+     "v": null,
+     "note": "Aucune déclaration sur une sortie de l'OTAN ; demandait en 01/2026 un sommet de l'Otan sur le Groenland.",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q20": {
+     "v": 1,
+     "note": "Appelle à voter la LPM 2024-2030 : « l'effort de défense est indispensable » (tribune de 2023).",
+     "src": "https://www.nousfrance.fr/2023/05/xavier-bertrand-pourquoi-il-faut-voter-la-loi-de-programmation-militaire/",
+     "date": "2023-05"
+    },
+    "q21": {
+     "v": null,
+     "note": "Propose des référendums (quotas, peines planchers) à l'initiative de l'exécutif ; aucune position trouvée sur le RIC.",
+     "src": null,
+     "date": null
+    },
+    "q22": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q23": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": null,
+     "note": "Rejette des méthodes « punitives » envers la médecine libérale (01/2026), sans position explicite sur une obligation d'installation.",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "billetdoux",
+   "nom": "Augustin Billetdoux",
+   "parti": "Sans étiquette",
+   "programme_url": "https://billetdoux2027.fr/",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": null,
+     "note": "Aucun programme publié : sa déclaration annonce un modèle économique et social sans le détailler.",
+     "src": null,
+     "date": null
+    },
+    "q2": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q3": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q4": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q5": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q6": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q15": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q16": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q17": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q18": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q20": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q21": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q22": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q23": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "bonnal",
+   "nom": "Sébastien Bonnal",
+   "parti": "Sans étiquette",
+   "programme_url": null,
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": null,
+     "note": "Aucune source primaire trouvée (ni site officiel ni presse) ; les positions affichées par des comparateurs ne sont pas vérifiables.",
+     "src": null,
+     "date": null
+    },
+    "q2": {
+     "v": null,
+     "note": "Aucune source primaire trouvée (ni site officiel ni presse) ; les positions affichées par des comparateurs ne sont pas vérifiables.",
+     "src": null,
+     "date": null
+    },
+    "q3": {
+     "v": null,
+     "note": "Aucune source primaire trouvée (ni site officiel ni presse) ; les positions affichées par des comparateurs ne sont pas vérifiables.",
+     "src": null,
+     "date": null
+    },
+    "q4": {
+     "v": null,
+     "note": "Aucune source primaire trouvée (ni site officiel ni presse) ; les positions affichées par des comparateurs ne sont pas vérifiables.",
+     "src": null,
+     "date": null
+    },
+    "q5": {
+     "v": null,
+     "note": "Aucune source primaire trouvée (ni site officiel ni presse) ; les positions affichées par des comparateurs ne sont pas vérifiables.",
+     "src": null,
+     "date": null
+    },
+    "q6": {
+     "v": null,
+     "note": "Aucune source primaire trouvée (ni site officiel ni presse) ; les positions affichées par des comparateurs ne sont pas vérifiables.",
+     "src": null,
+     "date": null
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune source primaire trouvée (ni site officiel ni presse) ; les positions affichées par des comparateurs ne sont pas vérifiables.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": null,
+     "note": "Aucune source primaire trouvée (ni site officiel ni presse) ; les positions affichées par des comparateurs ne sont pas vérifiables.",
+     "src": null,
+     "date": null
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune source primaire trouvée (ni site officiel ni presse) ; les positions affichées par des comparateurs ne sont pas vérifiables.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune source primaire trouvée (ni site officiel ni presse) ; les positions affichées par des comparateurs ne sont pas vérifiables.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": null,
+     "note": "Aucune source primaire trouvée (ni site officiel ni presse) ; les positions affichées par des comparateurs ne sont pas vérifiables.",
+     "src": null,
+     "date": null
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune source primaire trouvée (ni site officiel ni presse) ; les positions affichées par des comparateurs ne sont pas vérifiables.",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune source primaire trouvée (ni site officiel ni presse) ; les positions affichées par des comparateurs ne sont pas vérifiables.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": null,
+     "note": "Aucune source primaire trouvée (ni site officiel ni presse) ; les positions affichées par des comparateurs ne sont pas vérifiables.",
+     "src": null,
+     "date": null
+    },
+    "q15": {
+     "v": null,
+     "note": "Aucune source primaire trouvée (ni site officiel ni presse) ; les positions affichées par des comparateurs ne sont pas vérifiables.",
+     "src": null,
+     "date": null
+    },
+    "q16": {
+     "v": null,
+     "note": "Aucune source primaire trouvée (ni site officiel ni presse) ; les positions affichées par des comparateurs ne sont pas vérifiables.",
+     "src": null,
+     "date": null
+    },
+    "q17": {
+     "v": null,
+     "note": "Aucune source primaire trouvée (ni site officiel ni presse) ; les positions affichées par des comparateurs ne sont pas vérifiables.",
+     "src": null,
+     "date": null
+    },
+    "q18": {
+     "v": null,
+     "note": "Aucune source primaire trouvée (ni site officiel ni presse) ; les positions affichées par des comparateurs ne sont pas vérifiables.",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": null,
+     "note": "Aucune source primaire trouvée (ni site officiel ni presse) ; les positions affichées par des comparateurs ne sont pas vérifiables.",
+     "src": null,
+     "date": null
+    },
+    "q20": {
+     "v": null,
+     "note": "Aucune source primaire trouvée (ni site officiel ni presse) ; les positions affichées par des comparateurs ne sont pas vérifiables.",
+     "src": null,
+     "date": null
+    },
+    "q21": {
+     "v": null,
+     "note": "Aucune source primaire trouvée (ni site officiel ni presse) ; les positions affichées par des comparateurs ne sont pas vérifiables.",
+     "src": null,
+     "date": null
+    },
+    "q22": {
+     "v": null,
+     "note": "Aucune source primaire trouvée (ni site officiel ni presse) ; les positions affichées par des comparateurs ne sont pas vérifiables.",
+     "src": null,
+     "date": null
+    },
+    "q23": {
+     "v": null,
+     "note": "Aucune source primaire trouvée (ni site officiel ni presse) ; les positions affichées par des comparateurs ne sont pas vérifiables.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": null,
+     "note": "Aucune source primaire trouvée (ni site officiel ni presse) ; les positions affichées par des comparateurs ne sont pas vérifiables.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": null,
+     "note": "Aucune source primaire trouvée (ni site officiel ni presse) ; les positions affichées par des comparateurs ne sont pas vérifiables.",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "bouamrane",
+   "nom": "Karim Bouamrane",
+   "parti": "Parti socialiste",
+   "programme_url": "https://www.karimbouamrane2027.org/manifeste.html",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q2": {
+     "v": 1,
+     "note": "Juge insuffisante une hausse de 25 €/mois du SMIC ; 150 € de hausse seraient « un minimum », en partie via une baisse de CSG (Sud Radio).",
+     "src": "https://www.sudradio.fr/linvite-politique/karim-bouamrane-il-faut-arreter-de-regarder-melenchon-comme-le-superman-de-la-gauche",
+     "date": "2026-11"
+    },
+    "q3": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q4": {
+     "v": null,
+     "note": "Manifeste : simplifier l'action publique, réduire les « doublons administratifs » ; pas d'objectif de baisse de la dépense ni d'effectifs.",
+     "src": null,
+     "date": null
+    },
+    "q5": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q6": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": null,
+     "note": "Manifeste : accueillir ceux qui ont le droit de rester, reconduire les personnes en séjour irrégulier ; pas d'objectif de volume.",
+     "src": null,
+     "date": null
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q15": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q16": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q17": {
+     "v": null,
+     "note": "Manifeste : « une Europe qui nous protège » ; aucune position explicite sur de nouvelles compétences européennes.",
+     "src": null,
+     "date": null
+    },
+    "q18": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q20": {
+     "v": 1,
+     "note": "Manifeste : « J'augmenterai l'effort de défense », sans montant ni rythme précisés.",
+     "src": "https://www.karimbouamrane2027.org/manifeste.html",
+     "date": "2026"
+    },
+    "q21": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q22": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q23": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": null,
+     "note": "Manifeste : défend une laïcité « sans compromis et sans instrumentalisation » ; rien sur le port du voile.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": null,
+     "note": "Manifeste : lutte contre les déserts médicaux, sans mesure précise ni obligation d'installation.",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "branco",
+   "nom": "Juan Branco",
+   "parti": "Ruches Françaises (Les Ruches)",
+   "programme_url": "https://ruches.org/le-projet",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": null,
+     "note": "Projet 2027 : alignement des régimes, taux selon l'espérance de vie par catégorie ; aucun âge de départ précisé.",
+     "src": null,
+     "date": null
+    },
+    "q2": {
+     "v": 1,
+     "note": "Projet 2027 : rehaussement du seuil minimal national à 1 500 € net, avec déconcentration du SMIC.",
+     "src": "https://ruches.org/le-projet",
+     "date": "2026"
+    },
+    "q3": {
+     "v": 2,
+     "note": "Projet 2027 : « Rétablissement de l'ISF avec un mécanisme de précompte sur les droits de succession ».",
+     "src": "https://ruches.org/le-projet",
+     "date": "2026"
+    },
+    "q4": {
+     "v": 1,
+     "note": "Projet 2027 : « Baisse des prélèvements obligatoires et des dépenses publiques » ; fusion de corps, sans chiffrage d'effectifs.",
+     "src": "https://ruches.org/le-projet",
+     "date": "2026"
+    },
+    "q5": {
+     "v": 1,
+     "note": "Projet 2027 : objectif de 1 800 heures travaillées par actif ; alignement du temps de travail territorial sur le privé.",
+     "src": "https://ruches.org/le-projet",
+     "date": "2026"
+    },
+    "q6": {
+     "v": -1,
+     "note": "Projet 2027 : suppression des exonérations issues du CICE et du crédit d'impôt recherche.",
+     "src": "https://ruches.org/le-projet",
+     "date": "2026"
+    },
+    "q7": {
+     "v": null,
+     "note": "Pas de blocage des prix ; le projet prévoit une modulation des tarifs énergétiques et un minimum vital forfaitaire.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": 0,
+     "note": "Projet 2027 : regroupement familial conditionné, critères d'intégration, mais réduction des temps de rétention ; pas d'objectif de baisse.",
+     "src": "https://ruches.org/le-projet",
+     "date": "2026"
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Pas de préférence nationale pour les personnes ; le projet réserve 75 % des appels d'offres publics aux entreprises nationales.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": 1,
+     "note": "Projet 2027 : régularisations des personnes sans titre soumises à des critères d'intégration et à des obligations de service.",
+     "src": "https://ruches.org/le-projet",
+     "date": "2026"
+    },
+    "q12": {
+     "v": null,
+     "note": "Pas de peines planchers ; le projet annonce la « fin du modèle Badinter » et l'exécution des peines courtes.",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": 1,
+     "note": "Projet 2027 : option soumise à référendum de dépénalisation de l'usage et de monopole d'État sur la distribution des drogues.",
+     "src": "https://ruches.org/le-projet",
+     "date": "2026"
+    },
+    "q14": {
+     "v": 2,
+     "note": "Projet 2027 : « Construction de 14 EPR 2 » et développement d'une filière intégrée de réacteurs à neutrons rapides.",
+     "src": "https://ruches.org/le-projet",
+     "date": "2026"
+    },
+    "q15": {
+     "v": 0,
+     "note": "Projet 2027 : subventions photovoltaïques concentrées sur les emprises existantes, fin de l'agrivoltaïsme ; rien sur l'éolien.",
+     "src": "https://ruches.org/le-projet",
+     "date": "2026"
+    },
+    "q16": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q17": {
+     "v": -1,
+     "note": "Projet 2027 : sortie de l'UE et de l'euro soumise à référendum ; blocage des négociations de traités de libre-échange.",
+     "src": "https://ruches.org/le-projet",
+     "date": "2026"
+    },
+    "q18": {
+     "v": 1,
+     "note": "Projet 2027 : référendum sur la sortie de l'OTAN et abandon de l'interopérabilité systématique avec l'OTAN.",
+     "src": "https://ruches.org/le-projet",
+     "date": "2026"
+    },
+    "q19": {
+     "v": -2,
+     "note": "Projet 2027 : « Arrêt des livraisons d'armes à l'Ukraine ».",
+     "src": "https://ruches.org/le-projet",
+     "date": "2026"
+    },
+    "q20": {
+     "v": null,
+     "note": "Objectifs capacitaires (ex. 300 avions de combat) sans engagement sur le budget de la défense.",
+     "src": null,
+     "date": null
+    },
+    "q21": {
+     "v": 2,
+     "note": "Projet 2027 : « Création d'un RIC en toutes matières », champ défini par une Constituante.",
+     "src": "https://ruches.org/le-projet",
+     "date": "2026"
+    },
+    "q22": {
+     "v": 1,
+     "note": "Projet 2027 : option d'une chambre de 200 députés élus à la proportionnelle et 101 au scrutin uninominal.",
+     "src": "https://ruches.org/le-projet",
+     "date": "2026"
+    },
+    "q23": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": null,
+     "note": "Propose un référendum sur la loi de laïcité ou un régime concordataire ; rien sur le voile.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": 1,
+     "note": "Projet 2027 : obligations d'exercice en zones sous-dotées et régulation de l'installation, sans cibler explicitement les jeunes médecins.",
+     "src": "https://ruches.org/le-projet",
+     "date": "2026"
+    }
+   }
+  },
+  {
+   "id": "cazeneuve",
+   "nom": "Bernard Cazeneuve",
+   "parti": "La Convention",
+   "programme_url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": 0,
+     "note": "Lettre aux Français : la durée de cotisation comme levier principal « plutôt que de reculer encore l'âge légal » ; pas de retour à 62 ans proposé.",
+     "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
+     "date": "2026-07"
+    },
+    "q2": {
+     "v": null,
+     "note": "Aucune mesure sur le SMIC trouvée ; la lettre refuse « la formule magique » sur le pouvoir d'achat et vise « un travail qui paie ».",
+     "src": null,
+     "date": null
+    },
+    "q3": {
+     "v": 1,
+     "note": "Lettre : « une fiscalité qui atteint réellement les très grandes fortunes » et les hauts revenus du capital ; ni ISF ni taxe Zucman nommés.",
+     "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
+     "date": "2026-07"
+    },
+    "q4": {
+     "v": null,
+     "note": "Juge l'État « coûteux » avec plus de fonctionnaires que ses voisins, mais ne propose ni baisse d'effectifs ni objectif d'économies.",
+     "src": null,
+     "date": null
+    },
+    "q5": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q6": {
+     "v": 1,
+     "note": "Lettre : baisse des impôts de production financée par une réduction des aides fiscales, au bénéfice des ETI, PME et TPE.",
+     "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
+     "date": "2026-07"
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": null,
+     "note": "Lettre : immigration en trois principes (humanité, intégration, fermeté contre l'immigration irrégulière) ; pas d'objectif de réduction des flux.",
+     "src": null,
+     "date": null
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune position sur les peines planchers ; la lettre prône des « peines réellement exécutées » et la sortie de « la prison par défaut ».",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": 1,
+     "note": "Lettre : « assumer l'atout » de la filière électronucléaire ; « le renouvellement du parc impliquera une planification ». Nombre de réacteurs non précisé.",
+     "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
+     "date": "2026-07"
+    },
+    "q15": {
+     "v": 0,
+     "note": "Lettre : « rationalisation des investissements dans les énergies renouvelables », sans objectif de développement.",
+     "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
+     "date": "2026-07"
+    },
+    "q16": {
+     "v": 0,
+     "note": "Lettre : écologie « condition de tout », mais refuse celle « qui punit » les plus modestes ; mise sur rénovation et transports collectifs.",
+     "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
+     "date": "2026-07"
+    },
+    "q17": {
+     "v": 1,
+     "note": "Lettre : fin de l'unanimité au profit de la majorité, politique industrielle commune, réforme budgétaire et Europe de la défense.",
+     "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
+     "date": "2026-07"
+    },
+    "q18": {
+     "v": -2,
+     "note": "Lettre : « Demeurer dans l'OTAN, sans rien y abdiquer ».",
+     "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
+     "date": "2026-07"
+    },
+    "q19": {
+     "v": 1,
+     "note": "Lettre : la défense de l'Ukraine est « indissociable de l'idée d'un continent libre » ; pas de mesure d'aide militaire détaillée.",
+     "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
+     "date": "2026-07"
+    },
+    "q20": {
+     "v": 1,
+     "note": "Lettre : « réarmer, à proportion de la menace » et donner aux forces « les moyens qui leur manquent » ; aucun montant cité.",
+     "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
+     "date": "2026-07"
+    },
+    "q21": {
+     "v": null,
+     "note": "Aucune position sur le RIC ; la lettre propose d'enrichir la fabrique de la loi par la « participation des citoyens ».",
+     "src": null,
+     "date": null
+    },
+    "q22": {
+     "v": 1,
+     "note": "Lettre : « Introduire une dose de proportionnelle dans le mode de scrutin législatif ».",
+     "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
+     "date": "2026-07"
+    },
+    "q23": {
+     "v": null,
+     "note": "La lettre évoque le « débat éthique sur la fin de vie » sans prendre position sur l'aide à mourir.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": null,
+     "note": "La lettre défend la laïcité comme principe de liberté, sans proposition sur le port du voile.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "cheve",
+   "nom": "Joël Chevé",
+   "parti": "La France Adulte",
+   "programme_url": "https://joelcheve.fr/programme/",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q2": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q3": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q4": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q5": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q6": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q15": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q16": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q17": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q18": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q20": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q21": {
+     "v": 0,
+     "note": "Propose une « Remontée Citoyenne », outil permanent présenté « comme un RIC, mais en mieux », plutôt que le RIC lui-même.",
+     "src": "https://joelcheve.fr/programme/",
+     "date": "2026"
+    },
+    "q22": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q23": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "dubuisson",
+   "nom": "Emmanuel Dubuisson",
+   "parti": "Sans étiquette",
+   "programme_url": "https://dubuisson2027.fr/projet",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q2": {
+     "v": null,
+     "note": "Pas de position sur le SMIC ; vise une « augmentation conséquente du salaire net » par réaffectation de cotisations.",
+     "src": null,
+     "date": null
+    },
+    "q3": {
+     "v": -1,
+     "note": "Rejette la taxe de 2 % sur les patrimoines de plus de 100 M€, tout en disant que les grandes fortunes doivent contribuer autrement.",
+     "src": "https://dubuisson2027.fr/dossiers/9-fiscalite-budget",
+     "date": "2026-12"
+    },
+    "q4": {
+     "v": -1,
+     "note": "Refuse les « coupes massives » du nombre de fonctionnaires ; veut « réorganiser le travail public, pas le casser » pour économiser.",
+     "src": "https://dubuisson2027.fr/dossiers/4-fonction-publique",
+     "date": "2026-12"
+    },
+    "q5": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q6": {
+     "v": 1,
+     "note": "Propose un « allègement de charges fiscales et sociales » en contrepartie de la suppression des aides publiques aux entreprises.",
+     "src": "https://dubuisson2027.fr/qui-suis-je",
+     "date": "2026-12"
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q15": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q16": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q17": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q18": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q20": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q21": {
+     "v": null,
+     "note": "Pas de RIC : propose un référendum à l'initiative du président pour sortir des blocages parlementaires.",
+     "src": null,
+     "date": null
+    },
+    "q22": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q23": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "dupontaignan",
+   "nom": "Nicolas Dupont-Aignan",
+   "parti": "Debout la France",
+   "programme_url": "https://www.debout-la-france.fr/notre-projet/",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": 0,
+     "note": "Programme DLF : maintenir l'âge minimum et la durée de cotisation aux niveaux actuels (62 ans et 9 mois) ; ni retour à 62 ans ni passage à 64.",
+     "src": "https://www.debout-la-france.fr/projet/economie-travail/",
+     "date": "2026"
+    },
+    "q2": {
+     "v": 1,
+     "note": "Programme DLF : porter le SMIC à 1 600 euros net, hausse compensée par une baisse dégressive des cotisations salariales.",
+     "src": "https://www.debout-la-france.fr/projet/economie-travail/",
+     "date": "2026"
+    },
+    "q3": {
+     "v": null,
+     "note": "Aucune position récente trouvée ; le projet 2026 ne traite ni de l'ISF ni de la taxe Zucman.",
+     "src": null,
+     "date": null
+    },
+    "q4": {
+     "v": 0,
+     "note": "Programme DLF : 40 Md€/an d'économies en 5 ans (suppression d'agences) mais traitements des fonctionnaires indexés sur l'inflation.",
+     "src": "https://www.debout-la-france.fr/projet/economie-travail/",
+     "date": "2026"
+    },
+    "q5": {
+     "v": 1,
+     "note": "Programme DLF : heures au-delà de 1 607 h/an exonérées d'impôt (jusqu'à 300 h/an) ; pas de mesure sur la durée légale.",
+     "src": "https://www.debout-la-france.fr/projet/economie-travail/",
+     "date": "2026"
+    },
+    "q6": {
+     "v": 2,
+     "note": "Programme DLF : baisser les impôts de production ; « zéro taxe et zéro norme supplémentaire » pour les TPE/PME.",
+     "src": "https://www.debout-la-france.fr/projet/economie-travail/",
+     "date": "2026"
+    },
+    "q7": {
+     "v": 1,
+     "note": "Programme DLF : tarif réglementé national de l'électricité (~11 c/kWh), plafonnement des marges des raffineurs ; TVA à 0 % sur 50 produits.",
+     "src": "https://www.debout-la-france.fr/projet/economie-travail/",
+     "date": "2026"
+    },
+    "q8": {
+     "v": 2,
+     "note": "Programme DLF « Stopper la submersion migratoire » : sortie de Schengen, regroupement familial limité, immigration économique liée au chômage.",
+     "src": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+     "date": "2026-03"
+    },
+    "q9": {
+     "v": 2,
+     "note": "Programme DLF : supprimer l'AME et créer un dispensaire d'urgence dans chaque département.",
+     "src": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+     "date": "2026-03"
+    },
+    "q10": {
+     "v": 2,
+     "note": "Programme DLF : supprimer les aides sociales non contributives pour les étrangers (RSA, allocations familiales, aides au logement).",
+     "src": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+     "date": "2026-03"
+    },
+    "q11": {
+     "v": -2,
+     "note": "Programme DLF : « supprimer la régularisation pour les étrangers en situation irrégulière ».",
+     "src": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+     "date": "2026-03"
+    },
+    "q12": {
+     "v": 2,
+     "note": "Programme DLF : « réinstaurer et élargir les peines planchers » (atteintes aux policiers, pompiers, enseignants, soignants).",
+     "src": "https://www.debout-la-france.fr/projet/justice/",
+     "date": "2026-06"
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position trouvée ; le projet 2026 ne traite que du narcotrafic.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": 1,
+     "note": "Programme DLF : maintenir le nucléaire à 70 % minimum de l'électricité, développer les réacteurs de génération IV ; pas de nombre de réacteurs.",
+     "src": "https://www.debout-la-france.fr/projet/environnement-energie/",
+     "date": "2026"
+    },
+    "q15": {
+     "v": -2,
+     "note": "Programme DLF : redéployer « les 4 milliards gâchés dans le solaire et l'éolien » ; juge que cette politique « ne pourra jamais tenir ses promesses ».",
+     "src": "https://www.debout-la-france.fr/projet/environnement-energie/",
+     "date": "2026"
+    },
+    "q16": {
+     "v": -2,
+     "note": "Programme DLF : suppression définitive des ZFE, suppression de l'interdiction des véhicules thermiques en 2035, retour aux 90 km/h.",
+     "src": "https://www.debout-la-france.fr/projet/automobilistes-et-motards/",
+     "date": "2026-01"
+    },
+    "q17": {
+     "v": -2,
+     "note": "Programme DLF : référendum sur l'appartenance à l'UE, primauté du droit national, coopération entre nations souveraines à la place de l'UE.",
+     "src": "https://www.debout-la-france.fr/projet/affaires-europeennes/",
+     "date": "2026"
+    },
+    "q18": {
+     "v": 2,
+     "note": "Programme DLF : sortir du commandement intégré de l'OTAN.",
+     "src": "https://www.debout-la-france.fr/projet/defense/",
+     "date": "2025-04"
+    },
+    "q19": {
+     "v": -1,
+     "note": "Programme DLF : « réussir la paix en Ukraine et relancer un partenariat avec la Russie » ; a voté contre l'accord de sécurité France-Ukraine (mars 2024).",
+     "src": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+     "date": "2025-04"
+    },
+    "q20": {
+     "v": 1,
+     "note": "Programme DLF : augmenter le budget de défense pour atteindre « le chiffre raisonnable de 2,5 % du PIB ».",
+     "src": "https://www.debout-la-france.fr/projet/defense/",
+     "date": "2025-04"
+    },
+    "q21": {
+     "v": 2,
+     "note": "Programme DLF : instaurer le RIC constituant (1 million de signatures) ; référendum révocatoire d'initiative citoyenne à mi-septennat.",
+     "src": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
+     "date": "2026-06"
+    },
+    "q22": {
+     "v": null,
+     "note": "Seule source : programme DLF de 2017 (dose de proportionnelle) ; le projet 2026 ne traite pas du mode de scrutin.",
+     "src": null,
+     "date": null
+    },
+    "q23": {
+     "v": -2,
+     "note": "Qualifie la loi sur l'aide à mourir de « monstrueuse », de « nouvel eugénisme » : « Le rôle d'une société, ce n'est pas de tuer ».",
+     "src": "https://www.sudradio.fr/linvite-politique/aide-a-mourir-cest-de-leugenisme-on-liquidera-ceux-qui-coutent-trop-cher-denonce-nicolas-dupont-aignan",
+     "date": "2025-05"
+    },
+    "q24": {
+     "v": 2,
+     "note": "Programme DLF : interdire tous les signes religieux visibles dans le service public, « notamment dans les universités ».",
+     "src": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+     "date": "2026-03"
+    },
+    "q25": {
+     "v": 0,
+     "note": "Programme DLF : bourse aux étudiants en médecine contre un engagement de 5 ans en zone sous-dotée ; pas d'obligation générale d'installation.",
+     "src": "https://www.debout-la-france.fr/projet/sante/",
+     "date": "2026"
+    }
+   }
+  },
+  {
+   "id": "durif",
+   "nom": "Sylvain Durif",
+   "parti": "Elvita",
+   "programme_url": "https://elvita.webflow.io/",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
+     "src": null,
+     "date": null
+    },
+    "q2": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
+     "src": null,
+     "date": null
+    },
+    "q3": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
+     "src": null,
+     "date": null
+    },
+    "q4": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
+     "src": null,
+     "date": null
+    },
+    "q5": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
+     "src": null,
+     "date": null
+    },
+    "q6": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
+     "src": null,
+     "date": null
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
+     "src": null,
+     "date": null
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
+     "src": null,
+     "date": null
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
+     "src": null,
+     "date": null
+    },
+    "q15": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
+     "src": null,
+     "date": null
+    },
+    "q16": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
+     "src": null,
+     "date": null
+    },
+    "q17": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
+     "src": null,
+     "date": null
+    },
+    "q18": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
+     "src": null,
+     "date": null
+    },
+    "q20": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
+     "src": null,
+     "date": null
+    },
+    "q21": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
+     "src": null,
+     "date": null
+    },
+    "q22": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
+     "src": null,
+     "date": null
+    },
+    "q23": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "egger",
+   "nom": "Clara Egger",
+   "parti": "Solution Démocratique",
+   "programme_url": "https://solutiondemocratique.fr/programme-presidentielle/",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": null,
+     "note": "Aucune position sur l'âge de départ : les principales réformes des retraites seraient soumises à référendum.",
+     "src": null,
+     "date": null
+    },
+    "q2": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q3": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q4": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q5": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q6": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": null,
+     "note": "Aucun objectif de niveau : bilan des politiques migratoires, décisions majeures soumises à référendum si les Français le demandent.",
+     "src": null,
+     "date": null
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": null,
+     "note": "Refuse de se prononcer : soumettrait à référendum la place du nucléaire, le président « ne prendra pas lui-même position ».",
+     "src": null,
+     "date": null
+    },
+    "q15": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q16": {
+     "v": null,
+     "note": "Pas de position : les principales politiques environnementales seraient « systématiquement soumises à référendum ».",
+     "src": null,
+     "date": null
+    },
+    "q17": {
+     "v": null,
+     "note": "Pas de position sur les compétences de l'UE ; défend un modèle où « les peuples décident » de leur coopération.",
+     "src": null,
+     "date": null
+    },
+    "q18": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q20": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q21": {
+     "v": 2,
+     "note": "Promesse n°1 : RIC constituant par référendum (art. 11), seuil de 700 000 signatures en 18 mois, référendum obligatoire sur les révisions.",
+     "src": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+     "date": "2026-11"
+    },
+    "q22": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q23": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "glucksmann",
+   "nom": "Raphaël Glucksmann",
+   "parti": "Place publique",
+   "programme_url": "https://glucks2027.fr/",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": 0,
+     "note": "Veut abroger la réforme de 2023 sans fixer d'âge légal ; réforme fondée sur la pénibilité, sans retour général à 60 ans.",
+     "src": "https://www.publicsenat.fr/actualites/politique/reculer-ou-avancer-lage-legal-avec-ou-sans-capitalisation-ce-que-proposent-les-principaux-candidats-a-lelection-presidentielle-sur-les-retraites",
+     "date": "2026-09"
+    },
+    "q2": {
+     "v": 2,
+     "note": "Promet un SMIC à 1 700 € net (le projet « Acte I » de Place publique mentionnait 1 600 € net en deux ans).",
+     "src": "https://www.publicsenat.fr/actualites/economie/presidentielle-que-proposent-les-candidats-pour-augmenter-les-salaires",
+     "date": "2026-10"
+    },
+    "q3": {
+     "v": 2,
+     "note": "Propose une contribution exceptionnelle de 5 % sur les patrimoines de plus de 100 M€, pour une année, affectée à un fonds climat.",
+     "src": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique",
+     "date": "2026-11"
+    },
+    "q4": {
+     "v": -1,
+     "note": "Prévoit 200 Md€ d'investissements publics sur le quinquennat ; l'Acte I prévoit aussi revalorisation des fonctionnaires et audits.",
+     "src": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique",
+     "date": "2026-11"
+    },
+    "q5": {
+     "v": null,
+     "note": "Aucune position trouvée sur la durée légale du travail.",
+     "src": null,
+     "date": null
+    },
+    "q6": {
+     "v": -1,
+     "note": "Acte I : suppression des avantages fiscaux inefficaces profitant aux grandes entreprises, taxation automatique des superprofits des multinationales.",
+     "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
+     "date": "2026-10"
+    },
+    "q7": {
+     "v": 1,
+     "note": "Acte I (volet Outre-mer) : « Plafonner les prix des biens de première nécessité et des produits essentiels ».",
+     "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
+     "date": "2026-10"
+    },
+    "q8": {
+     "v": null,
+     "note": "Aucune déclaration explicite sur le niveau d'immigration ; l'Acte I prévoit des voies légales d'immigration de travail et l'abrogation de la loi 2024.",
+     "src": null,
+     "date": null
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": -2,
+     "note": "Débat LCI du 16 nov. 2026, à M. Le Pen : « Vous proposez le tri dans le logement social ! »",
+     "src": "https://lcp.fr/actualites/logement-associations-jeunesse-ce-qu-il-faut-retenir-du-debat-presidentiel-sur-lci",
+     "date": "2026-11"
+    },
+    "q11": {
+     "v": 2,
+     "note": "Acte I : « Faciliter les démarches de régularisation des travailleurs sans papiers », droit au travail dès la demande d'asile.",
+     "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
+     "date": "2026-10"
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune position trouvée ; l'Acte I met en avant justice de proximité, TIG et justice restaurative.",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": 0,
+     "note": "Acte I : convention citoyenne sur la politique des drogues, « notamment la question de la légalisation du cannabis », sans trancher.",
+     "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
+     "date": "2026-10"
+    },
+    "q14": {
+     "v": 2,
+     "note": "Juge nécessaire de construire de nouveaux EPR (août 2026) ; le livret du 9 nov. 2026, coécrit avec Y. Jadot, ne cite que le parc existant.",
+     "src": "https://lcp.fr/actualites/presidentielle-2027-s-il-gagne-raphael-glucksmann-engagera-les-100-jours-de-la",
+     "date": "2026-08"
+    },
+    "q15": {
+     "v": 2,
+     "note": "Livret « Révolution écologique » : « au moins doubler, d'ici 2035 » les capacités installées de production d'énergie renouvelable.",
+     "src": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+     "date": "2026-11"
+    },
+    "q16": {
+     "v": 2,
+     "note": "Acte I : extension de l'interdiction des vols intérieurs, interdiction du glyphosate, trajectoire de -90 % d'émissions en 2040.",
+     "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
+     "date": "2026-10"
+    },
+    "q17": {
+     "v": 2,
+     "note": "Acte I : fonds européen de défense de 500 Md€ par emprunt commun, majorité qualifiée au Conseil, hausse massive du budget de l'UE.",
+     "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
+     "date": "2026-10"
+    },
+    "q18": {
+     "v": null,
+     "note": "Aucune position trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": 2,
+     "note": "Acte I : « Augmenter drastiquement l'aide militaire à l'Ukraine » ; a voté pour la résolution du PE sur la défense européenne (mars 2025).",
+     "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
+     "date": "2026-10"
+    },
+    "q20": {
+     "v": null,
+     "note": "Aucune position chiffrée trouvée sur le budget national de la défense (l'Acte I porte sur un fonds européen de 500 Md€).",
+     "src": null,
+     "date": null
+    },
+    "q21": {
+     "v": 1,
+     "note": "Acte I : droit d'initiative citoyenne permettant des référendums locaux et nationaux ; le terme RIC n'est pas employé.",
+     "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
+     "date": "2026-10"
+    },
+    "q22": {
+     "v": 2,
+     "note": "Acte I : « Instaurer immédiatement la proportionnelle, de préférence par circonscriptions régionales ».",
+     "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
+     "date": "2026-10"
+    },
+    "q23": {
+     "v": null,
+     "note": "Aucune position trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": null,
+     "note": "Aucune position trouvée ; l'Acte I évoque la laïcité à l'école sans mention du voile.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": null,
+     "note": "Acte I : « Soutenir l'installation », maisons et centres de santé ; aucune position trouvée sur une obligation d'installation.",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "herlin",
+   "nom": "Philippe Herlin",
+   "parti": "Sans étiquette",
+   "programme_url": "https://www.herlin27.fr/programme",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": null,
+     "note": "Veut sortir progressivement de la répartition vers la capitalisation ; aucun âge de départ précisé.",
+     "src": null,
+     "date": null
+    },
+    "q2": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q3": {
+     "v": -2,
+     "note": "« Déprogramme » : supprimer l'impôt sur les successions et l'IFI.",
+     "src": "https://www.herlin27.fr/programme",
+     "date": "2026"
+    },
+    "q4": {
+     "v": 2,
+     "note": "Prélèvements de 48 % à 35 % du PIB ; nouveaux fonctionnaires embauchés au statut du privé ; primes au départ des agents.",
+     "src": "https://www.herlin27.fr/programme",
+     "date": "2026"
+    },
+    "q5": {
+     "v": 2,
+     "note": "« Suppression des 35 heures et retour aux 40 heures hebdomadaires ».",
+     "src": "https://www.herlin27.fr/programme",
+     "date": "2026"
+    },
+    "q6": {
+     "v": 2,
+     "note": "Supprimer les impôts de production, baisser l'impôt sur les sociétés et les charges.",
+     "src": "https://www.herlin27.fr/programme",
+     "date": "2026"
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": 2,
+     "note": "Fin du droit du sol et du regroupement familial ; « remigration » des délinquants et des personnes sans ressources.",
+     "src": "https://www.herlin27.fr/programme",
+     "date": "2026"
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": 2,
+     "note": "« Instauration de la préférence nationale ».",
+     "src": "https://www.herlin27.fr/programme",
+     "date": "2026"
+    },
+    "q11": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q12": {
+     "v": 2,
+     "note": "« Rétablissement des peines planchers » et fin de la confusion des peines.",
+     "src": "https://www.herlin27.fr/programme",
+     "date": "2026"
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": null,
+     "note": "Le programme en ligne ne traite que de la dissuasion nucléaire, pas de nouveaux réacteurs civils.",
+     "src": null,
+     "date": null
+    },
+    "q15": {
+     "v": -2,
+     "note": "Veut supprimer les subventions et « démanteler les éoliennes et panneaux solaires déjà installés ».",
+     "src": "https://www.herlin27.fr/programme",
+     "date": "2026"
+    },
+    "q16": {
+     "v": -2,
+     "note": "Qualifie le réchauffement climatique de « mensonge » ; abrogation de la loi Hulot, exploitation des hydrocarbures.",
+     "src": "https://www.herlin27.fr/programme",
+     "date": "2026"
+    },
+    "q17": {
+     "v": -2,
+     "note": "Défend une « Europe des nations » ; juge illégitime ce qui a été fait dans l'UE après 2005, tout en écartant le Frexit.",
+     "src": "https://www.herlin27.fr/programme",
+     "date": "2026"
+    },
+    "q18": {
+     "v": null,
+     "note": "Demande le retrait des troupes de Roumanie et d'Estonie (cadre OTAN), sans proposer de quitter l'OTAN.",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": null,
+     "note": "Veut « agir pour la fin de la guerre » et réintégrer la Russie, sans position explicite sur l'aide militaire.",
+     "src": null,
+     "date": null
+    },
+    "q20": {
+     "v": null,
+     "note": "Veut développer le missile hypersonique, sans engagement sur le budget de la défense.",
+     "src": null,
+     "date": null
+    },
+    "q21": {
+     "v": 2,
+     "note": "« Mise en place du Référendum d'initiative citoyenne (RIC), au niveau national et au niveau local ».",
+     "src": "https://www.herlin27.fr/programme",
+     "date": "2026"
+    },
+    "q22": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q23": {
+     "v": -2,
+     "note": "Propose l'« abrogation de la loi sur l'euthanasie (par référendum) ».",
+     "src": "https://www.herlin27.fr/programme",
+     "date": "2026"
+    },
+    "q24": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "kazib",
+   "nom": "Anasse Kazib",
+   "parti": "Révolution permanente",
+   "programme_url": "https://anasse2027.fr/programme",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": 2,
+     "note": "Programme : « Retraite à 60 ans et 55 ans pour les métiers pénibles, sans conditions d'annuité ».",
+     "src": "https://anasse2027.fr/programme",
+     "date": "2026"
+    },
+    "q2": {
+     "v": 2,
+     "note": "Programme : « SMIC à 2000 € net », hausse des salaires de 500 € et indexation sur l'inflation.",
+     "src": "https://anasse2027.fr/programme",
+     "date": "2026"
+    },
+    "q3": {
+     "v": null,
+     "note": "Le programme estime que « taxer les riches ne suffit pas » et prône l'expropriation de secteurs ; pas d'impôt sur la fortune explicite.",
+     "src": null,
+     "date": null
+    },
+    "q4": {
+     "v": -2,
+     "note": "Programme : « investissements massifs dans les services publics ».",
+     "src": "https://anasse2027.fr/programme",
+     "date": "2026"
+    },
+    "q5": {
+     "v": -2,
+     "note": "Programme : « semaine de 28h sans baisse de salaire » et interdiction des licenciements.",
+     "src": "https://anasse2027.fr/programme",
+     "date": "2026"
+    },
+    "q6": {
+     "v": -1,
+     "note": "Programme : « suppression des aides publiques aux grandes entreprises » ; pas de mesure explicite sur leur fiscalité.",
+     "src": "https://anasse2027.fr/programme",
+     "date": "2026"
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune position sur un blocage des prix alimentaires ou de l'énergie ; le programme prévoit un « gel des loyers ».",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": -2,
+     "note": "Programme : « liberté de circulation et d'installation ».",
+     "src": "https://anasse2027.fr/programme",
+     "date": "2026"
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": 2,
+     "note": "Programme : « régularisation de tous les sans-papiers ».",
+     "src": "https://anasse2027.fr/programme",
+     "date": "2026"
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q15": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q16": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q17": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q18": {
+     "v": null,
+     "note": "Aucune déclaration trouvée sur l'OTAN ; le programme demande le « retrait des troupes françaises à l'étranger ».",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": null,
+     "note": "Aucune position explicite trouvée sur l'Ukraine ; le programme affirme « pas un euro pour la guerre ».",
+     "src": null,
+     "date": null
+    },
+    "q20": {
+     "v": -2,
+     "note": "Programme : « Pas un euro pour la guerre, démantèlement de la machine de guerre française ».",
+     "src": "https://anasse2027.fr/programme",
+     "date": "2026"
+    },
+    "q21": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q22": {
+     "v": null,
+     "note": "Aucune position sur la proportionnelle ; le programme réclame la « fin de la Ve République, du Sénat et de la figure présidentielle ».",
+     "src": null,
+     "date": null
+    },
+    "q23": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": -2,
+     "note": "Programme : abroger les lois « sécuritaires, racistes et islamophobes, à commencer par la loi de 2004 ».",
+     "src": "https://anasse2027.fr/programme",
+     "date": "2026"
+    },
+    "q25": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "labib",
+   "nom": "Selma Labib",
+   "parti": "NPA-Révolutionnaires",
+   "programme_url": "https://npa-revolutionnaires.org/campagnes-presidentielles",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": null,
+     "note": "Critique la retraite à 67 ans et juge insuffisant un départ à 62 ans avec 42 annuités, sans âge cible explicite (Fête de l'Humanité 2026).",
+     "src": null,
+     "date": null
+    },
+    "q2": {
+     "v": 2,
+     "note": "Fête de l'Humanité : +400 € par mois pour tous les salaires et pensions, et « pas un seul revenu sous les 2000 euros net ».",
+     "src": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+     "date": "2026-09"
+    },
+    "q3": {
+     "v": 1,
+     "note": "Veut « faire payer les actionnaires et les milliardaires » pour les mesures d'urgence ; pas d'impôt sur la fortune précisé.",
+     "src": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+     "date": "2026-09"
+    },
+    "q4": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q5": {
+     "v": -2,
+     "note": "Fête de l'Humanité : « drastiquement diminuer le temps de travail sans perte de salaire ».",
+     "src": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+     "date": "2026-09"
+    },
+    "q6": {
+     "v": -2,
+     "note": "Dénonce comme un cadeau la suppression de la taxe sur les profits des grands groupes annoncée par le gouvernement.",
+     "src": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+     "date": "2026-09"
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": -2,
+     "note": "Fête de l'Humanité : revendique la « liberté de circulation et d'installation ».",
+     "src": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+     "date": "2026-09"
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": -2,
+     "note": "Qualifie de « racistes » le référendum sur la préférence nationale proposé par Marine Le Pen.",
+     "src": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+     "date": "2026-09"
+    },
+    "q11": {
+     "v": 2,
+     "note": "Fête de l'Humanité : « régularisation de tous les sans-papiers ».",
+     "src": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+     "date": "2026-09"
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q15": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q16": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q17": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q18": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": null,
+     "note": "Mot d'ordre « pas un euro pour les guerres impérialistes », sans position explicite sur l'aide militaire à l'Ukraine.",
+     "src": null,
+     "date": null
+    },
+    "q20": {
+     "v": -2,
+     "note": "Dénonce « un record de dépenses militaires pour préparer des guerres impérialistes » ; « À bas le militarisme ».",
+     "src": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+     "date": "2026-09"
+    },
+    "q21": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q22": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q23": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": -2,
+     "note": "Qualifie de « racistes » l'interdiction du voile dans la rue proposée par Marine Le Pen.",
+     "src": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+     "date": "2026-09"
+    },
+    "q25": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "lalanne",
+   "nom": "Francis Lalanne",
+   "parti": "France Libre",
+   "programme_url": "https://dieudolalanne2027.com/programme",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q2": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q3": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q4": {
+     "v": null,
+     "note": "Aucune position sur les effectifs ; le programme propose d'aligner le salaire des élus sur le salaire moyen et de baisser celui des hauts fonctionnaires.",
+     "src": null,
+     "date": null
+    },
+    "q5": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q6": {
+     "v": 1,
+     "note": "Programme : « Soutien aux TPE/PME et artisans », avec une « baisse drastique des charges ».",
+     "src": "https://dieudolalanne2027.com/programme",
+     "date": "2026"
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q15": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q16": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q17": {
+     "v": -2,
+     "note": "Programme : « Frexit organisé », sortie de l'Union européenne, et retour au franc.",
+     "src": "https://dieudolalanne2027.com/programme",
+     "date": "2026"
+    },
+    "q18": {
+     "v": 2,
+     "note": "Programme : « Sortie de l'OTAN » pour retrouver l'indépendance militaire et diplomatique.",
+     "src": "https://dieudolalanne2027.com/programme",
+     "date": "2026"
+    },
+    "q19": {
+     "v": null,
+     "note": "Programme : fin des subventions aux « pays en guerre », sans mention explicite de l'Ukraine.",
+     "src": null,
+     "date": null
+    },
+    "q20": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q21": {
+     "v": 2,
+     "note": "Programme : inscription du RIC « en toutes matières » dans la Constitution.",
+     "src": "https://dieudolalanne2027.com/programme",
+     "date": "2026"
+    },
+    "q22": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q23": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "legendre",
+   "nom": "Jean-François Legendre",
+   "parti": "À nous maintenant",
+   "programme_url": "https://www.anousmaintenant.fr/",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": -1,
+     "note": "Manifeste : le passage de la retraite à 60 ans en 1981 « était irresponsable » ; ailleurs l'âge est à 64, 65 ou 67 ans.",
+     "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+     "date": "2026"
+    },
+    "q2": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q3": {
+     "v": null,
+     "note": "Le manifeste prévoit une hausse d'impôts « uniquement » pour les hauts revenus et une taxe sur la finance, sans impôt sur la fortune.",
+     "src": null,
+     "date": null
+    },
+    "q4": {
+     "v": 1,
+     "note": "Manifeste : budgets votés à l'équilibre, « réduire la voilure », baisse des prestations ; rien sur le nombre de fonctionnaires.",
+     "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+     "date": "2026"
+    },
+    "q5": {
+     "v": 1,
+     "note": "Manifeste : le passage aux « 35 heures payées 39 » était « irresponsable » ; pas de mesure précise sur le temps de travail.",
+     "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+     "date": "2026"
+    },
+    "q6": {
+     "v": 0,
+     "note": "Manifeste : ni impôts ni charges notables pour les entreprises les trois premières années, mais « moins d'aides diverses aux entreprises ».",
+     "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+     "date": "2026"
+    },
+    "q7": {
+     "v": null,
+     "note": "Le manifeste veut « réduire les prix du gaz ou de l'électricité » plutôt que des chèques énergie, sans évoquer de blocage.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": 1,
+     "note": "Manifeste : migrants économiques refusés sans demande préalable, clandestins renvoyés, asile temporaire ; « il y aura obligatoirement des limites ».",
+     "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+     "date": "2026"
+    },
+    "q9": {
+     "v": 1,
+     "note": "Manifeste : l'AME est « humanitaire mais incohérente » ; les clandestins « ne bénéficieront pas d'aides ».",
+     "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+     "date": "2026"
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": -1,
+     "note": "Manifeste : les migrants clandestins « sont voués à être renvoyés dans leur pays d'origine » ; rien sur les métiers en tension.",
+     "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+     "date": "2026"
+    },
+    "q12": {
+     "v": null,
+     "note": "Le manifeste veut des « peines augmentées et surtout appliquées », sans évoquer de peines minimales obligatoires.",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": 1,
+     "note": "Manifeste : « Nous sommes résolument en faveur du nucléaire » ; pas d'engagement chiffré sur de nouveaux réacteurs.",
+     "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+     "date": "2026"
+    },
+    "q15": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q16": {
+     "v": 1,
+     "note": "Manifeste : décarbonation, moins de pesticides ; « cela demandera à tout le monde des efforts conséquents ».",
+     "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+     "date": "2026"
+    },
+    "q17": {
+     "v": 0,
+     "note": "Manifeste : supprimer l'unanimité dans l'UE, mais renégocier des directives jugées « trop pénalisantes » (électricité, Mercosur).",
+     "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+     "date": "2026"
+    },
+    "q18": {
+     "v": -2,
+     "note": "Manifeste : les alliances dont l'OTAN « doivent perdurer et être renforcées ».",
+     "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+     "date": "2026"
+    },
+    "q19": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q20": {
+     "v": -1,
+     "note": "Manifeste : l'armée et la dissuasion actuelles « suffisent » ; une « économie de guerre n'est pas une bonne décision ».",
+     "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+     "date": "2026"
+    },
+    "q21": {
+     "v": 2,
+     "note": "Manifeste : RIC (et référendum d'initiative gouvernementale) dont le résultat « deviendra une loi ».",
+     "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+     "date": "2026"
+    },
+    "q22": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q23": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "lepen",
+   "nom": "Marine Le Pen",
+   "parti": "Rassemblement national",
+   "programme_url": "https://rassemblementnational.fr/",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": 2,
+     "note": "Abrogation de la réforme 2023 au 1er janvier 2028 ; âge d'ouverture de 60 à 62 ans selon l'âge de début de carrière, décote si trimestres manquants.",
+     "src": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
+     "date": "2026-11"
+    },
+    "q2": {
+     "v": -1,
+     "note": "Juge la France « trop fragile pour imposer […] une augmentation du SMIC de 10 % » ; propose d'exonérer de charges des hausses de salaires.",
+     "src": "https://www.lagazettefrance.fr/article/hausse-du-smic-c-est-pas-l-urss-retorque-melenchon-a-le-pen",
+     "date": "2026-11"
+    },
+    "q3": {
+     "v": 0,
+     "note": "Propose un impôt sur la fortune financière remplaçant l'IFI ; le groupe RN a voté contre la taxe Zucman en octobre 2025.",
+     "src": "https://www.publicsenat.fr/actualites/economie/limpot-sur-la-fortune-financiere-propose-par-le-rn-une-mesure-pour-faire-plaisir-aux-proprietaires",
+     "date": "2025-09"
+    },
+    "q4": {
+     "v": 1,
+     "note": "Vise 140 Md€ d'économies d'ici 2032 (immigration, UE, agences, collectivités) ; pas d'objectif chiffré de baisse des effectifs de l'État.",
+     "src": "https://www.publicsenat.fr/actualites/politique/140-milliards-deuros-deconomies-dici-2032-leffort-radical-propose-par-marine-le-pen-pour-redresser-les-f",
+     "date": "2026-10"
+    },
+    "q5": {
+     "v": null,
+     "note": "Aucune position depuis 2022 trouvée ; en 2017, maintien des 35 h légales avec allongement négociable par branche.",
+     "src": null,
+     "date": null
+    },
+    "q6": {
+     "v": 1,
+     "note": "Veut baisser l'impôt sur les sociétés et les normes ; a jugé en août 2026 qu'on ne peut plus baisser le coût du travail.",
+     "src": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/entre-defense-du-pouvoir-d-achat-et-seduction-des-entreprises-marine-le-pen-entretient-une-ligne-parfois-difficile-a-concilier_8065598.html",
+     "date": "2026-10"
+    },
+    "q7": {
+     "v": 0,
+     "note": "Propose de baisser la TVA sur l'énergie de 20 % à 5,5 % ; pas de blocage des prix dans ses propositions.",
+     "src": "https://www.lagazettefrance.fr/article/salaires-carburants-mobilisations-le-pouvoir-d-achat-s-impose-dans-la-campagne",
+     "date": "2026-09"
+    },
+    "q8": {
+     "v": 2,
+     "note": "Plan budgétaire : 15 Md€ d'économies liées à l'immigration en 2027, 29 Md€ en année pleine ; référendum sur l'immigration annoncé.",
+     "src": "https://www.publicsenat.fr/actualites/politique/140-milliards-deuros-deconomies-dici-2032-leffort-radical-propose-par-marine-le-pen-pour-redresser-les-f",
+     "date": "2026-10"
+    },
+    "q9": {
+     "v": 2,
+     "note": "Programme RN 2024 : suppression de l'AME, remplacée par une aide d'urgence vitale.",
+     "src": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/suppression-de-laide-medicale-detat-ame-et-remplacement-par-laide-durgence-vitale",
+     "date": "2024-06"
+    },
+    "q10": {
+     "v": 2,
+     "note": "Applique la « priorité nationale » à l'accès au logement social (discours d'Hénin-Beaumont, 13 septembre 2026).",
+     "src": "https://www.euronews.com/2026/09/14/le-pen-vows-to-put-french-citizens-first-tackle-housing-and-cost-of-living-crisis-at-first",
+     "date": "2026-09"
+    },
+    "q11": {
+     "v": -2,
+     "note": "Le RN s'oppose à toute régularisation des travailleurs sans papiers, qualifiée de « ligne rouge » (porte-parole du RN, 2023).",
+     "src": "https://www.publicsenat.fr/actualites/politique/loi-immigration-le-depute-rn-thomas-menage-denonce-un-nouvel-appel-dair-malgre-le-durcissement-du-texte-au-senat",
+     "date": "2023-11"
+    },
+    "q12": {
+     "v": 2,
+     "note": "Cosignataire d'une proposition de loi instaurant des peines planchers pour certains crimes et délits (n° 262, septembre 2024).",
+     "src": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b0262_proposition-loi",
+     "date": "2024-09"
+    },
+    "q13": {
+     "v": -2,
+     "note": "Cosigne en 2022 un amendement supprimant l'article de légalisation d'une proposition de loi sur le cannabis.",
+     "src": "https://www.assemblee-nationale.fr/dyn/15/amendements/4746/AN/12",
+     "date": "2022-01"
+    },
+    "q14": {
+     "v": 2,
+     "note": "Programme 2022 : construction de 20 réacteurs (EPR puis EPR2), prolongation du parc existant à 60 ans.",
+     "src": "https://www.institutmontaigne.org/presidentielle-2022/marine-le-pen/construire-6-epr-rouvrir-fessenheim-et-demanteler-toutes-les-eoliennes",
+     "date": "2022-03"
+    },
+    "q15": {
+     "v": -2,
+     "note": "Veut arrêter les subventions aux énergies intermittentes « comme le solaire ou l'éolien » ; programme 2022 : démontage des éoliennes.",
+     "src": "https://www.moneyvox.fr/impot/actualites/110673/140-milliards-economies-ce-quil-faut-retenir-de-intervention-de-marine-le-pen-a-assemblee-nationale",
+     "date": "2026-10"
+    },
+    "q16": {
+     "v": -2,
+     "note": "Veut « stopper » le Pacte vert européen, jugé nuisible à la croissance.",
+     "src": "https://fr.euronews.com/2026/10/17/moins-de-fonds-pour-lukraine-et-budget-de-lue-en-baisse-que-changerait-une-victoire-de-le-",
+     "date": "2026-10"
+    },
+    "q17": {
+     "v": -2,
+     "note": "Dénonce « l'accélération de la fédéralisation » de la défense ; veut réduire la contribution française au budget de l'UE.",
+     "src": "https://lcp.fr/index%2ephp/actualites/vote-sur-la-defense-nationale-a-l-assemblee-ce-qu-il-faut-retenir-du-debat-en-6-points",
+     "date": "2025-12"
+    },
+    "q18": {
+     "v": 2,
+     "note": "« We have to withdraw from NATO's integrated command » : sortie du commandement intégré, maintien dans l'Alliance.",
+     "src": "https://www.thestar.com.my/news/world/2026/05/23/le-pen-says-france-should-quit-nato-command-structure",
+     "date": "2026-05"
+    },
+    "q19": {
+     "v": 1,
+     "note": "Poursuivrait la fourniture d'équipements et la formation de soldats ukrainiens, mais mettrait fin à l'aide financière.",
+     "src": "https://kyivindependent.com/france-can-provide-defense-aid-to-ukraine-but-should-scale-back-financial-support-le-pen-says/",
+     "date": "2026-09"
+    },
+    "q20": {
+     "v": 1,
+     "note": "Qualifie la hausse du budget de la défense de l'une des « rares politiques » à mettre à l'actif d'Emmanuel Macron.",
+     "src": "https://lcp.fr/index%2ephp/actualites/vote-sur-la-defense-nationale-a-l-assemblee-ce-qu-il-faut-retenir-du-debat-en-6-points",
+     "date": "2025-12"
+    },
+    "q21": {
+     "v": 2,
+     "note": "Programme 2022 : RIC déclenché par 500 000 électeurs pour abroger ou proposer une loi.",
+     "src": "https://www.publicsenat.fr/actualites/politique/marine-le-pen-detaille-sa-revolution-referendaire-202358",
+     "date": "2022-04"
+    },
+    "q22": {
+     "v": 2,
+     "note": "Favorable à la proportionnelle ; défend le scrutin de 1986 (proportionnelle intégrale par département) comme « moindre mal ».",
+     "src": "https://www.publicsenat.fr/actualites/politique/legislatives-marine-le-pen-prete-a-defendre-le-retour-la-proportionnelle-integrale-de-1986-0",
+     "date": "2025-04"
+    },
+    "q23": {
+     "v": -2,
+     "note": "A voté contre la proposition de loi sur l'aide à mourir en 1re lecture (mai 2025) et en 2e lecture (février 2026).",
+     "src": "https://www.assemblee-nationale.fr/dyn/17/scrutins/5729",
+     "date": "2026-02"
+    },
+    "q24": {
+     "v": 2,
+     "note": "Veut interdire le voile, d'abord dans universités, sorties scolaires, fédérations sportives et bâtiments publics, après référendum.",
+     "src": "https://www.lagazettefrance.fr/article/interdiction-du-voile-le-pen-veut-le-faire-de-maniere-progressive",
+     "date": "2026-09"
+    },
+    "q25": {
+     "v": -1,
+     "note": "Privilégie les incitations ; le groupe RN s'est abstenu sur la PPL Garot en souhaitant la suppression de la régulation de l'installation.",
+     "src": "https://lcp.fr/index%2ephp/actualites/deserts-medicaux-l-assemblee-adopte-la-proposition-de-loi-qui-prevoit-de-reguler-l",
+     "date": "2025-05"
+    }
+   }
+  },
+  {
+   "id": "lisnard",
+   "nom": "David Lisnard",
+   "parti": "Nouvelle Énergie",
+   "programme_url": "https://www.unenouvelleenergie.fr/notre-programme/",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": -2,
+     "note": "Programme Nouvelle Énergie : âge légal de 65 ans « impératif national urgent » ; relever l'âge jugé « incontournable » (BFMTV, nov. 2026).",
+     "src": "https://unenouvelleenergie.fr/questions/quel-age-de-depart-a-la-retraite-david-lisnard-defend-il/",
+     "date": "2026-11"
+    },
+    "q2": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q3": {
+     "v": -2,
+     "note": "Tribune : la taxe Zucman relève de la « fiction comptable » ; cite l'ISF comme exemple de capital détruit et d'entrepreneurs exilés.",
+     "src": "https://www.unenouvelleenergie.fr/taxe-zucman-ou-les-habits-neufs-du-vieux-collectivisme/",
+     "date": "2025-09"
+    },
+    "q4": {
+     "v": 2,
+     "note": "80 Md€ d'économies la 1re année, 200 Md€/an en fin de mandat ; environ 400 000 à 450 000 postes publics en moins sur le mandat.",
+     "src": "https://unenouvelleenergie.fr/questions/quel-candidat-veut-reduire-le-nombre-de-fonctionnaires/",
+     "date": "2026-11"
+    },
+    "q5": {
+     "v": 2,
+     "note": "Programme : permettre à tout accord d'entreprise de déroger à la durée légale du travail, à la hausse comme à la baisse.",
+     "src": "https://unenouvelleenergie.fr/questions/quel-candidat-veut-assouplir-les-35-heures/",
+     "date": "2026-11"
+    },
+    "q6": {
+     "v": 2,
+     "note": "Baisser « significativement » les cotisations patronales et salariales ; 40 Md€ de baisse des impôts de production (C3S, CVAE).",
+     "src": "https://unenouvelleenergie.fr/questions/david-lisnard-veut-il-baisser-les-impots/",
+     "date": "2026-07"
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": 2,
+     "note": "Programme : « diviser par huit la délivrance de titres de séjour », quotas de main-d'œuvre qualifiée, fin de l'automaticité du droit du sol.",
+     "src": "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
+     "date": "2026-11"
+    },
+    "q9": {
+     "v": 2,
+     "note": "Programme : supprimer l'AME et la remplacer par une aide d'urgence.",
+     "src": "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
+     "date": "2026-11"
+    },
+    "q10": {
+     "v": 1,
+     "note": "Programme : conditionner les prestations sociales non contributives des étrangers à 5 ans de résidence régulière ; rien sur le logement social.",
+     "src": "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
+     "date": "2026-11"
+    },
+    "q11": {
+     "v": null,
+     "note": "Aucune position trouvée sur la régularisation ; le programme prévoit des quotas de main-d'œuvre qualifiée.",
+     "src": null,
+     "date": null
+    },
+    "q12": {
+     "v": 2,
+     "note": "Programme : « rétablir les peines planchers pour les récidivistes ».",
+     "src": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+     "date": "2026-11"
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": 2,
+     "note": "Programme : construction d'EPR de nouvelle génération et déploiement de mini-réacteurs.",
+     "src": "https://unenouvelleenergie.fr/questions/quel-candidat-veut-construire-de-nouveaux-reacteurs-nucleaires/",
+     "date": "2026-11"
+    },
+    "q15": {
+     "v": -1,
+     "note": "Refuse de financer l'appel d'offres éolien en mer AO10 ; dit ne pas être « contre l'éolien ou le solaire » ; priorité au nucléaire.",
+     "src": "https://www.les-energies-renouvelables.eu/article/actualites/energies/david-lisnard-devoile-sa-vision-de-lenergie-et-leolien-en-mer-en-fait-les-frais-2461/",
+     "date": "2026-10"
+    },
+    "q16": {
+     "v": -2,
+     "note": "Climat jugé « vital » mais rejette « la multiplication des interdits » ; retirer le principe de précaution de la Constitution.",
+     "src": "https://unenouvelleenergie.fr/questions/que-pense-david-lisnard-du-rechauffement-climatique/",
+     "date": "2026-09"
+    },
+    "q17": {
+     "v": -1,
+     "note": "Discours de Bayeux : « la souveraineté européenne est un oxymore », primauté du droit national, dérogation asile-immigration ; pas de sortie de l'UE.",
+     "src": "https://unenouvelleenergie.fr/questions/que-pense-david-lisnard-de-l-union-europeenne/",
+     "date": "2026-06"
+    },
+    "q18": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": 2,
+     "note": "« L'urgence pour l'Ukraine, c'est d'envoyer des armes » (Sud Radio, 2024) ; souligne en 2026 la dépendance au renseignement américain.",
+     "src": "https://unenouvelleenergie.fr/questions/quelle-est-la-position-de-david-lisnard-sur-la-guerre-en-ukraine/",
+     "date": "2026-04"
+    },
+    "q20": {
+     "v": 2,
+     "note": "« Il faut augmenter le budget de la défense », jugé « incontournable » (RMC, avril 2026) ; a évoqué 3,5 % du PIB (Le Diplomate).",
+     "src": "https://unenouvelleenergie.fr/questions/quel-candidat-veut-renforcer-l-armee/",
+     "date": "2026-04"
+    },
+    "q21": {
+     "v": 2,
+     "note": "Discours de Bayeux : référendum d'initiative populaire « vraiment institué et rendu praticable », seuil atteignable et vote garanti.",
+     "src": "https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf",
+     "date": "2026-06"
+    },
+    "q22": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q23": {
+     "v": -2,
+     "note": "Se dit contre un droit à l'aide active à mourir, dénonce un « basculement anthropologique » ; propose 4 000 lits de soins palliatifs.",
+     "src": "https://video-streaming.orange.fr/actu-politique/david-lisnard-contre-un-droit-a-l-aide-active-a-mourir-CNT000002gYwMd.html",
+     "date": "2025-01"
+    },
+    "q24": {
+     "v": 2,
+     "note": "Programme : « interdiction du voile à l'université » ; propose aussi d'interdire les signes ostentatoires aux parents accompagnateurs.",
+     "src": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+     "date": "2026-11"
+    },
+    "q25": {
+     "v": -2,
+     "note": "Programme santé : régulation « ni par la contrainte, ni par les injonctions administratives » ; meilleur remboursement en zones sous-dotées.",
+     "src": "https://www.unenouvelleenergie.fr/notre-programme/sante/",
+     "date": "2026-11"
+    }
+   }
+  },
+  {
+   "id": "markovic",
+   "nom": "Mira Markovic",
+   "parti": "Parti animaliste",
+   "programme_url": "https://parti-animaliste.fr/programme",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q2": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q3": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q4": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q5": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q6": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": null,
+     "note": "Le programme national du parti renvoie les choix énergétiques, dont le nucléaire, à un débat national et un référendum.",
+     "src": null,
+     "date": null
+    },
+    "q15": {
+     "v": -1,
+     "note": "Programme national du Parti animaliste : éoliennes interdites à moins de 5 km des habitations sauf référendum local, veto des maires.",
+     "src": "https://parti-animaliste.fr/programme-legislatives",
+     "date": "2022"
+    },
+    "q16": {
+     "v": null,
+     "note": "Le programme du parti prévoit la fin de l'élevage intensif et des aides agricoles sans pesticides, au nom des animaux et non du climat.",
+     "src": null,
+     "date": null
+    },
+    "q17": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q18": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q20": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q21": {
+     "v": 2,
+     "note": "Programme national du Parti animaliste : RIC législatif et abrogatoire « en toutes matières », seuil d'un million de signatures.",
+     "src": "https://parti-animaliste.fr/programme-legislatives",
+     "date": "2022"
+    },
+    "q22": {
+     "v": 2,
+     "note": "Programme national du Parti animaliste : « Instaurer un scrutin proportionnel pour les élections législatives ».",
+     "src": "https://parti-animaliste.fr/programme-legislatives",
+     "date": "2022"
+    },
+    "q23": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "mathieu",
+   "nom": "Benoit Mathieu",
+   "parti": "Cap 500 Signatures",
+   "programme_url": "https://benoitmathieu2027.fr/programme",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": null,
+     "note": "Aucune position : ne présente « volontairement aucun programme socio-économique », renvoyé à des assemblées citoyennes.",
+     "src": null,
+     "date": null
+    },
+    "q2": {
+     "v": null,
+     "note": "Aucune position : ne présente « volontairement aucun programme socio-économique », renvoyé à des assemblées citoyennes.",
+     "src": null,
+     "date": null
+    },
+    "q3": {
+     "v": null,
+     "note": "Aucune position : ne présente « volontairement aucun programme socio-économique », renvoyé à des assemblées citoyennes.",
+     "src": null,
+     "date": null
+    },
+    "q4": {
+     "v": null,
+     "note": "Aucune position : ne présente « volontairement aucun programme socio-économique », renvoyé à des assemblées citoyennes.",
+     "src": null,
+     "date": null
+    },
+    "q5": {
+     "v": null,
+     "note": "Aucune position : ne présente « volontairement aucun programme socio-économique », renvoyé à des assemblées citoyennes.",
+     "src": null,
+     "date": null
+    },
+    "q6": {
+     "v": null,
+     "note": "Aucune position : ne présente « volontairement aucun programme socio-économique », renvoyé à des assemblées citoyennes.",
+     "src": null,
+     "date": null
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune position : ne présente « volontairement aucun programme socio-économique », renvoyé à des assemblées citoyennes.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": null,
+     "note": "Aucune position : ne présente « volontairement aucun programme socio-économique », renvoyé à des assemblées citoyennes.",
+     "src": null,
+     "date": null
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position : ne présente « volontairement aucun programme socio-économique », renvoyé à des assemblées citoyennes.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune position : ne présente « volontairement aucun programme socio-économique », renvoyé à des assemblées citoyennes.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": null,
+     "note": "Aucune position : ne présente « volontairement aucun programme socio-économique », renvoyé à des assemblées citoyennes.",
+     "src": null,
+     "date": null
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune position : ne présente « volontairement aucun programme socio-économique », renvoyé à des assemblées citoyennes.",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position : ne présente « volontairement aucun programme socio-économique », renvoyé à des assemblées citoyennes.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": null,
+     "note": "Aucune position : ne présente « volontairement aucun programme socio-économique », renvoyé à des assemblées citoyennes.",
+     "src": null,
+     "date": null
+    },
+    "q15": {
+     "v": null,
+     "note": "Aucune position : ne présente « volontairement aucun programme socio-économique », renvoyé à des assemblées citoyennes.",
+     "src": null,
+     "date": null
+    },
+    "q16": {
+     "v": null,
+     "note": "Aucune position : ne présente « volontairement aucun programme socio-économique », renvoyé à des assemblées citoyennes.",
+     "src": null,
+     "date": null
+    },
+    "q17": {
+     "v": null,
+     "note": "Aucune position : ne présente « volontairement aucun programme socio-économique », renvoyé à des assemblées citoyennes.",
+     "src": null,
+     "date": null
+    },
+    "q18": {
+     "v": null,
+     "note": "Aucune position : ne présente « volontairement aucun programme socio-économique », renvoyé à des assemblées citoyennes.",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": null,
+     "note": "Aucune position : ne présente « volontairement aucun programme socio-économique », renvoyé à des assemblées citoyennes.",
+     "src": null,
+     "date": null
+    },
+    "q20": {
+     "v": null,
+     "note": "Aucune position : ne présente « volontairement aucun programme socio-économique », renvoyé à des assemblées citoyennes.",
+     "src": null,
+     "date": null
+    },
+    "q21": {
+     "v": 1,
+     "note": "Veut faire reposer la démocratie sur trois piliers dont la démocratie directe (« RIC, Suisse ») ; contenu renvoyé à une convention tirée au sort.",
+     "src": "https://benoitmathieu2027.fr/le-candidat",
+     "date": "2026-12"
+    },
+    "q22": {
+     "v": null,
+     "note": "Pas de position : le mode de scrutin relèverait d'une nouvelle Constitution rédigée par 500 citoyens tirés au sort.",
+     "src": null,
+     "date": null
+    },
+    "q23": {
+     "v": null,
+     "note": "Aucune position : ne présente « volontairement aucun programme socio-économique », renvoyé à des assemblées citoyennes.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": null,
+     "note": "Aucune position : ne présente « volontairement aucun programme socio-économique », renvoyé à des assemblées citoyennes.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": null,
+     "note": "Aucune position : ne présente « volontairement aucun programme socio-économique », renvoyé à des assemblées citoyennes.",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "melenchon",
+   "nom": "Jean-Luc Mélenchon",
+   "parti": "La France insoumise",
+   "programme_url": "https://melenchon2027.fr/programme/livre/",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": 2,
+     "note": "Programme 2027 : abroger la réforme des 64 ans puis abaisser l'âge jusqu'à restaurer la retraite à 60 ans à taux plein (40 annuités).",
+     "src": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+     "date": "2026-11"
+    },
+    "q2": {
+     "v": 2,
+     "note": "Programme 2027 : porter immédiatement le SMIC à 1 700 euros net mensuels.",
+     "src": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+     "date": "2026-11"
+    },
+    "q3": {
+     "v": 2,
+     "note": "Programme 2027 : rétablir et renforcer l'ISF avec un volet climatique ; garantie d'impôt de 2 % sur les centimillionnaires (« taxe Zucman »).",
+     "src": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+     "date": "2026-11"
+    },
+    "q4": {
+     "v": -2,
+     "note": "Programme 2027 : revaloriser de 10 % le point d'indice des fonctionnaires, recruter des médecins publics, moratoire sur les fermetures de services publics.",
+     "src": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+     "date": "2026-11"
+    },
+    "q5": {
+     "v": -2,
+     "note": "Programme 2027 : rétablir immédiatement la durée légale à 35 heures et passer aux 32 heures dans les métiers pénibles ou de nuit.",
+     "src": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+     "date": "2026-11"
+    },
+    "q6": {
+     "v": -1,
+     "note": "Programme 2027 : critique les politiques de baisse du coût du travail ; propose de refonder l'impôt sur les sociétés et de réorienter les aides vers les PME.",
+     "src": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre3",
+     "date": "2026-11"
+    },
+    "q7": {
+     "v": 2,
+     "note": "Programme 2027 : bloquer et encadrer les prix des produits de première nécessité (alimentation, énergie, carburant).",
+     "src": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+     "date": "2026-11"
+    },
+    "q8": {
+     "v": -2,
+     "note": "Programme 2027 : faciliter l'accès aux visas, carte de séjour de 10 ans comme titre de référence, abroger les dernières lois asile-immigration.",
+     "src": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+     "date": "2026-11"
+    },
+    "q9": {
+     "v": -2,
+     "note": "Programme 2027 : garantir l'accès à l'AME, l'intégrer au régime général et abroger les restrictions d'accès instaurées en 2026.",
+     "src": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+     "date": "2026-11"
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune déclaration explicite trouvée ; L'Avenir en commun ne mentionne pas la priorité nationale.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": 2,
+     "note": "Programme 2027 : régulariser les travailleurs, étudiants et parents d'enfants scolarisés sans papiers.",
+     "src": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+     "date": "2026-11"
+    },
+    "q12": {
+     "v": -2,
+     "note": "Le groupe LFI se dit « fermement opposé au principe des peines planchers » (amendement à la PPL n° 1586, juin 2025). Position du groupe parlementaire.",
+     "src": "https://www.assemblee-nationale.fr/dyn/17/amendements/1586/AN/26.pdf",
+     "date": "2025-06"
+    },
+    "q13": {
+     "v": 2,
+     "note": "Programme 2027 : légaliser et encadrer par un monopole d'État la consommation, la production et la vente de cannabis.",
+     "src": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+     "date": "2026-11"
+    },
+    "q14": {
+     "v": -2,
+     "note": "Programme 2027 : fermeture progressive des centrales, pas de prolongation au-delà de 60 ans, arrêt du programme EPR2.",
+     "src": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+     "date": "2026-11"
+    },
+    "q15": {
+     "v": 2,
+     "note": "Programme 2027 : planifier le passage à 100 % d'énergies renouvelables au plus tard en 2060 (2050 dans le programme 2022).",
+     "src": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+     "date": "2026-11"
+    },
+    "q16": {
+     "v": 2,
+     "note": "Programme 2027 : -65 % d'émissions d'ici 2033, suppression des vols intérieurs si train < 4 h, interdiction de louer les passoires thermiques.",
+     "src": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+     "date": "2026-11"
+    },
+    "q17": {
+     "v": -1,
+     "note": "Programme 2027 : suspendre l'« Europe de la défense », vote du Parlement pour suspendre des règles de l'UE, désobéissance ; BCE finançant les États.",
+     "src": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+     "date": "2026-11"
+    },
+    "q18": {
+     "v": 2,
+     "note": "Programme 2027 : se retirer immédiatement du commandement intégré de l'OTAN puis, par étapes, de l'organisation.",
+     "src": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+     "date": "2026-11"
+    },
+    "q19": {
+     "v": -1,
+     "note": "Groupe LFI contre l'accord de sécurité France-Ukraine (mars 2024). Programme 2027 : cadre diplomatique pour un cessez-le-feu, sans mesure d'aide militaire.",
+     "src": "https://lcp.fr/actualites/l-assemblee-nationale-soutient-largement-l-accord-avec-l-ukraine-sans-le-rn-qui-s",
+     "date": "2024-03"
+    },
+    "q20": {
+     "v": -1,
+     "note": "Programme 2027 : « rejeter le tribut, exigé par les États-Unis, de 5 % du PIB consacré aux dépenses de défense ».",
+     "src": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+     "date": "2026-11"
+    },
+    "q21": {
+     "v": 2,
+     "note": "Programme 2027 : instaurer le RIC (proposer ou abroger une loi, modifier la Constitution, révoquer un élu).",
+     "src": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+     "date": "2026-11"
+    },
+    "q22": {
+     "v": 2,
+     "note": "Programme 2027 : élire l'Assemblée nationale au scrutin proportionnel.",
+     "src": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+     "date": "2026-11"
+    },
+    "q23": {
+     "v": 2,
+     "note": "Programme 2027 : inscrire dans la Constitution le droit de mourir dans la dignité, « y compris avec assistance ».",
+     "src": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+     "date": "2026-11"
+    },
+    "q24": {
+     "v": -2,
+     "note": "Groupe LFI : amendement de suppression de la PPL interdisant le voile des mineures (janv. 2026) ; programme : abroger la loi « séparatisme ».",
+     "src": "https://www.assemblee-nationale.fr/dyn/17/amendements/2167/AN/6.pdf",
+     "date": "2026-01"
+    },
+    "q25": {
+     "v": 1,
+     "note": "Programme 2027 : « réguler l'installation des médecins », recruter des médecins publics salariés ; pas d'obligation explicite pour les jeunes médecins.",
+     "src": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+     "date": "2026-11"
+    }
+   }
+  },
+  {
+   "id": "mikolajczak",
+   "nom": "Antoine Mikolajczak",
+   "parti": "Équinoxe",
+   "programme_url": "https://parti-equinoxe.fr/programme-2027/",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": null,
+     "note": "Aucune position sur l'âge légal ; le contre-budget 2027 prévoit de « rééquilibrer les hautes pensions » (au-delà de 1 650 € nets).",
+     "src": null,
+     "date": null
+    },
+    "q2": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q3": {
+     "v": 2,
+     "note": "Contre-budget 2027 : ISF rétabli sur le patrimoine non professionnel (barème d'avant 2018) et contribution de 0,3 % des très grandes fortunes.",
+     "src": "https://parti-equinoxe.fr/contre-budget-2027/",
+     "date": "2026-11"
+    },
+    "q4": {
+     "v": 0,
+     "note": "Contre-budget : 14 Md€ d'économies (gel des dotations, opérateurs) et baisse des hautes pensions, sans baisse d'effectifs ; hausses d'impôts.",
+     "src": "https://parti-equinoxe.fr/contre-budget-2027/",
+     "date": "2026-11"
+    },
+    "q5": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q6": {
+     "v": -1,
+     "note": "Contre-budget : +6,6 Md€ demandés aux grands groupes, recentrage du CIR ; baisse ciblée de la C3S pour l'industrie.",
+     "src": "https://parti-equinoxe.fr/contre-budget-2027/",
+     "date": "2026-11"
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": null,
+     "note": "Le programme synthétique annonce que l'immigration sera traitée dans un programme complet à venir.",
+     "src": null,
+     "date": null
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position explicite trouvée sur l'AME.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": 1,
+     "note": "Contre-budget : « Nous investissons dans le nucléaire » (0,6 Md€) ; pas de nombre de réacteurs précisé.",
+     "src": "https://parti-equinoxe.fr/contre-budget-2027/",
+     "date": "2026-11"
+    },
+    "q15": {
+     "v": 1,
+     "note": "Contre-budget : « nous soutenons le solaire et l'éolien » (0,8 Md€).",
+     "src": "https://parti-equinoxe.fr/contre-budget-2027/",
+     "date": "2026-11"
+    },
+    "q16": {
+     "v": 2,
+     "note": "Programme : taxe carbone redistributive visant au moins 100 €/tCO2e en 2030, avec hausse assumée des prix des biens carbonés.",
+     "src": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf",
+     "date": "2026-11"
+    },
+    "q17": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q18": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q20": {
+     "v": 1,
+     "note": "Contre-budget : « inclut l'augmentation des dépenses de défense » prévue par la loi de programmation militaire (+6,4 Md€).",
+     "src": "https://parti-equinoxe.fr/contre-budget-2027/",
+     "date": "2026-11"
+    },
+    "q21": {
+     "v": 1,
+     "note": "Programme : dispositifs de démocratie directe pouvant prendre la forme de « référendums d'initiative citoyenne », entre autres.",
+     "src": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf",
+     "date": "2026-11"
+    },
+    "q22": {
+     "v": 1,
+     "note": "Programme : scrutin mixte, 227 députés élus à la proportionnelle nationale et 350 en circonscription.",
+     "src": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf",
+     "date": "2026-11"
+    },
+    "q23": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": 1,
+     "note": "Programme : installations des libéraux conditionnées aux besoins ; contrat d'engagement (zones sous-dotées) par défaut, refusable.",
+     "src": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf",
+     "date": "2026-11"
+    }
+   }
+  },
+  {
+   "id": "mlekuz",
+   "nom": "Manolo Mlekuz",
+   "parti": "Trajectoire",
+   "programme_url": "https://trajectoire2027.fr/programme",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; le programme porte sur une assemblée constituante tirée au sort.",
+     "src": null,
+     "date": null
+    },
+    "q2": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; le programme porte sur une assemblée constituante tirée au sort.",
+     "src": null,
+     "date": null
+    },
+    "q3": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; le programme porte sur une assemblée constituante tirée au sort.",
+     "src": null,
+     "date": null
+    },
+    "q4": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; le programme porte sur une assemblée constituante tirée au sort.",
+     "src": null,
+     "date": null
+    },
+    "q5": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; le programme porte sur une assemblée constituante tirée au sort.",
+     "src": null,
+     "date": null
+    },
+    "q6": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; le programme porte sur une assemblée constituante tirée au sort.",
+     "src": null,
+     "date": null
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; le programme porte sur une assemblée constituante tirée au sort.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; le programme porte sur une assemblée constituante tirée au sort.",
+     "src": null,
+     "date": null
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; le programme porte sur une assemblée constituante tirée au sort.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; le programme porte sur une assemblée constituante tirée au sort.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; le programme porte sur une assemblée constituante tirée au sort.",
+     "src": null,
+     "date": null
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; le programme porte sur une assemblée constituante tirée au sort.",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; le programme porte sur une assemblée constituante tirée au sort.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; le programme porte sur une assemblée constituante tirée au sort.",
+     "src": null,
+     "date": null
+    },
+    "q15": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; le programme porte sur une assemblée constituante tirée au sort.",
+     "src": null,
+     "date": null
+    },
+    "q16": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; le programme porte sur une assemblée constituante tirée au sort.",
+     "src": null,
+     "date": null
+    },
+    "q17": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; le programme porte sur une assemblée constituante tirée au sort.",
+     "src": null,
+     "date": null
+    },
+    "q18": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; le programme porte sur une assemblée constituante tirée au sort.",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; le programme porte sur une assemblée constituante tirée au sort.",
+     "src": null,
+     "date": null
+    },
+    "q20": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; le programme porte sur une assemblée constituante tirée au sort.",
+     "src": null,
+     "date": null
+    },
+    "q21": {
+     "v": 1,
+     "note": "Programme détaillé (livre blanc) : rendre la Constitution révisable par RIC constituant, sur pétition d'un million de signatures.",
+     "src": "https://trajectoire2027.fr/docs/programme-detaille-trajectoire.pdf",
+     "date": "2026"
+    },
+    "q22": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; le programme porte sur une assemblée constituante tirée au sort.",
+     "src": null,
+     "date": null
+    },
+    "q23": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; le programme porte sur une assemblée constituante tirée au sort.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; le programme porte sur une assemblée constituante tirée au sort.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée ; le programme porte sur une assemblée constituante tirée au sort.",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "mourguy",
+   "nom": "Alain Mourguy",
+   "parti": "Union des gens de bon sens (UDG)",
+   "programme_url": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": null,
+     "note": "Le programme propose d'unifier régimes public et privé (calcul sur les 24 derniers mois) sans se prononcer sur l'âge légal.",
+     "src": null,
+     "date": null
+    },
+    "q2": {
+     "v": 2,
+     "note": "Programme : revalorisation du SMIC et des minima sociaux qui « peut être de l'ordre de 25 % ».",
+     "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
+     "date": "2026"
+    },
+    "q3": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q4": {
+     "v": 0,
+     "note": "Programme : « contrôle et réduction des dépenses publiques » sans « pénaliser le citoyen » ; agents redéployés vers santé, éducation, police.",
+     "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
+     "date": "2026"
+    },
+    "q5": {
+     "v": 2,
+     "note": "Programme : « Nous sommes résolument contre les 35 heures », réservées selon lui au travail de nuit ou pénible.",
+     "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
+     "date": "2026"
+    },
+    "q6": {
+     "v": 1,
+     "note": "Programme : « profonde réforme fiscale, par étapes, pour réduire la pression sur les entreprises ».",
+     "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
+     "date": "2026"
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucun blocage des prix proposé ; le programme prévoit un quota gratuit d'eau, gaz et électricité et une commission des prix et des marges.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": 0,
+     "note": "Programme : « une immigration certes limitée » par quota, ouvert « notamment [aux] plus pauvres » ; pas d'objectif de réduction.",
+     "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
+     "date": "2026"
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": null,
+     "note": "Le programme souhaite qu'un référendum tranche sur la sortie ou non du nucléaire, sans prendre position.",
+     "src": null,
+     "date": null
+    },
+    "q15": {
+     "v": 1,
+     "note": "Programme : « développer les énergies renouvelables », avec une installation « raisonnée et raisonnable » d'éoliennes et panneaux solaires.",
+     "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
+     "date": "2026"
+    },
+    "q16": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q17": {
+     "v": 2,
+     "note": "Programme : armée européenne commune (y compris nucléaire), politique étrangère commune et harmonisation fiscale, après référendum.",
+     "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
+     "date": "2026"
+    },
+    "q18": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q20": {
+     "v": -2,
+     "note": "Programme : avec une armée européenne, « la France pourra diminuer considérablement son budget militaire ».",
+     "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
+     "date": "2026"
+    },
+    "q21": {
+     "v": 2,
+     "note": "Programme : « vrai » référendum d'initiative populaire (ou RIC) dès 500 000 signatures citoyennes et 300 de maires.",
+     "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
+     "date": "2026"
+    },
+    "q22": {
+     "v": 2,
+     "note": "Programme : « proportionnelle totale » aux législatives, une fois le vote blanc reconnu.",
+     "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
+     "date": "2026"
+    },
+    "q23": {
+     "v": null,
+     "note": "Le programme veut soumettre l'euthanasie à référendum, sans prendre position.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "philippe",
+   "nom": "Édouard Philippe",
+   "parti": "Horizons",
+   "programme_url": "https://www.edouardphilippe.fr/programme",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": -2,
+     "note": "Programme 2027 : départ à 65 ans et 45 ans de cotisation, départs précoces maintenus, part de capitalisation collective.",
+     "src": "https://www.edouardphilippe.fr/programme/retraites",
+     "date": "2026-11"
+    },
+    "q2": {
+     "v": null,
+     "note": "Pas de proposition de hausse du SMIC trouvée ; le programme vise une hausse du net via la baisse de la dépense sociale.",
+     "src": null,
+     "date": null
+    },
+    "q3": {
+     "v": -1,
+     "note": "S'engage à « ne créer aucun nouvel impôt pendant cinq ans » ; pas de mention explicite de l'ISF ou de la taxe Zucman.",
+     "src": "https://www.edouardphilippe.fr/programme/comptes-publics",
+     "date": "2026-11"
+    },
+    "q4": {
+     "v": 2,
+     "note": "Près de 150 Md€ d'économies, déficit sous 2,5 % du PIB, 250 000 postes de fonctionnaires en moins sur le quinquennat (non-remplacement).",
+     "src": "https://www.edouardphilippe.fr/programme/comptes-publics",
+     "date": "2026-11"
+    },
+    "q5": {
+     "v": 2,
+     "note": "Veut que les 35 heures ne soient plus obligatoires : temps de travail fixé par accord d'entreprise, heures au-delà de 35 h exonérées.",
+     "src": "https://www.edouardphilippe.fr/programme/travail",
+     "date": "2026-11"
+    },
+    "q6": {
+     "v": 2,
+     "note": "Baisse de 50 Md€ des impôts de production, compensée par une baisse équivalente des aides publiques aux entreprises.",
+     "src": "https://www.edouardphilippe.fr/programme/entreprises",
+     "date": "2026-11"
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune proposition de blocage des prix trouvée ; le programme prévoit une baisse du prix de l'électricité pour les industriels.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": 2,
+     "note": "Propose de diviser par deux l'immigration légale, des quotas pour l'immigration de travail et un moratoire sur le regroupement familial.",
+     "src": "https://www.edouardphilippe.fr/programme/immigration",
+     "date": "2026-11"
+    },
+    "q9": {
+     "v": null,
+     "note": "AME non mentionnée ; le programme prévoit d'aligner les aides sociales aux étrangers sur la moyenne européenne.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Pas de position trouvée sur une priorité nationale pour le logement social ou les aides.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": -1,
+     "note": "« Pas de régularisation massive » ; propose un « verrou Schengen » et des quotas de travail. Métiers en tension non mentionnés.",
+     "src": "https://www.edouardphilippe.fr/programme/immigration",
+     "date": "2026-11"
+    },
+    "q12": {
+     "v": 2,
+     "note": "Propose le rétablissement des peines planchers, notamment pour les violences contre policiers, gendarmes, pompiers, enseignants.",
+     "src": "https://www.edouardphilippe.fr/programme/justice",
+     "date": "2026-11"
+    },
+    "q13": {
+     "v": -1,
+     "note": "Propose des amendes plus fortes pour les consommateurs de stupéfiants ; pas de déclaration explicite sur la légalisation.",
+     "src": "https://www.edouardphilippe.fr/programme/securite",
+     "date": "2026-11"
+    },
+    "q14": {
+     "v": 2,
+     "note": "Relance du nucléaire : 8 EPR supplémentaires en plus des 6 déjà prévus, soit 14 nouveaux réacteurs.",
+     "src": "https://www.edouardphilippe.fr/programme/energie",
+     "date": "2026-11"
+    },
+    "q15": {
+     "v": 0,
+     "note": "Propose de développer les renouvelables « là où elles sont efficaces », aux côtés du nucléaire ; éolien et solaire non détaillés.",
+     "src": "https://www.edouardphilippe.fr/programme/energie",
+     "date": "2026-11"
+    },
+    "q16": {
+     "v": -1,
+     "note": "Se dit opposé à l'« écologie punitive », privilégie l'investissement aux contraintes ; zéro surtransposition des normes agricoles.",
+     "src": "https://www.edouardphilippe.fr/programme/energie",
+     "date": "2026-11"
+    },
+    "q17": {
+     "v": 1,
+     "note": "Propose un volet défense d'environ 100 Md€ dans le budget de l'UE 2028-2034, l'Union des marchés de capitaux ; rejette le fédéralisme.",
+     "src": "https://legrandcontinent.eu/fr/2026/06/18/philippe-moment-gaullien/",
+     "date": "2026-06"
+    },
+    "q18": {
+     "v": null,
+     "note": "Aucune déclaration trouvée sur une sortie de l'OTAN ; le programme indique que l'Ukraine « a vocation à intégrer l'OTAN ».",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": 2,
+     "note": "« Soutien inébranlable à l'Ukraine » : soutien financier et opérationnel, Ukraine ayant « vocation à intégrer l'OTAN ».",
+     "src": "https://www.edouardphilippe.fr/programme/defense",
+     "date": "2026-11"
+    },
+    "q20": {
+     "v": 1,
+     "note": "Propose une loi de « massification » des armées (soldats, munitions, drones, 250 000 réservistes), sans chiffre de budget.",
+     "src": "https://www.edouardphilippe.fr/programme/defense",
+     "date": "2026-11"
+    },
+    "q21": {
+     "v": -2,
+     "note": "En 2019, Premier ministre, s'est dit opposé au RIC tout en proposant d'assouplir le référendum d'initiative partagée.",
+     "src": "https://www.publicsenat.fr/actualites/politique/grand-debat-pour-philippe-un-referendum-ne-peut-pas-etre-le-seul-point-de-sortie",
+     "date": "2019-04"
+    },
+    "q22": {
+     "v": -2,
+     "note": "Se dit « défavorable » à la proportionnelle aux législatives, qui perpétuerait « une absence de majorité » (22/05/2025).",
+     "src": "https://www.france24.com/fr/info-en-continu/20250522-edouard-philippe-d%C3%A9favorable-%C3%A0-la-proportionnelle-qui-conduirait-%C3%A0-une-absence-de-majorit%C3%A9",
+     "date": "2025-05"
+    },
+    "q23": {
+     "v": -1,
+     "note": "Janv. 2025 : aider à mourir peut relever d'une conviction intime, mais ne souhaite pas l'inscrire dans la loi.",
+     "src": "https://actu.orange.fr/politique/fin-de-vie-edouard-philippe-se-confie-sur-son-parcours-personnel-sans-etre-pour-une-inscription-dans-la-loi-magic-CNT000002hd3Ip.html",
+     "date": "2025-01"
+    },
+    "q24": {
+     "v": -1,
+     "note": "Juge la proposition RN d'interdire le voile dans l'espace public « inconstitutionnelle » : « ça ne veut pas dire que je veux l'interdire ».",
+     "src": "https://www.franceinfo.fr/societe/religion/sanctionner-le-port-du-voile-edouard-philippe-juge-la-proposition-du-rn-inconstitutionnelle-et-scandaleuse_8173319.html",
+     "date": "2026-09"
+    },
+    "q25": {
+     "v": 1,
+     "note": "Obligation pour tous les médecins d'1 semaine/an en zone sous-dotée ; installation en zone dense conditionnée si la négociation échoue.",
+     "src": "https://www.edouardphilippe.fr/programme/sante",
+     "date": "2026-11"
+    }
+   }
+  },
+  {
+   "id": "philippot",
+   "nom": "Florian Philippot",
+   "parti": "Les Patriotes",
+   "programme_url": "https://les-patriotes.fr/projetpourlafrance/",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": 1,
+     "note": "Projet Les Patriotes 2026-2027 : « Baisser l'âge de départ à la retraite » après le Frexit, sans âge cible précisé.",
+     "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09"
+    },
+    "q2": {
+     "v": null,
+     "note": "Aucune mesure sur le SMIC ; le programme 2022 visait une « augmentation générale des salaires » par la relance.",
+     "src": null,
+     "date": null
+    },
+    "q3": {
+     "v": null,
+     "note": "Aucune position sur un impôt sur la fortune ; le projet vise la « justice fiscale » et la lutte contre l'optimisation des grands groupes.",
+     "src": null,
+     "date": null
+    },
+    "q4": {
+     "v": 0,
+     "note": "Projet : réduire le « train de vie de l'État » (ministères non régaliens, doublons territoriaux) mais « mettre un terme aux plans d'austérité ».",
+     "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09"
+    },
+    "q5": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q6": {
+     "v": 1,
+     "note": "Projet : allègement des impôts des indépendants et petites entreprises ; lutte contre l'optimisation fiscale des grands groupes.",
+     "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09"
+    },
+    "q7": {
+     "v": 1,
+     "note": "Projet (volet outre-mer) : « encadrement plus strict des prix des produits de première nécessité » ; rien de tel pour la métropole.",
+     "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09"
+    },
+    "q8": {
+     "v": 2,
+     "note": "Projet : mettre fin à l'immigration massive en revenant à « des flux extrêmement limités ».",
+     "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09"
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune mention de la priorité nationale trouvée dans le projet 2026-2027.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": -2,
+     "note": "Projet : « Mettre fin à l'immigration de travail » et « Renvoyer les clandestins chez eux ».",
+     "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09"
+    },
+    "q12": {
+     "v": 2,
+     "note": "Projet : « réinstaurer les peines planchers » et généraliser les sanctions dès la première infraction.",
+     "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09"
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": 2,
+     "note": "Projet : « plan d'investissement massif dans le nucléaire de nouvelle génération ».",
+     "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09"
+    },
+    "q15": {
+     "v": -2,
+     "note": "Projet : moratoire « total et définitif » sur les éoliennes terrestres et en mer, et plan de démantèlement.",
+     "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09"
+    },
+    "q16": {
+     "v": -1,
+     "note": "Projet : préserver la voiture thermique au-delà de 2035, critique du Pacte vert ; soutient en parallèle bio et circuits courts.",
+     "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09"
+    },
+    "q17": {
+     "v": -2,
+     "note": "Projet : sortie de l'UE (Frexit), de l'euro et de Schengen ; rejette la création d'une armée européenne.",
+     "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09"
+    },
+    "q18": {
+     "v": 2,
+     "note": "Projet : « Quitter l'OTAN », condition de « notre indépendance sur la scène internationale ».",
+     "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09"
+    },
+    "q19": {
+     "v": -2,
+     "note": "Projet : « Cesser d'entretenir la guerre en Ukraine » et couper les financements de la guerre.",
+     "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09"
+    },
+    "q20": {
+     "v": 2,
+     "note": "Programme présidentiel 2022 : « Doublement du budget de la défense en 5 ans ». Le projet 2026-2027 ne chiffre pas ce budget.",
+     "src": "https://www.politique-animaux.fr/sites/www.politique-animaux.fr/fichiers/prises-de-positions/pieces-jointes/programme2022.pdf",
+     "date": "2022"
+    },
+    "q21": {
+     "v": 2,
+     "note": "Projet : « Créer le référendum d'initiative citoyenne (RIC) sur tout sujet et l'inscrire dans la Constitution ».",
+     "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09"
+    },
+    "q22": {
+     "v": 2,
+     "note": "Programme présidentiel 2022 : « Proportionnelle intégrale à toutes les élections ». Rien de plus récent trouvé.",
+     "src": "https://www.politique-animaux.fr/sites/www.politique-animaux.fr/fichiers/prises-de-positions/pieces-jointes/programme2022.pdf",
+     "date": "2022"
+    },
+    "q23": {
+     "v": null,
+     "note": "Le projet refuse « toute politique d'incitation à l'euthanasie » des personnes handicapées, sans position générale sur l'aide à mourir.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "platret",
+   "nom": "Gilles Platret",
+   "parti": "Sans étiquette (divers droite)",
+   "programme_url": null,
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q2": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q3": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q4": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q5": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q6": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q15": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q16": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q17": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q18": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q20": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q21": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q22": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q23": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": 1,
+     "note": "Maire de Chalon, a fait interdire les signes religieux aux élus en séance du conseil municipal (règle validée en référé, mars 2026).",
+     "src": "https://www.sudradio.fr/sud-radio/chalon-sur-saone-pas-de-voile-au-conseil-municipal",
+     "date": "2026-03"
+    },
+    "q25": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "polony",
+   "nom": "Natacha Polony",
+   "parti": "Nous sommes la France",
+   "programme_url": "https://natachapolony2027.fr/natacha-polony/ma-vision",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q2": {
+     "v": null,
+     "note": "Pas de position sur le SMIC ; propose d'« augmenter les salaires de 20 à 30 % » sans préciser le mécanisme (LCP, 10/2026).",
+     "src": null,
+     "date": null
+    },
+    "q3": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q4": {
+     "v": null,
+     "note": "Pas d'objectif chiffré ; juge certaines dépenses « illégitimes », vise le « millefeuille territorial » (Sud Radio, 09/2026).",
+     "src": null,
+     "date": null
+    },
+    "q5": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q6": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": null,
+     "note": "Aucun objectif de niveau ; estime que ceux qui « enfreignent les règles » et ne sont pas Français doivent quitter le territoire (Sud Radio).",
+     "src": null,
+     "date": null
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": 2,
+     "note": "Défend le financement des six futurs EPR2, « une infrastructure indispensable » ; veut « libérer EDF du dogme européen de la concurrence ».",
+     "src": "https://www.npolony.fr/communiques",
+     "date": "2026-10"
+    },
+    "q15": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q16": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q17": {
+     "v": -2,
+     "note": "Veut une Europe comme « rapport entre États », dénonce une Commission qui outrepasse ses prérogatives, refuse un marché unique de la défense.",
+     "src": "https://www.sudradio.fr/sud-radio/natacha-polony-je-lance-un-appel-aux-orphelins-de-la-politique",
+     "date": "2026-09"
+    },
+    "q18": {
+     "v": null,
+     "note": "Aucune déclaration trouvée sur l'OTAN ; estime que « ni Bruxelles ni Washington » ne doivent se substituer au peuple français.",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q20": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q21": {
+     "v": null,
+     "note": "Pas de position sur le RIC ; veut que « le peuple » soit « consulté régulièrement par voie référendaire ».",
+     "src": null,
+     "date": null
+    },
+    "q22": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q23": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "retailleau",
+   "nom": "Bruno Retailleau",
+   "parti": "Les Républicains",
+   "programme_url": "https://www.avecretailleau.fr/projet",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": -2,
+     "note": "Propose un âge minimal de départ à 63 ans avec décote et un taux plein garanti à 65 ans (programme 2027).",
+     "src": "https://lcp.fr/actualites/retraites-bruno-retailleau-veut-un-age-minimal-de-depart-a-63-ans-et-un-taux-plein-a-65",
+     "date": "2026-09"
+    },
+    "q2": {
+     "v": -2,
+     "note": "Met en garde contre une hausse du Smic qui pourrait mettre en « faillite » les entreprises ; propose de « massivement baisser les charges » (AFP).",
+     "src": "https://www.dhnet.be/dernieres-depeches/2026/11/09/sans-latitude-lecornu-tente-de-repondre-a-la-colere-sociale-KWCY3XBQXBFR3JX7E55UFVXLVQ/",
+     "date": "2026-11"
+    },
+    "q3": {
+     "v": -2,
+     "note": "S'est prononcé contre la taxe Zucman. Son plan budgétaire 2027 ne prévoit pas de rétablir l'ISF.",
+     "src": "https://www.publicsenat.fr/actualites/economie/50-nuances-de-taxe-zucman-quelles-autres-options-sont-sur-la-table-pour-taxer-les-ultra-riches",
+     "date": "2025-09"
+    },
+    "q4": {
+     "v": 2,
+     "note": "Plan de 197 Md€ d'économies sur cinq ans, dont le non-remplacement de 400 000 agents partant à la retraite.",
+     "src": "https://www.publicsenat.fr/actualites/economie/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu",
+     "date": "2026-10"
+    },
+    "q5": {
+     "v": 2,
+     "note": "Veut sortir des 35 heures par annualisation (seuil de 1 623 h/an) et exonérer de cotisations les heures au-delà.",
+     "src": "https://www.publicsenat.fr/actualites/politique/la-fete-est-finie-bruno-retailleau-veut-supprimer-les-35-heures-inciter-a-la-reprise-dactivite-et-plafonner-les-aides-sociales-pour-relancer-lemploi",
+     "date": "2026-01"
+    },
+    "q6": {
+     "v": 2,
+     "note": "Prévoit environ 30 Md€ d'allègements pour les entreprises, notamment par la suppression d'impôts de production.",
+     "src": "https://www.publicsenat.fr/actualites/economie/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu",
+     "date": "2026-10"
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune position publique trouvée sur un blocage des prix (le programme vise à « stabiliser » le prix de l'électricité par contrat).",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": 2,
+     "note": "Veut « réduire drastiquement l'immigration » par référendum ; programme : quotas fixés par la loi, immigration familiale « exceptionnelle ».",
+     "src": "https://www.publicsenat.fr/actualites/politique/referendum-sur-limmigration-primaute-du-droit-national-le-projet-de-bruno-retailleau-est-il-faisable",
+     "date": "2026-02"
+    },
+    "q9": {
+     "v": 2,
+     "note": "Programme 2027 : « supprimer l'AME ». En 2024, comme ministre, il proposait de la transformer en aide médicale d'urgence.",
+     "src": "https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers",
+     "date": "2026-11"
+    },
+    "q10": {
+     "v": 1,
+     "note": "Délai de carence de 5 ans pour les prestations non contributives des étrangers ; logement social priorisé selon travail et famille, pas nationalité.",
+     "src": "https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers",
+     "date": "2026-11"
+    },
+    "q11": {
+     "v": -2,
+     "note": "Programme : supprimer l'admission exceptionnelle au séjour et le mécanisme des métiers en tension ; interdire les régularisations automatiques.",
+     "src": "https://www.avecretailleau.fr/projet/mesure/interdire-les-regularisations-automatiques",
+     "date": "2026-11"
+    },
+    "q12": {
+     "v": 2,
+     "note": "Propose des peines minimales pour certains crimes et délits graves dans sa réforme constitutionnelle.",
+     "src": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-renverser-la-table-avec-une-profonde-reforme-constitutionnelle",
+     "date": "2026-09"
+    },
+    "q13": {
+     "v": -2,
+     "note": "Opposé à la légalisation du cannabis : « Cette voie-là, c'est la voie de l'échec » (position de ministre 2025).",
+     "src": "https://www.publicsenat.fr/actualites/societe/consommateurs-de-drogue-bruno-retailleau-assume-une-campagne-de-culpabilisation",
+     "date": "2025-02"
+    },
+    "q14": {
+     "v": 2,
+     "note": "Programme : construire les EPR2, prolonger les centrales jusqu'à 80 ans, préparer les réacteurs de 4e génération.",
+     "src": "https://www.avecretailleau.fr/projet/theme/electricite",
+     "date": "2026-11"
+    },
+    "q15": {
+     "v": -2,
+     "note": "Programme : cesser de subventionner les éoliennes, supprimer les avantages pour le nouveau photovoltaïque, abroger le volet électricité de la PPE 3.",
+     "src": "https://www.avecretailleau.fr/projet/theme/electricite",
+     "date": "2026-11"
+    },
+    "q16": {
+     "v": -2,
+     "note": "Programme : abroger le ZAN, lever les interdictions de louer liées au DPE, supprimer le principe de précaution par référendum.",
+     "src": "https://www.avecretailleau.fr/projet/theme/logement",
+     "date": "2026-11"
+    },
+    "q17": {
+     "v": -1,
+     "note": "Programme : écarter le droit européen lorsqu'il excède ses compétences, droit de l'UE placé sous la Constitution. Rien trouvé sur l'emprunt commun.",
+     "src": "https://www.avecretailleau.fr/projet/theme/institutions",
+     "date": "2026-11"
+    },
+    "q18": {
+     "v": null,
+     "note": "Aucune déclaration trouvée sur une sortie de l'OTAN ; évoque au Sénat (06/2026) la « cohérence » due aux partenaires de l'Otan.",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": 2,
+     "note": "« Notre vote est un vote de soutien à l'Ukraine » (accord de sécurité, Sénat 2024) ; appelle à fournir des munitions.",
+     "src": "https://www.publicsenat.fr/actualites/international/direct-guerre-en-ukraine-suivez-le-debat-et-le-vote-au-senat-sur-laccord-de-securite",
+     "date": "2024-03"
+    },
+    "q20": {
+     "v": 2,
+     "note": "Au Sénat : « nous devons respecter le chiffre cible » de 3,5 % de la richesse produite consacrée à la défense.",
+     "src": "https://www.senat.fr/seances/s202606/s20260602/s20260602021.html",
+     "date": "2026-06"
+    },
+    "q21": {
+     "v": 0,
+     "note": "Propose d'abaisser le seuil du RIP à 2,5 M de signatures et d'étendre le référendum, sans RIC. Se disait favorable à un RIC « encadré » en 2018.",
+     "src": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-propose-une-revolution-copernicienne-dans-laquelle-la-constitution-ne-serait-plus-le-bouclier-qui-prote",
+     "date": "2026-09"
+    },
+    "q22": {
+     "v": -2,
+     "note": "Opposé à la proportionnelle aux législatives ; a refusé de « porter » cette réforme (position de ministre 2025).",
+     "src": "https://www.publicsenat.fr/actualites/politique/hostile-a-la-proportionnelle-bruno-retailleau-necarte-pas-une-demission-du-gouvernement",
+     "date": "2025-06"
+    },
+    "q23": {
+     "v": -2,
+     "note": "« Notre société a besoin de soins palliatifs, pas d'une légalisation de l'euthanasie » ; s'oppose au texte sur l'aide à mourir.",
+     "src": "https://www.franceinfo.fr/societe/euthanasie/aide-a-mourir-bruno-retailleau-s-oppose-au-texte-line-renaud-et-gabriel-attal-le-defendent_7240641.html",
+     "date": "2025-05"
+    },
+    "q24": {
+     "v": 2,
+     "note": "Propose d'interdire le port de signes religieux lors des sorties scolaires, en étendant la loi de 2004 (position de ministre 2025).",
+     "src": "https://www.publicsenat.fr/actualites/politique/interdire-le-port-du-voile-aux-accompagnatrices-scolaires-bruno-retailleau-reprend-les-propositions-de-la-droite-senatoriale",
+     "date": "2025-01"
+    },
+    "q25": {
+     "v": 1,
+     "note": "Auteur d'une PPL (2022) créant une 4e année d'internat de médecine générale effectuée « en priorité » dans les zones sous-denses.",
+     "src": "https://www.senat.fr/leg/ppl21-419.html",
+     "date": "2022-01"
+    }
+   }
+  },
+  {
+   "id": "riner",
+   "nom": "Teddy Riner",
+   "parti": "Sans étiquette",
+   "programme_url": null,
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": null,
+     "note": "Juge une réforme des retraites « incontournable », par répartition avec une part de capitalisation possible ; aucun âge précisé.",
+     "src": null,
+     "date": null
+    },
+    "q2": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q3": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q4": {
+     "v": null,
+     "note": "Veut « savoir dépenser moins et réinjecter mieux » face à la dette, sans mesure précise ni position sur les effectifs publics.",
+     "src": null,
+     "date": null
+    },
+    "q5": {
+     "v": 1,
+     "note": "Veut « sortir du carcan figé des 35 heures, mais sans le remettre en question » et permettre de gagner plus en travaillant plus.",
+     "src": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+     "date": "2026-11"
+    },
+    "q6": {
+     "v": 1,
+     "note": "Souhaite « alléger les charges » pour réduire l'écart entre salaire brut et net ; aucun chiffrage.",
+     "src": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+     "date": "2026-11"
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q15": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q16": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q17": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q18": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q20": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q21": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q22": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q23": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": null,
+     "note": "Aucune position explicite trouvée sur l'extension de l'interdiction du voile.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "rohou",
+   "nom": "Erwan Rohou",
+   "parti": "Mouvement écologiste indépendant",
+   "programme_url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": null,
+     "note": "Pas de position sur l'âge : veut préserver la répartition, règles de départ tenant compte de « la durée de cotisation ».",
+     "src": null,
+     "date": null
+    },
+    "q2": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q3": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q4": {
+     "v": null,
+     "note": "Pas d'objectif de réduction : juge « nécessaire » la maîtrise des finances publiques, sans mesure précise.",
+     "src": null,
+     "date": null
+    },
+    "q5": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q6": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": 1,
+     "note": "Estime que le nucléaire « satisfait largement » ses critères et que la France peut « attendre sereinement la mise en service des 14 EPR2 ».",
+     "src": "https://les-ecologistes-mei.org/decarboner-sans-denaturer-refonder-la-politique-energetique-francaise/",
+     "date": "2026-09"
+    },
+    "q15": {
+     "v": -2,
+     "note": "Juge que la France « n'a pas besoin d'ajouter encore des capacités intermittentes » ; contre éolien et solaire hors sols artificialisés.",
+     "src": "https://les-ecologistes-mei.org/decarboner-sans-denaturer-refonder-la-politique-energetique-francaise/",
+     "date": "2026-09"
+    },
+    "q16": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q17": {
+     "v": 1,
+     "note": "Projet MEI : « construire une Europe politique » et « renforcer l'autonomie stratégique européenne », y compris pour sa sécurité.",
+     "src": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+     "date": "2026-10"
+    },
+    "q18": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q20": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q21": {
+     "v": 1,
+     "note": "Projet MEI : le RIC « peut constituer un outil supplémentaire », avec débat contradictoire et participation suffisante.",
+     "src": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+     "date": "2026-10"
+    },
+    "q22": {
+     "v": 1,
+     "note": "Projet MEI : « une représentation davantage proportionnelle » pour renforcer le pluralisme des assemblées.",
+     "src": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
+     "date": "2026-10"
+    },
+    "q23": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": null,
+     "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": null,
+     "note": "Pas de mesure sur l'installation des médecins ; l'accès aux soins doit être garanti « sur l'ensemble du territoire ».",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "roussel",
+   "nom": "Fabien Roussel",
+   "parti": "PCF",
+   "programme_url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": 2,
+     "note": "Propose d'abroger la réforme de 2023 et de rétablir la retraite à 60 ans à taux plein.",
+     "src": "https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans",
+     "date": "2026-11"
+    },
+    "q2": {
+     "v": 2,
+     "note": "Propose un SMIC à 2 200 € brut par mois (contre 1 867 € au 1er juin 2026) et l'indexation des salaires sur l'inflation.",
+     "src": "https://www.fabienroussel2027.fr/pages/7HZjytpL7f7QxpXnHWl7xL/smic-a-2-200-eur-brut-par-mois",
+     "date": "2026-11"
+    },
+    "q3": {
+     "v": 2,
+     "note": "A déclaré soutenir la taxe Zucman, « une bonne proposition que nous soutenons » ; défend aussi le rétablissement de l'ISF.",
+     "src": "https://www.franceinfo.fr/economie/budget/taxe-zucman-bernard-arnault-est-un-extreme-financier-c-est-le-champion-de-l-optimisation-fiscale-denonce-fabien-roussel_7505566.html",
+     "date": "2025-09"
+    },
+    "q4": {
+     "v": -2,
+     "note": "Propose de recruter 100 000 personnels de santé et 90 000 enseignants ; s'oppose aux économies budgétaires sur les services publics.",
+     "src": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+     "date": "2026-11"
+    },
+    "q5": {
+     "v": -2,
+     "note": "Programme PCF 2022 : passage à la semaine de 32 heures sans baisse de salaire. Pas de mention trouvée sur le site 2027.",
+     "src": "https://www.pcf.fr/objectif_1",
+     "date": "2022"
+    },
+    "q6": {
+     "v": -2,
+     "note": "Propose de supprimer les exonérations de cotisations sociales et de taxer les revenus financiers des entreprises comme les salaires.",
+     "src": "https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans",
+     "date": "2026-11"
+    },
+    "q7": {
+     "v": 2,
+     "note": "Propose de plafonner le carburant à 1,60 €/litre et de baisser de 30 % les prix du gaz et de l'électricité.",
+     "src": "https://www.fabienroussel2027.fr/pages/29YrHrICZrr1AB76d5s0Bj/plafonnement-a-1-60-eur-du-litre-de-carburant",
+     "date": "2026-11"
+    },
+    "q8": {
+     "v": null,
+     "note": "Aucune position vérifiable trouvée sur le volume de l'immigration pour 2027.",
+     "src": null,
+     "date": null
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position vérifiable trouvée sur l'AME.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune position vérifiable trouvée sur la priorité nationale.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": 2,
+     "note": "Programme PCF 2022 : « Les travailleuses et travailleurs sans papiers en activité seront régularisés ». Rien de plus récent trouvé.",
+     "src": "https://www.pcf.fr/objectif_6",
+     "date": "2022"
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune position vérifiable trouvée sur les peines planchers.",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position vérifiable trouvée sur la légalisation du cannabis.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": 2,
+     "note": "Propose la construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050.",
+     "src": "https://www.fabienroussel2027.fr/pages/3TcFZTwh09md7Y2CNQEMj2/doublement-de-la-production-d-electricite-decarbonee-d-ici-2050",
+     "date": "2026-11"
+    },
+    "q15": {
+     "v": 1,
+     "note": "Renouvelables et nucléaire présentés comme les deux piliers pour doubler l'électricité décarbonée d'ici 2050 ; pas d'objectif chiffré.",
+     "src": "https://www.fabienroussel2027.fr/pages/3TcFZTwh09md7Y2CNQEMj2/doublement-de-la-production-d-electricite-decarbonee-d-ici-2050",
+     "date": "2026-11"
+    },
+    "q16": {
+     "v": null,
+     "note": "Plan climat « Empreinte 2050 » (neutralité carbone) annoncé, mais pas de position trouvée sur des contraintes supplémentaires.",
+     "src": null,
+     "date": null
+    },
+    "q17": {
+     "v": -1,
+     "note": "Programme PCF 2022 : rupture avec les traités européens actuels, Europe « à géométrie choisie » ; ne propose pas de sortie de l'UE.",
+     "src": "https://www.pcf.fr/moyen_3",
+     "date": "2022"
+    },
+    "q18": {
+     "v": 2,
+     "note": "Propose la sortie de la France de l'OTAN et une sécurité européenne indépendante.",
+     "src": "https://www.fabienroussel2027.fr/pages/2nTpOs6CpWv9pXJo8U5Wg4/sortie-de-l-otan-et-arret-de-l-alignement-sur-les-etats-unis",
+     "date": "2026-11"
+    },
+    "q19": {
+     "v": -1,
+     "note": "A voté contre l'accord de sécurité franco-ukrainien (12/03/2024) ; en 2026, appelle à un accord rapide et refuse l'envoi de militaires.",
+     "src": "https://www.assemblee-nationale.fr/dyn/16/scrutins/3461",
+     "date": "2024-03"
+    },
+    "q20": {
+     "v": -2,
+     "note": "Propose le gel des budgets militaires et critique l'objectif OTAN de 5 % du PIB.",
+     "src": "https://www.fabienroussel2027.fr/pages/1Ni5oujyvBwkMrkTRjSRVv/gel-des-budgets-militaires",
+     "date": "2026-11"
+    },
+    "q21": {
+     "v": 2,
+     "note": "Programme PCF 2022 : référendum déclenché par un million de citoyens, y compris sur la Constitution. Favorable au RIC dès 2019.",
+     "src": "https://www.pcf.fr/moyen_2",
+     "date": "2022"
+    },
+    "q22": {
+     "v": 2,
+     "note": "Programme PCF 2022 : instaurer « la proportionnelle intégrale ». Rien de plus récent trouvé.",
+     "src": "https://www.pcf.fr/moyen_2",
+     "date": "2022"
+    },
+    "q23": {
+     "v": null,
+     "note": "Aucune déclaration vérifiable trouvée (non député lors des votes 2025-2026).",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": null,
+     "note": "Aucune position vérifiable trouvée sur l'extension de l'interdiction du voile.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": 1,
+     "note": "Programme PCF 2022 : en zone dense, installation d'un médecin seulement si un autre part ; pas d'obligation d'exercice en zone sous-dotée.",
+     "src": "https://www.pcf.fr/objectif_2",
+     "date": "2022"
+    }
+   }
+  },
+  {
+   "id": "tondelier",
+   "nom": "Marine Tondelier",
+   "parti": "Les Écologistes",
+   "programme_url": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+   "statut": "Candidature en suspens : les adhérents des Écologistes votent jusqu'au 13 décembre sur un accord de soutien à Jean-Luc Mélenchon",
+   "positions": {
+    "q1": {
+     "v": 2,
+     "note": "Projet d'accord LFI-Écologistes : abrogation de la réforme Borne, objectif retraite à 60 ans et 40 annuités. Programme de juillet 2026 : retour à 62 ans.",
+     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
+     "date": "2026-11"
+    },
+    "q2": {
+     "v": 2,
+     "note": "Projet d'accord LFI-Écologistes : SMIC porté à 1 700 € net, avec accompagnement des TPE/PME.",
+     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
+     "date": "2026-11"
+    },
+    "q3": {
+     "v": 2,
+     "note": "Projet d'accord : retour de l'ISF transformé en ISF climatique et impôt plancher sur les grandes fortunes. Programme 2026 : taxe Zucman de 2 %.",
+     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
+     "date": "2026-11"
+    },
+    "q4": {
+     "v": -2,
+     "note": "Propose de créer 250 000 à 300 000 postes de fonctionnaires sur le quinquennat, dont environ 80 000 à l'hôpital (franceinfo).",
+     "src": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html",
+     "date": "2026-11"
+    },
+    "q5": {
+     "v": -2,
+     "note": "Programme : « nouvelle étape pour la diminution du temps de travail », 32 heures sans perte de salaire dans les métiers pénibles ou de nuit.",
+     "src": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+     "date": "2026-07"
+    },
+    "q6": {
+     "v": -1,
+     "note": "Programme : supprimer les exonérations de cotisations au-delà de 1,6 SMIC. Accord LFI : fin de la « politique de l'offre », moins d'impôt pour les petites.",
+     "src": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+     "date": "2026-07"
+    },
+    "q7": {
+     "v": 2,
+     "note": "Projet d'accord LFI-Écologistes : blocage des prix de l'énergie, du carburant et d'un panier de produits de première nécessité.",
+     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
+     "date": "2026-11"
+    },
+    "q8": {
+     "v": -2,
+     "note": "Programme : « refaire de la France un pays attractif pour les migrant·es », abroger les lois asile et immigration adoptées depuis 2017.",
+     "src": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+     "date": "2026-07"
+    },
+    "q9": {
+     "v": -2,
+     "note": "Projet d'accord et programme : garantir l'accès à l'Aide médicale de l'État (programme : AME et PUMA, suppression des délais de carence).",
+     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
+     "date": "2026-11"
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune position publique explicite trouvée sur la « priorité nationale ».",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": 2,
+     "note": "Projet d'accord et programme : régularisation des travailleurs, étudiants et parents d'enfants scolarisés sans papiers.",
+     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
+     "date": "2026-11"
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune position explicite trouvée sur les peines planchers ; le programme dit que la prison « doit rester l'exception ».",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": 2,
+     "note": "Projet d'accord LFI-Écologistes : légaliser et encadrer la consommation, la production et la vente de cannabis.",
+     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
+     "date": "2026-11"
+    },
+    "q14": {
+     "v": -2,
+     "note": "Projet d'accord : sortie planifiée du nucléaire, fin des programmes EPR-2 et des petits réacteurs modulaires (SMR).",
+     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
+     "date": "2026-11"
+    },
+    "q15": {
+     "v": 2,
+     "note": "Projet d'accord : 100 % renouvelables en 2060 via le soutien à l'éolien, au solaire et aux énergies marines.",
+     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
+     "date": "2026-11"
+    },
+    "q16": {
+     "v": 1,
+     "note": "Programme 2026 (AFP) : ISF climatique, TVA verte, hausse du prix des billets d'avion ; qualité de vie des classes moyennes et populaires à préserver.",
+     "src": "https://www.france24.com/fr/info-en-continu/20260713-2027-les-ecologistes-veulent-instaurer-la-premi%C3%A8re-r%C3%A9publique-%C3%A9cologique-et-citoyenne",
+     "date": "2026-07"
+    },
+    "q17": {
+     "v": 2,
+     "note": "Programme : « saut fédéral européen », partage de davantage de compétences avec l'UE, fin du veto national dans plusieurs domaines.",
+     "src": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+     "date": "2026-07"
+    },
+    "q18": {
+     "v": 1,
+     "note": "Accord LFI : sortie graduelle de l'OTAN, d'abord du commandement intégré, après vote de l'Assemblée. Programme de juillet : pas de retrait à court terme.",
+     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
+     "date": "2026-11"
+    },
+    "q19": {
+     "v": 2,
+     "note": "Projet d'accord : soutien à l'Ukraine par une aide financière et la livraison d'armes, tant que la guerre d'agression dure.",
+     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
+     "date": "2026-11"
+    },
+    "q20": {
+     "v": 1,
+     "note": "Dit partager l'objectif de hausse du budget de défense, sans cible (03/2025). Accord LFI (11/2026) : pas de « course vers l'économie d'armement ».",
+     "src": "https://www.publicsenat.fr/actualites/politique/augmentation-du-budget-de-la-defense-quand-on-a-des-defis-pareils-cest-la-solidarite-nationale-qui-doit-jouer-affirme-marine-tondelier",
+     "date": "2025-03"
+    },
+    "q21": {
+     "v": 2,
+     "note": "Projet d'accord LFI-Écologistes : instauration du référendum d'initiative citoyenne, y compris révocatoire.",
+     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
+     "date": "2026-11"
+    },
+    "q22": {
+     "v": 2,
+     "note": "Projet d'accord LFI-Écologistes : proportionnelle aux élections législatives, dans le cadre d'une 6e République.",
+     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
+     "date": "2026-11"
+    },
+    "q23": {
+     "v": 2,
+     "note": "Salue l'adoption du droit à l'aide à mourir à l'Assemblée : « c'est enfin une bonne nouvelle » (franceinfo).",
+     "src": "https://www.franceinfo.fr/replay-radio/19h20-politique/droit-a-l-aide-a-mourir-je-suis-tres-emue-c-est-enfin-une-bonne-nouvelle-reagit-marine-tondelier_7259172.html",
+     "date": "2025-05"
+    },
+    "q24": {
+     "v": -2,
+     "note": "Programme : la neutralité s'impose au service public et à ses agents, « pas à ses usagers » ; respecter les vêtements religieux.",
+     "src": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+     "date": "2026-07"
+    },
+    "q25": {
+     "v": 1,
+     "note": "Propose d'encadrer l'installation : libre en zone sous-dotée, conditionnée à un départ en zone surdotée. Pas d'obligation d'exercer en zone sous-dotée.",
+     "src": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html",
+     "date": "2026-11"
+    }
+   }
+  },
+  {
+   "id": "villepin",
+   "nom": "Dominique de Villepin",
+   "parti": "La France humaniste",
+   "programme_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": 0,
+     "note": "Propose une retraite à points où « chacun part à l'âge qu'il souhaite », soumise à référendum en 2028. Disait en 06/2025 être pour l'abrogation des 64 ans.",
+     "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+     "date": "2026-11"
+    },
+    "q2": {
+     "v": 0,
+     "note": "Juge les hausses du SMIC risquées ; propose +100 € net au SMIC via bascule de cotisations vers la CSG et confie le SMIC aux partenaires sociaux.",
+     "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+     "date": "2026-11"
+    },
+    "q3": {
+     "v": 2,
+     "note": "Propose de rétablir l'ISF selon un barème proche de 2016, dans un impôt unique sur le patrimoine visant les 1 % les plus riches.",
+     "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+     "date": "2026-11"
+    },
+    "q4": {
+     "v": -1,
+     "note": "Vise un déficit sous 3 % en 2031 surtout via la fin des niches ; propose de « stabiliser strictement » le nombre de fonctionnaires, pas de le réduire.",
+     "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+     "date": "2026-11"
+    },
+    "q5": {
+     "v": null,
+     "note": "Aucune position sur les 35 heures : le programme confie la durée du travail aux partenaires sociaux, sans orientation.",
+     "src": null,
+     "date": null
+    },
+    "q6": {
+     "v": 1,
+     "note": "Propose de supprimer les impôts de production (intégrés à l'IS) et une bascule de cotisations vers la CSG présentée comme un gain de compétitivité.",
+     "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html",
+     "date": "2026-11"
+    },
+    "q7": {
+     "v": 1,
+     "note": "Propose de plafonner le carburant à 2,50 €/l (plancher 1,75 €) via les accises et d'encadrer le prix du gaz ; rien sur l'alimentation.",
+     "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+     "date": "2026-11"
+    },
+    "q8": {
+     "v": null,
+     "note": "Aucun objectif de niveau : renvoie à un Livre blanc puis une loi de programmation fixant des objectifs annuels par catégorie.",
+     "src": null,
+     "date": null
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position trouvée ; le programme (ch. 6) cite l'AME comme donnée de contexte sans proposer de la modifier.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Seule source trouvée : paraphrase d'un site d'information non référencé ; en attente d'une source directe.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": null,
+     "note": "Aucune position trouvée ; le programme prévoit des objectifs migratoires annuels par catégorie, sans mesure sur la régularisation.",
+     "src": null,
+     "date": null
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune position publique trouvée (le programme vise l'exécution de toutes les peines, sans peines minimales).",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position récente ; s'était dit favorable en 2011 à la dépénalisation de l'usage (contravention), sans parler de légalisation.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": 2,
+     "note": "Programme : « poursuivre le programme des six EPR2 », en évaluant coûts et options avant de lancer les tranches suivantes.",
+     "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+     "date": "2026-11"
+    },
+    "q15": {
+     "v": 1,
+     "note": "Défend « nucléaire et renouvelable contre les énergies fossiles » et des appels d'offres annuels par technologie, sans cible chiffrée.",
+     "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+     "date": "2026-11"
+    },
+    "q16": {
+     "v": 2,
+     "note": "Propose un prix du carbone, la neutralité 2050 et 2 t CO2/hab. dans la Constitution, et la division par deux des phytosanitaires d'ici 2030.",
+     "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+     "date": "2026-11"
+    },
+    "q17": {
+     "v": 1,
+     "note": "Propose un Pacte de souveraineté et un conseil de sécurité européens, une DARPA européenne ; jugeait les emprunts communs souhaitables (04/2025).",
+     "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+     "date": "2026-11"
+    },
+    "q18": {
+     "v": -1,
+     "note": "Propose de réformer l'OTAN avec un pilier européen membre de l'Alliance ; critique le retour au commandement intégré sans proposer d'en sortir.",
+     "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+     "date": "2026-11"
+    },
+    "q19": {
+     "v": 2,
+     "note": "Propose de pérenniser le soutien financier et de défense à l'Ukraine dans un cadre européen.",
+     "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html",
+     "date": "2026-11"
+    },
+    "q20": {
+     "v": 1,
+     "note": "Veut pérenniser la LPM et viser 3,5 % du PIB pour la défense en 2031-2036, sous condition de croissance et de crédibilité des comptes.",
+     "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+     "date": "2026-11"
+    },
+    "q21": {
+     "v": 1,
+     "note": "Propose un « référendum citoyen » déclenché par pétition, après un an de délibération, hors révision constitutionnelle.",
+     "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+     "date": "2026-11"
+    },
+    "q22": {
+     "v": null,
+     "note": "Aucune position trouvée ; le chapitre institutions du programme ne traite pas du mode de scrutin des députés.",
+     "src": null,
+     "date": null
+    },
+    "q23": {
+     "v": null,
+     "note": "Aucune position publique trouvée (le programme ne traite que des soins palliatifs : une unité par département d'ici 2030).",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": -1,
+     "note": "S'oppose au projet RN d'interdire le voile dans l'espace public : « Je ne vois pas l'intérêt de détruire la paix sociale » (LCI, 09/2026).",
+     "src": "https://www.tsa-algerie.com/interdiction-du-voile-apres-segolene-royal-dominique-de-villepin-prend-position/",
+     "date": "2026-09"
+    },
+    "q25": {
+     "v": null,
+     "note": "Aucune position publique trouvée (le programme vise un accès rapide aux soins sans mesure sur l'installation).",
+     "src": null,
+     "date": null
+    }
+   }
+  },
+  {
+   "id": "zemmour",
+   "nom": "Éric Zemmour",
+   "parti": "Reconquête",
+   "programme_url": "https://www.ericzemmour.fr/priorites",
+   "statut": null,
+   "positions": {
+    "q1": {
+     "v": null,
+     "note": "Seule source trouvée : site d'information non référencé ; en attente d'une source directe.",
+     "src": null,
+     "date": null
+    },
+    "q2": {
+     "v": null,
+     "note": "Programme 2022 : hausse du net via baisse de CSG et prime sans charges ; aucune déclaration sourcée sur le SMIC lui-même retrouvée.",
+     "src": null,
+     "date": null
+    },
+    "q3": {
+     "v": -2,
+     "note": "Propose « la fin des droits de succession et de l'impôt sur la fortune » ; a approuvé en 2025 l'exclusion de la taxe Zucman.",
+     "src": "https://www.ericzemmour.fr/priorites",
+     "date": "2026"
+    },
+    "q4": {
+     "v": null,
+     "note": "Seule source trouvée : site d'information non référencé ; en attente d'une source directe.",
+     "src": null,
+     "date": null
+    },
+    "q5": {
+     "v": null,
+     "note": "Pas de position vérifiée sur les 35 heures ; le programme 2022 prévoyait l'exonération totale des heures supplémentaires.",
+     "src": null,
+     "date": null
+    },
+    "q6": {
+     "v": 2,
+     "note": "Programme 2022 : baisse de 30 Md€ supplémentaires des impôts de production ; en 2026, vise 140 Md€ de baisses d'impôts.",
+     "src": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/baisser-les-impots-de-production-de-30-milliards-deuros-supplementaires",
+     "date": "2022"
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune proposition de blocage des prix ; propose « 40 centimes de baisse de taxes sur les carburants ».",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": 2,
+     "note": "Propose d'« arrêter l'immigration légale et illégale » et de « remigrer » irréguliers, délinquants et chômeurs de longue durée.",
+     "src": "https://www.ericzemmour.fr/priorites",
+     "date": "2026"
+    },
+    "q9": {
+     "v": 2,
+     "note": "Propose de « supprimer l'AME ».",
+     "src": "https://www.ericzemmour.fr/priorites",
+     "date": "2026"
+    },
+    "q10": {
+     "v": 2,
+     "note": "Propose de réserver aides sociales non contributives, allocations familiales et logement social aux Français.",
+     "src": "https://www.ericzemmour.fr/priorites",
+     "date": "2026"
+    },
+    "q11": {
+     "v": -2,
+     "note": "Tribune (12/2023) : la loi immigration « permet toujours plus de régularisations de travailleurs clandestins » ; 2026 : « remigrer » les irréguliers.",
+     "src": "https://presseagence.fr/paris-eric-zemmour-la-loi-immigration-mieux-que-rien-non-helas-pire-que-rien/",
+     "date": "2023-12"
+    },
+    "q12": {
+     "v": 2,
+     "note": "Propose des « peines plancher » et une loi anti-casseurs, et la fin des aménagements de peine.",
+     "src": "https://www.ericzemmour.fr/priorites",
+     "date": "2026"
+    },
+    "q13": {
+     "v": null,
+     "note": "Avait évoqué en 2021 (CNews, avant sa candidature) une légalisation « organisée » ; aucune position récente vérifiée.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": 2,
+     "note": "Programme 2022 : construire 14 nouveaux EPR d'ici 2050 et prolonger le parc existant à 60 ans.",
+     "src": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/investir-dans-le-nucleaire-en-construisant-14-nouveaux-epr-a-lhorizon-2050",
+     "date": "2022"
+    },
+    "q15": {
+     "v": -2,
+     "note": "Programme 2022 : interdire tout nouveau projet éolien et réorienter le soutien à l'éolien et au solaire vers d'autres filières.",
+     "src": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/investir-dans-le-nucleaire-en-construisant-14-nouveaux-epr-a-lhorizon-2050",
+     "date": "2022"
+    },
+    "q16": {
+     "v": null,
+     "note": "Aucune position vérifiable trouvée sur des contraintes climatiques supplémentaires.",
+     "src": null,
+     "date": null
+    },
+    "q17": {
+     "v": -2,
+     "note": "Programme 2022 : « Europe des nations » plutôt qu'une Europe fédérale, fin de l'élargissement, subsidiarité renforcée.",
+     "src": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour",
+     "date": "2022"
+    },
+    "q18": {
+     "v": 2,
+     "note": "Programme 2022 : sortir du commandement intégré de l'OTAN. Rien de contraire trouvé depuis.",
+     "src": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/sortir-la-france-de-lotan",
+     "date": "2022"
+    },
+    "q19": {
+     "v": -1,
+     "note": "Nov. 2025 : la France doit « penser à nous », craint qu'on se batte « jusqu'au dernier Ukrainien », plaide pour la paix.",
+     "src": "https://www.franceinfo.fr/politique/eric-zemmour/cela-fait-a-30-ans-que-je-dis-qu-il-faut-un-grand-rassemblement-des-droites-assure-eric-zemmour-president-du-parti-reconquete_7621697.html",
+     "date": "2025-11"
+    },
+    "q20": {
+     "v": 2,
+     "note": "Programme 2022 : porter le budget de la défense à 70 Md€ en 2030. Rien de contraire trouvé depuis.",
+     "src": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/augmenter-annuellement-le-budget-de-la-defense-jusqua-70-milliards-deuros-en-2030",
+     "date": "2022"
+    },
+    "q21": {
+     "v": null,
+     "note": "Propose des référendums (immigration), mais aucune position vérifiable trouvée sur un référendum d'initiative citoyenne.",
+     "src": null,
+     "date": null
+    },
+    "q22": {
+     "v": null,
+     "note": "Aucune position vérifiable trouvée sur la proportionnelle.",
+     "src": null,
+     "date": null
+    },
+    "q23": {
+     "v": -2,
+     "note": "S'engage à abroger la loi sur l'aide à mourir : « J'abrogerai cette loi qui met fin à tous les garde-fous ».",
+     "src": "https://www.franceinfo.fr/societe/euthanasie/presidentielle-2027-les-candidats-hostiles-a-la-loi-sur-la-fin-de-vie-vont-ils-promettre-de-l-abroger_8108582.html",
+     "date": "2026-07"
+    },
+    "q24": {
+     "v": 2,
+     "note": "Programme 2022 : interdire le port du voile islamique dans l'espace public. Rien de contraire trouvé depuis.",
+     "src": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/interdire-le-voile-dans-lespace-public",
+     "date": "2022"
+    },
+    "q25": {
+     "v": null,
+     "note": "Propose d'« agir contre les déserts médicaux », sans mesure d'obligation d'installation précisée.",
+     "src": null,
+     "date": null
+    }
+   }
+  }
+ ]
+};
