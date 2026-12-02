@@ -748,6 +748,52 @@ button.pill { border: 0; font: inherit; font-size: .86rem; font-weight: 700; col
 button.pill:hover { box-shadow: var(--shadow-lg); }
 .qqshare { margin: 12px 0 0; }
 
+/* ---------- En-tête flottant ---------- */
+header.top { position: sticky; top: 10px; z-index: 40; margin: 12px 0 0; padding: 7px 8px 7px 9px; display: flex; align-items: center; gap: 8px; justify-content: space-between;
+  background: color-mix(in srgb, var(--sheet) 68%, transparent); -webkit-backdrop-filter: blur(18px) saturate(1.6); backdrop-filter: blur(18px) saturate(1.6);
+  border: 1px solid color-mix(in srgb, var(--ink) 9%, transparent); border-radius: 22px; overflow: hidden;
+  box-shadow: 0 10px 30px rgba(30,27,51,.07); transition: box-shadow .35s ease, background .35s ease, transform .35s ease;
+  animation: hdrIn .8s cubic-bezier(.2,.9,.3,1.15) both; }
+@property --ang { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+header.top { border-color: transparent; }
+header.top::before { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.5px; pointer-events: none;
+  background: conic-gradient(from var(--ang), var(--c-eco), var(--c-immi), var(--c-eco_logie), var(--c-monde), var(--c-instit), var(--c-societe), var(--c-eco));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  opacity: .5; animation: spinB 10s linear infinite; transition: opacity .35s; }
+header.top.scrolled::before, header.top:hover::before { opacity: .9; }
+@keyframes spinB { to { --ang: 360deg; } }
+header.top.scrolled { background: color-mix(in srgb, var(--sheet) 86%, transparent); box-shadow: 0 16px 44px rgba(30,27,51,.16); }
+@keyframes hdrIn { from { transform: translateY(-130%); opacity: 0; } }
+.hprog { position: absolute; left: 0; bottom: 0; height: 3px; width: calc(var(--p, 0) * 100%); border-radius: 0 3px 3px 0;
+  background: linear-gradient(90deg, var(--c-eco), var(--c-immi), var(--c-eco_logie), var(--c-monde), var(--c-instit), var(--c-societe)); background-size: 100vw 100%; }
+.brand { font-size: 1.32rem; gap: 10px; padding: 2px 6px 2px 2px; border-radius: 14px; }
+.brand .logo { width: 38px; height: 38px; border-radius: 12px; transition: transform .4s cubic-bezier(.3,1.6,.5,1); }
+.brand .logo::before { inset: 4px; border-radius: 8px; }
+.brand .logo svg { width: 24px; height: 24px; overflow: visible; }
+.brand .le { fill: var(--c-eco); transform-box: fill-box; animation: envLoop 7s cubic-bezier(.5,0,.3,1) 2s infinite; }
+@keyframes envLoop { 0% { transform: translateY(0); opacity: 1; } 7% { transform: translateY(7px); opacity: .15; } 7.1% { transform: translateY(-10px); opacity: 0; } 15%, 100% { transform: translateY(0); opacity: 1; } }
+.brand:hover .logo { transform: rotate(-6deg) scale(1.06); }
+.brand:hover .logo svg { transform: none; }
+.brand:hover .le { animation: env 1s cubic-bezier(.5,0,.3,1); }
+@keyframes env { 0% { transform: translateY(0); } 45% { transform: translateY(7px); opacity: .2; } 46% { transform: translateY(-9px); opacity: 0; } 100% { transform: translateY(0); opacity: 1; } }
+.bname { letter-spacing: -0.03em; }
+.bang { display: inline-block; transform-origin: 50% 90%; }
+.brand:hover .bang { animation: bang .7s cubic-bezier(.3,1.8,.5,1); }
+@keyframes bang { 30% { transform: translateY(-6px) rotate(12deg) scale(1.25); } 60% { transform: rotate(-8deg); } }
+.byear { font-family: var(--font); font-weight: 800; font-size: .68rem; letter-spacing: .03em; color: var(--paper); background: var(--ink); border-radius: 999px; padding: 3px 7px; align-self: center; transform: translateY(-1px); }
+.nav { gap: 3px; margin-left: auto; }
+.nl { display: inline-flex; align-items: center; gap: 7px; border: 0; background: transparent; padding: 9px 13px; border-radius: 999px; font-weight: 700; font-size: .92rem; color: var(--graphite); transition: background .2s ease, color .2s ease, transform .15s ease; }
+.nl .ico { width: 18px; height: 18px; transition: transform .3s cubic-bezier(.3,1.6,.5,1); }
+.nl:hover { background: color-mix(in srgb, var(--ink) 7%, transparent); color: var(--ink); }
+.nl:hover .ico { transform: rotate(-10deg) scale(1.12); }
+.nl:active { transform: scale(.96); }
+.nl[aria-current="page"] { background: var(--ink); color: var(--paper); }
+.hcta { padding: 9px 16px; font-size: .9rem; max-width: 0; padding-left: 0; padding-right: 0; border-width: 0; opacity: 0; overflow: hidden; white-space: nowrap; pointer-events: none;
+  transition: max-width .45s cubic-bezier(.3,1.2,.5,1), padding .45s ease, opacity .3s ease, border-width .3s; }
+.hcta.on { max-width: 12rem; padding-left: 16px; padding-right: 16px; border-width: 2px; opacity: 1; pointer-events: auto; }
+@media (max-width: 680px) { .nl span { display: none; } .nl { padding: 10px; } .brand { font-size: 1.18rem; } .brand .logo { width: 34px; height: 34px; } }
+@media (max-width: 430px) { .byear { display: none; } .hcta.on { max-width: 0; padding-left: 0; padding-right: 0; border-width: 0; opacity: 0; pointer-events: none; } header.top { top: 8px; } }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; transition-delay: 0s !important; }
 }
@@ -761,14 +807,17 @@ footer p { max-width: none; }
 <div class="aura" id="aura" aria-hidden="true"><i></i><i></i><i></i></div>
 <div class="wrap">
   <header class="top">
-    <a class="brand" href="#" id="home">
-      <span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="2" width="7" height="6.5" rx="1" fill="currentColor"/><rect x="3.5" y="9" width="17" height="3.2" rx="1.2" fill="currentColor"/><rect x="5.2" y="12.2" width="13.6" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
-      A voté !
+    <a class="brand" href="#" id="home" aria-label="A voté ! Accueil">
+      <span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect class="le" x="8.5" y="1.6" width="7" height="6.5" rx="1"/><rect x="3.5" y="9" width="17" height="3.2" rx="1.2" fill="currentColor"/><rect x="5.2" y="12.2" width="13.6" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+      <span class="bname" aria-hidden="true">A voté<span class="bang">&nbsp;!</span></span><span class="byear" aria-hidden="true">2027</span>
     </a>
     <nav class="nav" aria-label="Menu">
-      <button class="linkbtn" id="toCands"><span class="wide">Les candidats</span><span class="narrow">Candidats</span></button>
-      <button class="linkbtn" id="toMethod">Méthode</button>
+      <button class="nl" id="toCands" aria-label="Les candidats"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.6"/><path d="M17 14.5c2.4 0 4 1.5 4.6 4"/></svg><span>Candidats</span></button>
+      <button class="nl" id="toBattleNav" aria-label="Le duel"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 17.5 3 6V3h3l11.5 11.5M13 19l6-6M16 16l4 4M19 21l2-2"/><path d="M9.5 17.5 21 6V3h-3L6.5 14.5M11 19l-6-6M8 16l-4 4M5 21l-2-2"/></svg><span>Le duel</span></button>
+      <button class="nl" id="toMethod" aria-label="Méthode et sources"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5A2.5 2.5 0 0 1 4 20.5zM9 8h7M9 11.5h5"/></svg><span>Méthode</span></button>
     </nav>
+    <button class="btn sm hcta" id="hdrStart" tabindex="-1">Faire le test</button>
+    <span class="hprog" aria-hidden="true"></span>
   </header>
 
   <!-- ACCUEIL -->
@@ -1154,6 +1203,7 @@ footer p { max-width: none; }
     document.querySelectorAll(".view").forEach(v => { v.classList.toggle("on", v.id === id); v.classList.toggle("vin", v.id === id); });
     if (!SIDE.includes(id)) lastView = id;
     if (AURA[id]) aura(AURA[id]);
+    hdrSync(id);
     // Accessibilité : titre de l'onglet et focus sur le titre de l'écran (lecteurs d'écran, clavier).
     const h = document.querySelector(`#${id} h1`);
     document.title = h && id !== "v-intro" ? `${h.textContent.trim()} – A voté !` : "A voté ! Quel candidat partage vos idées ? Présidentielle 2027";
@@ -1164,6 +1214,21 @@ footer p { max-width: none; }
     }
     window.scrollTo(0, 0);
   }
+  // En-tête : rubrique active, ombre et jauge de lecture au défilement, bouton « Faire le test ».
+  function hdrSync(id) {
+    const map = { "v-cands": "toCands", "v-cand": "toCands", "v-qq": "toCands", "v-battle": "toBattleNav", "v-method": "toMethod" };
+    ["toCands", "toBattleNav", "toMethod"].forEach(b => $(b).setAttribute("aria-current", map[id] === b ? "page" : "false"));
+    hdrScroll();
+  }
+  function hdrScroll() {
+    const top = document.querySelector("header.top"), y = window.scrollY, max = document.documentElement.scrollHeight - innerHeight;
+    top.classList.toggle("scrolled", y > 6);
+    top.style.setProperty("--p", max > 0 ? Math.min(1, y / max).toFixed(3) : "0");
+    const v = (document.querySelector(".view.on") || {}).id;
+    const cta = ["v-cands", "v-cand", "v-qq", "v-method", "v-battle"].includes(v) || (v === "v-intro" && y > 460);
+    $("hdrStart").classList.toggle("on", cta); $("hdrStart").tabIndex = cta ? 0 : -1;
+  }
+  { let raf = 0; addEventListener("scroll", () => { if (!raf) raf = requestAnimationFrame(() => { raf = 0; hdrScroll(); }); }, { passive: true }); }
   function goBack() {
     if (history.state && history.state.d > 0) history.back();
     else show(lastView);
@@ -2139,7 +2204,10 @@ footer p { max-width: none; }
     };
   }
   const openBattle = () => { newBattle(); renderBattle("enter"); show("v-battle"); aura(Array(3).fill(bt.rounds[0].q.theme)); announce(["Manche 1", "C'est parti !"]); };
-  $("toBattle").onclick = openBattle; $("toBattle2").onclick = openBattle;
+  $("toBattle").onclick = openBattle; $("toBattle2").onclick = openBattle; $("toBattleNav").onclick = openBattle;
+  $("hdrStart").onclick = () => { resumeLabel(); show("v-intro"); setTimeout(() => $("start").focus({ preventScroll: true }), 50); };
+
+  hdrSync("v-intro");
 
   // Liens directs : #c=<candidat> (fiche), #q=<affirmation> (qui pense quoi), #v=candidats|methode|express.
   const dc = params.get("c"), dq = params.get("q"), dv = params.get("v");

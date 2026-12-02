@@ -90,3 +90,18 @@ footer { border-top: 1px solid var(--rule); padding: 22px 0 40px; color: var(--m
 @media (prefers-reduced-motion: reduce) { .card { transition: none; } }
 .cite { display: block; margin: 8px 0 0; padding: 8px 12px; border-left: 4px solid var(--c, var(--rule)); background: var(--paper); border-radius: 0 10px 10px 0; font-style: italic; color: var(--ink); quotes: "« " " »"; }
 .flinks { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+/* En-tête flottant (même style que le site) */
+@property --ang { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+header.top { position: sticky; top: 10px; z-index: 40; margin-top: 12px; padding: 7px 8px 7px 9px; border-radius: 22px; overflow: hidden;
+  background: color-mix(in srgb, var(--sheet) 72%, transparent); -webkit-backdrop-filter: blur(18px) saturate(1.6); backdrop-filter: blur(18px) saturate(1.6);
+  box-shadow: 0 12px 34px rgba(30,27,51,.1); }
+header.top::before { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.5px; pointer-events: none;
+  background: conic-gradient(from var(--ang), var(--c-eco), var(--c-immi), var(--c-eco_logie), var(--c-monde), var(--c-instit), var(--c-societe), var(--c-eco));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+  opacity: .6; animation: spinB 10s linear infinite; }
+@keyframes spinB { to { --ang: 360deg; } }
+header.top .brand { font-size: 1.28rem; }
+header.top .logo { width: 36px; height: 36px; border-radius: 11px; }
+header.top .logo svg { width: 23px; height: 23px; }
+header.top .logo svg rect:first-child { fill: var(--c-eco); }
+@media (prefers-reduced-motion: reduce) { header.top::before { animation: none; } }
