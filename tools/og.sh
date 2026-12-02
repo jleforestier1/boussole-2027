@@ -5,6 +5,10 @@ CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 "$CHROME" --headless=new --disable-gpu --hide-scrollbars --force-device-scale-factor=1 \
   --window-size=1200,630 --virtual-time-budget=8000 \
   --screenshot="$PWD/docs/og.png" "file://$PWD/tools/og.html"
+# Aperçu des liens de défi (docs/defi/)
+"$CHROME" --headless=new --disable-gpu --hide-scrollbars --force-device-scale-factor=1 \
+  --window-size=1200,630 --virtual-time-budget=8000 \
+  --screenshot="$PWD/docs/og-defi.png" "file://$PWD/tools/og-defi.html"
 # Icônes d'application (manifest, écran d'accueil)
 "$CHROME" --headless=new --disable-gpu --hide-scrollbars --force-device-scale-factor=1 \
   --window-size=512,512 --screenshot="$PWD/docs/icon-512.png" "file://$PWD/tools/icon.html"

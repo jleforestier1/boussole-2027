@@ -762,11 +762,138 @@ button.hcard:hover .hgo::after { transform: translateX(4px) rotate(45deg); }
 @media (max-width: 680px) { .bref { grid-template-columns: 1fr; } }
 
 /* Défi entre proches */
-.duel { margin-top: 16px; position: relative; overflow: hidden; background: var(--sheet); border-radius: 22px; box-shadow: var(--shadow-lg); padding: 20px 20px 20px 28px; display: flex; gap: 14px 20px; align-items: center; flex-wrap: wrap; animation: rise .5s cubic-bezier(.2,.8,.2,1) both .25s; }
-.duel::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 8px; background: linear-gradient(180deg, var(--c-eco) 0 16.66%, var(--c-immi) 0 33.33%, var(--c-eco_logie) 0 50%, var(--c-monde) 0 66.66%, var(--c-instit) 0 83.33%, var(--c-societe) 0); }
-.duel > div { flex: 1; min-width: 15rem; }
-.duel b { display: block; font-family: var(--display); font-size: 1.35rem; letter-spacing: -0.02em; margin-bottom: 2px; }
-.duel span { color: var(--graphite); font-size: .95rem; }
+.duel { margin-top: 16px; position: relative; overflow: hidden; background: var(--sheet); border-radius: 22px; box-shadow: var(--shadow-lg); padding: 20px 22px 20px 30px; display: flex; gap: 14px 24px; align-items: flex-end; flex-wrap: wrap; animation: rise .5s cubic-bezier(.2,.8,.2,1) both .25s; }
+.duel::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 10px; background: linear-gradient(180deg, var(--c-eco) 0 16.66%, var(--c-immi) 0 33.33%, var(--c-eco_logie) 0 50%, var(--c-monde) 0 66.66%, var(--c-instit) 0 83.33%, var(--c-societe) 0); }
+.duel .dc1 { flex: 1 1 18rem; }
+.duel h2 { margin: 0 0 4px; font-size: clamp(1.4rem, 3.4vw, 1.8rem); }
+.duel .dc1 span { color: var(--graphite); font-size: .97rem; }
+.duel .dc2 { display: flex; gap: 10px; align-items: flex-end; flex-wrap: wrap; }
+.duel.want { animation: wantPulse 1.1s cubic-bezier(.3,1.4,.5,1) 2 .3s; }
+@keyframes wantPulse { 40% { transform: translate(-3px, -3px) rotate(-.4deg); box-shadow: 10px 10px 0 var(--line); } }
+.nmin { display: flex; flex-direction: column; gap: 4px; font-size: .88rem; font-weight: 800; }
+.nmin small { font-weight: 400; color: var(--graphite); font-size: .8rem; }
+.nmin input { font: inherit; font-size: 1rem; font-weight: 400; padding: 10px 12px; border: var(--bw) solid var(--line); border-radius: 12px; background: var(--paper); color: var(--ink); width: 13rem; max-width: 100%; box-shadow: inset 2px 2px 0 color-mix(in srgb, var(--line) 12%, transparent); }
+.nmin input:focus-visible { outline: 3px solid #FFE27A; outline-offset: 1px; }
+.board { flex-basis: 100%; }
+.board:empty { display: none; }
+.board h3 { margin: 6px 0 8px; font-size: 1.05rem; }
+.board ol { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; counter-reset: b; }
+.board li { counter-increment: b; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 4px 12px; align-items: center; border: var(--bw) solid var(--line); border-radius: 14px; padding: 9px 12px; background: var(--paper); }
+.board li::before { content: counter(b); width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: var(--ink); color: var(--paper); font-weight: 800; grid-row: span 2; }
+.board li:first-child::before { background: #FFE27A; color: #1E1B33; box-shadow: inset 0 0 0 2.5px #1E1B33; }
+.board .bn { font-family: var(--display); font-weight: 800; font-size: 1.1rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.board .bs { grid-column: 2 / -1; display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .88rem; color: var(--graphite); }
+.board .bs b { color: var(--ink); }
+.board .bk { font-family: var(--display); font-weight: 800; font-size: 1.35rem; grid-row: 1; grid-column: 3; }
+.dfband { width: 100%; margin-top: 24px; text-align: left; display: flex; align-items: center; gap: 14px 26px; flex-wrap: wrap; padding: 18px 24px; border: var(--bw) solid var(--line); border-radius: 18px; background: #FFE27A; color: #1E1B33; box-shadow: var(--hard-lg); transition: transform .1s ease, box-shadow .1s ease; animation: rise .5s cubic-bezier(.2,.8,.2,1) both .3s; }
+.dfband:hover { transform: translate(-2px, -2px); box-shadow: 9px 9px 0 var(--line); }
+.dfband:active { transform: translate(3px, 3px); box-shadow: 2px 2px 0 var(--line); }
+.dfmini { display: flex; align-items: center; gap: 4px; flex: none; }
+.dfmini .dfp { width: 54px; height: 54px; font-size: 1.7rem; border-color: #1E1B33; box-shadow: 3px 3px 0 #1E1B33; background: #fff; color: #1E1B33; }
+.dfmini .dfp.them { background: #1E1B33; color: #FFE27A; }
+.dfmini .dfx { font-size: 1.5rem; -webkit-text-stroke: 1.5px #1E1B33; text-shadow: 2px 2px 0 #1E1B33; color: #fff; animation: none; }
+.dfb-t { flex: 1 1 20rem; display: flex; flex-direction: column; gap: 4px; }
+.dfb-t b { font-family: var(--display); font-size: clamp(1.3rem, 3vw, 1.65rem); letter-spacing: -0.02em; line-height: 1.1; }
+.dfb-t > span { font-size: .97rem; color: #3A3750; }
+.dfband .hgo { margin: 0; padding: 10px 18px; background: #1E1B33; color: #fff; border-radius: 999px; font-size: 1rem; }
+.dfband .hgo .bt { background: rgba(255,255,255,.2); color: #fff; font-family: var(--font); font-size: .78rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; }
+.dfband .hgo::after { margin-left: 2px; }
+@media (prefers-reduced-motion: reduce) { .dfband, .dfband:hover { transition: none; transform: none; } }
+/* L'écran du défi */
+#v-defi { max-width: 50rem; }
+.dfintro { position: relative; overflow: hidden; background: var(--sheet); border-radius: 22px; padding: 24px 24px 22px; text-align: center; }
+.dfintro::before, .dres::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 10px; background: linear-gradient(90deg, var(--c-eco) 0 16.66%, var(--c-immi) 0 33.33%, var(--c-eco_logie) 0 50%, var(--c-monde) 0 66.66%, var(--c-instit) 0 83.33%, var(--c-societe) 0); }
+.dfintro h1 { margin: 6px auto 10px; font-size: clamp(2.1rem, 7vw, 3.4rem); max-width: 16ch; }
+.dfintro .lead { margin: 0 auto 20px; max-width: 34rem; }
+.dfintro .actions { justify-content: center; margin-top: 20px; }
+.dfintro .small { margin: 16px auto 0; }
+.dfvs { display: flex; align-items: center; justify-content: center; gap: 10px 18px; margin: 14px 0 8px; }
+.dfvs figure { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 8px; min-width: 0; }
+.dfvs figcaption { font-weight: 800; max-width: 9rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dfp { width: 88px; height: 88px; border-radius: 50%; border: 3px solid var(--line); box-shadow: var(--hard); display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 2.5rem; background: var(--paper); color: var(--ink); }
+.dfp.them { background: #FFE27A; color: #1E1B33; }
+.dfvs figure:first-child .dfp { animation: inL .55s cubic-bezier(.2,.9,.3,1.25) both .05s; }
+.dfvs figure:last-child .dfp { animation: inR .55s cubic-bezier(.2,.9,.3,1.25) both .05s; }
+.dfx { font-family: var(--display); font-style: italic; font-weight: 800; font-size: 2.6rem; line-height: 1; color: #FFE27A; -webkit-text-stroke: 2px var(--ink); paint-order: stroke fill; text-shadow: 3px 3px 0 var(--ink); transform: rotate(-8deg); animation: vsSlam .55s cubic-bezier(.2,.9,.3,1.4) both .4s; }
+.dfsteps { list-style: none; counter-reset: s; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; text-align: left; }
+.dfsteps li { counter-increment: s; border: var(--bw) solid var(--line); border-radius: 14px; padding: 12px 14px; background: var(--paper); font-size: .95rem; line-height: 1.35; }
+.dfsteps li::before { content: counter(s); display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--ink); color: var(--paper); font-weight: 800; margin-bottom: 8px; }
+@media (max-width: 620px) { .dfsteps { grid-template-columns: 1fr; } .dfsteps li { display: flex; gap: 10px; align-items: center; } .dfsteps li::before { margin: 0; flex: none; } .dfp { width: 72px; height: 72px; font-size: 2rem; } }
+.dfintro .dnums { margin: 18px 0 0; }
+.dfhud { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 4px 0 10px; }
+.dfhud h1 { font-size: clamp(1.35rem, 4vw, 1.8rem); margin: 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dfsc { flex: none; background: #FFE27A; color: #1E1B33; border: var(--bw) solid var(--line); border-radius: 999px; padding: 6px 14px; box-shadow: var(--hard); font-weight: 800; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.dfsc.bump { animation: punch .45s cubic-bezier(.2,.9,.3,1.3); }
+.dfbar { display: flex; gap: 6px; margin: 0 0 16px; }
+.dfbar i { flex: 1; height: 12px; border-radius: 9px; border: 2px solid var(--line); background: var(--sheet); transition: background .3s; }
+.dfbar i.hit { background: var(--ink); }
+.dfbar i.near { background: repeating-linear-gradient(135deg, var(--ink) 0 3px, var(--sheet) 3px 6px); }
+.dfbar i.miss { background: var(--chip); }
+.dfbar i.cur { background: #FFE27A; }
+#dfCard { min-height: 0; }
+#dfCard .statement { margin: 0; }
+.dfask { margin: 20px 0 12px; font-weight: 700; font-size: 1.08rem; display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; justify-content: space-between; }
+.dfask b { font-family: var(--display); font-size: 1.25rem; }
+.dfask .linkbtn { font-weight: 400; }
+.chips { display: flex; gap: 4px; flex-wrap: wrap; justify-content: center; min-height: 0; }
+.chips:empty { display: none; }
+.chipv { font-size: .72rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; border: 2px solid var(--line); background: var(--sheet); color: var(--ink); line-height: 1.25; max-width: 8rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.chipv.them { background: #1E1B33; color: #fff; border-color: #1E1B33; }
+.chipv.bet { border-style: dashed; }
+#dfScale .opt[disabled] { cursor: default; }
+#dfScale { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+@media (max-width: 620px) {
+  #dfScale { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 14px; }
+  #dfScale .opt { position: relative; }
+  #dfScale .chips { position: absolute; top: -12px; right: 8px; flex-wrap: nowrap; }
+}
+#dfScale .opt.truth { background: #FFE27A; color: #1E1B33; transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--line); }
+#dfScale .opt.truth .dot.ring { box-shadow: inset 0 0 0 2.5px #1E1B33; background: #1E1B33; }
+#dfScale .opt.bet { border-style: dashed; }
+#dfScale.rv .opt:not(.truth):not(.bet) { opacity: .55; }
+.dfout { display: flex; align-items: center; justify-content: space-between; gap: 12px 16px; flex-wrap: wrap; margin-top: 18px; }
+.dfout > div { flex: 1 1 16rem; }
+.dfout p { margin: 6px 0 0; color: var(--graphite); font-size: .96rem; }
+.dfst { display: inline-block; font-family: var(--display); font-style: italic; font-weight: 800; font-size: 2rem; line-height: 1; color: #FFE27A; -webkit-text-stroke: 2px var(--ink); paint-order: stroke fill; text-shadow: 3px 3px 0 var(--ink); transform: rotate(-4deg); animation: dfSlam .5s cubic-bezier(.2,.9,.3,1.4) both; }
+.dfst.miss { color: var(--sheet); }
+@keyframes dfSlam { from { transform: scale(2.6) rotate(-14deg); opacity: 0; } 60% { opacity: 1; } to { transform: rotate(-4deg); } }
+#dfCard.hit { animation: punch .45s cubic-bezier(.2,.9,.3,1.3); }
+#dfCard.miss { animation: shake .45s cubic-bezier(.36,.07,.19,.97); }
+.dfskip { margin-top: 12px; }
+
+/* Résultat du défi */
+.dres { position: relative; overflow: hidden; background: var(--sheet); border-radius: 20px; padding: 24px 22px 20px; margin: 0 0 24px; animation: rise .5s cubic-bezier(.2,.8,.2,1) both; }
+.dhead { display: flex; align-items: center; justify-content: center; gap: 8px 16px; flex-wrap: wrap; font-family: var(--display); font-weight: 800; font-size: clamp(1.7rem, 5.5vw, 2.5rem); letter-spacing: -0.02em; line-height: 1.05; margin: 8px 0 18px; text-align: center; }
+.dhead .dfx { font-size: .95em; }
+.dhead > span:not(.dfx) { max-width: 100%; overflow-wrap: anywhere; }
+.dnums { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 12px; }
+.dnums > div { border: var(--bw) solid var(--line); border-radius: 16px; padding: 14px 16px 16px; background: var(--paper); text-align: center; display: flex; flex-direction: column; gap: 4px; align-items: center; }
+.dnums > div.hl { background: #FFE27A; color: #1E1B33; }
+.dnums .dlab { font-weight: 800; font-size: .95rem; }
+.dbig { font-family: var(--display); font-weight: 800; font-size: clamp(2.8rem, 9vw, 3.6rem); line-height: 1; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+.dbig small { font-size: .45em; letter-spacing: 0; }
+.dnums .t { font-size: .93rem; line-height: 1.3; }
+.dnums > div:not(.hl) .t { color: var(--graphite); }
+.dtopics { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
+.dt { border: var(--bw) dashed var(--line); border-radius: 16px; padding: 12px 14px; }
+.dt > b { display: block; font-size: .9rem; }
+.dt p { font-family: var(--display); font-weight: 700; font-size: 1.12rem; line-height: 1.2; letter-spacing: -0.01em; margin: 6px 0 8px; }
+.dt small { display: block; color: var(--graphite); font-size: .88rem; line-height: 1.4; }
+.dt.far { border-style: solid; background: color-mix(in srgb, var(--c-societe) 14%, var(--sheet)); }
+@media (max-width: 620px) { .dtopics { grid-template-columns: 1fr; } }
+.dall { margin-top: 14px; }
+.dall summary { cursor: pointer; font-weight: 800; padding: 6px 0; }
+.dlist { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 12px; }
+.dlist li { border-top: 2px solid var(--rule); padding-top: 10px; }
+.dlist p { margin: 0 0 8px; font-weight: 700; font-size: .97rem; }
+.mini { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
+.mini > span { min-height: 34px; border: 2px solid var(--rule); border-radius: 9px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding: 3px 2px; }
+.mini > span.on { border-color: var(--line); }
+.mini .chipv { font-size: .66rem; padding: 1px 5px; max-width: 100%; }
+.mini-l { display: flex; justify-content: space-between; font-size: .75rem; color: var(--graphite); margin-top: 3px; }
+.dcand { margin: 14px 0 0; }
+.dact { display: flex; flex-wrap: wrap; gap: 10px 12px; align-items: flex-end; margin-top: 18px; padding-top: 16px; border-top: 2px dashed var(--rule); }
+.dact .linkbtn { margin-left: auto; }
 button.pill { border: 0; font: inherit; font-size: .86rem; font-weight: 700; color: var(--ink); cursor: pointer; }
 button.pill:hover { box-shadow: var(--shadow-lg); }
 .qqshare { margin: 12px 0 0; }
@@ -842,6 +969,9 @@ header.top.scrolled { background: color-mix(in srgb, var(--sheet) 86%, transpare
 .verdict, .btend, .hres { border-radius: 20px; }
 .ranking, .plist, .duel, .xcard, .hcard, .faces, .promises li, .ccard, .themes-res li, .bf, .vsbar, .refine, .hpick, .proof, .embed, .formula, .tablewrap, .friend, .theme { border-radius: 16px; }
 .tie { border-style: dashed; }
+.dfintro, .dres { border: var(--bw) solid var(--line); box-shadow: var(--hard-lg); }
+.duel { box-shadow: var(--hard-lg); }
+.dfask.pop { animation: rise .3s cubic-bezier(.2,.8,.2,1) both; }
 .sumgrid > div { box-shadow: none; }
 .tryit { border-top: 10px solid var(--tc); }
 .plist, .themes-res li { border-top: 10px solid var(--c); }
@@ -998,7 +1128,7 @@ footer p { max-width: none; }
 
   <!-- ACCUEIL -->
   <section class="view on" id="v-intro" aria-labelledby="t-intro">
-    <div class="banner" id="friendBanner" hidden><b>Un proche vous a envoyé son questionnaire.</b> Répondez à votre tour : à la fin, vous verrez sur quels sujets vous êtes d'accord.</div>
+    <div class="banner" id="friendBanner" hidden><span id="friendBannerTxt"><b>Un proche vous a lancé un défi.</b> Devinez ses réponses, puis découvrez sur quels sujets vous êtes d'accord.</span> <button class="btn sm" id="friendBannerGo" hidden>Relever le défi</button></div>
     <div class="hero">
       <div>
         <h1 id="t-intro">Quel candidat partage le plus vos idées ?</h1>
@@ -1035,6 +1165,11 @@ footer p { max-width: none; }
       </button>
     </div>
     </div>
+    <button class="dfband" id="toDefi">
+      <span class="dfmini" aria-hidden="true"><span class="dfp">?</span><span class="dfx">VS</span><span class="dfp them">!</span></span>
+      <span class="dfb-t"><b>Qui vous connaît vraiment ?</b><span>Répondez à 10 affirmations, puis défiez vos proches de deviner vos réponses. Score de complicité, taux d'accord et sujet qui fâche à la clé.</span></span>
+      <span class="hgo">Lancer un défi <span class="bt">2 min</span></span>
+    </button>
     <button class="faces" id="facesBtn"><span class="stack" id="faceStack" aria-hidden="true"></span><span class="ft"><b id="facesTitle">Tous les candidats déclarés</b><span>Leurs positions sur chaque sujet, avec la source, et un face-à-face entre deux d'entre eux.</span></span></button>
     <ul class="promises">
       <li style="--c:var(--c-monde)"><span class="pi"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M7 7l-3 7a3 3 0 0 0 6 0zM17 7l-3 7a3 3 0 0 0 6 0z"/></svg></span><b>Indépendant</b><span>Aucun lien avec un parti ou un candidat. Tous sont traités selon les mêmes règles, publiées dans la méthode.</span></li>
@@ -1090,17 +1225,19 @@ footer p { max-width: none; }
       </svg>
       <p><b>A voté !</b><span id="avoteSub">Dépouillement de vos réponses…</span></p>
     </div>
+    <div id="friendRes"></div>
     <div class="verdict" id="verdict"></div>
+    <section class="duel" id="duel" aria-labelledby="duelT">
+      <div class="dc1"><h2 id="duelT">Qui vous connaît vraiment ?</h2><span>Défiez vos proches : ils doivent deviner vos réponses, puis donner leur avis. Vous saurez qui vous connaît le mieux, et sur quoi vous êtes d'accord.</span></div>
+      <div class="dc2"><label class="nmin">Votre prénom <small>facultatif, affiché à la personne défiée</small><input class="myname" maxlength="20" autocomplete="given-name" spellcheck="false"></label>
+      <button class="btn" id="duelBtn">Envoyer le défi</button></div>
+      <div class="board" id="board"></div>
+    </section>
     <div id="heartRes"></div>
     <div id="refine"></div>
     <ul class="bref" id="bref"></ul>
-    <div class="duel" id="duel">
-      <div><b>Défiez un proche</b><span>Envoyez-lui le questionnaire. À la fin, vous verrez tous les deux sur quels sujets vous êtes d'accord, et sur lesquels vous ne l'êtes pas.</span></div>
-      <button class="btn" id="duelBtn">Envoyer le défi</button>
-    </div>
     <div id="tie"></div>
     <p class="notice" id="resNotice"></p>
-    <div id="friendRes"></div>
 
     <h2>Le classement complet</h2>
     <p class="small">Ouvrez un candidat pour voir ce qui vous rapproche, ce qui vous sépare, et chaque source.</p>
@@ -1120,7 +1257,7 @@ footer p { max-width: none; }
     </div>
 
     <h2>Partager</h2>
-    <p class="small">Envoyez le questionnaire à un proche : en y répondant, il verra sur quels sujets vous êtes d'accord. Vos réponses sont contenues dans le lien lui-même, rien n'est stocké ailleurs.</p>
+    <p class="small">Le lien de partage est un défi : la personne qui l'ouvre devine vos réponses, puis voit sur quels sujets vous êtes d'accord. Vos réponses sont contenues dans le lien lui-même, rien n'est stocké ailleurs.</p>
     <div class="share">
       <button class="btn sm" id="copyLink">Copier le lien à partager</button>
       <button class="btn sm ghost" id="dlImg">Télécharger l'image du résultat</button>
@@ -1174,6 +1311,12 @@ footer p { max-width: none; }
     <div id="btStage"></div>
   </section>
 
+  <!-- LE DÉFI ENTRE PROCHES -->
+  <section class="view" id="v-defi" aria-label="Le défi">
+    <a class="back" href="#" data-back>‹ Retour</a>
+    <div id="dfStage"></div>
+  </section>
+
   <!-- MÉTHODE -->
   <section class="view method" id="v-method" aria-labelledby="t-method">
     <h1 id="t-method">Méthode et sources</h1>
@@ -1219,6 +1362,8 @@ footer p { max-width: none; }
     <p>Si vous choisissez un candidat avant de répondre, les 10 affirmations sont tirées, selon la même règle que la version express, parmi celles où sa position est connue : sinon la comparaison serait vide. Vous ne voyez pas ses positions avant d'avoir répondu. Le calcul est le même que pour tous les autres candidats.</p>
     <h3>Le duel</h3>
     <p>Chaque manche est tirée au hasard : une affirmation, puis un candidat qui est d'accord et un candidat qui ne l'est pas, d'après leurs positions sourcées. Un candidat déjà apparu est moins souvent retiré, pour que tous aient leur chance. Après chaque réponse, les deux positions s'affichent avec leur source.</p>
+    <h3>Le défi entre proches</h3>
+    <p>Le lien de défi contient vos réponses et, si vous l'indiquez, votre prénom. La personne qui l'ouvre répond à 10 de vos affirmations (les plus départageantes, comme la version express) et devine votre avis sur chacune. Un pari exact rapporte 1 point, un pari à un cran près un demi-point : c'est le score de complicité. Le taux d'accord se calcule comme pour les candidats. Ces scores ne concernent que vous deux et ne sont envoyés nulle part.</p>
     <h3>Quand un candidat « se détache »</h3>
     <p>Un candidat est présenté seul s'il dépasse 60 %, devance le suivant d'au moins 8 points, et si ses positions sont connues sur au moins 60 % de vos réponses. Sinon, les candidats à moins de 8 points du premier sont présentés ensemble : en dessous de cet écart, la différence ne veut pas dire grand-chose.</p>
 
@@ -1261,7 +1406,7 @@ footer p { max-width: none; }
     <ul class="legal">
       <li><b>Aucune collecte</b> : pas de compte, pas de cookie, pas de mesure d'audience, pas de publicité, aucune revente de données.</li>
       <li><b>Vos réponses</b> restent dans votre navigateur (stockage local), pour reprendre plus tard. « Recommencer à zéro » les efface ; vider les données du site dans votre navigateur aussi.</li>
-      <li><b>Les liens de partage</b> contiennent vos réponses, encodées dans le lien : ne les envoyez qu'aux personnes de votre choix.</li>
+      <li><b>Les liens de défi</b> contiennent vos réponses, encodées dans le lien, ainsi que le prénom que vous avez choisi d'indiquer et, pour une réponse à un défi, vos paris : ne les envoyez qu'aux personnes de votre choix. Votre prénom et le tableau de vos défis restent dans votre navigateur.</li>
       <li><b>Aucun service tiers</b> : les polices de caractères et les photos sont hébergées sur le site ; votre navigateur ne contacte aucun autre serveur. L'hébergeur (GitHub) peut conserver des journaux techniques de connexion pour la sécurité de son service.</li>
       <li><b>Signaler une erreur</b> ouvre un ticket public sur GitHub : n'y mettez pas d'informations personnelles.</li>
     </ul>
@@ -1377,7 +1522,7 @@ footer p { max-width: none; }
   let lastView = "v-intro";
   const SIDE = ["v-method", "v-cands", "v-cand", "v-qq", "v-battle"];
   // Fond : trois halos aux couleurs des thèmes, qui changent d'un écran à l'autre (aucune couleur de parti).
-  const AURA = { "v-intro": ["eco", "monde", "societe"], "v-themes": ["immi", "instit", "eco_logie"], "v-res": ["eco_logie", "monde", "eco"],
+  const AURA = { "v-defi": ["eco", "societe", "monde"], "v-intro": ["eco", "monde", "societe"], "v-themes": ["immi", "instit", "eco_logie"], "v-res": ["eco_logie", "monde", "eco"],
     "v-cands": ["societe", "immi", "instit"], "v-cand": ["monde", "eco", "immi"], "v-qq": ["instit", "societe", "monde"], "v-method": ["eco_logie", "instit", "eco"] };
   const aura = ids => ids.forEach((t, i) => $("aura").style.setProperty(`--a${i + 1}`, tColor(t)));
   function show(id, extra = {}, fromHistory = false) {
@@ -1434,6 +1579,8 @@ footer p { max-width: none; }
 
   // ---------- Partage : réponses encodées dans le lien ----------
   const ENC = { 2: "a", 1: "b", 0: "c", "-1": "d", "-2": "e" };
+  // Prénom facultatif de la personne qui lance le défi : lettres, chiffres, espaces, apostrophes et traits d'union.
+  const cleanName = v => String(v || "").normalize("NFC").replace(/[^\p{L}\p{N} '’-]/gu, "").replace(/\s+/g, " ").trim().slice(0, 20);
   const DEC = { a: 2, b: 1, c: 0, d: -1, e: -2 };
   const encode = answers => Q.map(q => { const v = answers[q.id]; return isNum(v) ? ENC[v] : "x"; }).join("");
   function decode(str) {
@@ -1442,7 +1589,7 @@ footer p { max-width: none; }
     return out;
   }
   const params = new URLSearchParams(location.hash.slice(1));
-  const incomingFriend = decode(params.get("r"));
+  const incoming = (() => { const a = decode(params.get("r")); return a ? { a, n: cleanName(params.get("n")), g: decode(params.get("g")) } : null; })();
   if (location.hash) history.replaceState({ v: "v-intro", d: 0 }, "", location.pathname + location.search);
   window.addEventListener("hashchange", () => { if (/[#&](r|c|q|v)=/.test(location.hash)) location.reload(); });
 
@@ -1554,7 +1701,7 @@ footer p { max-width: none; }
   $("facesTitle").textContent = `Les ${CANDS.length} candidats déclarés`;
   const saved = load();
   if (saved) state = saved;
-  if (incomingFriend) { state.friend = incomingFriend; save(); $("friendBanner").hidden = false; }
+  if (state.friend && !state.friend.a) state.friend = { a: state.friend, n: "" }; // ancien format : réponses seules
   resumeLabel();
 
   $("start").onclick = () => { const f = state.friend; state = fresh(); state.friend = f; save(); renderThemes(); show("v-themes"); };
@@ -1732,9 +1879,11 @@ footer p { max-width: none; }
 
   // ---------- Résultats ----------
   function showResults(instant) {
-    state.idx = Math.min(state.idx, state.order.length - 1); save();
+    state.idx = Math.min(state.idx, state.order.length - 1);
+    const want = state.wantDefi; delete state.wantDefi; save();
     show("v-res");
     renderResults(instant ? "instant" : "reveal");
+    if (want) setTimeout(focusDuel, instant || reduced ? 250 : 1500);
   }
 
   function renderResults(mode) {
@@ -1746,6 +1895,8 @@ footer p { max-width: none; }
     $("avote").classList.toggle("counting", reveal);
     $("avoteSub").textContent = reveal ? "Dépouillement de vos réponses…" : `${nAnswered} réponse${nAnswered > 1 ? "s" : ""} comparée${nAnswered > 1 ? "s" : ""} aux positions de ${CANDS.length} candidats.`;
     $("tie").innerHTML = ""; $("friendRes").innerHTML = ""; $("refine").innerHTML = ""; $("bref").innerHTML = "";
+    $("duel").hidden = nAnswered < MIN_ANSWERS;
+    renderFriend(); renderBoard(); bindNames($("duel"));
 
     if (nAnswered < MIN_ANSWERS) {
       V.innerHTML = `<p class="lab">Pas assez de réponses</p><p style="margin:0">Vous avez donné votre avis sur ${nAnswered} affirmation${nAnswered > 1 ? "s" : ""}. Il en faut au moins ${MIN_ANSWERS} pour comparer.</p>`;
@@ -1783,7 +1934,6 @@ footer p { max-width: none; }
     renderHeart(res);
     renderRefine(nAnswered);
     renderBref(res);
-    renderFriend(res);
     renderRanking(res, topIds);
     renderThemeRes();
 
@@ -2071,25 +2221,6 @@ footer p { max-width: none; }
     $("themeRes").innerHTML = items.join("");
   }
 
-  function renderFriend(myRes) {
-    const f = state.friend;
-    if (!f) return;
-    const both = Q.filter(q => isNum(f[q.id]) && isNum(state.answers[q.id]));
-    if (both.length < MIN_ANSWERS) return;
-    const agree = both.reduce((s, q) => s + 1 - Math.abs(f[q.id] - state.answers[q.id]) / 4, 0) / both.length;
-    const same = both.filter(q => f[q.id] === state.answers[q.id]).length;
-    const fr = scoreOn(f, { themes: [], boost: [] }, Q).res;
-    const fl = leaders(fr);
-    $("friendRes").innerHTML = `<div class="friend">
-      <p class="small" style="margin:0 0 4px">Vous et votre proche</p>
-      <p class="big" style="margin:0 0 6px">${pct(agree)} % d'accord</p>
-      <p style="margin:0 0 10px">Même réponse sur ${same} des ${both.length} affirmations où vous avez tous les deux un avis.</p>
-      <p class="small" style="margin:0">Son ou ses candidats les plus proches : <b>${fl.group.map(r => esc(r.c.nom)).join(", ")}</b>.</p>
-      <div class="share"><button class="btn sm ghost" id="forgetFriend">Ne plus afficher</button></div>
-    </div>`;
-    $("forgetFriend").onclick = () => { state.friend = null; save(); $("friendRes").innerHTML = ""; };
-  }
-
   // ---------- Les candidats ----------
   const nKnown = c => Q.filter(q => known(c, q.id)).length;
   const plural = (n, w) => `${n} ${w}${n > 1 ? "s" : ""}`;
@@ -2256,8 +2387,6 @@ footer p { max-width: none; }
     catch (e) { prompt("Copiez ce lien :", url); }
   }
   const base = () => location.origin + location.pathname.replace(/index\.html$/, "");
-  $("duelBtn").onclick = () => shareUrl(base() + "#r=" + encode(state.answers), "Je viens de faire le test « A voté ! ». À ton tour : on verra sur quels sujets on est d'accord !", "Lien du défi copié. Envoyez-le à un proche.");
-  if (canShareLink) $("duelBtn").textContent = "Envoyer le défi";
   // Partager une fiche ou une affirmation : lien vers sa page publique (aperçu lisible sur les réseaux).
   document.addEventListener("click", e => {
     const b = e.target.closest("[data-share]");
@@ -2265,15 +2394,6 @@ footer p { max-width: none; }
     e.preventDefault(); e.stopPropagation();
     shareUrl(base() + b.dataset.share, b.dataset.text || "A voté !");
   }, true);
-  $("copyLink").onclick = async () => {
-    const url = base() + "#r=" + encode(state.answers);
-    if (canShareLink) {
-      try { await navigator.share({ title: "A voté !", text: "Je viens de faire le test « A voté ! ». À ton tour : on verra sur quels sujets on est d'accord !", url }); return; }
-      catch (e) { if (e && e.name === "AbortError") return; }
-    }
-    try { await navigator.clipboard.writeText(url); toast("Lien copié. Envoyez-le à qui vous voulez."); }
-    catch (e) { prompt("Copiez ce lien :", url); }
-  };
   // Image de partage : mêmes règles que le site (portraits en noir et blanc, couleurs réservées aux thèmes).
   const loadImg = src => new Promise(res => { const im = new Image(); im.onload = () => res(im); im.onerror = () => res(null); im.src = src; });
   async function drawFace(x, c, cx, cy, r) {
@@ -2363,6 +2483,338 @@ footer p { max-width: none; }
 
   $("edit").onclick = () => { state.idx = 0; save(); renderQ(true); show("v-q"); };
   $("restart").onclick = () => { wipe(); state = fresh(); resumeLabel(); $("friendBanner").hidden = true; show("v-intro"); };
+
+  // ---------- Le défi entre proches ----------
+  // Le lien contient les réponses de la personne qui lance le défi (r), son prénom facultatif (n) et, quand c'est
+  // une réponse à un défi, ses paris sur vos réponses (g). Rien n'est envoyé sur un serveur.
+  // Neutralité : le jeu porte sur deux personnes, jamais sur un camp ; les paliers parlent d'accord, pas de bord.
+  const DF_N = 10, NAME_KEY = "avote-nom", BOARD_KEY = "avote-defis";
+  const myName = () => { try { return cleanName(localStorage.getItem(NAME_KEY)); } catch (e) { return ""; } };
+  const setMyName = v => { try { localStorage.setItem(NAME_KEY, cleanName(v)); } catch (e) {} };
+  const cap = t => t.charAt(0).toUpperCase() + t.slice(1);
+  const nmOf = f => (f && f.n) || "votre proche";
+  const deN = n => (/^[aeiouyhàâäéèêëîïôöùûü]/i.test(n) ? "d'" : "de ") + n; // « d'Alex », « de Camille »
+  const shortN = n => n.length > 11 ? n.slice(0, 10) + "…" : n;
+  const fmtPts = x => String(x).replace(".", ",");
+  const nMine = () => Q.filter(q => isNum(state.answers[q.id])).length;
+  const myDone = () => nMine() >= MIN_ANSWERS;
+  // Pari exact : 1 point ; à un cran près : un demi-point.
+  const near = (g, t) => !isNum(g) || !isNum(t) ? 0 : g === t ? 1 : Math.abs(g - t) === 1 ? .5 : 0;
+  function guessScore(g, truth) {
+    const ids = Q.filter(q => g && isNum(g[q.id]) && isNum(truth[q.id])).map(q => q.id);
+    return ids.length ? { s: ids.reduce((t, id) => t + near(g[id], truth[id]), 0) / ids.length, n: ids.length } : null;
+  }
+  // Même calcul que pour les candidats : 100 % pour des réponses identiques, 25 points de moins par cran d'écart.
+  function accordOf(a, b) {
+    const qs = Q.filter(q => isNum(a[q.id]) && isNum(b[q.id]));
+    return qs.length ? { s: qs.reduce((t, q) => t + 1 - Math.abs(a[q.id] - b[q.id]) / 4, 0) / qs.length, qs } : null;
+  }
+  const accTier = x => x >= .85 ? "Sur la même longueur d'onde" : x >= .7 ? "Souvent d'accord" : x >= .55 ? "Ça se discute" : x >= .4 ? "Débats animés en perspective" : "Le prochain repas de famille promet";
+  const knowTier = (x, n) => x >= .9 ? `Vous lisez dans les pensées ${deN(n)}` : x >= .7 ? `Vous connaissez bien ${n}` : x >= .5 ? `Vous connaissez plutôt bien ${n}` : x >= .3 ? `${cap(n)} garde quelques mystères` : `${cap(n)} vous a bien surpris`;
+  const knownTier = (x, n) => x >= .9 ? `${cap(n)} lit dans vos pensées` : x >= .7 ? `${cap(n)} vous connaît bien` : x >= .5 ? `${cap(n)} vous connaît plutôt bien` : x >= .3 ? "Vous gardez quelques mystères" : `Vous avez bien surpris ${n}`;
+  const numBox = (cls, lab, x, t) => `<div class="${cls}"><span class="dlab">${lab}</span><span class="dbig"><span data-to="${pct(x)}">${pct(x)}</span><small> %</small></span><span class="t">${esc(t)}</span></div>`;
+  function countUp(root) {
+    if (reduced) return;
+    root.querySelectorAll(".dbig [data-to]").forEach(el => {
+      const to = Number(el.dataset.to); if (!to) return;
+      let k = 0; const step = Math.max(1, Math.round(to / 24)); el.textContent = "0";
+      const t = setInterval(() => { k = Math.min(to, k + step); el.textContent = k; if (k >= to) clearInterval(t); }, 32);
+    });
+  }
+  // Les 10 affirmations du défi : parmi celles où la personne a donné un avis, d'abord celles de la version express.
+  function chIds(a) {
+    const ok = new Set(Q.filter(q => isNum(a[q.id])).map(q => q.id));
+    if (ok.size < 3) return null;
+    const pref = expressIds().filter(id => ok.has(id));
+    return shuffle(pref.concat(shuffle([...ok].filter(id => !pref.includes(id)))).slice(0, DF_N));
+  }
+
+  // Liens et partage
+  function defiUrl(g) {
+    const p = new URLSearchParams();
+    p.set("r", encode(state.answers));
+    const n = myName(); if (n) p.set("n", n);
+    if (g) p.set("g", encode(g));
+    return base() + "defi/#" + p.toString();
+  }
+  const defiText = () => `Je te défie sur « A voté ! » : devine mes réponses sur ${Math.min(DF_N, nMine())} grands sujets de la présidentielle 2027. Tu me connais vraiment ? Et sommes-nous d'accord ?`;
+  const sendDefi = () => shareUrl(defiUrl(), defiText(), "Lien du défi copié. Collez-le dans un message à vos proches.");
+  $("duelBtn").onclick = sendDefi;
+  $("copyLink").onclick = sendDefi;
+  function bindNames(root) {
+    root.querySelectorAll(".myname").forEach(i => {
+      if (document.activeElement !== i) i.value = myName();
+      i.oninput = () => { setMyName(i.value); document.querySelectorAll(".myname").forEach(o => { if (o !== i) o.value = i.value; }); };
+      i.onchange = () => { i.value = myName(); };
+      i.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); const b = i.closest(".dc2, .dact").querySelector(".btn"); if (b) b.click(); } };
+    });
+  }
+  function focusDuel() {
+    const d = $("duel");
+    if (d.hidden) return;
+    d.scrollIntoView({ block: "center", behavior: reduced ? "auto" : "smooth" });
+    d.classList.remove("want"); void d.offsetWidth; d.classList.add("want");
+    const i = d.querySelector(".myname");
+    if (i && !coarse) try { i.focus({ preventScroll: true }); } catch (e) {}
+  }
+
+  // Tableau « Qui vous connaît le mieux ? » : gardé dans ce navigateur seulement.
+  function loadBoard() { try { const b = JSON.parse(localStorage.getItem(BOARD_KEY)); return Array.isArray(b) ? b.filter(e => e && typeof e.k === "string").slice(0, 30) : []; } catch (e) { return []; } }
+  function recordBoard(f) {
+    const b = loadBoard(), k = (f.n || "") + "|" + encode(f.a), old = b.find(e => e.k === k) || {};
+    const ac = accordOf(f.a, state.answers), tg = f.g ? guessScore(f.g, state.answers) : null, mg = f.mg ? guessScore(f.mg, f.a) : null;
+    const e = { k, n: cleanName(f.n), acc: ac ? ac.s : null, them: tg ? tg.s : (isNum(old.them) ? old.them : null), me: mg ? mg.s : (isNum(old.me) ? old.me : null), t: Date.now() };
+    try { localStorage.setItem(BOARD_KEY, JSON.stringify([e, ...b.filter(x => x.k !== k)].slice(0, 30))); } catch (err) {}
+  }
+  function renderBoard() {
+    const b = loadBoard().filter(e => isNum(e.them) || isNum(e.me));
+    if (!b.length) { $("board").innerHTML = ""; return; }
+    const anyThem = b.some(e => isNum(e.them));
+    b.sort((x, y) => ((isNum(y.them) ? y.them : -1) - (isNum(x.them) ? x.them : -1)) || (y.t - x.t));
+    $("board").innerHTML = `<h3>${anyThem ? "Qui vous connaît le mieux ?" : "Vos défis relevés"}</h3><ol>${b.slice(0, 8).map(e => {
+      const n = cleanName(e.n) || "Un proche";
+      return `<li><span class="bn">${esc(n)}</span>${isNum(e.them) ? `<span class="bk">${pct(e.them)} %</span>` : ""}<span class="bs">${isNum(e.them) ? `<span>vous connaît à <b>${pct(e.them)} %</b></span>` : ""}${isNum(e.me) ? `<span>votre score sur son défi : <b>${pct(e.me)} %</b></span>` : ""}${isNum(e.acc) ? `<span>d'accord à <b>${pct(e.acc)} %</b></span>` : ""}</span></li>`;
+    }).join("")}</ol>`;
+  }
+
+  // Bannière d'accueil quand un défi attend
+  function pendingBanner() {
+    const f = state.friend, on = !!(f && f.a && !f.mg);
+    $("friendBanner").hidden = !on;
+    if (!on) return;
+    const ok = !!chIds(f.a);
+    $("friendBannerTxt").innerHTML = `<b>${f.n ? esc(f.n) + " vous a lancé un défi." : "Un proche vous a lancé un défi."}</b> ${ok ? "Devinez ses réponses, puis découvrez sur quels sujets vous êtes d'accord." : "Répondez à votre tour : à la fin, vous verrez sur quels sujets vous êtes d'accord."}`;
+    $("friendBannerGo").hidden = !ok;
+  }
+  $("friendBannerGo").onclick = () => { const f = state.friend; if (f && f.a) startDefi({ a: f.a, n: f.n, g: f.g }); };
+  $("toDefi").onclick = () => {
+    if (myDone()) { state.wantDefi = true; showResults(true); return; }
+    const f = state.friend; state = fresh(true); state.friend = f; state.wantDefi = true; save(); renderQ(); show("v-q");
+  };
+
+  const vsHead = inc => `<div class="dfvs" aria-hidden="true"><figure><span class="dfp"><svg class="ico" viewBox="0 0 24 24" style="width:44%;height:44%"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.4 4.2-6.8 8-6.8s7 2.4 8 6.8"/></svg></span><figcaption>Vous</figcaption></figure><span class="dfx">VS</span><figure><span class="dfp them">${esc(inc.n ? initials(inc.n) : "?")}</span><figcaption>${esc(inc.n || "Votre proche")}</figcaption></figure></div>`;
+  function renderDefiIntro(inc) {
+    const N = chIds(inc.a).length, n = nmOf(inc);
+    $("dfStage").innerHTML = `<div class="dfintro">${vsHead(inc)}
+      <h1 id="t-defi">${inc.n ? `${esc(inc.n)} vous défie !` : "Un proche vous défie !"}</h1>
+      <p class="lead">Devinez l'avis ${esc(deN(n))} sur ${N} grands sujets de la présidentielle 2027. Puis découvrez si vous êtes d'accord, et quel candidat est le plus proche de vos idées.</p>
+      <ol class="dfsteps"><li>Donnez votre avis sur chaque affirmation.</li><li>Devinez la réponse ${esc(deN(n))}.</li><li>Découvrez votre score de complicité et votre taux d'accord.</li></ol>
+      <div class="actions"><button class="btn" id="dfGo">Relever le défi <span class="bt">2 min</span></button><button class="btn ghost" id="dfLater">Plus tard</button></div>
+      <p class="small">Les réponses ${esc(deN(n))} sont contenues dans le lien. Rien n'est envoyé sur un serveur.</p></div>`;
+    $("dfGo").onclick = () => startDefi(inc);
+    $("dfLater").onclick = () => { state.friend = { a: inc.a, n: inc.n || "", g: inc.g || null }; save(); pendingBanner(); resumeLabel(); show("v-intro"); };
+  }
+  // Retour d'un défi : la personne a deviné vos réponses et vous renvoie son score.
+  function renderDefiReply(inc) {
+    const n = nmOf(inc), tg = guessScore(inc.g, state.answers), ac = accordOf(inc.a, state.answers);
+    const same = state.friend && state.friend.a && encode(state.friend.a) === encode(inc.a);
+    state.friend = { a: inc.a, n: inc.n || "", g: inc.g, mg: same ? state.friend.mg || null : null };
+    save(); recordBoard(state.friend);
+    const canPlay = !state.friend.mg && chIds(inc.a);
+    $("dfStage").innerHTML = `<div class="dfintro">${vsHead(inc)}
+      <h1 id="t-defi">${esc(cap(n))} a relevé votre défi !</h1>
+      <div class="dnums">${tg ? numBox("hl", "Complicité", tg.s, knownTier(tg.s, n)) : ""}${ac ? numBox("", "Accord", ac.s, accTier(ac.s)) : ""}</div>
+      ${canPlay ? `<p class="lead" style="margin:20px auto 0">À votre tour : devinez ses réponses, et voyez qui connaît le mieux l'autre.</p>` : ""}
+      <div class="actions">${canPlay ? `<button class="btn" id="dfGo">Deviner à mon tour <span class="bt">2 min</span></button>` : ""}<button class="btn${canPlay ? " ghost" : ""}" id="dfSee">Voir le détail</button></div></div>`;
+    if (canPlay) $("dfGo").onclick = () => startDefi(inc);
+    $("dfSee").onclick = () => showResults(true);
+    countUp($("dfStage"));
+  }
+  function openIncoming(inc) {
+    if (inc.g && myDone()) { renderDefiReply(inc); show("v-defi"); if (!reduced) announce(["Défi relevé !"]); return; }
+    if (chIds(inc.a)) { renderDefiIntro(inc); show("v-defi"); return; }
+    state.friend = { a: inc.a, n: inc.n || "" }; save(); pendingBanner();
+  }
+
+  // Le jeu : pour chaque affirmation, votre avis, puis votre pari sur sa réponse, puis la révélation.
+  let dg = null;
+  function startDefi(inc) {
+    const ids = chIds(inc.a);
+    if (!ids) return;
+    const mine = {};
+    ids.forEach(id => { const v = state.answers[id]; if (isNum(v) || v === SKIP) mine[id] = v; });
+    dg = { inc, ids, i: 0, mine, guess: {}, pts: 0, streak: 0, step: ids[0] in mine ? "guess" : "me" };
+    $("friendBanner").hidden = true;
+    renderDefi("enter");
+    show("v-defi");
+    announce(["C'est parti !"]);
+  }
+  function renderDefi(fx = "") {
+    const { ids, i, step, inc } = dg, qid = ids[i], q = QBY[qid], n = nmOf(inc);
+    const mine = dg.mine[qid], g = dg.guess[qid], truth = inc.a[qid], rv = step === "reveal", p = rv ? near(g, truth) : 0;
+    const played = rv ? i + 1 : i;
+    const bar = ids.map((id, k) => `<i class="${k < played ? ["miss", "near", "hit"][near(dg.guess[id], inc.a[id]) * 2] : k === i ? "cur" : ""}"></i>`).join("");
+    const chips = v => (mine === v && step !== "me" ? `<span class="chipv">Vous</span>` : "")
+      + (rv && truth === v ? `<span class="chipv them">${esc(shortN(cap(n)))}</span>` : "")
+      + (rv && g === v && g !== truth ? `<span class="chipv bet">Votre pari</span>` : "");
+    const ask = step === "me" ? `<span><b>Votre avis ?</b></span>`
+      : step === "guess" ? `<span><b>Et ${esc(n)} ?</b> Devinez sa réponse.</span>${dg.mine[qid] !== undefined ? `<button class="linkbtn" id="dfChange">Changer mon avis</button>` : ""}`
+      : `<span>${isNum(mine) ? `Votre avis : <b>${esc(USER_LABEL[mine])}</b>` : "Vous n'avez pas donné d'avis."}</span>`;
+    let out = "";
+    if (rv) {
+      const d = isNum(mine) ? Math.abs(mine - truth) : null;
+      const rel = d === null ? "" : d === 0 ? " Vous êtes du même avis." : d === 1 ? " Vos avis sont proches." : d === 2 ? " Vos avis divergent." : " Vos avis s'opposent.";
+      out = `<div class="dfout"><div><span class="dfst${p ? "" : " miss"}">${p === 1 ? "Dans le mille !" : p ? "Pas loin !" : "Raté !"}</span><p>${esc(cap(n))} a répondu « ${esc(USER_LABEL[truth])} ».${rel}</p></div>
+        <button class="btn" id="dfNext">${i < ids.length - 1 ? "Affirmation suivante" : "Voir le verdict"}</button></div>`;
+    }
+    const cardFx = fx === "enter" && !reduced ? " enter" : fx === "reveal" && !reduced ? (p ? " hit" : " miss") : "";
+    $("dfStage").innerHTML = `<div class="dfhud"><h1 id="t-defi">Le défi ${esc(deN(n))}</h1><span class="dfsc${fx === "reveal" && p ? " bump" : ""}">Complicité ${fmtPts(dg.pts)} / ${played}</span></div>
+      <div class="dfbar" aria-hidden="true">${bar}</div>
+      <article class="card${cardFx}" id="dfCard" style="--tc:${tColor(q.theme)}">
+        <div class="band"><span class="tn">${tIcon(q.theme)}<span>${esc(THEMES[q.theme].nom)}</span></span><span class="count">${i + 1} / ${ids.length}</span></div>
+        <div class="body"><p class="statement">${esc(q.texte)}</p>
+          <div class="dfask${fx === "step" && !reduced ? " pop" : ""}" aria-live="polite">${ask}</div>
+          <div class="scale${rv ? " rv" : ""}" id="dfScale">${SCALE.map((s, k) => `<button class="opt${rv && truth === s.v ? " truth" : ""}${rv && g === s.v && g !== truth ? " bet" : ""}" data-v="${s.v}" aria-pressed="${step === "me" && mine === s.v}"${rv ? " disabled" : ""}>
+            <span class="dotbox"><span class="dot${s.ring ? " ring" : ""}" style="width:${s.size}px;height:${s.size}px"></span></span><span>${s.label}</span><span class="chips">${chips(s.v)}</span>${rv ? "" : `<span class="k" aria-hidden="true">${k + 1}</span>`}</button>`).join("")}</div>
+          ${step === "me" ? `<button class="skipbtn dfskip" id="dfSkip">Sans avis</button>` : ""}
+          <div aria-live="polite">${out}</div>
+        </div></article>`;
+    $("dfScale").querySelectorAll(".opt").forEach(b => b.onclick = () => dfPick(Number(b.dataset.v)));
+    if ($("dfSkip")) $("dfSkip").onclick = () => dfPick(SKIP);
+    if ($("dfChange")) $("dfChange").onclick = () => { dg.step = "me"; renderDefi("step"); };
+    if ($("dfNext")) {
+      $("dfNext").onclick = dfNext;
+      try { $("dfNext").focus({ preventScroll: true }); } catch (e) {}
+      const r = $("dfNext").getBoundingClientRect();
+      if (r.bottom > innerHeight - 8) $("dfNext").scrollIntoView({ block: "end", behavior: reduced ? "auto" : "smooth" });
+    }
+  }
+  function dfPick(v) {
+    if (!dg || dg.step === "reveal") return;
+    const qid = dg.ids[dg.i];
+    if (dg.step === "me") { dg.mine[qid] = v; dg.step = "guess"; renderDefi("step"); return; }
+    if (!isNum(v)) return;
+    dg.guess[qid] = v;
+    const p = near(v, dg.inc.a[qid]);
+    dg.pts += p; dg.streak = p === 1 ? dg.streak + 1 : 0;
+    dg.step = "reveal";
+    renderDefi("reveal");
+    if (dg.streak >= 3) announce([`${dg.streak} d'affilée !`]);
+    try { if (coarse && navigator.vibrate && navigator.userActivation && navigator.userActivation.isActive) navigator.vibrate(p === 1 ? [12, 40, 12] : p ? 10 : 35); } catch (e) {}
+  }
+  function dfNext() {
+    if (!dg) return;
+    if (dg.i < dg.ids.length - 1) {
+      dg.i++; dg.step = dg.ids[dg.i] in dg.mine ? "guess" : "me";
+      renderDefi("enter");
+      const r = $("dfStage").getBoundingClientRect();
+      if (r.top < 0) window.scrollTo({ top: window.scrollY + r.top - 100, behavior: reduced ? "auto" : "smooth" });
+    } else finishDefi();
+  }
+  function finishDefi() {
+    const { inc, ids, mine, guess } = dg;
+    if (!Object.keys(state.answers).length) { const f = state.friend; state = fresh(true); state.friend = f; state.order = orderOf(ids); }
+    ids.forEach(id => { if (id in mine) state.answers[id] = mine[id]; if (!state.order.includes(id)) state.order.push(id); });
+    state.friend = { a: inc.a, n: inc.n || "", g: inc.g || null, mg: guess };
+    state.idx = state.order.length - 1;
+    save(); recordBoard(state.friend);
+    const s = dg.pts / ids.length; dg = null;
+    resumeLabel();
+    announce([s >= .7 ? "Bien joué !" : s >= .5 ? "Pas mal !" : "Surprise !"], s >= .5 ? "good" : "bad");
+    showResults(false);
+  }
+  document.addEventListener("keydown", e => {
+    if (!dg || !$("v-defi").classList.contains("on") || e.metaKey || e.ctrlKey || e.altKey || e.target.closest("input, textarea")) return;
+    if (e.key >= "1" && e.key <= "5" && dg.step !== "reveal") dfPick(SCALE[Number(e.key) - 1].v);
+    else if (e.key === "0" && dg.step === "me") dfPick(SKIP);
+  });
+
+  // Résultat du défi, en tête de la page de résultats
+  function renderFriend() {
+    const f = state.friend;
+    if (!f || !f.a) return;
+    const n = nmOf(f), N = esc(cap(n)), ac = accordOf(f.a, state.answers);
+    if (!ac || ac.qs.length < 3) return;
+    const mg = f.mg ? guessScore(f.mg, f.a) : null, tg = f.g ? guessScore(f.g, state.answers) : null;
+    const me = id => state.answers[id], diff = q => Math.abs(f.a[q.id] - me(q.id));
+    const close = ac.qs.filter(q => diff(q) === 0).sort((x, y) => Math.abs(me(y.id)) - Math.abs(me(x.id)))[0];
+    const far = ac.qs.filter(q => diff(q) >= 2).sort((x, y) => diff(y) - diff(x))[0];
+    const L = leaders(scoreOn(f.a, { themes: [], boost: [] }, Q).res);
+    const row = q => `<li><p>${esc(q.texte)}</p><span class="sr">Vous : ${esc(USER_LABEL[me(q.id)])}. ${N} : ${esc(USER_LABEL[f.a[q.id]])}.</span><div class="mini" aria-hidden="true">${SCALE.map(s => {
+      const a = me(q.id) === s.v, b = f.a[q.id] === s.v;
+      return `<span class="${a || b ? "on" : ""}" title="${esc(s.label)}">${a ? `<span class="chipv">Vous</span>` : ""}${b ? `<span class="chipv them">${esc(shortN(cap(n)))}</span>` : ""}</span>`;
+    }).join("")}</div></li>`;
+    const duelLine = mg && tg ? `<p class="small" style="text-align:center;margin:12px auto 0">${mg.s > tg.s ? `Avantage pour vous : vous devinez mieux ${esc(n)} que l'inverse.` : mg.s < tg.s ? `Avantage ${esc(deN(n))} : ${esc(n)} vous devine mieux que l'inverse.` : "Égalité parfaite : vous vous devinez aussi bien dans les deux sens."}</p>` : "";
+    $("friendRes").innerHTML = `<section class="dres" aria-labelledby="dresT">
+      <h2 class="dhead" id="dresT"><span>Vous</span><span class="dfx" aria-hidden="true">VS</span><span class="sr">et</span><span>${N}</span></h2>
+      <div class="dnums">${mg ? numBox("hl", "Votre complicité", mg.s, knowTier(mg.s, n)) : ""}${tg ? numBox(mg ? "" : "hl", `Complicité ${esc(deN(n))}`, tg.s, knownTier(tg.s, n)) : ""}${numBox(mg || tg ? "" : "hl", "Votre accord", ac.s, accTier(ac.s))}</div>
+      ${duelLine}
+      <div class="dtopics">
+        ${close ? `<div class="dt"><b>Le sujet qui vous rapproche</b><p>${esc(close.texte)}</p><small>Tous les deux : ${esc(USER_LABEL[me(close.id)])}</small></div>` : `<div class="dt"><b>Le sujet qui vous rapproche</b><p>Aucune réponse identique.</p><small>Vous n'avez jamais répondu exactement la même chose.</small></div>`}
+        ${far ? `<div class="dt far"><b>Le sujet qui fâche</b><p>${esc(far.texte)}</p><small>Vous : ${esc(USER_LABEL[me(far.id)])}<br>${N} : ${esc(USER_LABEL[f.a[far.id]])}</small></div>` : `<div class="dt"><b>Aucun sujet qui fâche</b><p>Jamais plus d'un cran d'écart entre vous.</p></div>`}
+      </div>
+      <details class="dall"><summary>Vos ${ac.qs.length} réponses côte à côte</summary><div class="mini-l" aria-hidden="true"><span>Tout à fait d'accord</span><span>Pas du tout d'accord</span></div><ul class="dlist">${ac.qs.slice().sort((x, y) => diff(y) - diff(x)).map(row).join("")}</ul></details>
+      <p class="small dcand">${L.group.length > 1 ? "Les candidats les plus proches des idées" : "Le candidat le plus proche des idées"} ${esc(deN(n))} : <b>${L.group.map(r => esc(r.c.nom)).join(", ")}</b>.</p>
+      <div class="dact">
+        <label class="nmin">Votre prénom <small>facultatif</small><input class="myname" maxlength="20" autocomplete="given-name" spellcheck="false"></label>
+        ${mg ? `<button class="btn" id="dfReply">${f.n ? `Envoyer mon score à ${N}` : "Envoyer mon score"}</button>` : chIds(f.a) ? `<button class="btn" id="dfPlay">Deviner ses réponses</button>` : ""}
+        <button class="btn ghost" id="dfOther">Défier quelqu'un d'autre</button>
+        <button class="btn ghost" id="dfImg">${canShareFile ? "Partager l'image" : "Image du défi"}</button>
+        <button class="linkbtn" id="forgetFriend">Ne plus afficher</button>
+      </div></section>`;
+    bindNames($("friendRes"));
+    if ($("dfReply")) $("dfReply").onclick = () => shareUrl(defiUrl(f.mg),
+      `J'ai relevé ton défi sur « A voté ! » : je te connais à ${pct(mg.s)} % et nous sommes d'accord à ${pct(ac.s)} %. Regarde le détail, et devine mes réponses à ton tour :`,
+      `Lien copié. Envoyez-le à ${cap(n)}.`);
+    if ($("dfPlay")) $("dfPlay").onclick = () => startDefi({ a: f.a, n: f.n, g: f.g });
+    $("dfOther").onclick = sendDefi;
+    $("dfImg").onclick = () => defiImage(f, ac, mg, tg, far);
+    $("forgetFriend").onclick = () => { state.friend = null; save(); $("friendRes").innerHTML = ""; };
+    countUp($("friendRes"));
+  }
+
+  // Image du défi : aucun candidat, seulement les deux scores et le sujet qui fâche.
+  async function defiImage(f, ac, mg, tg, far) {
+    try { await Promise.all(['800 80px "Bricolage Grotesque"', '400 30px "Atkinson Hyperlegible Next"', '700 30px "Atkinson Hyperlegible Next"'].map(t => document.fonts.load(t))); } catch (e) {}
+    const W = 1080, H = 1350, cv = document.createElement("canvas"); cv.width = W; cv.height = H;
+    const x = cv.getContext("2d");
+    const F = (w, z) => `${w} ${z}px "Atkinson Hyperlegible Next", system-ui, sans-serif`;
+    const DF = z => `800 ${z}px "Bricolage Grotesque", system-ui, sans-serif`;
+    const INK = "#1E1B33", GR = "#57546B", YEL = "#FFE27A";
+    const fit = (txt, font, z, max) => { x.font = font(z); while (x.measureText(txt).width > max && z > 20) { z -= 2; x.font = font(z); } return z; };
+    const wrap = (txt, max) => { const out = []; let line = ""; for (const w of txt.split(" ")) { const t = line ? line + " " + w : w; if (x.measureText(t).width > max && line) { out.push(line); line = w; } else line = t; } if (line) out.push(line); return out; };
+    const box = (bx, by, bw, bh, fill) => { x.fillStyle = INK; x.beginPath(); x.roundRect(bx + 10, by + 10, bw, bh, 22); x.fill(); x.fillStyle = fill; x.beginPath(); x.roundRect(bx, by, bw, bh, 22); x.fill(); x.lineWidth = 5; x.strokeStyle = INK; x.stroke(); };
+    x.fillStyle = "#F4F3F8"; x.fillRect(0, 0, W, H);
+    ["#F4A62A", "#22A196", "#58B555", "#4C7DF0", "#9A67E3", "#F0657A"].forEach((c, i) => { x.fillStyle = c; x.fillRect(i * W / 6, 0, W / 6 + 1, 18); });
+    x.fillStyle = INK; x.font = DF(46); x.fillText("A voté !", 80, 112);
+    x.fillStyle = GR; x.font = F(400, 34); x.fillText("Le défi entre proches", 80, 196);
+    const me = myName() || "Moi", them = cleanName(f.n) || "Mon proche";
+    const title = `${me} VS ${them}`;
+    fit(title, DF, 92, W - 160); x.fillStyle = INK; x.fillText(title, 80, 300);
+    const rows = [];
+    if (mg) rows.push({ v: mg.s, lab: `Je connais ${them} à`, sub: "score de complicité", fill: YEL });
+    if (tg) rows.push({ v: tg.s, lab: `${them} me connaît à`, sub: "score de complicité", fill: rows.length ? "#FFFFFF" : YEL });
+    rows.push({ v: ac.s, lab: "Nous sommes d'accord à", sub: accTier(ac.s), fill: rows.length ? "#FFFFFF" : YEL });
+    let y = 360;
+    const bh = rows.length === 3 ? 170 : 200;
+    for (const r of rows) {
+      box(80, y, W - 170, bh, r.fill);
+      x.fillStyle = INK; x.font = DF(bh === 200 ? 120 : 104);
+      const num = pct(r.v) + " %"; x.fillText(num, 120, y + bh / 2 + (bh === 200 ? 42 : 36));
+      const nx = 120 + x.measureText(num).width + 40, maxw = W - 170 + 80 - nx - 30;
+      x.fillStyle = INK; fit(r.lab, z => F(700, z), 38, maxw); x.fillText(r.lab, nx, y + bh / 2 - 6);
+      x.fillStyle = GR; fit(r.sub, z => F(400, z), 32, maxw); x.fillText(r.sub, nx, y + bh / 2 + 40);
+      y += bh + 34;
+    }
+    if (far) {
+      y += 46;
+      x.fillStyle = GR; x.font = F(700, 32); x.fillText("Notre sujet qui fâche", 80, y);
+      x.fillStyle = INK; x.font = DF(46);
+      const lines = wrap(far.texte, W - 160).slice(0, 3);
+      lines.forEach((l, i) => x.fillText(i === 2 && wrap(far.texte, W - 160).length > 3 ? l + "…" : l, 80, y + 64 + i * 56));
+    }
+    x.fillStyle = GR; x.font = F(400, 28); x.fillText("Outil indépendant et gratuit. Ce n'est pas une consigne de vote.", 80, H - 130);
+    x.fillStyle = INK; x.font = F(700, 34); x.fillText("Défiez vos proches : " + (location.host || "A voté !"), 80, H - 76);
+    if (canShareFile) {
+      try {
+        const blob = await new Promise(r => cv.toBlob(r, "image/png"));
+        await navigator.share({ files: [new File([blob], "defi-a-vote.png", { type: "image/png" })], title: "A voté !" });
+        return;
+      } catch (e) { if (e && e.name === "AbortError") return; }
+    }
+    const a = document.createElement("a"); a.download = "defi-a-vote.png"; a.href = cv.toDataURL("image/png"); a.click();
+  }
+
 
   // ---------- Méthode ----------
   const fmtDate = d => new Date(d).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
@@ -2538,7 +2990,9 @@ footer p { max-width: none; }
 
   // Liens directs : #c=<candidat> (fiche), #q=<affirmation> (qui pense quoi), #v=candidats|methode|express.
   const dc = params.get("c"), dq = params.get("q"), dv = params.get("v");
-  if (!incomingFriend) {
+  if (incoming) openIncoming(incoming);
+  else {
+    pendingBanner();
     if (dc && CANDS.some(c => c.id === dc)) { renderCand(dc); show("v-cand", { c: dc }); }
     else if (dq && QBY[dq]) { const i = qqOrder().indexOf(dq); renderQQ(i); show("v-qq", { qi: i }); }
     else if (dv === "candidats") openCands();
