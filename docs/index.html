@@ -822,6 +822,84 @@ header.top.scrolled { background: color-mix(in srgb, var(--sheet) 86%, transpare
 @media (max-width: 680px) { .nl span { display: none; } .nl { padding: 10px; } .brand { font-size: 1.18rem; } .brand .logo { width: 34px; height: 34px; } }
 @media (max-width: 430px) { .byear { display: none; } .hcta.on { max-width: 0; padding-left: 0; padding-right: 0; border-width: 0; opacity: 0; pointer-events: none; } header.top { top: 8px; } }
 
+/* ======================================================================
+   Néo-brutal ludique : traits d'encre épais, ombres franches décalées,
+   aplats de couleur, boutons qui s'enfoncent. Couleurs = thèmes uniquement.
+   ====================================================================== */
+:root { --line: #1E1B33; --hard: 4px 4px 0 var(--line); --hard-lg: 7px 7px 0 var(--line); --shadow: var(--hard); --shadow-lg: var(--hard-lg); --bw: 2.5px; }
+:root[data-theme="dark"] { --line: #ECE9F7; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --line: #ECE9F7; } }
+:root[data-theme="dark"] { --shadow: var(--hard); --shadow-lg: var(--hard-lg); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --shadow: var(--hard); --shadow-lg: var(--hard-lg); } }
+
+/* Cartes */
+.card, .verdict, .ranking, .themes-res li, .bf, .duel, .xcard, .hcard, .tryit, .faces, .promises li, .ccard, .plist, .qqcard, .vsbar,
+.refine, .hres, .hpick, .proof, .embed, .formula, .tablewrap, .btcard, .btend, .friend, .theme, .banner, .cstatut, .sumgrid > div, .tie {
+  border: var(--bw) solid var(--line); box-shadow: var(--hard); }
+.card, .verdict, .tryit, .qqcard, .btcard, .btend, .hres { box-shadow: var(--hard-lg); }
+.card, .qqcard, .btcard, .tryit { border-radius: 18px; }
+.verdict, .btend, .hres { border-radius: 20px; }
+.ranking, .plist, .duel, .xcard, .hcard, .faces, .promises li, .ccard, .themes-res li, .bf, .vsbar, .refine, .hpick, .proof, .embed, .formula, .tablewrap, .friend, .theme { border-radius: 16px; }
+.tie { border-style: dashed; }
+.sumgrid > div { box-shadow: none; }
+.tryit { border-top: 10px solid var(--tc); }
+.plist, .themes-res li { border-top: 10px solid var(--c); }
+.deck .ghost-card { border: var(--bw) solid var(--line); box-shadow: none; border-radius: 18px; }
+.band { border-bottom: var(--bw) solid var(--line); background: color-mix(in srgb, var(--tc) 30%, var(--sheet)); }
+.band .tn { background: var(--sheet); border: 2px solid var(--line); border-radius: 999px; padding: 3px 12px 3px 8px; }
+
+/* Aplats de couleur (pastels des thèmes) */
+.promises li, .hcard, .xcard, .bf, .themes-res li { background: color-mix(in srgb, var(--c) 26%, var(--sheet)); }
+.bf.far { background: var(--sheet); }
+.theme { background: color-mix(in srgb, var(--c) 14%, var(--sheet)); box-shadow: 3px 3px 0 var(--line); transition: transform .1s, box-shadow .1s, background .15s; }
+.theme:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--line); }
+.theme[aria-pressed="true"] { border-color: var(--line); background: color-mix(in srgb, var(--c) 45%, var(--sheet)); transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--line); }
+.promises .pi, .hcard .pi, .xcard .pi, .theme .ti, .tsec h2 .ti { border: 2px solid var(--line); box-shadow: 2px 2px 0 var(--line); }
+
+/* Boutons : ils s'enfoncent */
+.btn { border: var(--bw) solid var(--line); box-shadow: var(--hard); transition: transform .1s ease, box-shadow .1s ease, background .15s; }
+.btn:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--line); }
+.btn:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--line); }
+.btn.ghost { background: var(--sheet); border-color: var(--line); }
+.btn.ghost:hover { border-color: var(--line); }
+.hcta { box-shadow: none; }
+.hcta.on { box-shadow: 3px 3px 0 var(--line); }
+
+/* Réponses */
+.opt { border: var(--bw) solid var(--line); border-radius: 14px; box-shadow: var(--hard); transition: transform .1s ease, box-shadow .1s ease, background .15s; }
+.tryit .opt { border-color: var(--line); box-shadow: var(--hard); }
+.opt:hover { border-color: var(--line); transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--line); }
+.opt[aria-pressed="true"], .opt.picked { border-color: var(--line); background: color-mix(in srgb, var(--tc) 45%, var(--sheet)); transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--line); animation: none; }
+.skipbtn { border-width: var(--bw); }
+
+/* Petits éléments */
+.chip, .pill, .boost, .search, .select, .fresh, .ctx-btn { border: 2px solid var(--line); }
+.pill, .boost { box-shadow: 2px 2px 0 var(--line); }
+a.pill:hover, button.pill:hover { box-shadow: 3px 3px 0 var(--line); transform: translate(-1px, -1px); }
+.chip[aria-pressed="true"], .boost[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--line); }
+.search:focus, .select:focus { border-color: var(--line); box-shadow: 3px 3px 0 var(--line); }
+.ccard:hover { box-shadow: 6px 6px 0 var(--line); transform: translate(-2px, -2px); }
+.xcard:hover, button.hcard:hover, .faces:hover { box-shadow: 6px 6px 0 var(--line); transform: translate(-2px, -2px); }
+.ccard .match { border: 2px solid var(--line); }
+.avatar { box-shadow: 0 0 0 2px var(--line); }
+.faces .stack .avatar { box-shadow: 0 0 0 2.5px var(--line); }
+.halo .avatar { box-shadow: 0 0 0 3px var(--sheet), 0 0 0 5px var(--line); }
+.mile { border-width: var(--bw); box-shadow: var(--hard); }
+.toast { border: var(--bw) solid var(--line); box-shadow: var(--hard); }
+.gauge .trk { stroke: color-mix(in srgb, var(--line) 14%, var(--sheet)); }
+.bar { border: 2px solid var(--line); height: 14px; }
+.ranking .cand { border-bottom-width: 2px; border-bottom-color: color-mix(in srgb, var(--line) 18%, transparent); }
+.btc { border-color: var(--line); box-shadow: var(--hard); }
+.btc.ko { border-color: var(--line); }
+.rbtn { border: var(--bw) solid var(--line); box-shadow: 3px 3px 0 var(--line); }
+
+/* En-tête : aplat, trait d'encre, ombre franche */
+header.top { background: var(--sheet); -webkit-backdrop-filter: none; backdrop-filter: none; border: var(--bw) solid var(--line); box-shadow: var(--hard); }
+header.top.scrolled { background: var(--sheet); box-shadow: var(--hard-lg); }
+header.top::before { display: none; }
+.hprog { height: 4px; }
+.nl[aria-current="page"] { box-shadow: 2px 2px 0 color-mix(in srgb, var(--line) 40%, transparent); }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; transition-delay: 0s !important; }
 }

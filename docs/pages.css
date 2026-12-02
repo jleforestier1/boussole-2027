@@ -105,3 +105,22 @@ header.top .logo { width: 36px; height: 36px; border-radius: 11px; }
 header.top .logo svg { width: 23px; height: 23px; }
 header.top .logo svg rect:first-child { fill: var(--c-eco); }
 @media (prefers-reduced-motion: reduce) { header.top::before { animation: none; } }
+/* Néo-brutal ludique (même style que le site) */
+:root { --line: #1E1B33; --hard: 4px 4px 0 var(--line); --hard-lg: 7px 7px 0 var(--line); }
+:root[data-theme="dark"] { --line: #ECE9F7; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --line: #ECE9F7; } }
+header.top { background: var(--sheet); -webkit-backdrop-filter: none; backdrop-filter: none; border: 2.5px solid var(--line); box-shadow: var(--hard); }
+header.top::before { display: none; }
+.cta, .plist, .clist, .card, .aide, .statut { border: 2.5px solid var(--line); box-shadow: var(--hard); border-radius: 16px; }
+.cta { box-shadow: var(--hard-lg); }
+.plist { border-top: 10px solid var(--c); }
+.pill { border: 2px solid var(--line); box-shadow: 2px 2px 0 var(--line); }
+.btn, .btn-ghost { border: 2.5px solid var(--line); box-shadow: var(--hard); transition: transform .1s, box-shadow .1s; }
+.btn:hover, .btn-ghost:hover { transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--line); }
+.btn:active, .btn-ghost:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--line); }
+.card { background: var(--sheet); }
+.card:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--line); }
+.av { box-shadow: 0 0 0 2px var(--line); }
+.cnt { border: 2px solid var(--line); }
+.theme h2::before, .tag::before { border: 2px solid var(--line); }
+.cite { border: 2px solid var(--line); border-left: 6px solid var(--c, var(--line)); border-radius: 10px; }
