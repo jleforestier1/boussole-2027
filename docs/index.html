@@ -1013,6 +1013,12 @@ footer p { max-width: none; }
     </div>
     <ul class="journal" id="journal"></ul>
 
+    <div id="supportSec" hidden>
+      <h2 id="t-support">Soutenir le projet</h2>
+      <p>Le site est gratuit, sans publicité ni traceur, et le restera. Les dons couvrent le nom de domaine et le temps passé à sourcer les positions. Pour préserver la neutralité, aucun don n'est accepté de la part d'un parti, d'un candidat ou d'une équipe de campagne, et les montants reçus seront publiés ici.</p>
+      <p><a class="btn" id="donLink" href="#" target="_blank" rel="noopener noreferrer">Faire un don</a></p>
+    </div>
+
     <h2 id="t-legal">Mentions légales</h2>
     <ul class="legal">
       <li><b>Éditeur</b> : site non professionnel édité par un particulier, sans lien avec un parti, un candidat ou une organisation. Conformément à l'article 6, III, 2 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique, l'éditeur a choisi de ne pas publier son identité ; elle est connue de l'hébergeur et du registre du nom de domaine.</li>
@@ -1988,6 +1994,12 @@ footer p { max-width: none; }
   $("majDate").textContent = fmtDate(D.maj);
   $("freshTxt").textContent = `Données mises à jour le ${fmtDate(D.maj)}`;
   $("fp").textContent = (D.empreinte || "").slice(0, 16);
+  // Dons : section affichée seulement quand un lien est renseigné (plateforme choisie par l'éditeur).
+  const DON_URL = "";
+  if (safeUrl(DON_URL)) {
+    $("supportSec").hidden = false; $("donLink").href = DON_URL;
+    document.querySelector(".flinks").insertAdjacentHTML("beforeend", `<a href="#" data-goto="t-support">Soutenir</a>`);
+  }
   (async () => {
     const J = D.journal || [];
     try {
