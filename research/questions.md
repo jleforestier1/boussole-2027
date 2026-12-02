@@ -44,3 +44,23 @@
 - q23 L'aide active à mourir devrait être autorisée, sous conditions strictes.
 - q24 Le port du voile devrait être interdit dans davantage de lieux (université, compétitions sportives, sorties scolaires…).
 - q25 Les jeunes médecins devraient être obligés de s'installer, pour un temps, dans les zones qui en manquent.
+
+## Version approfondie (16 affirmations supplémentaires, `"avance": true` dans data/questions.json)
+Mêmes règles de codage. À compléter comme les autres : ce sont les clés où il reste le plus de `null`.
+- q26 Les droits de succession devraient être allégés pour la plupart des familles.
+- q27 Les règles de l'assurance chômage devraient être durcies (durée d'indemnisation, conditions d'accès).
+- q28 L'État devrait reprendre le contrôle d'entreprises stratégiques, comme les autoroutes ou l'énergie.
+- q29 Les loyers devraient être encadrés dans toutes les grandes villes.
+- q30 Le droit du sol devrait être supprimé ou restreint.
+- q31 La France devrait pouvoir s'écarter de la Convention européenne des droits de l'homme en matière d'immigration.
+- q32 Les contrôles d'identité devraient donner lieu à la remise d'un récépissé.
+- q33 La fin de la vente des voitures neuves essence et diesel en 2035 doit être maintenue.
+- q34 L'usage des pesticides devrait être davantage restreint, même si les rendements agricoles baissent.
+- q35 Il faut alléger les normes environnementales qui s'appliquent aux agriculteurs.
+- q36 Il faut rétablir un service militaire obligatoire.
+- q37 La France doit respecter les règles budgétaires européennes, quitte à faire d'importantes économies. (Un engagement chiffré à repasser sous 3 % de déficit compte comme « plutôt d'accord ».)
+- q38 Il faut passer à une VIe République. (Une assemblée constituante pour une nouvelle Constitution compte comme « plutôt d'accord ».)
+- q39 Le vote devrait être obligatoire.
+- q40 L'uniforme devrait être obligatoire à l'école.
+- q41 Les écoles privées sous contrat devraient recevoir moins d'argent public.
+Une proposition de simple référendum sur un sujet, sans orientation exprimée, reste `null`.
