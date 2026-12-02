@@ -18,8 +18,7 @@ LABEL = {2: "Tout à fait d'accord", 1: "Plutôt d'accord", 0: "Position nuancé
 ORDER = [2, 1, 0, -1, -2]
 STOP = {"le", "la", "les", "l", "de", "du", "des", "d", "a", "au", "aux", "en", "et", "ou", "un", "une", "devrait", "devraient",
         "etre", "il", "faut", "sur", "pour", "par", "qui", "que", "son", "sa", "ses", "y", "dans", "ne", "pas"}
-FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-         '<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700..800&display=swap" rel="stylesheet">')
+FONTS = '<link rel="stylesheet" href="../fonts/fonts.css">'
 LOGO = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="2" width="7" height="6.5" rx="1" fill="currentColor"/><rect x="3.5" y="9" width="17" height="3.2" rx="1.2" fill="currentColor"/><rect x="5.2" y="12.2" width="13.6" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="2"/></svg>'
 ICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231E1B33'/%3E%3Crect x='12' y='4.5' width='8' height='7.5' rx='1.2' fill='%23F4A62A'/%3E%3Crect x='5.5' y='12.5' width='21' height='4' rx='1.6' fill='%23F4F3F8'/%3E%3Crect x='7.8' y='16.5' width='16.4' height='10' rx='2.6' fill='none' stroke='%23F4F3F8' stroke-width='2.4'/%3E%3C/svg%3E"
 

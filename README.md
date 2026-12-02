@@ -9,6 +9,7 @@ docs/            ← le site publié (statique, aucune dépendance)
   index.html     ← page unique : accueil, thèmes, questions, résultats, méthode
   data.js        ← généré par build.py, ne pas modifier à la main
   img/           ← photos des candidats (Wikimedia Commons, licences libres)
+  fonts/         ← polices hébergées sur le site (SIL Open Font License), aucune requête vers un tiers
   og.png         ← aperçu affiché quand le lien est partagé (généré par tools/og.sh)
   candidats/     ← une page publique par candidat (générée par build.py, lisible sans JavaScript)
   sujets/        ← une page publique par affirmation : qui est pour, qui est contre
