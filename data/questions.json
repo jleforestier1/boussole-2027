@@ -1,37 +1,292 @@
 {
   "themes": [
-    {"id": "eco", "nom": "Économie & travail"},
-    {"id": "immi", "nom": "Immigration & sécurité"},
-    {"id": "eco_logie", "nom": "Écologie & énergie"},
-    {"id": "monde", "nom": "Europe & international"},
-    {"id": "instit", "nom": "Institutions"},
-    {"id": "societe", "nom": "Société & santé"}
+    {
+      "id": "eco",
+      "nom": "Économie & travail"
+    },
+    {
+      "id": "immi",
+      "nom": "Immigration & sécurité"
+    },
+    {
+      "id": "eco_logie",
+      "nom": "Écologie & énergie"
+    },
+    {
+      "id": "monde",
+      "nom": "Europe & international"
+    },
+    {
+      "id": "instit",
+      "nom": "Institutions"
+    },
+    {
+      "id": "societe",
+      "nom": "Société & santé"
+    }
   ],
   "questions": [
-    {"id": "q1", "theme": "eco", "texte": "L'âge légal de départ à la retraite devrait être ramené à 62 ans ou moins.", "aide": "La réforme de 2023 l'a porté progressivement de 62 à 64 ans."},
-    {"id": "q2", "theme": "eco", "texte": "Le SMIC devrait être augmenté nettement, au-delà de la revalorisation automatique.", "aide": "Le SMIC est revalorisé chaque année selon l'inflation et l'évolution des salaires."},
-    {"id": "q3", "theme": "eco", "texte": "Il faut créer ou renforcer un impôt sur les très grandes fortunes.", "aide": "Par exemple un rétablissement de l'ISF ou un impôt plancher sur les plus hauts patrimoines (« taxe Zucman »)."},
-    {"id": "q4", "theme": "eco", "texte": "La priorité budgétaire doit être de réduire fortement la dépense publique, y compris le nombre de fonctionnaires.", "aide": null},
-    {"id": "q5", "theme": "eco", "texte": "Il faut assouplir ou dépasser les 35 heures pour permettre de travailler davantage.", "aide": null},
-    {"id": "q6", "theme": "eco", "texte": "Il faut baisser les impôts et cotisations des entreprises pour soutenir leur compétitivité.", "aide": null},
-    {"id": "q7", "theme": "eco", "texte": "L'État devrait bloquer les prix de produits de première nécessité (alimentation, énergie).", "aide": null},
-    {"id": "q8", "theme": "immi", "texte": "L'immigration devrait être fortement réduite.", "aide": null},
-    {"id": "q9", "theme": "immi", "texte": "L'Aide médicale d'État devrait être supprimée ou limitée aux soins urgents.", "aide": "L'AME prend en charge les soins des étrangers en situation irrégulière résidant en France depuis plus de 3 mois, sous conditions de ressources."},
-    {"id": "q10", "theme": "immi", "texte": "Les Français devraient être prioritaires sur les étrangers pour l'accès au logement social et à certaines aides.", "aide": "Ce principe est souvent appelé « priorité nationale » ou « préférence nationale »."},
-    {"id": "q11", "theme": "immi", "texte": "Les travailleurs sans papiers employés dans les métiers qui recrutent difficilement devraient pouvoir être régularisés.", "aide": null},
-    {"id": "q12", "theme": "immi", "texte": "Il faut instaurer des peines minimales obligatoires pour certains délits.", "aide": "On parle aussi de « peines planchers ». Elles ont existé en France entre 2007 et 2014."},
-    {"id": "q13", "theme": "immi", "texte": "La consommation de cannabis devrait être légalisée et encadrée.", "aide": null},
-    {"id": "q14", "theme": "eco_logie", "texte": "La France doit construire de nouveaux réacteurs nucléaires.", "aide": null},
-    {"id": "q15", "theme": "eco_logie", "texte": "Il faut continuer à développer fortement l'éolien et le solaire.", "aide": null},
-    {"id": "q16", "theme": "eco_logie", "texte": "La lutte contre le changement climatique justifie des règles plus contraignantes (transports, logement, agriculture), même si cela a un coût.", "aide": null},
-    {"id": "q17", "theme": "monde", "texte": "L'Union européenne devrait avoir davantage de compétences, par exemple une défense commune ou un emprunt commun.", "aide": null},
-    {"id": "q18", "theme": "monde", "texte": "La France devrait quitter l'OTAN ou son commandement militaire intégré.", "aide": "La France a réintégré le commandement intégré de l'OTAN en 2009."},
-    {"id": "q19", "theme": "monde", "texte": "La France doit continuer à soutenir militairement l'Ukraine.", "aide": null},
-    {"id": "q20", "theme": "monde", "texte": "Le budget de la défense doit continuer à augmenter fortement.", "aide": null},
-    {"id": "q21", "theme": "instit", "texte": "Il faut instaurer un référendum d'initiative citoyenne (RIC).", "aide": "Un référendum déclenché par une pétition signée par un nombre défini de citoyens."},
-    {"id": "q22", "theme": "instit", "texte": "Les députés devraient être élus à la proportionnelle.", "aide": "Aujourd'hui, ils sont élus au scrutin majoritaire à deux tours, circonscription par circonscription."},
-    {"id": "q23", "theme": "societe", "texte": "L'aide active à mourir devrait être autorisée, sous conditions strictes.", "aide": null},
-    {"id": "q24", "theme": "societe", "texte": "Le port du voile devrait être interdit dans davantage de lieux (université, compétitions sportives, sorties scolaires…).", "aide": null},
-    {"id": "q25", "theme": "societe", "texte": "Les jeunes médecins devraient être obligés d'exercer, pour un temps, dans les zones qui en manquent.", "aide": null}
+    {
+      "id": "q1",
+      "theme": "eco",
+      "texte": "L'âge légal de départ à la retraite devrait être ramené à 62 ans ou moins.",
+      "aide": "La réforme de 2023 l'a porté progressivement de 62 à 64 ans."
+    },
+    {
+      "id": "q2",
+      "theme": "eco",
+      "texte": "Le SMIC devrait être augmenté nettement, au-delà de la revalorisation automatique.",
+      "aide": "Le SMIC est revalorisé chaque année selon l'inflation et l'évolution des salaires."
+    },
+    {
+      "id": "q3",
+      "theme": "eco",
+      "texte": "Il faut créer ou renforcer un impôt sur les très grandes fortunes.",
+      "aide": "Par exemple un rétablissement de l'ISF ou un impôt plancher sur les plus hauts patrimoines (« taxe Zucman »)."
+    },
+    {
+      "id": "q4",
+      "theme": "eco",
+      "texte": "La priorité budgétaire doit être de réduire fortement la dépense publique, y compris le nombre de fonctionnaires.",
+      "aide": null
+    },
+    {
+      "id": "q5",
+      "theme": "eco",
+      "texte": "Il faut assouplir ou dépasser les 35 heures pour permettre de travailler davantage.",
+      "aide": null
+    },
+    {
+      "id": "q6",
+      "theme": "eco",
+      "texte": "Il faut baisser les impôts et cotisations des entreprises pour soutenir leur compétitivité.",
+      "aide": null
+    },
+    {
+      "id": "q7",
+      "theme": "eco",
+      "texte": "L'État devrait bloquer les prix de produits de première nécessité (alimentation, énergie).",
+      "aide": null
+    },
+    {
+      "id": "q8",
+      "theme": "immi",
+      "texte": "L'immigration devrait être fortement réduite.",
+      "aide": null
+    },
+    {
+      "id": "q9",
+      "theme": "immi",
+      "texte": "L'Aide médicale d'État devrait être supprimée ou limitée aux soins urgents.",
+      "aide": "L'AME prend en charge les soins des étrangers en situation irrégulière résidant en France depuis plus de 3 mois, sous conditions de ressources."
+    },
+    {
+      "id": "q10",
+      "theme": "immi",
+      "texte": "Les Français devraient être prioritaires sur les étrangers pour l'accès au logement social et à certaines aides.",
+      "aide": "Ce principe est souvent appelé « priorité nationale » ou « préférence nationale »."
+    },
+    {
+      "id": "q11",
+      "theme": "immi",
+      "texte": "Les travailleurs sans papiers employés dans les métiers qui recrutent difficilement devraient pouvoir être régularisés.",
+      "aide": null
+    },
+    {
+      "id": "q12",
+      "theme": "immi",
+      "texte": "Il faut instaurer des peines minimales obligatoires pour certains délits.",
+      "aide": "On parle aussi de « peines planchers ». Elles ont existé en France entre 2007 et 2014."
+    },
+    {
+      "id": "q13",
+      "theme": "immi",
+      "texte": "La consommation de cannabis devrait être légalisée et encadrée.",
+      "aide": null
+    },
+    {
+      "id": "q14",
+      "theme": "eco_logie",
+      "texte": "La France doit construire de nouveaux réacteurs nucléaires.",
+      "aide": null
+    },
+    {
+      "id": "q15",
+      "theme": "eco_logie",
+      "texte": "Il faut continuer à développer fortement l'éolien et le solaire.",
+      "aide": null
+    },
+    {
+      "id": "q16",
+      "theme": "eco_logie",
+      "texte": "La lutte contre le changement climatique justifie des règles plus contraignantes (transports, logement, agriculture), même si cela a un coût.",
+      "aide": null
+    },
+    {
+      "id": "q17",
+      "theme": "monde",
+      "texte": "L'Union européenne devrait avoir davantage de compétences, par exemple une défense commune ou un emprunt commun.",
+      "aide": null
+    },
+    {
+      "id": "q18",
+      "theme": "monde",
+      "texte": "La France devrait quitter l'OTAN ou son commandement militaire intégré.",
+      "aide": "La France a réintégré le commandement intégré de l'OTAN en 2009."
+    },
+    {
+      "id": "q19",
+      "theme": "monde",
+      "texte": "La France doit continuer à soutenir militairement l'Ukraine.",
+      "aide": null
+    },
+    {
+      "id": "q20",
+      "theme": "monde",
+      "texte": "Le budget de la défense doit continuer à augmenter fortement.",
+      "aide": null
+    },
+    {
+      "id": "q21",
+      "theme": "instit",
+      "texte": "Il faut instaurer un référendum d'initiative citoyenne (RIC).",
+      "aide": "Un référendum déclenché par une pétition signée par un nombre défini de citoyens."
+    },
+    {
+      "id": "q22",
+      "theme": "instit",
+      "texte": "Les députés devraient être élus à la proportionnelle.",
+      "aide": "Aujourd'hui, ils sont élus au scrutin majoritaire à deux tours, circonscription par circonscription."
+    },
+    {
+      "id": "q23",
+      "theme": "societe",
+      "texte": "L'aide active à mourir devrait être autorisée, sous conditions strictes.",
+      "aide": null
+    },
+    {
+      "id": "q24",
+      "theme": "societe",
+      "texte": "Le port du voile devrait être interdit dans davantage de lieux (université, compétitions sportives, sorties scolaires…).",
+      "aide": null
+    },
+    {
+      "id": "q25",
+      "theme": "societe",
+      "texte": "Les jeunes médecins devraient être obligés d'exercer, pour un temps, dans les zones qui en manquent.",
+      "aide": null
+    },
+    {
+      "id": "q26",
+      "theme": "eco",
+      "texte": "Les droits de succession devraient être allégés pour la plupart des familles.",
+      "aide": "Aujourd'hui, chaque enfant peut recevoir 100 000 € de chacun de ses parents sans payer de droits ; au-delà, le taux augmente par tranches.",
+      "avance": true
+    },
+    {
+      "id": "q27",
+      "theme": "eco",
+      "texte": "Les règles de l'assurance chômage devraient être durcies (durée d'indemnisation, conditions d'accès).",
+      "aide": "Elles ont déjà été resserrées par plusieurs réformes depuis 2019.",
+      "avance": true
+    },
+    {
+      "id": "q28",
+      "theme": "eco",
+      "texte": "L'État devrait reprendre le contrôle d'entreprises stratégiques, comme les autoroutes ou l'énergie.",
+      "aide": "Les concessions d'autoroutes arrivent à échéance à partir de 2031 ; EDF est redevenue publique à 100 % en 2023.",
+      "avance": true
+    },
+    {
+      "id": "q29",
+      "theme": "eco",
+      "texte": "Les loyers devraient être encadrés dans toutes les grandes villes.",
+      "aide": "L'encadrement est aujourd'hui appliqué dans une partie des villes, dont Paris, Lyon, Lille ou Bordeaux, à leur demande.",
+      "avance": true
+    },
+    {
+      "id": "q30",
+      "theme": "immi",
+      "texte": "Le droit du sol devrait être supprimé ou restreint.",
+      "aide": "Un enfant né en France de parents étrangers peut devenir français à sa majorité, sous condition de résidence. Mayotte a déjà un régime plus restrictif.",
+      "avance": true
+    },
+    {
+      "id": "q31",
+      "theme": "immi",
+      "texte": "La France devrait pouvoir s'écarter de la Convention européenne des droits de l'homme en matière d'immigration.",
+      "aide": "Cette convention, appliquée par la Cour de Strasbourg, encadre notamment les expulsions et le regroupement familial.",
+      "avance": true
+    },
+    {
+      "id": "q32",
+      "theme": "immi",
+      "texte": "Les contrôles d'identité devraient donner lieu à la remise d'un récépissé.",
+      "aide": "Ce document, proposé pour lutter contre les contrôles au faciès, n'existe pas aujourd'hui en France.",
+      "avance": true
+    },
+    {
+      "id": "q33",
+      "theme": "eco_logie",
+      "texte": "La fin de la vente des voitures neuves essence et diesel en 2035 doit être maintenue.",
+      "aide": "C'est une règle européenne adoptée en 2023, dont un assouplissement est débattu.",
+      "avance": true
+    },
+    {
+      "id": "q34",
+      "theme": "eco_logie",
+      "texte": "L'usage des pesticides devrait être davantage restreint, même si les rendements agricoles baissent.",
+      "aide": "Les débats récents ont notamment porté sur la réautorisation de certains néonicotinoïdes (loi Duplomb, 2025).",
+      "avance": true
+    },
+    {
+      "id": "q35",
+      "theme": "eco_logie",
+      "texte": "Il faut alléger les normes environnementales qui s'appliquent aux agriculteurs.",
+      "aide": "C'était une demande forte des mobilisations agricoles de 2024.",
+      "avance": true
+    },
+    {
+      "id": "q36",
+      "theme": "monde",
+      "texte": "Il faut rétablir un service militaire obligatoire.",
+      "aide": "Il est suspendu depuis 1997. Un service national universel puis un service militaire volontaire ont été créés depuis.",
+      "avance": true
+    },
+    {
+      "id": "q37",
+      "theme": "monde",
+      "texte": "La France doit respecter les règles budgétaires européennes, quitte à faire d'importantes économies.",
+      "aide": "Ces règles limitent le déficit public à 3 % du PIB ; la France en est éloignée et fait l'objet d'une procédure pour déficit excessif.",
+      "avance": true
+    },
+    {
+      "id": "q38",
+      "theme": "instit",
+      "texte": "Il faut passer à une VIe République.",
+      "aide": "C'est-à-dire changer en profondeur la Constitution de 1958, par exemple pour réduire les pouvoirs du président.",
+      "avance": true
+    },
+    {
+      "id": "q39",
+      "theme": "instit",
+      "texte": "Le vote devrait être obligatoire.",
+      "aide": "C'est le cas en Belgique ou en Australie, avec une amende en cas d'abstention.",
+      "avance": true
+    },
+    {
+      "id": "q40",
+      "theme": "societe",
+      "texte": "L'uniforme devrait être obligatoire à l'école.",
+      "aide": "Une « tenue unique » est expérimentée depuis 2024 dans des établissements volontaires.",
+      "avance": true
+    },
+    {
+      "id": "q41",
+      "theme": "societe",
+      "texte": "Les écoles privées sous contrat devraient recevoir moins d'argent public.",
+      "aide": "L'État y rémunère les enseignants et les collectivités participent au fonctionnement. Ces établissements accueillent environ 17 % des élèves.",
+      "avance": true
+    }
   ]
 }

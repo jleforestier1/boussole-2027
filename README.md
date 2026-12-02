@@ -16,7 +16,7 @@ docs/            ← le site publié (statique, aucune dépendance)
   sitemap.xml    ← plan du site pour les moteurs de recherche (généré)
   pages.css      ← style des pages publiques
 data/
-  questions.json ← les 25 affirmations, thèmes et textes d'aide
+  questions.json ← les 41 affirmations (25 + 16 de la version approfondie, marquées "avance"), thèmes et textes d'aide
   photos.json    ← crédits (auteur, licence, source) et cadrage de chaque photo
   journal.json   ← journal public des mises à jour
 research/

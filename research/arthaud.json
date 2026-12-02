@@ -4,155 +4,46 @@
   "parti": "Lutte ouvrière",
   "programme_url": "https://www.nathalie-arthaud.info/",
   "positions": {
-    "q1": {
-      "v": 2,
-      "note": "Défend l'abrogation de la « retraite à 64 ans » (éditorial de décembre 2024).",
-      "src": "https://www.lutte-ouvriere.org/portail/editoriaux/seules-luttes-peuvent-etre-dinteret-general-180251.html",
-      "date": "2024-12"
-    },
-    "q2": {
-      "v": 2,
-      "note": "Revendique 2 200 € net minimum, y compris pour retraités et chômeurs, et une hausse de 400 à 500 € de tous les salaires.",
-      "src": "https://www.lutte-ouvriere.org/portail/journal/2-200-euros-serait-luxe-209985.html",
-      "date": "2026-11"
-    },
-    "q3": {
-      "v": 1,
-      "note": "Estime que les ultra-riches peuvent payer la taxe Zucman de 2 % ; prône surtout la réquisition des profits et l'expropriation.",
-      "src": "https://www.lutte-ouvriere.org/portail/editoriaux/budget-guerre-contre-monde-travail-187859.html",
-      "date": "2025-10"
-    },
-    "q4": {
-      "v": -2,
-      "note": "Dénonce les suppressions de postes de fonctionnaires et les coupes budgétaires demandées par le Medef.",
-      "src": "https://www.lutte-ouvriere.org/portail/editoriaux/dette-budget-inflation-capitalistes-encaissent-travailleurs-paient-196520.html",
-      "date": "2026-08"
-    },
-    "q5": {
-      "v": -2,
-      "note": "Prône de « répartir le travail entre tous sans perte de salaire » ; s'oppose à l'allongement du temps de travail.",
-      "src": "https://www.lutte-ouvriere.org/portail/editoriaux/budget-guerre-contre-monde-travail-187859.html",
-      "date": "2025-10"
-    },
-    "q6": {
-      "v": -2,
-      "note": "Range la baisse des impôts et cotisations des entreprises parmi les exigences du Medef qu'elle combat.",
-      "src": "https://www.lutte-ouvriere.org/portail/editoriaux/dette-budget-inflation-capitalistes-encaissent-travailleurs-paient-196520.html",
-      "date": "2026-08"
-    },
-    "q7": {
-      "v": 0,
-      "note": "Estime qu'un blocage des prix des carburants serait compensé aux pétroliers et payé par la population ; prône la hausse des salaires.",
-      "src": "https://www.lutte-ouvriere.org/portail/editoriaux/essence-bas-profiteurs-guerre-augmentation-salaires-193163.html",
-      "date": "2026-03"
-    },
-    "q8": {
-      "v": -2,
-      "note": "Fête de LO, mai 2026 : « liberté de circulation et d'installation pour chaque être humain de cette planète ».",
-      "src": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure_caravane_2026-01_-_couleur.pdf",
-      "date": "2026-05"
-    },
-    "q9": {
-      "v": -2,
-      "note": "Le journal de LO juge « ignobles » les attaques contre l'AME et dénonce deux décrets la restreignant (position du parti).",
-      "src": "https://www.lutte-ouvriere.org/portail/journal/aide-medicale-detat-deux-decrets-scelerats-191415.html",
-      "date": "2026-02"
-    },
-    "q10": {
-      "v": -2,
-      "note": "Classe la « préférence nationale » parmi « les pires pièges » pour les travailleurs (éditorial du 30 novembre 2026).",
-      "src": "https://www.lutte-ouvriere.org/portail/editoriaux/lextreme-droite-danger-travailleurs-210297.html",
-      "date": "2026-11"
-    },
-    "q11": {
-      "v": 2,
-      "note": "Fête de LO, mai 2026 : « Régularisation de tous les sans-papiers ».",
-      "src": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure_caravane_2026-01_-_couleur.pdf",
-      "date": "2026-05"
-    },
-    "q12": {
-      "v": -2,
-      "note": "Brève de LO : les peines planchers « n'ont pas diminué la délinquance » et seraient inapplicables (position du parti).",
-      "src": "https://lutte-ouvriere.org/portail/breves/bas-plancher-184928.html",
-      "date": "2025-06"
-    },
-    "q13": {
-      "v": 0,
-      "note": "2022 : « pour la dépénalisation du cannabis » ; sur la légalisation, « bien difficile de le dire » si ce serait un progrès.",
-      "src": "https://www.lutte-ouvriere.org/medias/presentation/fichiers/2022/03/Drogue-et-societe.pdf",
-      "date": "2022-03"
-    },
-    "q14": {
-      "v": 0,
-      "note": "2022 : poser le problème en termes de « sortir » ou « ne pas sortir » du nucléaire est « au mieux une impasse ».",
-      "src": "https://www.lutte-ouvriere.org/medias/presentation/fichiers/2022/03/Reseau-sortir-du-nucleaire.pdf",
-      "date": "2022-03"
-    },
-    "q15": {
-      "v": null,
-      "note": "Critique les profits tirés des renouvelables (2022), sans position explicite sur leur développement.",
-      "src": null,
-      "date": null
-    },
-    "q16": {
-      "v": null,
-      "note": "Aucune position trouvée sur des contraintes climatiques ; attribue le réchauffement au système capitaliste.",
-      "src": null,
-      "date": null
-    },
-    "q17": {
-      "v": -1,
-      "note": "S'oppose à la mise de l'UE « sur le pied de guerre » et à la défense européenne ; pas de position trouvée sur l'emprunt commun.",
-      "src": "https://www.lutte-ouvriere.org/portail/editoriaux/euro-larmee-homme-guerre-182538.html",
-      "date": "2025-03"
-    },
-    "q18": {
-      "v": 0,
-      "note": "Le journal de LO (2022) estime qu'une sortie de l'OTAN ne changerait pas la politique impérialiste de la France (position du parti).",
-      "src": "https://www.lutte-ouvriere.org/journal/article/2022-03-16-otan-ou-pas-la-france-imperialiste_238626.html",
-      "date": "2022-03"
-    },
-    "q19": {
-      "v": -2,
-      "note": "Dénonce les dirigeants européens qui « alimentent la guerre en argent et en armes » en Ukraine.",
-      "src": "https://www.lutte-ouvriere.org/portail/editoriaux/lordre-capitaliste-mondial-cest-guerre-210117.html",
-      "date": "2026-11"
-    },
-    "q20": {
-      "v": -2,
-      "note": "« Il faut de l'argent pour les hôpitaux, pas pour Dassault » ; s'oppose à la hausse du budget des armées.",
-      "src": "https://www.lutte-ouvriere.org/portail/editoriaux/budget-guerre-contre-monde-travail-187859.html",
-      "date": "2025-10"
-    },
-    "q21": {
-      "v": null,
-      "note": "Aucune position écrite trouvée (extrait vidéo de 2019 « Au sujet du RIC » non consulté).",
-      "src": null,
-      "date": null
-    },
-    "q22": {
-      "v": null,
-      "note": "Aucune position explicite ; LO critique le scrutin majoritaire qui exclut les courants minoritaires (article de 2012).",
-      "src": null,
-      "date": null
-    },
-    "q23": {
-      "v": 2,
-      "note": "Lettre à l'ADMD (déc. 2021) : pour « que la loi permette le suicide assisté » en phase avancée ou terminale, avec garde-fous.",
-      "src": "https://www.lutte-ouvriere.org/medias/presentation/fichiers/2022/03/Mourir-dans-la-dignite.pdf",
-      "date": "2021-12"
-    },
-    "q24": {
-      "v": -1,
-      "note": "Range l'« interdiction du voile dans l'espace public » parmi les mesures de Le Pen visant les immigrés (meeting du 26 sept. 2026).",
-      "src": "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html",
-      "date": "2026-09"
-    },
-    "q25": {
-      "v": 1,
-      "note": "2022 : « réfléchir à un système permettant l'installation de médecins […] en fonction des besoins réels des populations ».",
-      "src": "https://www.lutte-ouvriere.org/medias/presentation/fichiers/2022/03/Deserts-medicaux.pdf",
-      "date": "2022-02"
-    }
+    "q1": {"v": 2, "note": "Défend l'abrogation de la « retraite à 64 ans » (éditorial de décembre 2024).", "src": "https://www.lutte-ouvriere.org/portail/editoriaux/seules-luttes-peuvent-etre-dinteret-general-180251.html", "date": "2024-12"},
+    "q2": {"v": 2, "note": "Revendique 2 200 € net minimum, y compris pour retraités et chômeurs, et une hausse de 400 à 500 € de tous les salaires.", "src": "https://www.lutte-ouvriere.org/portail/journal/2-200-euros-serait-luxe-209985.html", "date": "2026-11"},
+    "q3": {"v": 1, "note": "Estime que les ultra-riches peuvent payer la taxe Zucman de 2 % ; prône surtout la réquisition des profits et l'expropriation.", "src": "https://www.lutte-ouvriere.org/portail/editoriaux/budget-guerre-contre-monde-travail-187859.html", "date": "2025-10"},
+    "q4": {"v": -2, "note": "Dénonce les suppressions de postes de fonctionnaires et les coupes budgétaires demandées par le Medef.", "src": "https://www.lutte-ouvriere.org/portail/editoriaux/dette-budget-inflation-capitalistes-encaissent-travailleurs-paient-196520.html", "date": "2026-08"},
+    "q5": {"v": -2, "note": "Prône de « répartir le travail entre tous sans perte de salaire » ; s'oppose à l'allongement du temps de travail.", "src": "https://www.lutte-ouvriere.org/portail/editoriaux/budget-guerre-contre-monde-travail-187859.html", "date": "2025-10"},
+    "q6": {"v": -2, "note": "Range la baisse des impôts et cotisations des entreprises parmi les exigences du Medef qu'elle combat.", "src": "https://www.lutte-ouvriere.org/portail/editoriaux/dette-budget-inflation-capitalistes-encaissent-travailleurs-paient-196520.html", "date": "2026-08"},
+    "q7": {"v": 0, "note": "Estime qu'un blocage des prix des carburants serait compensé aux pétroliers et payé par la population ; prône la hausse des salaires.", "src": "https://www.lutte-ouvriere.org/portail/editoriaux/essence-bas-profiteurs-guerre-augmentation-salaires-193163.html", "date": "2026-03"},
+    "q8": {"v": -2, "note": "Fête de LO, mai 2026 : « liberté de circulation et d'installation pour chaque être humain de cette planète ».", "src": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure_caravane_2026-01_-_couleur.pdf", "date": "2026-05"},
+    "q9": {"v": -2, "note": "Le journal de LO juge « ignobles » les attaques contre l'AME et dénonce deux décrets la restreignant (position du parti).", "src": "https://www.lutte-ouvriere.org/portail/journal/aide-medicale-detat-deux-decrets-scelerats-191415.html", "date": "2026-02"},
+    "q10": {"v": -2, "note": "Classe la « préférence nationale » parmi « les pires pièges » pour les travailleurs (éditorial du 30 novembre 2026).", "src": "https://www.lutte-ouvriere.org/portail/editoriaux/lextreme-droite-danger-travailleurs-210297.html", "date": "2026-11"},
+    "q11": {"v": 2, "note": "Fête de LO, mai 2026 : « Régularisation de tous les sans-papiers ».", "src": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure_caravane_2026-01_-_couleur.pdf", "date": "2026-05"},
+    "q12": {"v": -2, "note": "Brève de LO : les peines planchers « n'ont pas diminué la délinquance » et seraient inapplicables (position du parti).", "src": "https://lutte-ouvriere.org/portail/breves/bas-plancher-184928.html", "date": "2025-06"},
+    "q13": {"v": 0, "note": "2022 : « pour la dépénalisation du cannabis » ; sur la légalisation, « bien difficile de le dire » si ce serait un progrès.", "src": "https://www.lutte-ouvriere.org/medias/presentation/fichiers/2022/03/Drogue-et-societe.pdf", "date": "2022-03"},
+    "q14": {"v": 0, "note": "2022 : poser le problème en termes de « sortir » ou « ne pas sortir » du nucléaire est « au mieux une impasse ».", "src": "https://www.lutte-ouvriere.org/medias/presentation/fichiers/2022/03/Reseau-sortir-du-nucleaire.pdf", "date": "2022-03"},
+    "q15": {"v": null, "note": "Critique les profits tirés des renouvelables (2022), sans position explicite sur leur développement.", "src": null, "date": null},
+    "q16": {"v": null, "note": "Aucune position trouvée sur des contraintes climatiques ; attribue le réchauffement au système capitaliste.", "src": null, "date": null},
+    "q17": {"v": -1, "note": "S'oppose à la mise de l'UE « sur le pied de guerre » et à la défense européenne ; pas de position trouvée sur l'emprunt commun.", "src": "https://www.lutte-ouvriere.org/portail/editoriaux/euro-larmee-homme-guerre-182538.html", "date": "2025-03"},
+    "q18": {"v": 0, "note": "Le journal de LO (2022) estime qu'une sortie de l'OTAN ne changerait pas la politique impérialiste de la France (position du parti).", "src": "https://www.lutte-ouvriere.org/journal/article/2022-03-16-otan-ou-pas-la-france-imperialiste_238626.html", "date": "2022-03"},
+    "q19": {"v": -2, "note": "Dénonce les dirigeants européens qui « alimentent la guerre en argent et en armes » en Ukraine.", "src": "https://www.lutte-ouvriere.org/portail/editoriaux/lordre-capitaliste-mondial-cest-guerre-210117.html", "date": "2026-11"},
+    "q20": {"v": -2, "note": "« Il faut de l'argent pour les hôpitaux, pas pour Dassault » ; s'oppose à la hausse du budget des armées.", "src": "https://www.lutte-ouvriere.org/portail/editoriaux/budget-guerre-contre-monde-travail-187859.html", "date": "2025-10"},
+    "q21": {"v": null, "note": "Aucune position écrite trouvée (extrait vidéo de 2019 « Au sujet du RIC » non consulté).", "src": null, "date": null},
+    "q22": {"v": null, "note": "Aucune position explicite ; LO critique le scrutin majoritaire qui exclut les courants minoritaires (article de 2012).", "src": null, "date": null},
+    "q23": {"v": 2, "note": "Lettre à l'ADMD (déc. 2021) : pour « que la loi permette le suicide assisté » en phase avancée ou terminale, avec garde-fous.", "src": "https://www.lutte-ouvriere.org/medias/presentation/fichiers/2022/03/Mourir-dans-la-dignite.pdf", "date": "2021-12"},
+    "q24": {"v": -1, "note": "Range l'« interdiction du voile dans l'espace public » parmi les mesures de Le Pen visant les immigrés (meeting du 26 sept. 2026).", "src": "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html", "date": "2026-09"},
+    "q25": {"v": 1, "note": "2022 : « réfléchir à un système permettant l'installation de médecins […] en fonction des besoins réels des populations ».", "src": "https://www.lutte-ouvriere.org/medias/presentation/fichiers/2022/03/Deserts-medicaux.pdf", "date": "2022-02"},
+    "q26": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q27": {"v": -2, "note": "Dépliant de campagne : dénonce la réduction des droits des chômeurs.", "src": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf", "date": "2026-11", "cite": "Les grands patrons et le gouvernement fabriquent le chômage et en plus ils osent dénigrer les chômeurs pour réduire leurs droits."},
+    "q28": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q29": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q30": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q31": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q32": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q33": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q34": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q35": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q36": {"v": -2, "note": "Éditorial signé : s'oppose au rétablissement du service militaire, vu comme une étape vers la guerre.", "src": "https://www.lutte-ouvriere.org/portail/editoriaux/galonnes-cherchent-chair-canon-188858.html", "date": "2025-12", "cite": "Le but affiché est de fournir de la chair fraîche à l’armée face aux menaces qui pèseraient sur le pays. C’est une étape supplémentaire dans la marche à la guerre."},
+    "q37": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q38": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q39": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q40": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q41": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null}
   }
 }

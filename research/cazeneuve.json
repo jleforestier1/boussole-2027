@@ -4,155 +4,46 @@
   "parti": "La Convention",
   "programme_url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
   "positions": {
-    "q1": {
-      "v": 0,
-      "note": "Lettre aux Français : la durée de cotisation comme levier principal « plutôt que de reculer encore l'âge légal » ; pas de retour à 62 ans proposé.",
-      "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
-      "date": "2026-07"
-    },
-    "q2": {
-      "v": null,
-      "note": "Aucune mesure sur le SMIC trouvée ; la lettre refuse « la formule magique » sur le pouvoir d'achat et vise « un travail qui paie ».",
-      "src": null,
-      "date": null
-    },
-    "q3": {
-      "v": 1,
-      "note": "Lettre : « une fiscalité qui atteint réellement les très grandes fortunes » et les hauts revenus du capital ; ni ISF ni taxe Zucman nommés.",
-      "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
-      "date": "2026-07"
-    },
-    "q4": {
-      "v": null,
-      "note": "Juge l'État « coûteux » avec plus de fonctionnaires que ses voisins, mais ne propose ni baisse d'effectifs ni objectif d'économies.",
-      "src": null,
-      "date": null
-    },
-    "q5": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q6": {
-      "v": 1,
-      "note": "Lettre : baisse des impôts de production financée par une réduction des aides fiscales, au bénéfice des ETI, PME et TPE.",
-      "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
-      "date": "2026-07"
-    },
-    "q7": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q8": {
-      "v": null,
-      "note": "Lettre : immigration en trois principes (humanité, intégration, fermeté contre l'immigration irrégulière) ; pas d'objectif de réduction des flux.",
-      "src": null,
-      "date": null
-    },
-    "q9": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q10": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q11": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q12": {
-      "v": null,
-      "note": "Aucune position sur les peines planchers ; la lettre prône des « peines réellement exécutées » et la sortie de « la prison par défaut ».",
-      "src": null,
-      "date": null
-    },
-    "q13": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q14": {
-      "v": 1,
-      "note": "Lettre : « assumer l'atout » de la filière électronucléaire ; « le renouvellement du parc impliquera une planification ». Nombre de réacteurs non précisé.",
-      "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
-      "date": "2026-07"
-    },
-    "q15": {
-      "v": 0,
-      "note": "Lettre : « rationalisation des investissements dans les énergies renouvelables », sans objectif de développement.",
-      "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
-      "date": "2026-07"
-    },
-    "q16": {
-      "v": 0,
-      "note": "Lettre : écologie « condition de tout », mais refuse celle « qui punit » les plus modestes ; mise sur rénovation et transports collectifs.",
-      "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
-      "date": "2026-07"
-    },
-    "q17": {
-      "v": 1,
-      "note": "Lettre : fin de l'unanimité au profit de la majorité, politique industrielle commune, réforme budgétaire et Europe de la défense.",
-      "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
-      "date": "2026-07"
-    },
-    "q18": {
-      "v": -2,
-      "note": "Lettre : « Demeurer dans l'OTAN, sans rien y abdiquer ».",
-      "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
-      "date": "2026-07"
-    },
-    "q19": {
-      "v": 1,
-      "note": "Lettre : la défense de l'Ukraine est « indissociable de l'idée d'un continent libre » ; pas de mesure d'aide militaire détaillée.",
-      "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
-      "date": "2026-07"
-    },
-    "q20": {
-      "v": 1,
-      "note": "Lettre : « réarmer, à proportion de la menace » et donner aux forces « les moyens qui leur manquent » ; aucun montant cité.",
-      "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
-      "date": "2026-07"
-    },
-    "q21": {
-      "v": null,
-      "note": "Aucune position sur le RIC ; la lettre propose d'enrichir la fabrique de la loi par la « participation des citoyens ».",
-      "src": null,
-      "date": null
-    },
-    "q22": {
-      "v": 1,
-      "note": "Lettre : « Introduire une dose de proportionnelle dans le mode de scrutin législatif ».",
-      "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
-      "date": "2026-07"
-    },
-    "q23": {
-      "v": null,
-      "note": "La lettre évoque le « débat éthique sur la fin de vie » sans prendre position sur l'aide à mourir.",
-      "src": null,
-      "date": null
-    },
-    "q24": {
-      "v": null,
-      "note": "La lettre défend la laïcité comme principe de liberté, sans proposition sur le port du voile.",
-      "src": null,
-      "date": null
-    },
-    "q25": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée.",
-      "src": null,
-      "date": null
-    }
+    "q1": {"v": 0, "note": "Lettre aux Français : la durée de cotisation comme levier principal « plutôt que de reculer encore l'âge légal » ; pas de retour à 62 ans proposé.", "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599", "date": "2026-07"},
+    "q2": {"v": null, "note": "Aucune mesure sur le SMIC trouvée ; la lettre refuse « la formule magique » sur le pouvoir d'achat et vise « un travail qui paie ».", "src": null, "date": null},
+    "q3": {"v": 1, "note": "Lettre : « une fiscalité qui atteint réellement les très grandes fortunes » et les hauts revenus du capital ; ni ISF ni taxe Zucman nommés.", "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599", "date": "2026-07"},
+    "q4": {"v": null, "note": "Juge l'État « coûteux » avec plus de fonctionnaires que ses voisins, mais ne propose ni baisse d'effectifs ni objectif d'économies.", "src": null, "date": null},
+    "q5": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
+    "q6": {"v": 1, "note": "Lettre : baisse des impôts de production financée par une réduction des aides fiscales, au bénéfice des ETI, PME et TPE.", "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599", "date": "2026-07"},
+    "q7": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
+    "q8": {"v": null, "note": "Lettre : immigration en trois principes (humanité, intégration, fermeté contre l'immigration irrégulière) ; pas d'objectif de réduction des flux.", "src": null, "date": null},
+    "q9": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
+    "q10": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
+    "q11": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
+    "q12": {"v": null, "note": "Aucune position sur les peines planchers ; la lettre prône des « peines réellement exécutées » et la sortie de « la prison par défaut ».", "src": null, "date": null},
+    "q13": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
+    "q14": {"v": 1, "note": "Lettre : « assumer l'atout » de la filière électronucléaire ; « le renouvellement du parc impliquera une planification ». Nombre de réacteurs non précisé.", "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599", "date": "2026-07"},
+    "q15": {"v": 0, "note": "Lettre : « rationalisation des investissements dans les énergies renouvelables », sans objectif de développement.", "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599", "date": "2026-07"},
+    "q16": {"v": 0, "note": "Lettre : écologie « condition de tout », mais refuse celle « qui punit » les plus modestes ; mise sur rénovation et transports collectifs.", "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599", "date": "2026-07"},
+    "q17": {"v": 1, "note": "Lettre : fin de l'unanimité au profit de la majorité, politique industrielle commune, réforme budgétaire et Europe de la défense.", "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599", "date": "2026-07"},
+    "q18": {"v": -2, "note": "Lettre : « Demeurer dans l'OTAN, sans rien y abdiquer ».", "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599", "date": "2026-07"},
+    "q19": {"v": 1, "note": "Lettre : la défense de l'Ukraine est « indissociable de l'idée d'un continent libre » ; pas de mesure d'aide militaire détaillée.", "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599", "date": "2026-07"},
+    "q20": {"v": 1, "note": "Lettre : « réarmer, à proportion de la menace » et donner aux forces « les moyens qui leur manquent » ; aucun montant cité.", "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599", "date": "2026-07"},
+    "q21": {"v": null, "note": "Aucune position sur le RIC ; la lettre propose d'enrichir la fabrique de la loi par la « participation des citoyens ».", "src": null, "date": null},
+    "q22": {"v": 1, "note": "Lettre : « Introduire une dose de proportionnelle dans le mode de scrutin législatif ».", "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599", "date": "2026-07"},
+    "q23": {"v": null, "note": "La lettre évoque le « débat éthique sur la fin de vie » sans prendre position sur l'aide à mourir.", "src": null, "date": null},
+    "q24": {"v": null, "note": "La lettre défend la laïcité comme principe de liberté, sans proposition sur le port du voile.", "src": null, "date": null},
+    "q25": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
+    "q26": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q27": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q28": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q29": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q30": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q31": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q32": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q33": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q34": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q35": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q36": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q37": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q38": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q39": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q40": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q41": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null}
   }
 }

@@ -4,155 +4,46 @@
   "parti": "Elvita",
   "programme_url": "https://elvita.webflow.io/",
   "positions": {
-    "q1": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
-      "src": null,
-      "date": null
-    },
-    "q2": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
-      "src": null,
-      "date": null
-    },
-    "q3": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
-      "src": null,
-      "date": null
-    },
-    "q4": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
-      "src": null,
-      "date": null
-    },
-    "q5": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
-      "src": null,
-      "date": null
-    },
-    "q6": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
-      "src": null,
-      "date": null
-    },
-    "q7": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
-      "src": null,
-      "date": null
-    },
-    "q8": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
-      "src": null,
-      "date": null
-    },
-    "q9": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
-      "src": null,
-      "date": null
-    },
-    "q10": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
-      "src": null,
-      "date": null
-    },
-    "q11": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
-      "src": null,
-      "date": null
-    },
-    "q12": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
-      "src": null,
-      "date": null
-    },
-    "q13": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
-      "src": null,
-      "date": null
-    },
-    "q14": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
-      "src": null,
-      "date": null
-    },
-    "q15": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
-      "src": null,
-      "date": null
-    },
-    "q16": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
-      "src": null,
-      "date": null
-    },
-    "q17": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
-      "src": null,
-      "date": null
-    },
-    "q18": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
-      "src": null,
-      "date": null
-    },
-    "q19": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
-      "src": null,
-      "date": null
-    },
-    "q20": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
-      "src": null,
-      "date": null
-    },
-    "q21": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
-      "src": null,
-      "date": null
-    },
-    "q22": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
-      "src": null,
-      "date": null
-    },
-    "q23": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
-      "src": null,
-      "date": null
-    },
-    "q24": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
-      "src": null,
-      "date": null
-    },
-    "q25": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
-      "src": null,
-      "date": null
-    }
+    "q1": {"v": null, "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.", "src": null, "date": null},
+    "q2": {"v": null, "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.", "src": null, "date": null},
+    "q3": {"v": null, "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.", "src": null, "date": null},
+    "q4": {"v": null, "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.", "src": null, "date": null},
+    "q5": {"v": null, "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.", "src": null, "date": null},
+    "q6": {"v": null, "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.", "src": null, "date": null},
+    "q7": {"v": null, "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.", "src": null, "date": null},
+    "q8": {"v": null, "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.", "src": null, "date": null},
+    "q9": {"v": null, "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.", "src": null, "date": null},
+    "q10": {"v": null, "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.", "src": null, "date": null},
+    "q11": {"v": null, "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.", "src": null, "date": null},
+    "q12": {"v": null, "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.", "src": null, "date": null},
+    "q13": {"v": null, "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.", "src": null, "date": null},
+    "q14": {"v": null, "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.", "src": null, "date": null},
+    "q15": {"v": null, "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.", "src": null, "date": null},
+    "q16": {"v": null, "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.", "src": null, "date": null},
+    "q17": {"v": null, "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.", "src": null, "date": null},
+    "q18": {"v": null, "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.", "src": null, "date": null},
+    "q19": {"v": null, "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.", "src": null, "date": null},
+    "q20": {"v": null, "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.", "src": null, "date": null},
+    "q21": {"v": null, "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.", "src": null, "date": null},
+    "q22": {"v": null, "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.", "src": null, "date": null},
+    "q23": {"v": null, "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.", "src": null, "date": null},
+    "q24": {"v": null, "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.", "src": null, "date": null},
+    "q25": {"v": null, "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.", "src": null, "date": null},
+    "q26": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q27": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q28": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q29": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q30": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q31": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q32": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q33": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q34": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q35": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q36": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q37": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q38": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q39": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q40": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q41": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null}
   }
 }

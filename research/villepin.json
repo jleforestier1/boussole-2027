@@ -28,6 +28,22 @@
     "q22": {"v": null, "note": "Aucune position trouvée ; le chapitre institutions du programme ne traite pas du mode de scrutin des députés.", "src": null, "date": null},
     "q23": {"v": null, "note": "Aucune position publique trouvée (le programme ne traite que des soins palliatifs : une unité par département d'ici 2030).", "src": null, "date": null},
     "q24": {"v": -1, "note": "S'oppose au projet RN d'interdire le voile dans l'espace public : « Je ne vois pas l'intérêt de détruire la paix sociale » (LCI, 09/2026).", "src": "https://www.tsa-algerie.com/interdiction-du-voile-apres-segolene-royal-dominique-de-villepin-prend-position/", "date": "2026-09"},
-    "q25": {"v": null, "note": "Aucune position publique trouvée (le programme vise un accès rapide aux soins sans mesure sur l'installation).", "src": null, "date": null}
+    "q25": {"v": null, "note": "Aucune position publique trouvée (le programme vise un accès rapide aux soins sans mesure sur l'installation).", "src": null, "date": null},
+    "q26": {"v": 1, "note": "Il propose d'exonérer les successions en ligne directe jusqu'à 1 million d'euros, avec une forte progressivité au-delà (50 à 60 %).", "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html", "date": "2026-12", "cite": "En exonérant jusqu’à un million d’euros les successions en ligne directe puis en assurant une forte progressivité à partir d’un million puis de cinq millions, de 50 à 60 %"},
+    "q27": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q28": {"v": 1, "note": "Il propose de nationaliser les autoroutes en les reprenant en régie à la fin des concessions (2031-2036).", "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html", "date": "2026-12", "cite": "Reprendre en régie directe les autoroutes à la fin des concessions entre 2031 et 2036"},
+    "q29": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q30": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q31": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q32": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q33": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q34": {"v": 1, "note": "Il propose de réduire de moitié l'usage des produits phytosanitaires d'ici 2030.", "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html", "date": "2026-12", "cite": "Réduire de moitié l’usage des phytosanitaires d’ici 2030"},
+    "q35": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q36": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q37": {"v": 1, "note": "Il propose une trajectoire pour ramener le déficit sous 3 % du PIB en 2031 (2,9 %).", "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html", "date": "2026-12", "cite": "En dessinant une trajectoire réaliste pour passer sous les 3 % de déficits"},
+    "q38": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q39": {"v": 1, "note": "Il propose de poser le principe de l'obligation de vote, sans sanctions, avec reconnaissance du vote blanc.", "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html", "date": "2026-12", "cite": "Formuler le principe de l’obligation de vote"},
+    "q40": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q41": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null}
   }
 }

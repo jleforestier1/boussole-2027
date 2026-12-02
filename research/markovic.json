@@ -4,155 +4,46 @@
   "parti": "Parti animaliste",
   "programme_url": "https://parti-animaliste.fr/programme",
   "positions": {
-    "q1": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q2": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q3": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q4": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q5": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q6": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q7": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q8": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q9": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q10": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q11": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q12": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q13": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q14": {
-      "v": null,
-      "note": "Le programme national du parti renvoie les choix énergétiques, dont le nucléaire, à un débat national et un référendum.",
-      "src": null,
-      "date": null
-    },
-    "q15": {
-      "v": -1,
-      "note": "Programme national du Parti animaliste : éoliennes interdites à moins de 5 km des habitations sauf référendum local, veto des maires.",
-      "src": "https://parti-animaliste.fr/programme-legislatives",
-      "date": "2022"
-    },
-    "q16": {
-      "v": null,
-      "note": "Le programme du parti prévoit la fin de l'élevage intensif et des aides agricoles sans pesticides, au nom des animaux et non du climat.",
-      "src": null,
-      "date": null
-    },
-    "q17": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q18": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q19": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q20": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q21": {
-      "v": 2,
-      "note": "Programme national du Parti animaliste : RIC législatif et abrogatoire « en toutes matières », seuil d'un million de signatures.",
-      "src": "https://parti-animaliste.fr/programme-legislatives",
-      "date": "2022"
-    },
-    "q22": {
-      "v": 2,
-      "note": "Programme national du Parti animaliste : « Instaurer un scrutin proportionnel pour les élections législatives ».",
-      "src": "https://parti-animaliste.fr/programme-legislatives",
-      "date": "2022"
-    },
-    "q23": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q24": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q25": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    }
+    "q1": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q2": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q3": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q4": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q5": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q6": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q7": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q8": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q9": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q10": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q11": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q12": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q13": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q14": {"v": null, "note": "Le programme national du parti renvoie les choix énergétiques, dont le nucléaire, à un débat national et un référendum.", "src": null, "date": null},
+    "q15": {"v": -1, "note": "Programme national du Parti animaliste : éoliennes interdites à moins de 5 km des habitations sauf référendum local, veto des maires.", "src": "https://parti-animaliste.fr/programme-legislatives", "date": "2022"},
+    "q16": {"v": null, "note": "Le programme du parti prévoit la fin de l'élevage intensif et des aides agricoles sans pesticides, au nom des animaux et non du climat.", "src": null, "date": null},
+    "q17": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q18": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q19": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q20": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q21": {"v": 2, "note": "Programme national du Parti animaliste : RIC législatif et abrogatoire « en toutes matières », seuil d'un million de signatures.", "src": "https://parti-animaliste.fr/programme-legislatives", "date": "2022"},
+    "q22": {"v": 2, "note": "Programme national du Parti animaliste : « Instaurer un scrutin proportionnel pour les élections législatives ».", "src": "https://parti-animaliste.fr/programme-legislatives", "date": "2022"},
+    "q23": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q24": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q25": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q26": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q27": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q28": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q29": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q30": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q31": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q32": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q33": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q34": {"v": 2, "note": "Le programme du Parti animaliste prévoit d'étendre les zones d'interdiction des pesticides et de conditionner les aides agricoles à leur non-utilisation.", "src": "https://parti-animaliste.fr/programme", "date": "2026-09", "cite": "Conditionner les aides publiques à l’agriculture à l’absence d’utilisation de pesticides."},
+    "q35": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q36": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q37": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q38": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q39": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q40": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q41": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null}
   }
 }

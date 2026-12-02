@@ -216,7 +216,7 @@ def generate(data: dict, docs) -> list[str]:
 {cta("../", "Comparez vos idées à celles de chaque candidat en 25 affirmations.", "#v=candidats")}
 <ul class="cards">{cards}</ul>"""
     (docs / "candidats/index.html").write_text(page(title="Candidats à la présidentielle 2027 : leurs positions sourcées", path="candidats/", prefix="../",
-        desc=f"Les {len(cands)} candidats déclarés à la présidentielle 2027 et leurs positions sur 25 sujets, avec les sources.",
+        desc=f"Les {len(cands)} candidats déclarés à la présidentielle 2027 et leurs positions sur {len(qs)} sujets, avec les sources.",
         body=body, crumbs=[("A voté !", "../"), ("Candidats", None)]), encoding="utf-8")
     paths.append("candidats/")
 
@@ -229,7 +229,7 @@ def generate(data: dict, docs) -> list[str]:
 {cta("../", "Donnez votre avis sur ces sujets et voyez de quels candidats vous êtes le plus proche.")}
 {"".join(secs)}"""
     (docs / "sujets/index.html").write_text(page(title="Présidentielle 2027 : qui est pour, qui est contre, sujet par sujet", path="sujets/", prefix="../",
-        desc="Retraites, SMIC, immigration, nucléaire, Europe, institutions… La position de chaque candidat à la présidentielle 2027 sur 25 sujets.",
+        desc=f"Retraites, SMIC, immigration, nucléaire, Europe, institutions… La position de chaque candidat à la présidentielle 2027 sur {len(qs)} sujets.",
         body=body, crumbs=[("A voté !", "../"), ("Sujets", None)]), encoding="utf-8")
     paths.append("sujets/")
 

@@ -1,7 +1,12 @@
 // Fichier généré par build.py — ne pas modifier à la main.
 window.QUIZ_DATA = {
- "maj": "2026-12-02",
+ "maj": "2026-12-03",
  "journal": [
+  {
+   "date": "2026-12-03",
+   "texte": "Version approfondie : 16 affirmations ajoutées (succession, assurance chômage, entreprises stratégiques, loyers, droit du sol, CEDH, récépissé, voitures thermiques 2035, pesticides, normes agricoles, service militaire, règles budgétaires européennes, VIe République, vote obligatoire, uniforme, écoles privées) ; 115 positions sourcées sur ces sujets pour 25 candidats.",
+   "h": "f312397403aaee4e8fe8d835c0d1324f52c7fd65c61cba7abd7e0f3f40a23e8e"
+  },
   {
    "date": "2026-12-02",
    "texte": "François Asselineau : 2 positions complétées, avec citation exacte et source.",
@@ -93,7 +98,7 @@ window.QUIZ_DATA = {
    "h": "95312576474d9ec290a9ec1ec83c690c2b19c100d970d9f22872f1d939b45e88"
   }
  ],
- "empreinte": "affb9f7aeae961b058c90c6bf3ab1bcc297c7db723f0025c28c60cad2fb1f7c9",
+ "empreinte": "93f5cd29cc479408bd0e1d1efaaccdc2425a0a62218d4d3c3b3132c9e7f41fbe",
  "themes": [
   {
    "id": "eco",
@@ -295,6 +300,134 @@ window.QUIZ_DATA = {
    "texte": "Les jeunes médecins devraient être obligés d'exercer, pour un temps, dans les zones qui en manquent.",
    "aide": null,
    "slug": "jeunes-medecins-obliges-exercer-temps-zones-manquent"
+  },
+  {
+   "id": "q26",
+   "theme": "eco",
+   "texte": "Les droits de succession devraient être allégés pour la plupart des familles.",
+   "aide": "Aujourd'hui, chaque enfant peut recevoir 100 000 € de chacun de ses parents sans payer de droits ; au-delà, le taux augmente par tranches.",
+   "avance": true,
+   "slug": "droits-succession-alleges-plupart-familles"
+  },
+  {
+   "id": "q27",
+   "theme": "eco",
+   "texte": "Les règles de l'assurance chômage devraient être durcies (durée d'indemnisation, conditions d'accès).",
+   "aide": "Elles ont déjà été resserrées par plusieurs réformes depuis 2019.",
+   "avance": true,
+   "slug": "regles-assurance-chomage-durcies-duree-indemnisation-conditions-acces"
+  },
+  {
+   "id": "q28",
+   "theme": "eco",
+   "texte": "L'État devrait reprendre le contrôle d'entreprises stratégiques, comme les autoroutes ou l'énergie.",
+   "aide": "Les concessions d'autoroutes arrivent à échéance à partir de 2031 ; EDF est redevenue publique à 100 % en 2023.",
+   "avance": true,
+   "slug": "etat-reprendre-controle-entreprises-strategiques-comme-autoroutes-energie"
+  },
+  {
+   "id": "q29",
+   "theme": "eco",
+   "texte": "Les loyers devraient être encadrés dans toutes les grandes villes.",
+   "aide": "L'encadrement est aujourd'hui appliqué dans une partie des villes, dont Paris, Lyon, Lille ou Bordeaux, à leur demande.",
+   "avance": true,
+   "slug": "loyers-encadres-toutes-grandes-villes"
+  },
+  {
+   "id": "q30",
+   "theme": "immi",
+   "texte": "Le droit du sol devrait être supprimé ou restreint.",
+   "aide": "Un enfant né en France de parents étrangers peut devenir français à sa majorité, sous condition de résidence. Mayotte a déjà un régime plus restrictif.",
+   "avance": true,
+   "slug": "droit-sol-supprime-restreint"
+  },
+  {
+   "id": "q31",
+   "theme": "immi",
+   "texte": "La France devrait pouvoir s'écarter de la Convention européenne des droits de l'homme en matière d'immigration.",
+   "aide": "Cette convention, appliquée par la Cour de Strasbourg, encadre notamment les expulsions et le regroupement familial.",
+   "avance": true,
+   "slug": "france-pouvoir-s-ecarter-convention-europeenne-droits-homme"
+  },
+  {
+   "id": "q32",
+   "theme": "immi",
+   "texte": "Les contrôles d'identité devraient donner lieu à la remise d'un récépissé.",
+   "aide": "Ce document, proposé pour lutter contre les contrôles au faciès, n'existe pas aujourd'hui en France.",
+   "avance": true,
+   "slug": "controles-identite-donner-lieu-remise-recepisse"
+  },
+  {
+   "id": "q33",
+   "theme": "eco_logie",
+   "texte": "La fin de la vente des voitures neuves essence et diesel en 2035 doit être maintenue.",
+   "aide": "C'est une règle européenne adoptée en 2023, dont un assouplissement est débattu.",
+   "avance": true,
+   "slug": "fin-vente-voitures-neuves-essence-diesel-2035-doit"
+  },
+  {
+   "id": "q34",
+   "theme": "eco_logie",
+   "texte": "L'usage des pesticides devrait être davantage restreint, même si les rendements agricoles baissent.",
+   "aide": "Les débats récents ont notamment porté sur la réautorisation de certains néonicotinoïdes (loi Duplomb, 2025).",
+   "avance": true,
+   "slug": "usage-pesticides-davantage-restreint-meme-si-rendements-agricoles"
+  },
+  {
+   "id": "q35",
+   "theme": "eco_logie",
+   "texte": "Il faut alléger les normes environnementales qui s'appliquent aux agriculteurs.",
+   "aide": "C'était une demande forte des mobilisations agricoles de 2024.",
+   "avance": true,
+   "slug": "alleger-normes-environnementales-s-appliquent-agriculteurs"
+  },
+  {
+   "id": "q36",
+   "theme": "monde",
+   "texte": "Il faut rétablir un service militaire obligatoire.",
+   "aide": "Il est suspendu depuis 1997. Un service national universel puis un service militaire volontaire ont été créés depuis.",
+   "avance": true,
+   "slug": "retablir-service-militaire-obligatoire"
+  },
+  {
+   "id": "q37",
+   "theme": "monde",
+   "texte": "La France doit respecter les règles budgétaires européennes, quitte à faire d'importantes économies.",
+   "aide": "Ces règles limitent le déficit public à 3 % du PIB ; la France en est éloignée et fait l'objet d'une procédure pour déficit excessif.",
+   "avance": true,
+   "slug": "france-doit-respecter-regles-budgetaires-europeennes-quitte-faire"
+  },
+  {
+   "id": "q38",
+   "theme": "instit",
+   "texte": "Il faut passer à une VIe République.",
+   "aide": "C'est-à-dire changer en profondeur la Constitution de 1958, par exemple pour réduire les pouvoirs du président.",
+   "avance": true,
+   "slug": "passer-vie-republique"
+  },
+  {
+   "id": "q39",
+   "theme": "instit",
+   "texte": "Le vote devrait être obligatoire.",
+   "aide": "C'est le cas en Belgique ou en Australie, avec une amende en cas d'abstention.",
+   "avance": true,
+   "slug": "vote-obligatoire"
+  },
+  {
+   "id": "q40",
+   "theme": "societe",
+   "texte": "L'uniforme devrait être obligatoire à l'école.",
+   "aide": "Une « tenue unique » est expérimentée depuis 2024 dans des établissements volontaires.",
+   "avance": true,
+   "slug": "uniforme-obligatoire-ecole"
+  },
+  {
+   "id": "q41",
+   "theme": "societe",
+   "texte": "Les écoles privées sous contrat devraient recevoir moins d'argent public.",
+   "aide": "L'État y rémunère les enseignants et les collectivités participent au fonctionnement. Ces établissements accueillent environ 17 % des élèves.",
+   "avance": true,
+   "slug": "ecoles-privees-sous-contrat-recevoir-moins-argent-public"
   }
  ],
  "candidats": [
@@ -462,6 +595,104 @@ window.QUIZ_DATA = {
      "note": "2022 : « réfléchir à un système permettant l'installation de médecins […] en fonction des besoins réels des populations ».",
      "src": "https://www.lutte-ouvriere.org/medias/presentation/fichiers/2022/03/Deserts-medicaux.pdf",
      "date": "2022-02"
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": -2,
+     "note": "Dépliant de campagne : dénonce la réduction des droits des chômeurs.",
+     "src": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+     "date": "2026-11",
+     "cite": "Les grands patrons et le gouvernement fabriquent le chômage et en plus ils osent dénigrer les chômeurs pour réduire leurs droits."
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": -2,
+     "note": "Éditorial signé : s'oppose au rétablissement du service militaire, vu comme une étape vers la guerre.",
+     "src": "https://www.lutte-ouvriere.org/portail/editoriaux/galonnes-cherchent-chair-canon-188858.html",
+     "date": "2025-12",
+     "cite": "Le but affiché est de fournir de la chair fraîche à l’armée face aux menaces qui pèseraient sur le pays. C’est une étape supplémentaire dans la marche à la guerre."
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
     }
    },
    "slug": "nathalie-arthaud"
@@ -632,6 +863,108 @@ window.QUIZ_DATA = {
      "note": "Programme 2022 : majoration de 20 % pour les médecins en déserts médicaux (incitation) ; pas de position sur une obligation.",
      "src": null,
      "date": null
+    },
+    "q26": {
+     "v": 2,
+     "note": "Programme 2022 (2027 non publié) : baisser de 5 points les droits de succession sous 300 000 € par héritier.",
+     "src": "https://upr.fr/notre-programme/programme-2022",
+     "date": "2022",
+     "cite": "nous diminuerons de 5 points l’ensemble des droits de succession en dessous d’une valeur de 300 000 € par héritier"
+    },
+    "q27": {
+     "v": 1,
+     "note": "Programme 2022 (2027 non publié) : en fin de mandat, supprimer les allocations après deux refus d'offres d'embauche.",
+     "src": "https://upr.fr/notre-programme/programme-2022",
+     "date": "2022",
+     "cite": "Ainsi, les allocations-chômage pourront être supprimées après deux refus de propositions d’embauche correspondant aux critères géographiques du demandeur d’emploi."
+    },
+    "q28": {
+     "v": 2,
+     "note": "Programme 2022 (2027 non publié) : renationaliser notamment EDF, Enedis, le gaz, l'eau, les autoroutes, La Poste, la SNCF.",
+     "src": "https://upr.fr/notre-programme/programme-2022",
+     "date": "2022",
+     "cite": "Nous renationaliserons ou cesserons le processus de privatisation rampante et de dégradation de la qualité de service de plusieurs grandes entreprises, en particulier : • des sociétés de production et de distribution de gaz ; • des réseaux d’adduction d’eau ; • d’EDF"
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": 2,
+     "note": "Programme 2022 (2027 non publié) : retirer la France de certains articles de la CEDH pour reprendre le contrôle de l'immigration.",
+     "src": "https://upr.fr/notre-programme/programme-2022",
+     "date": "2022",
+     "cite": "Nous retirerons la France de certains articles de la Convention européenne des Droits de l’Homme (CEDH) pour la même raison."
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": 1,
+     "note": "Programme 2022 (2027 non publié) : interdire les pesticides dangereux comme le glyphosate, sans perte de revenus pour les agriculteurs.",
+     "src": "https://upr.fr/notre-programme/programme-2022",
+     "date": "2022",
+     "cite": "Nous interdirons les pesticides dangereux pour la santé humaine et la biodiversité tels le glyphosate, en nous assurant qu’il n’y ait pas de perte de revenus pour les agriculteurs."
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": -2,
+     "note": "Programme 2022 (2027 non publié) : se libérer des contraintes budgétaires de l'UE et de l'euro (Frexit).",
+     "src": "https://upr.fr/notre-programme/programme-2022",
+     "date": "2022",
+     "cite": "Pour réinvestir dans l’hôpital, il faut nous libérer des contraintes budgétaires de l’UE et l’euro."
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
     }
    },
    "slug": "francois-asselineau"
@@ -798,6 +1131,108 @@ window.QUIZ_DATA = {
     "q25": {
      "v": null,
      "note": "Aucune position explicite trouvée (PM, 04/2024 : déplore que la liberté d'installation soit devenue secondaire ; absent du scrutin PPL Garot, 2025).",
+     "src": null,
+     "date": null
+    },
+    "q26": {
+     "v": 1,
+     "note": "S'engage à ne pas augmenter la fiscalité sur l'héritage, défend une baisse de la pression fiscale et veut faciliter les donations du vivant.",
+     "src": "https://attalpresident.fr/programme/mesures/aucune-hausse-impot-heritage",
+     "date": "2026-09",
+     "cite": "Gabriel Attal s'engage à ne pas augmenter la fiscalité sur l'héritage. Il défend au contraire une baisse de la pression fiscale, malgré un contexte budgétaire contraint et veut faciliter les donations du vivant"
+    },
+    "q27": {
+     "v": 2,
+     "note": "Veut reprendre dès 2027 sa réforme de 2024 (accès : 8 mois sur 20 ; durée max 18 à 15 mois), avec 5 Md€ d'économies visées.",
+     "src": "https://attalpresident.fr/programme/mesures/reforme-assurance-chomage-cinq-milliards",
+     "date": "2026-07",
+     "cite": "La réforme de l'assurance chômage engagée par Gabriel Attal lorsqu'il était Premier ministre n’a jamais été mise en oeuvre, interrompue par la dissolution. Gabriel Attal veut la reprendre dès le début du mandat"
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": 1,
+     "note": "A voté pour la loi restreignant l'accès à la nationalité par le droit du sol à Mayotte (scrutin n° 738, AN, février 2025).",
+     "src": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-ordinaire-de-2024-2025/deuxieme-seance-du-jeudi-06-fevrier-2025-annexe.pdf",
+     "date": "2025-02",
+     "cite": "Scrutin public no 738 sur l’ensemble de la proposition de loi visant à renforcer les conditions d’accès à la nationalité française à Mayotte (première lecture)."
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": 1,
+     "note": "A voté pour la loi Duplomb « visant à lever les contraintes à l'exercice du métier d'agriculteur » (scrutin n° 2957, juillet 2025).",
+     "src": "https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-extraordinaire-de-2024-2025/premiere-seance-du-mardi-08-juillet-2025-annexe.pdf",
+     "date": "2025-07",
+     "cite": "Scrutin public no 2957 sur l’ensemble de la proposition de loi visant à lever les contraintes à l’exercice du métier d’agriculteur (texte de la commission mixte paritaire)."
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": 2,
+     "note": "Veut repasser sous 3 % de déficit avant 2032, engagement européen de la France, avec 150 Md€ d'économies.",
+     "src": "https://attalpresident.fr/programme/mesures/deficit-sous-trois-pour-cent",
+     "date": "2026-07",
+     "cite": "Le seuil de 3 % de déficit est un engagement que la France a pris et ne tient pas."
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": 1,
+     "note": "Premier ministre, a annoncé en janvier 2024 la généralisation de l'uniforme à la rentrée 2026 si l'expérimentation était concluante.",
+     "src": "https://www.cafepedagogique.net/2024/01/31/gabriel-attal-rearme-lecole/",
+     "date": "2024-01",
+     "cite": "si cette expérimentation est concluante, nous généraliserons l’uniforme en France à la rentrée 2026"
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
      "src": null,
      "date": null
     }
@@ -970,6 +1405,103 @@ window.QUIZ_DATA = {
      "note": "Porte une loi pour « réguler l'installation des médecins » contre les déserts médicaux (régulation, pas obligation d'installation).",
      "src": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
      "date": "2026-10"
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": 2,
+     "note": "Propose de sortir des pesticides en cinq ans et de retirer immédiatement les pesticides CMR et perturbateurs endocriniens.",
+     "src": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
+     "date": "2026-11",
+     "cite": "Sauver notre agriculture et sortir des pesticides en cinq ans"
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
     }
    },
    "slug": "delphine-batho"
@@ -1145,6 +1677,102 @@ window.QUIZ_DATA = {
      "src": "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf",
      "date": "2026-10",
      "cite": "Je veux une faculté de médecine dans presque chaque département, adossée à un hôpital, pour fixer les médecins là où ils étudient et font leur vie, plutôt que de concentrer la formation avant de les contraindre à déménager."
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
     }
    },
    "slug": "olivier-becht"
@@ -1319,6 +1947,102 @@ window.QUIZ_DATA = {
      "src": "https://www.nousfrance.fr/2022/11/video-il-faut-en-terminer-avec-lere-de-la-naivete-xavier-bertrand-replonge-dans-le-bain-politique-nice-matin-tv5-monde/",
      "date": "2022-11",
      "cite": "Il faut mieux penser la répartition des médecins sur les territoires, mais il ne faut pas les contraindre. Les jeunes médecins ne sont pas des pions qu’on déplace sur un échiquier."
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
     }
    },
    "slug": "xavier-bertrand"
@@ -1480,6 +2204,102 @@ window.QUIZ_DATA = {
      "note": "Aucune position publique trouvée.",
      "src": null,
      "date": null
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
     }
    },
    "slug": "augustin-billetdoux"
@@ -1639,6 +2459,102 @@ window.QUIZ_DATA = {
     "q25": {
      "v": null,
      "note": "Aucune source primaire trouvée (ni site officiel ni presse) ; les positions affichées par des comparateurs ne sont pas vérifiables.",
+     "src": null,
+     "date": null
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
      "src": null,
      "date": null
     }
@@ -1809,6 +2725,102 @@ window.QUIZ_DATA = {
      "note": "Manifeste : lutte contre les déserts médicaux, sans mesure précise ni obligation d'installation.",
      "src": null,
      "date": null
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
     }
    },
    "slug": "karim-bouamrane"
@@ -1977,6 +2989,109 @@ window.QUIZ_DATA = {
      "note": "Projet 2027 : obligations d'exercice en zones sous-dotées et régulation de l'installation, sans cibler explicitement les jeunes médecins.",
      "src": "https://ruches.org/le-projet",
      "date": "2026"
+    },
+    "q26": {
+     "v": 2,
+     "note": "Le programme prévoit la fin des droits de mutation à titre gratuit (DMTG) pour 90 % des foyers, avec une taxation renforcée des très gros héritages.",
+     "src": "https://ruches.org/le-projet",
+     "date": "2026-12",
+     "cite": "Réforme radicale de la fiscalité de l’héritage. Fin des DMTG pour 90% des foyers fiscaux."
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": 2,
+     "note": "Le programme prévoit la nationalisation de l'électricité, de l'eau, de la santé, des télécoms et des autoroutes.",
+     "src": "https://ruches.org/le-projet",
+     "date": "2026-12",
+     "cite": "Nationalisation du marché de l’électricité, de l’eau, de la santé, des télécoms et des autoroutes"
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": 2,
+     "note": "Le programme prévoit un récépissé de contrôle d'identité et le port obligatoire du matricule.",
+     "src": "https://ruches.org/le-projet",
+     "date": "2026-12",
+     "cite": "Création d’un récépissé d’un contrôle d’identité, systématisation de l’enregistrement des interventions et port obligatoire du matricule."
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": 1,
+     "note": "Le programme prévoit l'interdiction sous cinq ans des pesticides CMR de catégorie 1 et perturbateurs endocriniens identifiés.",
+     "src": "https://ruches.org/le-projet",
+     "date": "2026-12",
+     "cite": "Interdiction à horizon quinquennal des pesticides CMR de catégorie 1 et perturbateurs endocriniens identifiés, et réduction des CMR de catégorie 2."
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": 1,
+     "note": "Le programme propose un référendum pour convoquer une assemblée constituante chargée d'élaborer une nouvelle constitution.",
+     "src": "https://ruches.org/le-projet",
+     "date": "2026-12",
+     "cite": "Référendum fondé sur l’article 11 de la Constitution proposant la convocation d’une assemblée constituante dotée d’un mandat de 12 mois"
+    },
+    "q39": {
+     "v": 2,
+     "note": "La réforme du scrutin proposée inclut le vote obligatoire et la prise en compte du vote nul et blanc.",
+     "src": "https://ruches.org/le-projet",
+     "date": "2026-12",
+     "cite": "inscription automatique sur les listes, création d’une banque publique du financement de la vie politique chargée du financement sur le modèle Lessig, vote obligatoire, prise en compte du vote nul et blanc"
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": 2,
+     "note": "Le programme prévoit la fin de toute aide publique aux institutions privées d'enseignement et l'absorption du parc scolaire privé.",
+     "src": "https://ruches.org/le-projet",
+     "date": "2026-12",
+     "cite": "Démantèlement des petits cours privés et de toute aide publique, toute défiscalisation, tout appui d’État ou communal à des institutions privées."
     }
    },
    "slug": "juan-branco"
@@ -2145,6 +3260,102 @@ window.QUIZ_DATA = {
      "note": "Aucune position publique vérifiable trouvée.",
      "src": null,
      "date": null
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
     }
    },
    "slug": "bernard-cazeneuve"
@@ -2306,6 +3517,102 @@ window.QUIZ_DATA = {
      "note": "Aucune position publique trouvée.",
      "src": null,
      "date": null
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
     }
    },
    "slug": "joel-cheve"
@@ -2465,6 +3772,102 @@ window.QUIZ_DATA = {
     "q25": {
      "v": null,
      "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
      "src": null,
      "date": null
     }
@@ -2636,6 +4039,110 @@ window.QUIZ_DATA = {
      "note": "Programme DLF : bourse aux étudiants en médecine contre un engagement de 5 ans en zone sous-dotée ; pas d'obligation générale d'installation.",
      "src": "https://www.debout-la-france.fr/projet/sante/",
      "date": "2026"
+    },
+    "q26": {
+     "v": 2,
+     "note": "Programme DLF : supprimer les droits de succession sur la résidence principale et doubler les plafonds d'exonération des donations.",
+     "src": "https://www.debout-la-france.fr/projet/economie-travail/",
+     "date": "2026-11",
+     "cite": "Supprimer les droits de succession sur la résidence principale et sur les 100 premiers hectares de terres agricoles, doubler les plafonds d’exonération des donations"
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": 2,
+     "note": "Programme DLF : renationaliser les autoroutes sans indemnité et supprimer les péages à l'horizon 2030.",
+     "src": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+     "date": "2026-10",
+     "cite": "Renationaliser les autoroutes (qui réalisent des bénéfices de l’ordre de 4 milliards d’euros par an) par une reprise de la gestion des autoroutes sans verser aucune indemnité"
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": 2,
+     "note": "Programme DLF : supprimer le droit du sol par référendum, en maintenant l'accès à la nationalité par naturalisation.",
+     "src": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+     "date": "2026-12",
+     "cite": "Supprimer le droit du sol via un référendum, tout en maintenant la possibilité de devenir Français par naturalisation."
+    },
+    "q31": {
+     "v": 1,
+     "note": "Programme DLF : primauté constitutionnelle du droit français sur toute norme européenne ; la page critique les arrêts CEDH bloquant des expulsions.",
+     "src": "https://www.debout-la-france.fr/projet/justice/",
+     "date": "2026-12",
+     "cite": "Rétablir par référendum dans la Constitution la primauté du droit français sur toute norme européenne."
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": -2,
+     "note": "Programme DLF : supprimer l'interdiction des véhicules thermiques neufs à l'horizon 2035 imposée par l'UE.",
+     "src": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+     "date": "2026-10",
+     "cite": "Supprimer l’interdiction des véhicules thermiques à l’horizon 2035 imposée par l’UE."
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": 2,
+     "note": "Programme DLF : simplifier les normes agricoles, sortir de la PAC et mettre fin au pacte vert européen et aux quotas de jachères.",
+     "src": "https://www.debout-la-france.fr/projet/agriculture/",
+     "date": "2026-11",
+     "cite": "Nous voulons soutenir les exploitations en simplifiant les normes, en favorisant les circuits courts, en protégeant nos productions locales"
+    },
+    "q36": {
+     "v": 0,
+     "note": "Programme DLF : service national civique obligatoire de 3 mois ; le service militaire d'un an y reste une option volontaire.",
+     "src": "https://www.debout-la-france.fr/projet/defense/",
+     "date": "2026-11",
+     "cite": "Instaurer un service national civique obligatoire de trois mois avec option militaire d’une année pour retisser le lien armée-nation et développer un esprit de défense parmi les jeunes."
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": 2,
+     "note": "Programme DLF (instruction publique) : uniforme obligatoire à l'école.",
+     "src": "https://www.debout-la-france.fr/projet/instruction-publique/",
+     "date": "2026-10",
+     "cite": "Uniforme obligatoire, niveau de langage minimum et vouvoiement."
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
     }
    },
    "slug": "nicolas-dupont-aignan"
@@ -2804,6 +4311,102 @@ window.QUIZ_DATA = {
      "note": "Aucune position publique vérifiable trouvée ; aucun programme détaillé publié.",
      "src": null,
      "date": null
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
     }
    },
    "slug": "sylvain-durif"
@@ -2970,6 +4573,102 @@ window.QUIZ_DATA = {
     "q25": {
      "v": null,
      "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
      "src": null,
      "date": null
     }
@@ -3142,6 +4841,103 @@ window.QUIZ_DATA = {
      "note": "Acte I : « Soutenir l'installation », maisons et centres de santé ; aucune position trouvée sur une obligation d'installation.",
      "src": null,
      "date": null
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": -1,
+     "note": "Propose dans son livre un service civique obligatoire de 10 mois ; la dimension militaire resterait volontaire.",
+     "src": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
+     "date": "2026-05",
+     "cite": "La dimension militaire de ce service resterait basée sur le volontariat."
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
     }
    },
    "slug": "raphael-glucksmann"
@@ -3301,6 +5097,105 @@ window.QUIZ_DATA = {
     "q25": {
      "v": null,
      "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q26": {
+     "v": 2,
+     "note": "Propose de supprimer l'impôt sur les successions, dans une baisse des prélèvements obligatoires à 35 % du PIB.",
+     "src": "https://www.herlin27.fr/programme",
+     "date": "2026-06",
+     "cite": "Il faut notamment supprimer l’impôt sur les successions, l’IFI, baisser les tranches les plus élevées"
+    },
+    "q27": {
+     "v": 1,
+     "note": "Propose une cotisation chômage minimale, chacun pouvant s'assurer en plus auprès d'un assureur privé.",
+     "src": "https://www.herlin27.fr/programme",
+     "date": "2026-06",
+     "cite": "Cotisation chômage minimale, chacun étant libre de s’assurer en plus auprès d’un assureur privé."
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": 2,
+     "note": "Propose la fin du droit du sol.",
+     "src": "https://www.herlin27.fr/programme",
+     "date": "2026-06",
+     "cite": "Fin du droit du sol, fin du regroupement familial, instauration de la préférence nationale."
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
      "src": null,
      "date": null
     }
@@ -3474,6 +5369,105 @@ window.QUIZ_DATA = {
      "note": "Aucune position publique trouvée.",
      "src": null,
      "date": null
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": 2,
+     "note": "Premières mesures 2027 : expropriation des secteurs stratégiques (énergie, transports, banques, santé) sous contrôle des travailleurs.",
+     "src": "https://anasse2027.fr/programme",
+     "date": "2026-12",
+     "cite": "Expropriation des secteurs stratégiques (énergie, transports, banques, santé, …) et placement sous contrôle des travailleur·ses."
+    },
+    "q29": {
+     "v": 2,
+     "note": "Premières mesures 2027 : plafonnement et gel des loyers, expropriation des logements vides.",
+     "src": "https://anasse2027.fr/programme",
+     "date": "2026-12",
+     "cite": "Expropriation des logements vides, plafonnement et gel des loyers."
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": 1,
+     "note": "Premières mesures 2027 : fin de la Ve République, du Sénat et de la fonction présidentielle (sans reprendre l'expression « VIe République »).",
+     "src": "https://anasse2027.fr/programme",
+     "date": "2026-12",
+     "cite": "Fin de la Ve République, du Sénat et de la figure présidentielle."
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
     }
    },
    "slug": "anasse-kazib"
@@ -3633,6 +5627,102 @@ window.QUIZ_DATA = {
     "q25": {
      "v": null,
      "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
      "src": null,
      "date": null
     }
@@ -3803,6 +5893,104 @@ window.QUIZ_DATA = {
      "note": "Aucune position publique vérifiable trouvée.",
      "src": null,
      "date": null
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": 2,
+     "note": "Programme : nationalisations et récupération du patrimoine national cédé au privé.",
+     "src": "https://dieudolalanne2027.com/programme",
+     "date": "2026-12",
+     "cite": "Restauration du Service public et récupération du Patrimoine National cédé à des entreprises privées."
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": 1,
+     "note": "Programme : RIC en toutes matières et création d'une assemblée constituante.",
+     "src": "https://dieudolalanne2027.com/programme",
+     "date": "2026-12",
+     "cite": "Inscription du RIC en toutes matières dans la Constitution. Création d’une assemblée constituante."
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
     }
    },
    "slug": "francis-lalanne"
@@ -3962,6 +6150,102 @@ window.QUIZ_DATA = {
     "q25": {
      "v": null,
      "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
      "src": null,
      "date": null
     }
@@ -4132,6 +6416,109 @@ window.QUIZ_DATA = {
      "note": "Privilégie les incitations ; le groupe RN s'est abstenu sur la PPL Garot en souhaitant la suppression de la régulation de l'installation.",
      "src": "https://lcp.fr/index%2ephp/actualites/deserts-medicaux-l-assemblee-adopte-la-proposition-de-loi-qui-prevoit-de-reguler-l",
      "date": "2025-05"
+    },
+    "q26": {
+     "v": 2,
+     "note": "Cosignataire d'une proposition de loi (2023) excluant 300 000 € de biens immobiliers des droits de succession et élargissant les donations.",
+     "src": "https://www.assemblee-nationale.fr/dyn/16/textes/l16b1490_proposition-loi.pdf",
+     "date": "2023-07",
+     "cite": "La présente proposition de loi vise, en premier lieu, à sortir de l’assiette de calcul les biens immobiliers, à hauteur de 300 000 euros."
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": 2,
+     "note": "Sa proposition de loi constitutionnelle (2024) supprime le droit du sol au profit de la transmission de la nationalité par filiation.",
+     "src": "https://www.assemblee-nationale.fr/dyn/16/textes/l16b2120_proposition-loi.pdf",
+     "date": "2024-01",
+     "cite": "Le droit du sol est supprimé au profit de la transmission de la nationalité par filiation."
+    },
+    "q31": {
+     "v": 2,
+     "note": "Ne propose pas de dénoncer la CEDH mais d'empêcher l'invocation des traités dans les contentieux d'immigration (PPLC 2024).",
+     "src": "https://www.assemblee-nationale.fr/dyn/16/textes/l16b2120_proposition-loi.pdf",
+     "date": "2024-01",
+     "cite": "La loi organique pourra ainsi moduler la force des traités et empêcher qu’ils soient invoqués devant les tribunaux dans des contentieux liés à l’immigration, l’asile et le statut des étrangers"
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": -2,
+     "note": "Cosignataire (déc. 2024) d'un amendement supprimant l'alignement du droit français sur la fin des ventes de voitures thermiques en 2035.",
+     "src": "https://www.assemblee-nationale.fr/dyn/17/amendements/0631/AN/41.pdf",
+     "date": "2024-12",
+     "cite": "le présent amendement vise à supprimer l’article 35 afin de protéger les ménages modestes, les territoires et l’industrie française."
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": 1,
+     "note": "A voté pour la loi Duplomb « visant à lever les contraintes à l'exercice du métier d'agriculteur » (scrutin n° 2957, juillet 2025).",
+     "src": "https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-extraordinaire-de-2024-2025/premiere-seance-du-mardi-08-juillet-2025-annexe.pdf",
+     "date": "2025-07",
+     "cite": "Scrutin public no 2957 sur l’ensemble de la proposition de loi visant à lever les contraintes à l’exercice du métier d’agriculteur (texte de la commission mixte paritaire)."
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": -2,
+     "note": "Se présente comme défenseure de la Ve République et attribue la VIe République à l'extrême gauche.",
+     "src": "https://lcp.fr/actualites/s-il-n-y-a-pas-de-rupture-il-y-aura-censure-declare-marine-le-pen-a-la-sortie-de",
+     "date": "2025-09",
+     "cite": "Nous sommes les derniers à défendre la V e République. L'extrême gauche veut la VI e , Emmanuel Macron a remis en place la IV e"
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": 2,
+     "note": "Cosignataire d'une proposition de loi (2022) rendant obligatoire une tenue uniforme dans les écoles et collèges publics.",
+     "src": "https://www.assemblee-nationale.fr/dyn/16/textes/l16b0254_proposition-loi.pdf",
+     "date": "2022-09",
+     "cite": "La présente proposition de loi vise à instituer et à rendre obligatoire sur le temps scolaire le port d’une tenue uniforme dans les écoles et collèges publics."
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
     }
    },
    "slug": "marine-le-pen"
@@ -4300,6 +6687,111 @@ window.QUIZ_DATA = {
      "note": "Programme santé : régulation « ni par la contrainte, ni par les injonctions administratives » ; meilleur remboursement en zones sous-dotées.",
      "src": "https://www.unenouvelleenergie.fr/notre-programme/sante/",
      "date": "2026-11"
+    },
+    "q26": {
+     "v": 2,
+     "note": "Propose de supprimer les droits de succession en ligne directe (publication du 10 novembre 2026, citée sur le site de son parti).",
+     "src": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-droits-de-succession/",
+     "date": "2026-11",
+     "cite": "David Lisnard écrit qu’il propose au contraire « de supprimer les droits de mutation, l’IFI et les droits de succession en ligne directe »."
+    },
+    "q27": {
+     "v": 1,
+     "note": "S'est dit favorable en 2024 au durcissement et à la dégressivité des allocations chômage, tout en critiquant des modalités jugées bureaucratiques.",
+     "src": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reformer-l-assurance-chomage/",
+     "date": "2024-02",
+     "cite": "En février 2024, interrogé sur Sud Radio sur la volonté du gouvernement de durcir les règles de l’assurance chômage, David Lisnard répond que c’est une mesure qu’il faut prendre."
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": 2,
+     "note": "Programme Nouvelle Énergie : mettre fin à l'automaticité du droit du sol.",
+     "src": "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
+     "date": "2026-07",
+     "cite": "Mettre fin à l’automaticité du droit du sol"
+    },
+    "q31": {
+     "v": 2,
+     "note": "Programme : primauté constitutionnelle du droit national en matière migratoire face à la CEDH, et sortie de la CEDH en dernier recours.",
+     "src": "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
+     "date": "2026-07",
+     "cite": "Inscrire la primauté du droit national en matière migratoire dans la Constitution afin de rendre inapplicables les décisions de la CJUE et de la CEDH contraires à l’intérêt national"
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": 2,
+     "note": "Programme : en finir avec les surtranspositions françaises et aligner la réglementation agricole sur le marché commun.",
+     "src": "https://www.unenouvelleenergie.fr/notre-programme/agriculture/",
+     "date": "2026-07",
+     "cite": "Nous proposons d’en finir avec les surtranspositions françaises, l’alignement réglementaire avec le marché commun, et la mise en œuvre de clauses miroirs obligatoires pour les produits importés."
+    },
+    "q36": {
+     "v": 2,
+     "note": "Juge nécessaire le retour d'un service militaire universel d'environ trois mois, en caserne (propos à Paris Match repris par son parti).",
+     "src": "https://www.unenouvelleenergie.fr/une-experience-formatrice-quil-ne-faut-pas-idealiser-david-lisnard-raconte-son-service-militaire/",
+     "date": "2025-12",
+     "cite": "Je crois qu’un retour du service militaire est nécessaire pour aguerrir individuellement de nombreux jeunes Français et développer l’esprit patriotique de défense. Il doit être universel"
+    },
+    "q37": {
+     "v": 1,
+     "note": "Programme : le Pacte de stabilité n'ayant pas suffi, propose une règle d'or nationale de limitation des déficits, plus stricte.",
+     "src": "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/",
+     "date": "2026-07",
+     "cite": "Là où l’encadrement par les normes européennes du Pacte de stabilité européen n’a pas suffi, la France doit désormais s’astreindre à une règle institutionnelle de limitation des déficits publics."
+    },
+    "q38": {
+     "v": -1,
+     "note": "Discours de Bayeux : veut restaurer la Constitution de 1958 par le peuple, plutôt qu'en changer.",
+     "src": "https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf",
+     "date": "2026-06",
+     "cite": "La Constitution de 1958 est née des mains du peuple. C’est au peuple qu’il revient de la restaurer."
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": -2,
+     "note": "Programme : chèque-éducation, soit un financement public équivalent que la famille choisisse le public ou le privé.",
+     "src": "https://www.unenouvelleenergie.fr/notre-programme/education/",
+     "date": "2026-07",
+     "cite": "l’instauration progressive d’un chèque-éducation : un financement public équivalent, que la famille choisisse l’enseignement public ou privé."
     }
    },
    "slug": "david-lisnard"
@@ -4461,6 +6953,103 @@ window.QUIZ_DATA = {
      "note": "Aucune position publique trouvée.",
      "src": null,
      "date": null
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": 2,
+     "note": "Le programme du Parti animaliste prévoit d'étendre les zones d'interdiction des pesticides et de conditionner les aides agricoles à leur non-utilisation.",
+     "src": "https://parti-animaliste.fr/programme",
+     "date": "2026-09",
+     "cite": "Conditionner les aides publiques à l’agriculture à l’absence d’utilisation de pesticides."
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
     }
    },
    "slug": "mira-markovic"
@@ -4620,6 +7209,103 @@ window.QUIZ_DATA = {
     "q25": {
      "v": null,
      "note": "Aucune position : ne présente « volontairement aucun programme socio-économique », renvoyé à des assemblées citoyennes.",
+     "src": null,
+     "date": null
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": 2,
+     "note": "Programme : présidence de transition pour faire écrire une nouvelle Constitution par 500 citoyens tirés au sort, puis référendum.",
+     "src": "https://benoitmathieu2027.fr/programme",
+     "date": "2026-12",
+     "cite": "Benoit Mathieu propose un mandat présidentiel consacré à une mission : organiser un débat libre entre citoyens pour écrire un nouveau texte, garantir le fonctionnement de l’État et soumettre cette nouvelle Constitution au vote des Français."
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
      "src": null,
      "date": null
     }
@@ -4790,6 +7476,115 @@ window.QUIZ_DATA = {
      "note": "Programme 2027 : « réguler l'installation des médecins », recruter des médecins publics salariés ; pas d'obligation explicite pour les jeunes médecins.",
      "src": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
      "date": "2026-11"
+    },
+    "q26": {
+     "v": 1,
+     "note": "Programme 2027 : exonérer de droits de succession les héritages inférieurs à 150 000 €, tout en les augmentant sur les plus hauts patrimoines.",
+     "src": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+     "date": "2026-11",
+     "cite": "Exonérer de droits de succession les héritages inférieurs à 150 000 euros"
+    },
+    "q27": {
+     "v": -2,
+     "note": "Programme 2027 : annuler les réformes Macron de l'assurance chômage (éligibilité, calcul du montant et de la durée).",
+     "src": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+     "date": "2026-11",
+     "cite": "Annuler les réformes Macron sur l’éligibilité et les méthodes de calcul du montant et de la durée de l’allocation"
+    },
+    "q28": {
+     "v": 2,
+     "note": "Programme 2027 : renationaliser les autoroutes, les aéroports stratégiques, la SNCF et Engie ; pôle public de l'énergie.",
+     "src": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+     "date": "2026-11",
+     "cite": "Renationaliser les autoroutes en revenant sur les hausses de prix passées, ainsi que les aéroports stratégiques"
+    },
+    "q29": {
+     "v": 2,
+     "note": "Programme 2027 : geler les loyers puis déployer un encadrement partout sur le territoire, à la baisse dans les grandes villes.",
+     "src": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+     "date": "2026-11",
+     "cite": "Geler les loyers le temps de déployer un encadrement des loyers partout sur le territoire et à la baisse dans les grandes villes"
+    },
+    "q30": {
+     "v": -2,
+     "note": "Programme 2027 : garantir le droit du sol intégral à tous les enfants nés en France et le rétablir sur tout le territoire.",
+     "src": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4",
+     "date": "2026-11",
+     "cite": "Garantir le droit du sol intégral à tous les enfants nés en France, le rétablir sur l’ensemble du territoire national"
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": 2,
+     "note": "Programme 2027 : mettre en place le récépissé de contrôle d'identité pour lutter contre le contrôle au faciès.",
+     "src": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre4",
+     "date": "2026-11",
+     "cite": "Mettre en place le récépissé de contrôle d’identité par les agents de police et la gendarmerie pour lutter contre le contrôle au faciès"
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": 2,
+     "note": "Programme 2027 : réduire progressivement engrais et pesticides, interdire immédiatement les plus dangereux (glyphosate, néonicotinoïdes).",
+     "src": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+     "date": "2026-11",
+     "cite": "Planifier la réduction progressive des doses d’engrais et de pesticides, interdire immédiatement les plus dangereux (glyphosate, néonicotinoïdes)"
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": 0,
+     "note": "Programme 2027 : conscription citoyenne obligatoire de 9 mois, surtout civile (secours, environnement), avec formation militaire initiale et objection possible.",
+     "src": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+     "date": "2026-11",
+     "cite": "elle comprend également une formation militaire initiale (avec droit d’objection de conscience)"
+    },
+    "q37": {
+     "v": -2,
+     "note": "Programme 2027 : demander la suspension pour tous des règles budgétaires européennes des 3 % de déficit.",
+     "src": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+     "date": "2026-11",
+     "cite": "La suspension pour tous des règles budgétaires des 3 % de déficit, comme pendant la crise du Covid-19"
+    },
+    "q38": {
+     "v": 2,
+     "note": "Programme 2027 : convoquer une Assemblée constituante, par référendum, pour passer à la 6e République.",
+     "src": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+     "date": "2026-11",
+     "cite": "Convoquer une Constituante pour passer à la 6e République"
+    },
+    "q39": {
+     "v": 2,
+     "note": "Programme 2027 : reconnaître le vote blanc et mettre en place le vote obligatoire.",
+     "src": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+     "date": "2026-11",
+     "cite": "Reconnaître le vote blanc, mettre en place le vote obligatoire et instaurer un seuil de votes exprimés pour valider une élection"
+    },
+    "q40": {
+     "v": -2,
+     "note": "Programme 2027 : mettre fin à l'expérimentation de l'uniforme à l'école.",
+     "src": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+     "date": "2026-11",
+     "cite": "Mettre fin à l’expérimentation de l’uniforme"
+    },
+    "q41": {
+     "v": 2,
+     "note": "Programme 2027 : interdire les subventions facultatives des collectivités au privé sous contrat, abroger la loi Carle, malus selon la ségrégation.",
+     "src": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+     "date": "2026-11",
+     "cite": "Abolir les privilèges de l’enseignement privé en interdisant les subventions d’investissement facultatives des collectivités et en abrogeant la loi dite « Carle »"
     }
    },
    "slug": "jean-luc-melenchon"
@@ -4953,6 +7748,102 @@ window.QUIZ_DATA = {
      "note": "Programme : installations des libéraux conditionnées aux besoins ; contrat d'engagement (zones sous-dotées) par défaut, refusable.",
      "src": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf",
      "date": "2026-11"
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
     }
    },
    "slug": "antoine-mikolajczak"
@@ -5112,6 +8003,103 @@ window.QUIZ_DATA = {
     "q25": {
      "v": null,
      "note": "Aucune position publique vérifiable trouvée ; le programme porte sur une assemblée constituante tirée au sort.",
+     "src": null,
+     "date": null
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": 2,
+     "note": "Programme : processus constituant aboutissant à la fin de la Ve République et à la promulgation de la VIe République au 1er janvier 2029.",
+     "src": "https://trajectoire2027.fr/programme",
+     "date": "2026-12",
+     "cite": "Changement de régime. Fin de la Ve République et promulgation de la VIe République."
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
      "src": null,
      "date": null
     }
@@ -5274,6 +8262,105 @@ window.QUIZ_DATA = {
     "q25": {
      "v": null,
      "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": 1,
+     "note": "Le programme UDG juge inadmissible la privatisation de la distribution de l'eau, de l'électricité et du gaz et veut revenir sur ces privatisations.",
+     "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
+     "date": "2026-12",
+     "cite": "Il est inadmissible que ces 3 fonctions régaliennes que sont la distribution de l'eau, l'électricité, et le gaz aient été accordées à des organismes privés"
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": 2,
+     "note": "Le programme UDG appelle à une 6e République pour remplacer des institutions jugées obsolètes.",
+     "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
+     "date": "2026-12",
+     "cite": "Seule une 6ème République nous permettra de changer ce système basé sur des institutions devenues obsolètes."
+    },
+    "q39": {
+     "v": -2,
+     "note": "Le programme UDG rejette le vote obligatoire, qui pénaliserait selon lui les plus pauvres, et défend la reconnaissance du vote blanc.",
+     "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
+     "date": "2026-12",
+     "cite": "Il nous semble impensable, et surtout de manquer de bon sens, d'oser proposer de rendre le vote obligatoire."
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
      "src": null,
      "date": null
     }
@@ -5444,6 +8531,107 @@ window.QUIZ_DATA = {
      "note": "Obligation pour tous les médecins d'1 semaine/an en zone sous-dotée ; installation en zone dense conditionnée si la négociation échoue.",
      "src": "https://www.edouardphilippe.fr/programme/sante",
      "date": "2026-11"
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": 2,
+     "note": "Programme : limiter à 12 mois (contre 18) l'indemnisation chômage des moins de 50 ans.",
+     "src": "https://www.edouardphilippe.fr/programme/travail",
+     "date": "2026-12",
+     "cite": "Limiter à 12 mois l’indemnisation chômage des moins de 50 ans."
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": 0,
+     "note": "Programme : laisser aux maires le choix de mettre en place ou non l'encadrement des loyers.",
+     "src": "https://www.edouardphilippe.fr/programme/logement",
+     "date": "2026-12",
+     "cite": "Il veut confier aux maires la responsabilité pleine et entière de mettre en place ou non l’encadrement des loyers"
+    },
+    "q30": {
+     "v": 1,
+     "note": "Programme : suspension du droit du sol à Mayotte ; ailleurs, maintien du droit du sol mais nationalité jamais automatique.",
+     "src": "https://www.edouardphilippe.fr/programme/immigration",
+     "date": "2026-12",
+     "cite": "Mayotte est en état de saturation migratoire. Édouard Philippe propose d’y suspendre le droit du sol"
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": 0,
+     "note": "Programme : service national obligatoire et universel, avec option militaire ou civile ; « à ne pas confondre avec un service militaire ».",
+     "src": "https://www.edouardphilippe.fr/programme/defense",
+     "date": "2026-12",
+     "cite": "Édouard Philippe veut rétablir un service national obligatoire et universel, à ne pas confondre avec un service militaire."
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": 0,
+     "note": "Programme : pas d'uniforme imposé nationalement, chaque établissement pourra le décider.",
+     "src": "https://www.edouardphilippe.fr/programme/ecole",
+     "date": "2026-12",
+     "cite": "Édouard Philippe veut laisser ce choix à chaque établissement. Les chefs d’établissement auront la liberté d’imposer l’uniforme"
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
     }
    },
    "slug": "edouard-philippe"
@@ -5611,6 +8799,110 @@ window.QUIZ_DATA = {
     "q25": {
      "v": null,
      "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q26": {
+     "v": 1,
+     "note": "Projet 2026 : prévoit « une moindre taxation des petits héritages », sans barème précisé.",
+     "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09",
+     "cite": "une moindre taxation des petits héritages"
+    },
+    "q27": {
+     "v": -2,
+     "note": "Projet 2026 : après un Frexit, supprimer les réformes récentes visant à « raboter les indemnités chômage ».",
+     "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09",
+     "cite": "Les réformes récentes, exigées par la Commission européenne, visant à raboter les indemnités chômage, à fermer des lits à l’hôpital ou à arrêter le remboursement des médicaments pourront être supprimées."
+    },
+    "q28": {
+     "v": 2,
+     "note": "Projet 2026 : renationaliser les autoroutes et rétablir le monopole public national d'EDF.",
+     "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09",
+     "cite": "Renationaliser les autoroutes. La privatisation des autoroutes fait partie de ces scandales qui ont privé les Français du bénéfice de leurs investissements de long terme."
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": 2,
+     "note": "Projet 2026 : quitter la CEDH et dénoncer la Convention pour retrouver la souveraineté en matière d'immigration.",
+     "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09",
+     "cite": "Pour retrouver notre pleine souveraineté en matière d’immigration et pouvoir décider de nos règles d’accueil et d’expulsion des étrangers en France, il est impératif de dénoncer la Convention européenne des droits de l’homme"
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": -2,
+     "note": "Projet 2026 : « Préserver la voiture thermique au-delà de 2035 », mesure jugée socialement injuste.",
+     "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09",
+     "cite": "Préserver la voiture thermique au-delà de 2035."
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": 1,
+     "note": "Projet 2026 : supprimer la PAC, ses « normes absurdes » (jachère obligatoire) et ses contraintes administratives.",
+     "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09",
+     "cite": "Supprimer la PAC, ses normes absurdes (tel que le taux de jachère obligatoire) et ses contraintes administratives."
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": -2,
+     "note": "Projet 2026 : mettre fin aux plans d'austérité liés aux critères de Maastricht, via la sortie de l'UE.",
+     "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "date": "2026-09",
+     "cite": "Via les fameux critères de Maastricht dont le respect donne à la Commission européenne un droit de regard contraignant sur nos finances publiques, cette dernière peut contrôler l’ensemble de nos politiques"
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": 2,
+     "note": "Programme présidentiel 2022 (chapitre École) : port de l'uniforme obligatoire ; non repris ni contredit dans le projet 2026.",
+     "src": "https://www.politique-animaux.fr/sites/www.politique-animaux.fr/fichiers/prises-de-positions/pieces-jointes/programme2022.pdf",
+     "date": "2021-11",
+     "cite": "Port de l’uniforme obligatoire."
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
      "src": null,
      "date": null
     }
@@ -5783,6 +9075,102 @@ window.QUIZ_DATA = {
      "note": "Aucune position publique trouvée.",
      "src": null,
      "date": null
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
     }
    },
    "slug": "gilles-platret"
@@ -5949,6 +9337,104 @@ window.QUIZ_DATA = {
     "q25": {
      "v": null,
      "note": "Aucune position publique vérifiable trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": 2,
+     "note": "Sur Sud Radio : refuse la privatisation des barrages et propose de renationaliser EDF.",
+     "src": "https://www.sudradio.fr/sud-radio/natacha-polony-je-lance-un-appel-aux-orphelins-de-la-politique",
+     "date": "2026-09",
+     "cite": "Quand, par exemple, l'Union Européenne essaye de nous expliquer qu'il faut privatiser notre énergie hydroélectrique, nos barrages, c'est non. Et on renationalise EDF"
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": -2,
+     "note": "Au Sommet de l'élevage : ne veut pas revenir sur les normes environnementales mais les imposer aussi aux produits importés.",
+     "src": "https://www.pleinchamp.com/actualite/natacha-polony-candidate-a-l-elysee-avec-l-agriculture-comme-champ-de-bataille",
+     "date": "2026-10",
+     "cite": "« La question n’est pas de revenir sur les normes environnementales. La question est de les imposer à tous et à tout le monde. »"
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
      "src": null,
      "date": null
     }
@@ -6119,6 +9605,111 @@ window.QUIZ_DATA = {
      "note": "Auteur d'une PPL (2022) créant une 4e année d'internat de médecine générale effectuée « en priorité » dans les zones sous-denses.",
      "src": "https://www.senat.fr/leg/ppl21-419.html",
      "date": "2022-01"
+    },
+    "q26": {
+     "v": 2,
+     "note": "Son projet prévoit un allègement de la fiscalité des successions pour les classes moyennes.",
+     "src": "https://www.avecretailleau.fr/projet/faq",
+     "date": "2026-09",
+     "cite": "allègement de la fiscalité des successions pour les classes moyennes"
+    },
+    "q27": {
+     "v": 2,
+     "note": "Il propose de réduire les durées et plafonner les allocations chômage, avec fin de l'indemnisation après refus d'une troisième offre raisonnable.",
+     "src": "https://www.avecretailleau.fr/projet/theme/travail",
+     "date": "2026-09",
+     "cite": "Le refus d'une troisième offre raisonnable mettra fin à l'indemnisation. L'indemnisation des ruptures conventionnelles sera limitée à six mois et plafonnée"
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": -2,
+     "note": "Il propose de supprimer les dispositifs d'encadrement des loyers.",
+     "src": "https://www.avecretailleau.fr/projet/theme/logement",
+     "date": "2026-09",
+     "cite": "Oui. Je vais supprimer les dispositifs d'encadrement des loyers et laisser le loyer être librement fixé entre le bailleur et le locataire lors de la signature du bail"
+    },
+    "q30": {
+     "v": 2,
+     "note": "Il propose de supprimer le droit du sol sous toutes ses formes et de durcir les conditions de naturalisation.",
+     "src": "https://www.avecretailleau.fr/projet/mesure/supprimer-le-droit-du-sol",
+     "date": "2026-09",
+     "cite": "Supprimer le droit du sol sous toutes ses formes, préserver le droit du sang"
+    },
+    "q31": {
+     "v": 2,
+     "note": "Sans sortir de la CEDH, il propose qu'une loi organique puisse revenir sur une jurisprudence européenne bloquant l'expulsion d'étrangers dangereux.",
+     "src": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-propose-une-revolution-copernicienne-dans-laquelle-la-constitution-ne-serait-plus-le-bouclier-qui-prote",
+     "date": "2026-09",
+     "cite": "CEDH nous a interdit d’expulser des individus dangereux au motif qu’ils avaient une vie privée et familiale en France. Ou encore parce que leur pays d’origine ne leur offrirait pas de procès équitable. Dans ces cas-là, je propose qu’une loi organique puisse revenir sur une jurisprudence européenne"
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": -2,
+     "note": "Il veut remplacer l'interdiction par une autorisation au cas par cas et rouvrir l'accès à des produits comme l'acétamipride.",
+     "src": "https://www.avecretailleau.fr/projet/theme/agriculture",
+     "date": "2026-09",
+     "cite": "Je veux passer d'une logique d'interdiction arbitraire à une autorisation au cas par cas, fondée sur l'analyse scientifique des risques et des bénéfices. Cela permettra à nos agriculteurs d'accéder aux outils disponibles chez nos voisins européens, comme l'acétamipride"
+    },
+    "q35": {
+     "v": 2,
+     "note": "Il propose d'interdire la sur-transposition, de compenser toute nouvelle norme agricole et de supprimer le ZAN.",
+     "src": "https://www.avecretailleau.fr/projet/theme/agriculture",
+     "date": "2026-09",
+     "cite": "Toute nouvelle règle agricole sera soumise à une évaluation préalable et opposable, avec compensation intégrale : un euro de coût pour l'agriculture devra être compensé par un euro de normes supprimé."
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": 1,
+     "note": "Son projet prévoit 197 Md€ d'économies en 2032 et un déficit repassant sous 3 % du PIB en 2031.",
+     "src": "https://www.avecretailleau.fr/projet/mesure/reduire-le-deficit-pour-retrouver-notre-souverainete-146-md",
+     "date": "2026-09",
+     "cite": "Sur 197 Md€ d'économies en 2032, 146 Md€ vont à la réduction du déficit ; le déficit repasse sous 3 % en 2031 (2,8 %)"
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": 1,
+     "note": "Son projet prévoit l'uniforme généralisé au collège.",
+     "src": "https://www.avecretailleau.fr/projet/faq",
+     "date": "2026-09",
+     "cite": "l'uniforme généralisé au collège"
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
     }
    },
    "slug": "bruno-retailleau"
@@ -6287,6 +9878,102 @@ window.QUIZ_DATA = {
      "note": "Aucune position publique trouvée.",
      "src": null,
      "date": null
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
     }
    },
    "slug": "teddy-riner"
@@ -6447,6 +10134,102 @@ window.QUIZ_DATA = {
     "q25": {
      "v": null,
      "note": "Pas de mesure sur l'installation des médecins ; l'accès aux soins doit être garanti « sur l'ensemble du territoire ».",
+     "src": null,
+     "date": null
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
      "src": null,
      "date": null
     }
@@ -6618,6 +10401,104 @@ window.QUIZ_DATA = {
      "note": "Programme PCF 2022 : en zone dense, installation d'un médecin seulement si un autre part ; pas d'obligation d'exercice en zone sous-dotée.",
      "src": "https://www.pcf.fr/objectif_2",
      "date": "2022"
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": 2,
+     "note": "Propose de nationaliser TotalEnergies, les banques et les industries stratégiques, avec un pôle public de l'énergie (EDF, Engie).",
+     "src": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+     "date": "2026-10",
+     "cite": "par la nationalisation des banques et des industries stratégiques, pour que l'argent serve à produire plutôt qu'à spéculer."
+    },
+    "q29": {
+     "v": 2,
+     "note": "Programme 2022 (rappelé en 2026) : encadrement des loyers étendu à toutes les communes, quittance plafonnée à 20 % des revenus.",
+     "src": "https://edito.seloger.com/actualites/france/presidentielle-2027-propositions-de-fabien-roussel-logement-article-23785.html",
+     "date": "2026-09",
+     "cite": "Dans son programme pour la présidentielle de 2022, Fabien Roussel avait également plaidé pour un encadrement des loyers étendu à toutes les communes"
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
     }
    },
    "slug": "fabien-roussel"
@@ -6786,6 +10667,108 @@ window.QUIZ_DATA = {
      "note": "Propose d'encadrer l'installation : libre en zone sous-dotée, conditionnée à un départ en zone surdotée. Pas d'obligation d'exercer en zone sous-dotée.",
      "src": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html",
      "date": "2026-11"
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": -2,
+     "note": "Dans son livret « travailler mieux », déplore la réduction des protections des travailleurs, dont l'assurance chômage (AFP).",
+     "src": "https://www.linfodurable.fr/presidentielle-tondelier-presente-ses-mesures-pour-travailler-mieux-59648",
+     "date": "2026-11",
+     "cite": "\"Au nom de la croissance et de l'emploi, on dérégule du côté des employeurs et on réduit les protections du côté des travailleurs : assurance chômage, sécurité sociale...\", déplore-t-elle"
+    },
+    "q28": {
+     "v": 2,
+     "note": "Programme des Écologistes (détaillé par Vert) : renationalisation progressive des autoroutes.",
+     "src": "https://vert.eco/politique/conge-climatique-interdiction-des-pesticides-sortie-du-nucleaire-ce-que-contient-le-programme-de-marine-tondelier-sur-lecologie/",
+     "date": "2026-11",
+     "cite": "Les autoroutes seront progressivement renationalisées et la vitesse maximale réduite à 110 kilomètres par heure."
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": 2,
+     "note": "Programme des Écologistes (détaillé par Vert) : maintien de la fin des ventes de véhicules thermiques neufs en 2035.",
+     "src": "https://vert.eco/politique/conge-climatique-interdiction-des-pesticides-sortie-du-nucleaire-ce-que-contient-le-programme-de-marine-tondelier-sur-lecologie/",
+     "date": "2026-11",
+     "cite": "La fin de la vente des véhicules thermiques neufs en 2035 sera maintenue, malgré l’abandon de cette ambition par la Commission européenne l’an dernier."
+    },
+    "q34": {
+     "v": 2,
+     "note": "Programme : interdiction immédiate des pesticides CMR et volatils, sortie progressive des pesticides de synthèse d'ici 2050.",
+     "src": "https://vert.eco/politique/conge-climatique-interdiction-des-pesticides-sortie-du-nucleaire-ce-que-contient-le-programme-de-marine-tondelier-sur-lecologie/",
+     "date": "2026-11",
+     "cite": "Les pesticides cancérigènes, mutagènes et toxiques (CMR) et les pesticides volatiles comme le prosulfocarbe seront quant à eux «immédiatement» interdits."
+    },
+    "q35": {
+     "v": -2,
+     "note": "Programme : abroger la loi Duplomb, jugée favorable aux mégabassines et à l'élevage intensif et affaiblissant l'OFB.",
+     "src": "https://vert.eco/politique/conge-climatique-interdiction-des-pesticides-sortie-du-nucleaire-ce-que-contient-le-programme-de-marine-tondelier-sur-lecologie/",
+     "date": "2026-11",
+     "cite": "Les Écologistes veulent abroger la loi Duplomb, adoptée l’été dernier malgré la mobilisation citoyenne. Ce texte favorise la construction de mégabassines, l’élevage intensif et affaiblit l’Office français de la biodiversité."
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": 2,
+     "note": "Programme 2027 : créer une « Première République écologique et citoyenne » et mettre fin au présidentialisme (AFP).",
+     "src": "https://www.lagazettefrance.fr/article/2027-les-ecologistes-veulent-instaurer-la-premiere-republique-ecologique-et-citoyenne",
+     "date": "2026-07",
+     "cite": "Sur le plan institutionnel, la proposition de créer une \"Première République écologique et citoyenne\" a des points communs avec la VIe République voulue par La France Insoumise."
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
     }
    },
    "slug": "marine-tondelier"
@@ -6953,6 +10936,107 @@ window.QUIZ_DATA = {
     "q25": {
      "v": null,
      "note": "Aucune position publique trouvée (le programme vise un accès rapide aux soins sans mesure sur l'installation).",
+     "src": null,
+     "date": null
+    },
+    "q26": {
+     "v": 1,
+     "note": "Il propose d'exonérer les successions en ligne directe jusqu'à 1 million d'euros, avec une forte progressivité au-delà (50 à 60 %).",
+     "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+     "date": "2026-12",
+     "cite": "En exonérant jusqu’à un million d’euros les successions en ligne directe puis en assurant une forte progressivité à partir d’un million puis de cinq millions, de 50 à 60 %"
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": 1,
+     "note": "Il propose de nationaliser les autoroutes en les reprenant en régie à la fin des concessions (2031-2036).",
+     "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-23.html",
+     "date": "2026-12",
+     "cite": "Reprendre en régie directe les autoroutes à la fin des concessions entre 2031 et 2036"
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": 1,
+     "note": "Il propose de réduire de moitié l'usage des produits phytosanitaires d'ici 2030.",
+     "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-22.html",
+     "date": "2026-12",
+     "cite": "Réduire de moitié l’usage des phytosanitaires d’ici 2030"
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": 1,
+     "note": "Il propose une trajectoire pour ramener le déficit sous 3 % du PIB en 2031 (2,9 %).",
+     "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+     "date": "2026-12",
+     "cite": "En dessinant une trajectoire réaliste pour passer sous les 3 % de déficits"
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": 1,
+     "note": "Il propose de poser le principe de l'obligation de vote, sans sanctions, avec reconnaissance du vote blanc.",
+     "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+     "date": "2026-12",
+     "cite": "Formuler le principe de l’obligation de vote"
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
      "src": null,
      "date": null
     }
@@ -7123,6 +11207,106 @@ window.QUIZ_DATA = {
     "q25": {
      "v": null,
      "note": "Propose d'« agir contre les déserts médicaux », sans mesure d'obligation d'installation précisée.",
+     "src": null,
+     "date": null
+    },
+    "q26": {
+     "v": 2,
+     "note": "Priorités de campagne : fin des droits de succession.",
+     "src": "https://www.ericzemmour.fr/priorites",
+     "date": "2026-12",
+     "cite": "la fin des droits de succession et de l’impôt sur la fortune"
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": 2,
+     "note": "Déclaration (franceinfo, février 2024) : supprimer le droit du sol dans toute la France.",
+     "src": "https://www.franceinfo.fr/france/mayotte/fin-du-droit-du-sol-a-mayotte-il-faut-le-supprimer-dans-toute-la-france-estime-eric-zemmour-president-de-reconquete_6360988.html",
+     "date": "2024-02",
+     "cite": "Il faut le supprimer dans toute la France"
+    },
+    "q31": {
+     "v": 1,
+     "note": "Programme 2022 (rien de plus récent trouvé) : référendum pour faire prévaloir la voix du peuple face aux juges européens sur l'immigration.",
+     "src": "https://assets.nationbuilder.com/themes/61c071ce4764e8b1483d1a8c/attachments/original/1648220408/programme_eric_zemmour_presidentielle_2022.pdf?1648220408=",
+     "date": "2022-03",
+     "cite": "C’est grâce au référendum que le peuple fera entendre sa voix face aux juges européens et aux traités internationaux, en permettant à la France de choisir qui peut s’établir sur son sol"
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": 2,
+     "note": "Programme 2022 (rien de plus récent trouvé) : mettre fin à l'excès de normes et contraintes pesant sur les agriculteurs.",
+     "src": "https://assets.nationbuilder.com/themes/61c071ce4764e8b1483d1a8c/attachments/original/1648220408/programme_eric_zemmour_presidentielle_2022.pdf?1648220408=",
+     "date": "2022-03",
+     "cite": "Je mettrai également fin à l’excès de normes et de contraintes, pour que les agriculteurs puissent produire mieux sans être pénalisés par la concurrence déloyale étrangère."
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée pour l'instant.",
      "src": null,
      "date": null
     }

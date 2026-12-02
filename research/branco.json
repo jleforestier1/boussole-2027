@@ -4,155 +4,46 @@
   "parti": "Ruches Françaises (Les Ruches)",
   "programme_url": "https://ruches.org/le-projet",
   "positions": {
-    "q1": {
-      "v": null,
-      "note": "Projet 2027 : alignement des régimes, taux selon l'espérance de vie par catégorie ; aucun âge de départ précisé.",
-      "src": null,
-      "date": null
-    },
-    "q2": {
-      "v": 1,
-      "note": "Projet 2027 : rehaussement du seuil minimal national à 1 500 € net, avec déconcentration du SMIC.",
-      "src": "https://ruches.org/le-projet",
-      "date": "2026"
-    },
-    "q3": {
-      "v": 2,
-      "note": "Projet 2027 : « Rétablissement de l'ISF avec un mécanisme de précompte sur les droits de succession ».",
-      "src": "https://ruches.org/le-projet",
-      "date": "2026"
-    },
-    "q4": {
-      "v": 1,
-      "note": "Projet 2027 : « Baisse des prélèvements obligatoires et des dépenses publiques » ; fusion de corps, sans chiffrage d'effectifs.",
-      "src": "https://ruches.org/le-projet",
-      "date": "2026"
-    },
-    "q5": {
-      "v": 1,
-      "note": "Projet 2027 : objectif de 1 800 heures travaillées par actif ; alignement du temps de travail territorial sur le privé.",
-      "src": "https://ruches.org/le-projet",
-      "date": "2026"
-    },
-    "q6": {
-      "v": -1,
-      "note": "Projet 2027 : suppression des exonérations issues du CICE et du crédit d'impôt recherche.",
-      "src": "https://ruches.org/le-projet",
-      "date": "2026"
-    },
-    "q7": {
-      "v": null,
-      "note": "Pas de blocage des prix ; le projet prévoit une modulation des tarifs énergétiques et un minimum vital forfaitaire.",
-      "src": null,
-      "date": null
-    },
-    "q8": {
-      "v": 0,
-      "note": "Projet 2027 : regroupement familial conditionné, critères d'intégration, mais réduction des temps de rétention ; pas d'objectif de baisse.",
-      "src": "https://ruches.org/le-projet",
-      "date": "2026"
-    },
-    "q9": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q10": {
-      "v": null,
-      "note": "Pas de préférence nationale pour les personnes ; le projet réserve 75 % des appels d'offres publics aux entreprises nationales.",
-      "src": null,
-      "date": null
-    },
-    "q11": {
-      "v": 1,
-      "note": "Projet 2027 : régularisations des personnes sans titre soumises à des critères d'intégration et à des obligations de service.",
-      "src": "https://ruches.org/le-projet",
-      "date": "2026"
-    },
-    "q12": {
-      "v": null,
-      "note": "Pas de peines planchers ; le projet annonce la « fin du modèle Badinter » et l'exécution des peines courtes.",
-      "src": null,
-      "date": null
-    },
-    "q13": {
-      "v": 1,
-      "note": "Projet 2027 : option soumise à référendum de dépénalisation de l'usage et de monopole d'État sur la distribution des drogues.",
-      "src": "https://ruches.org/le-projet",
-      "date": "2026"
-    },
-    "q14": {
-      "v": 2,
-      "note": "Projet 2027 : « Construction de 14 EPR 2 » et développement d'une filière intégrée de réacteurs à neutrons rapides.",
-      "src": "https://ruches.org/le-projet",
-      "date": "2026"
-    },
-    "q15": {
-      "v": 0,
-      "note": "Projet 2027 : subventions photovoltaïques concentrées sur les emprises existantes, fin de l'agrivoltaïsme ; rien sur l'éolien.",
-      "src": "https://ruches.org/le-projet",
-      "date": "2026"
-    },
-    "q16": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q17": {
-      "v": -1,
-      "note": "Projet 2027 : sortie de l'UE et de l'euro soumise à référendum ; blocage des négociations de traités de libre-échange.",
-      "src": "https://ruches.org/le-projet",
-      "date": "2026"
-    },
-    "q18": {
-      "v": 1,
-      "note": "Projet 2027 : référendum sur la sortie de l'OTAN et abandon de l'interopérabilité systématique avec l'OTAN.",
-      "src": "https://ruches.org/le-projet",
-      "date": "2026"
-    },
-    "q19": {
-      "v": -2,
-      "note": "Projet 2027 : « Arrêt des livraisons d'armes à l'Ukraine ».",
-      "src": "https://ruches.org/le-projet",
-      "date": "2026"
-    },
-    "q20": {
-      "v": null,
-      "note": "Objectifs capacitaires (ex. 300 avions de combat) sans engagement sur le budget de la défense.",
-      "src": null,
-      "date": null
-    },
-    "q21": {
-      "v": 2,
-      "note": "Projet 2027 : « Création d'un RIC en toutes matières », champ défini par une Constituante.",
-      "src": "https://ruches.org/le-projet",
-      "date": "2026"
-    },
-    "q22": {
-      "v": 1,
-      "note": "Projet 2027 : option d'une chambre de 200 députés élus à la proportionnelle et 101 au scrutin uninominal.",
-      "src": "https://ruches.org/le-projet",
-      "date": "2026"
-    },
-    "q23": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q24": {
-      "v": null,
-      "note": "Propose un référendum sur la loi de laïcité ou un régime concordataire ; rien sur le voile.",
-      "src": null,
-      "date": null
-    },
-    "q25": {
-      "v": 1,
-      "note": "Projet 2027 : obligations d'exercice en zones sous-dotées et régulation de l'installation, sans cibler explicitement les jeunes médecins.",
-      "src": "https://ruches.org/le-projet",
-      "date": "2026"
-    }
+    "q1": {"v": null, "note": "Projet 2027 : alignement des régimes, taux selon l'espérance de vie par catégorie ; aucun âge de départ précisé.", "src": null, "date": null},
+    "q2": {"v": 1, "note": "Projet 2027 : rehaussement du seuil minimal national à 1 500 € net, avec déconcentration du SMIC.", "src": "https://ruches.org/le-projet", "date": "2026"},
+    "q3": {"v": 2, "note": "Projet 2027 : « Rétablissement de l'ISF avec un mécanisme de précompte sur les droits de succession ».", "src": "https://ruches.org/le-projet", "date": "2026"},
+    "q4": {"v": 1, "note": "Projet 2027 : « Baisse des prélèvements obligatoires et des dépenses publiques » ; fusion de corps, sans chiffrage d'effectifs.", "src": "https://ruches.org/le-projet", "date": "2026"},
+    "q5": {"v": 1, "note": "Projet 2027 : objectif de 1 800 heures travaillées par actif ; alignement du temps de travail territorial sur le privé.", "src": "https://ruches.org/le-projet", "date": "2026"},
+    "q6": {"v": -1, "note": "Projet 2027 : suppression des exonérations issues du CICE et du crédit d'impôt recherche.", "src": "https://ruches.org/le-projet", "date": "2026"},
+    "q7": {"v": null, "note": "Pas de blocage des prix ; le projet prévoit une modulation des tarifs énergétiques et un minimum vital forfaitaire.", "src": null, "date": null},
+    "q8": {"v": 0, "note": "Projet 2027 : regroupement familial conditionné, critères d'intégration, mais réduction des temps de rétention ; pas d'objectif de baisse.", "src": "https://ruches.org/le-projet", "date": "2026"},
+    "q9": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q10": {"v": null, "note": "Pas de préférence nationale pour les personnes ; le projet réserve 75 % des appels d'offres publics aux entreprises nationales.", "src": null, "date": null},
+    "q11": {"v": 1, "note": "Projet 2027 : régularisations des personnes sans titre soumises à des critères d'intégration et à des obligations de service.", "src": "https://ruches.org/le-projet", "date": "2026"},
+    "q12": {"v": null, "note": "Pas de peines planchers ; le projet annonce la « fin du modèle Badinter » et l'exécution des peines courtes.", "src": null, "date": null},
+    "q13": {"v": 1, "note": "Projet 2027 : option soumise à référendum de dépénalisation de l'usage et de monopole d'État sur la distribution des drogues.", "src": "https://ruches.org/le-projet", "date": "2026"},
+    "q14": {"v": 2, "note": "Projet 2027 : « Construction de 14 EPR 2 » et développement d'une filière intégrée de réacteurs à neutrons rapides.", "src": "https://ruches.org/le-projet", "date": "2026"},
+    "q15": {"v": 0, "note": "Projet 2027 : subventions photovoltaïques concentrées sur les emprises existantes, fin de l'agrivoltaïsme ; rien sur l'éolien.", "src": "https://ruches.org/le-projet", "date": "2026"},
+    "q16": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q17": {"v": -1, "note": "Projet 2027 : sortie de l'UE et de l'euro soumise à référendum ; blocage des négociations de traités de libre-échange.", "src": "https://ruches.org/le-projet", "date": "2026"},
+    "q18": {"v": 1, "note": "Projet 2027 : référendum sur la sortie de l'OTAN et abandon de l'interopérabilité systématique avec l'OTAN.", "src": "https://ruches.org/le-projet", "date": "2026"},
+    "q19": {"v": -2, "note": "Projet 2027 : « Arrêt des livraisons d'armes à l'Ukraine ».", "src": "https://ruches.org/le-projet", "date": "2026"},
+    "q20": {"v": null, "note": "Objectifs capacitaires (ex. 300 avions de combat) sans engagement sur le budget de la défense.", "src": null, "date": null},
+    "q21": {"v": 2, "note": "Projet 2027 : « Création d'un RIC en toutes matières », champ défini par une Constituante.", "src": "https://ruches.org/le-projet", "date": "2026"},
+    "q22": {"v": 1, "note": "Projet 2027 : option d'une chambre de 200 députés élus à la proportionnelle et 101 au scrutin uninominal.", "src": "https://ruches.org/le-projet", "date": "2026"},
+    "q23": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q24": {"v": null, "note": "Propose un référendum sur la loi de laïcité ou un régime concordataire ; rien sur le voile.", "src": null, "date": null},
+    "q25": {"v": 1, "note": "Projet 2027 : obligations d'exercice en zones sous-dotées et régulation de l'installation, sans cibler explicitement les jeunes médecins.", "src": "https://ruches.org/le-projet", "date": "2026"},
+    "q26": {"v": 2, "note": "Le programme prévoit la fin des droits de mutation à titre gratuit (DMTG) pour 90 % des foyers, avec une taxation renforcée des très gros héritages.", "src": "https://ruches.org/le-projet", "date": "2026-12", "cite": "Réforme radicale de la fiscalité de l’héritage. Fin des DMTG pour 90% des foyers fiscaux."},
+    "q27": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q28": {"v": 2, "note": "Le programme prévoit la nationalisation de l'électricité, de l'eau, de la santé, des télécoms et des autoroutes.", "src": "https://ruches.org/le-projet", "date": "2026-12", "cite": "Nationalisation du marché de l’électricité, de l’eau, de la santé, des télécoms et des autoroutes"},
+    "q29": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q30": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q31": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q32": {"v": 2, "note": "Le programme prévoit un récépissé de contrôle d'identité et le port obligatoire du matricule.", "src": "https://ruches.org/le-projet", "date": "2026-12", "cite": "Création d’un récépissé d’un contrôle d’identité, systématisation de l’enregistrement des interventions et port obligatoire du matricule."},
+    "q33": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q34": {"v": 1, "note": "Le programme prévoit l'interdiction sous cinq ans des pesticides CMR de catégorie 1 et perturbateurs endocriniens identifiés.", "src": "https://ruches.org/le-projet", "date": "2026-12", "cite": "Interdiction à horizon quinquennal des pesticides CMR de catégorie 1 et perturbateurs endocriniens identifiés, et réduction des CMR de catégorie 2."},
+    "q35": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q36": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q37": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q38": {"v": 1, "note": "Le programme propose un référendum pour convoquer une assemblée constituante chargée d'élaborer une nouvelle constitution.", "src": "https://ruches.org/le-projet", "date": "2026-12", "cite": "Référendum fondé sur l’article 11 de la Constitution proposant la convocation d’une assemblée constituante dotée d’un mandat de 12 mois"},
+    "q39": {"v": 2, "note": "La réforme du scrutin proposée inclut le vote obligatoire et la prise en compte du vote nul et blanc.", "src": "https://ruches.org/le-projet", "date": "2026-12", "cite": "inscription automatique sur les listes, création d’une banque publique du financement de la vie politique chargée du financement sur le modèle Lessig, vote obligatoire, prise en compte du vote nul et blanc"},
+    "q40": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q41": {"v": 2, "note": "Le programme prévoit la fin de toute aide publique aux institutions privées d'enseignement et l'absorption du parc scolaire privé.", "src": "https://ruches.org/le-projet", "date": "2026-12", "cite": "Démantèlement des petits cours privés et de toute aide publique, toute défiscalisation, tout appui d’État ou communal à des institutions privées."}
   }
 }

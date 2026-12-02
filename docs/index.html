@@ -988,6 +988,27 @@ header.top.scrolled { background: color-mix(in srgb, var(--sheet) 86%, transpare
 .btbeat b { font-family: var(--display); font-size: 2.4rem; line-height: 1; }
 .btbeat small { font-size: .5em; }
 .btbeat-l { margin: 0 0 10px; font-weight: 700; max-width: none; }
+.btscores { margin: 18px auto 4px; max-width: 40rem; text-align: left; }
+.btscores .btdh { font-family: var(--display); font-weight: 800; font-size: 1.25rem; margin: 0 0 8px; max-width: none; }
+.btrank { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; counter-reset: r; }
+.btrank li { counter-increment: r; display: flex; align-items: center; gap: 12px; border: var(--bw) solid var(--line); border-radius: 14px; padding: 8px 14px 8px 10px; background: var(--paper); }
+.btrank li::before { content: counter(r); width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: var(--ink); color: var(--paper); font-weight: 800; flex: none; }
+.btrank li:first-child { background: #FFE27A; color: #1E1B33; }
+.btrank li:first-child::before { background: #1E1B33; color: #FFE27A; }
+.btrank li.me .bn { text-decoration: underline; text-underline-offset: 3px; }
+.btrank .bn { flex: 1; min-width: 0; font-weight: 800; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.btrank b { font-family: var(--display); font-size: 1.5rem; line-height: 1; }
+.btrank b small { font-size: .55em; }
+.btdet { margin-top: 10px; }
+.btdet summary { cursor: pointer; font-weight: 800; padding: 6px 0; }
+.btgridw { overflow-x: auto; border: 2px solid var(--line); border-radius: 12px; margin-top: 6px; }
+.btgrid { border-collapse: collapse; width: 100%; font-size: .9rem; }
+.btgrid th, .btgrid td { padding: 8px 10px; border-bottom: 1px solid var(--rule); text-align: center; vertical-align: top; }
+.btgrid th:first-child, .btgrid td:first-child { text-align: left; min-width: 12rem; }
+.btgrid td:first-child small { display: block; color: var(--graphite); margin-top: 2px; }
+.btgrid td.ok { font-weight: 800; font-size: 1.1rem; }
+.btgrid td.ko { color: var(--mute); font-size: 1.1rem; }
+.btgrid tr:last-child td { border-bottom: 0; }
 .btpool { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 14px; margin: 0 0 14px; }
 .btpanel { background: var(--sheet); border: var(--bw) solid var(--line); border-radius: 16px; box-shadow: var(--hard); padding: 14px 14px 16px; margin: 0 0 18px; animation: rise .25s cubic-bezier(.2,.8,.2,1) both; }
 .btpanel .small { margin: 0 0 12px; max-width: none; }
@@ -1169,6 +1190,7 @@ footer p { max-width: none; }
         <div class="actions">
           <button class="btn" id="start">Commencer <span class="bt">5 min</span></button>
           <button class="btn ghost" id="express">Version express <span class="bt">2 min</span></button>
+          <button class="btn ghost" id="deep">Version approfondie <span class="bt">10 min</span></button>
           <button class="btn ghost" id="resume" hidden>Reprendre où j'en étais</button>
         </div>
         <p class="fresh"><span class="pulse" aria-hidden="true"></span><span id="freshTxt"></span></p>
@@ -1372,7 +1394,7 @@ footer p { max-width: none; }
 
     <h2>Comment les affirmations sont rédigées</h2>
     <ul>
-      <li>Les 25 affirmations portent sur des propositions concrètes qui distinguent les candidats.</li>
+      <li>Les affirmations portent sur des propositions concrètes qui distinguent les candidats : 25 dans le questionnaire, 16 de plus dans la version approfondie.</li>
       <li>Elles sont formulées tantôt dans un sens, tantôt dans l'autre, pour qu'être souvent « d'accord » ne favorise aucun camp.</li>
       <li>L'ordre des thèmes et des questions est tiré au hasard pour chaque personne.</li>
       <li>Les cinq réponses possibles sont présentées de façon symétrique : même taille, même style, aucune ne ressort plus qu'une autre.</li>
@@ -1388,10 +1410,12 @@ footer p { max-width: none; }
     <div class="formula">
       <p>Pour chaque affirmation où vous avez donné un avis et où la position du candidat est connue, l'accord vaut 100 % si vos positions sont identiques, puis perd 25 points par cran d'écart (0 % pour deux positions opposées).</p>
       <p>Le score est la moyenne de ces accords. Les affirmations de vos thèmes prioritaires comptent double, et celles que vous marquez comme décisives dans « Départagez-les » comptent double à nouveau.</p>
-      <p style="margin:0">Si un candidat n'a de position connue que sur moins de 60 % de vos réponses, il n'est pas classé : son score est affiché à part, car il repose sur trop peu de sujets.</p>
+      <p style="margin:0">Si un candidat n'a de position connue que sur moins de 60 % de vos réponses aux 25 affirmations du questionnaire, il n'est pas classé : son score est affiché à part, car il repose sur trop peu de sujets.</p>
     </div>
     <h3>La version express</h3>
     <p>Elle compte 10 affirmations, choisies par une règle mécanique appliquée à toutes de la même façon : on mesure à quel point chaque affirmation départage les candidats (dispersion de leurs positions connues, multipliée par la part de candidats dont la position est connue). On retient la plus départageante de chaque thème, puis les plus départageantes parmi les autres. La sélection est recalculée à chaque mise à jour des données. Le résultat express peut ensuite être affiné avec les 15 autres affirmations.</p>
+    <h3>La version approfondie</h3>
+    <p>Elle ajoute 16 affirmations aux 25 du questionnaire (droits de succession, assurance chômage, loyers, droit du sol, Convention européenne des droits de l'homme, voitures thermiques, pesticides, service militaire, VIe République, vote obligatoire, école…), choisies pour couvrir les six thèmes et formulées tantôt dans un sens, tantôt dans l'autre. Les positions des candidats sur ces sujets sont recherchées selon les mêmes règles et complétées deux fois par jour. Elles comptent dans le score quand elles sont connues ; la règle des 60 % (voir plus bas) se calcule sur les 25 affirmations du questionnaire, pour qu'aucun candidat ne sorte du classement parce que ses positions sur les nouveaux sujets ne sont pas encore connues.</p>
     <h3>« Vous avez un candidat en tête ? »</h3>
     <p>Si vous choisissez un candidat avant de répondre, les 10 affirmations sont tirées, selon la même règle que la version express, parmi celles où sa position est connue : sinon la comparaison serait vide. Vous ne voyez pas ses positions avant d'avoir répondu. Le calcul est le même que pour tous les autres candidats.</p>
     <h3>Le duel</h3>
@@ -1464,6 +1488,8 @@ footer p { max-width: none; }
   const D = window.QUIZ_DATA;
   const Q = D.questions;
   const QBY = Object.fromEntries(Q.map(q => [q.id, q]));
+  // Questionnaire de base (25 affirmations) et affirmations supplémentaires de la version approfondie.
+  const QB = Q.filter(q => !q.avance), QA = Q.filter(q => q.avance);
   const THEMES = Object.fromEntries(D.themes.map(t => [t.id, t]));
   // Les couleurs et icônes désignent uniquement les thèmes (jamais un parti ni un candidat).
   const ICONS = {
@@ -1515,7 +1541,7 @@ footer p { max-width: none; }
     const set = new Set(ids);
     return shuffle(D.themes.map(t => t.id)).flatMap(t => shuffle(Q.filter(q => q.theme === t && set.has(q.id))).map(q => q.id));
   }
-  const randomOrder = () => orderOf(Q.map(q => q.id));
+  const randomOrder = (deep = false) => orderOf((deep ? Q : QB).map(q => q.id));
   // Version express : règle mécanique, la même pour tous. Pour chaque affirmation, on mesure à quel point
   // elle départage les candidats (écart-type des positions connues × part des candidats dont la position est connue).
   // On garde la plus départageante de chaque thème, puis les plus départageantes parmi les autres, jusqu'à 10.
@@ -1532,13 +1558,13 @@ footer p { max-width: none; }
     const sc = Object.fromEntries(Q.map(q => [q.id, disc(q)]));
     const byDisc = (a, b) => sc[b.id] - sc[a.id];
     const hk = q => !!heart && !!heart.positions[q.id] && typeof heart.positions[q.id].v === "number";
-    const pool = heart ? Q.filter(hk) : Q;
+    const pool = heart ? QB.filter(hk) : QB;
     const best = D.themes.map(t => pool.filter(q => q.theme === t.id).sort(byDisc)[0]).filter(Boolean);
     let ids = best.concat(pool.filter(q => !best.includes(q)).sort(byDisc));
-    if (heart) ids = ids.concat(Q.filter(q => !hk(q)).sort(byDisc));
+    if (heart) ids = ids.concat(QB.filter(q => !hk(q)).sort(byDisc));
     return ids.slice(0, EXPRESS_N).map(q => q.id);
   }
-  const fresh = (express = false, heart = null) => ({ themes: [], answers: {}, idx: 0, order: express ? orderOf(expressIds(heart)) : randomOrder(), express, heart: heart ? heart.id : null, boost: [], friend: null });
+  const fresh = (express = false, heart = null, deep = false) => ({ themes: [], answers: {}, idx: 0, order: express ? orderOf(expressIds(heart)) : randomOrder(deep), express, deep, heart: heart ? heart.id : null, boost: [], friend: null });
   let state = fresh();
 
   const load = () => { try { const s = JSON.parse(localStorage.getItem(STORE)); if (s && s.answers && Array.isArray(s.order) && s.order.length >= 1 && s.order.length <= Q.length && s.order.every(id => QBY[id])) return s; } catch (e) {} return null; };
@@ -1620,8 +1646,8 @@ footer p { max-width: none; }
   const DEC = { a: 2, b: 1, c: 0, d: -1, e: -2 };
   const encode = answers => Q.map(q => { const v = answers[q.id]; return isNum(v) ? ENC[v] : "x"; }).join("");
   function decode(str) {
-    if (typeof str !== "string" || str.length !== Q.length || !/^[a-ex]+$/.test(str)) return null;
-    const out = {}; Q.forEach((q, i) => { if (str[i] in DEC) out[q.id] = DEC[str[i]]; });
+    if (typeof str !== "string" || str.length < 1 || str.length > Q.length || !/^[a-ex]+$/.test(str)) return null;
+    const out = {}; Q.forEach((q, i) => { if (i < str.length && str[i] in DEC) out[q.id] = DEC[str[i]]; });
     return out;
   }
   const params = new URLSearchParams(location.hash.slice(1));
@@ -1743,6 +1769,8 @@ footer p { max-width: none; }
   $("start").onclick = () => { const f = state.friend; state = fresh(); state.friend = f; save(); renderThemes(); show("v-themes"); };
   // Express : 10 affirmations, sans l'étape des thèmes. Le résultat peut ensuite être affiné avec les 15 autres.
   $("express").onclick = () => { const f = state.friend; state = fresh(true); state.friend = f; save(); renderQ(); show("v-q"); };
+  // Approfondie : les 25 affirmations et les 16 supplémentaires, avec l'étape des thèmes prioritaires.
+  $("deep").onclick = () => { const f = state.friend; state = fresh(false, null, true); state.friend = f; save(); renderThemes(); show("v-themes"); };
   $("resume").onclick = () => {
     const done = state.order.every(id => id in state.answers);
     if (done) { showResults(true); }
@@ -1753,7 +1781,7 @@ footer p { max-width: none; }
   // ---------- Thèmes ----------
   function renderThemes() {
     const counts = {};
-    Q.forEach(q => counts[q.theme] = (counts[q.theme] || 0) + 1);
+    state.order.forEach(id => { const t = QBY[id].theme; counts[t] = (counts[t] || 0) + 1; });
     $("themeList").innerHTML = D.themes.map(t => {
       const i = state.themes.indexOf(t.id);
       return `<button class="theme" data-t="${t.id}" aria-pressed="${i >= 0}" style="--c:${tColor(t.id)}">
@@ -1886,16 +1914,20 @@ footer p { max-width: none; }
   const weight = (q, s) => (s.themes.includes(q.theme) ? 2 : 1) * ((s.boost || []).includes(q.id) ? 2 : 1);
   function scoreOn(answers, s, qs) {
     const answered = qs.filter(q => isNum(answers[q.id]));
-    const totalW = answered.reduce((t, q) => t + weight(q, s), 0);
+    // Règle des 60 % : calculée sur les affirmations du questionnaire de base. Celles de la version approfondie
+    // affinent le score quand la position est connue, sans faire sortir un candidat du classement.
+    const base = answered.filter(q => !q.avance), ref = base.length ? base : answered;
+    const totalW = ref.reduce((t, q) => t + weight(q, s), 0);
     const res = CANDS.map(c => {
-      let num = 0, den = 0;
+      let num = 0, den = 0, denR = 0;
       answered.forEach(q => {
         if (!known(c, q.id)) return;
         const w = weight(q, s);
         num += w * (1 - Math.abs(answers[q.id] - c.positions[q.id].v) / 4);
         den += w;
+        if (ref.includes(q)) denR += w;
       });
-      return { c, score: den ? num / den : 0, cover: totalW ? den / totalW : 0, n: answered.filter(q => known(c, q.id)).length };
+      return { c, score: den ? num / den : 0, cover: totalW ? denR / totalW : 0, n: answered.filter(q => known(c, q.id)).length };
     });
     // Tri stable : à égalité, l'ordre aléatoire est conservé. Les candidats dont trop peu
     // de positions sont connues sont placés après les autres (même règle pour tous).
@@ -2101,12 +2133,16 @@ footer p { max-width: none; }
   }
   // Résultat express : proposer d'affiner avec les affirmations restantes (réponses conservées).
   function renderRefine(nAnswered) {
-    const left = Q.length - state.order.length;
-    if (left <= 0) return;
-    $("refine").innerHTML = `<div class="refine"><p><b>Résultat express, établi sur ${nAnswered} affirmation${nAnswered > 1 ? "s" : ""}.</b> Répondez aux ${left} autres (environ 3 minutes) pour un résultat plus précis. Vos réponses sont gardées.</p><button class="btn sm" id="refineBtn">Affiner mon résultat</button></div>`;
+    const restB = QB.map(q => q.id).filter(id => !state.order.includes(id)), restA = QA.map(q => q.id).filter(id => !state.order.includes(id));
+    if (!restB.length && !restA.length) return;
+    const deep = !restB.length;
+    const left = deep ? restA.length : restB.length;
+    $("refine").innerHTML = deep
+      ? `<div class="refine"><p><b>Envie d'aller plus loin ?</b> La version approfondie ajoute ${left} affirmations sur d'autres sujets, dans les six thèmes (environ 4 minutes). Vos réponses sont gardées.</p><button class="btn sm" id="refineBtn">Approfondir mon résultat</button></div>`
+      : `<div class="refine"><p><b>Résultat express, établi sur ${nAnswered} affirmation${nAnswered > 1 ? "s" : ""}.</b> Répondez aux ${left} autres (environ 3 minutes) pour un résultat plus précis. Vos réponses sont gardées.</p><button class="btn sm" id="refineBtn">Affiner mon résultat</button></div>`;
     $("refineBtn").onclick = () => {
-      const rest = Q.map(q => q.id).filter(id => !state.order.includes(id));
-      state.order = state.order.concat(orderOf(rest)); state.express = false;
+      const rest = deep ? restA : restB;
+      state.order = state.order.concat(orderOf(rest)); state.express = false; if (deep) state.deep = true;
       state.idx = state.order.findIndex(id => !(id in state.answers)); save();
       renderQ(); show("v-q");
     };
@@ -3006,7 +3042,9 @@ footer p { max-width: none; }
         : `<div class="btdefi"><p class="btdh">Défiez un ami sur ces ${N} manches</p>
             <ol class="dfsteps"><li>Envoyez le lien du défi.</li><li>Mêmes manches, même ordre, avec votre score à battre : ${s} / ${N}.</li><li>Après chaque manche, on voit si vous aviez trouvé. À la fin : le vainqueur.</li></ol>
             <div class="dc2"><label class="nmin">Votre prénom <small>facultatif, affiché à votre ami</small><input class="myname" maxlength="20" autocomplete="given-name" spellcheck="false"></label><button class="btn" id="btShare">Envoyer le défi</button></div></div>`;
+      if (!bt.saved) { saveDuel(bt.rounds, null, bitsOf(bt.rounds.map(r => r.res))); bt.saved = true; }
       st.innerHTML = hud(100 - wrong * step, 100 - s * step, "Fin") + `<div class="btend ${win ? "win" : draw ? "draw" : "lose"}"><p class="btt">${title}</p><p class="btscore"><span class="nv" data-to="${s}">${s}</span><small> / ${N}</small></p><p>${msg}</p>
+        ${scoreTable(bt.rounds)}
         ${share}
         <div class="actions"><button class="btn ghost" id="btAgain">${ch ? "Nouveau duel" : "Revanche"}</button><button class="btn ghost" id="btQuiz">Faire le questionnaire</button></div></div>`;
       bindNames(st);
@@ -3099,13 +3137,45 @@ footer p { max-width: none; }
     });
     return rounds.length >= 5 ? { rounds, bits } : null;
   }
+  // Scores par série de manches : les vôtres et ceux de chaque personne dont vous avez ouvert le lien.
+  // Gardés dans ce navigateur seulement ; rien n'est envoyé.
+  const DUELS_KEY = "avote-duels";
+  const roundsKey = rounds => rounds.map(r => [r.q.id, r.pair[0].id, r.pair[1].id].join(".")).join(",");
+  const bitsOf = arr => arr.map(x => x ? "1" : "0").join("");
+  function loadDuels() { try { const d = JSON.parse(localStorage.getItem(DUELS_KEY)); return d && typeof d === "object" && !Array.isArray(d) ? d : {}; } catch (e) { return {}; } }
+  function saveDuel(rounds, who, bits) {
+    const all = loadDuels(), k = roundsKey(rounds), e = all[k] && typeof all[k] === "object" ? all[k] : {};
+    e.others = e.others && typeof e.others === "object" ? e.others : {};
+    if (who === null) e.me = bits; else e.others[who] = bits;
+    e.t = Date.now(); all[k] = e;
+    const keys = Object.keys(all).sort((a, b) => (all[b].t || 0) - (all[a].t || 0)).slice(0, 30);
+    try { localStorage.setItem(DUELS_KEY, JSON.stringify(Object.fromEntries(keys.map(x => [x, all[x]])))); } catch (err) {}
+  }
+  function scoreTable(rounds) {
+    const e = loadDuels()[roundsKey(rounds)], N = rounds.length;
+    if (!e) return "";
+    const ok = b => typeof b === "string" && b.length === N && /^[01]+$/.test(b);
+    const players = [];
+    if (ok(e.me)) players.push({ n: "Vous", me: true, b: e.me });
+    Object.entries(e.others || {}).forEach(([n, b]) => { if (ok(b)) players.push({ n: cleanName(n) || "Un proche", me: false, b }); });
+    if (players.length < 2) return "";
+    const sc = p => [...p.b].filter(x => x === "1").length;
+    players.sort((a, b) => sc(b) - sc(a) || (b.me - a.me));
+    return `<div class="btscores"><p class="btdh">Les scores sur ces manches</p>
+      <ol class="btrank">${players.map(p => `<li class="${p.me ? "me" : ""}"><span class="bn">${esc(p.n)}</span><b>${sc(p)}<small> / ${N}</small></b></li>`).join("")}</ol>
+      <details class="btdet"><summary>Manche par manche</summary><div class="btgridw"><table class="btgrid"><thead><tr><th scope="col">Manche</th>${players.map(p => `<th scope="col">${esc(shortN(p.n))}</th>`).join("")}</tr></thead>
+      <tbody>${rounds.map((r, i) => `<tr><td><b>${i + 1}.</b> ${esc(r.q.texte)}<small>D'accord : ${esc((CANDS.find(c => c.id === r.yes) || {}).nom || "")}</small></td>${players.map(p => p.b[i] === "1" ? `<td class="ok"><span aria-hidden="true">✓</span><span class="sr">trouvé</span></td>` : `<td class="ko"><span aria-hidden="true">✗</span><span class="sr">raté</span></td>`).join("")}</tr>`).join("")}</tbody></table></div></details></div>`;
+  }
   function openDuelChallenge(dc) {
+    saveDuel(dc.rounds, dc.n || "Un proche", bitsOf(dc.bits));
+    const mine = (loadDuels()[roundsKey(dc.rounds)] || {}).me;
     const n = chName(dc), s = dc.bits.filter(Boolean).length, N = dc.rounds.length;
     $("btStage").innerHTML = `<div class="dfintro btintro">${vsHead({ n: dc.n })}
-      <h2 class="bth">${dc.n ? `${esc(dc.n)} vous défie au duel !` : "On vous défie au duel !"}</h2>
+      <h2 class="bth">${mine ? (dc.n ? `${esc(dc.n)} a joué vos manches !` : "Votre défi a été relevé !") : dc.n ? `${esc(dc.n)} vous défie au duel !` : "On vous défie au duel !"}</h2>
       <p class="btbeat"><span>Score à battre</span><b>${s}<small> / ${N}</small></b></p>
       <ol class="dfsteps"><li>Une affirmation, deux candidats : touchez celui qui est d'accord avec elle.</li><li>La réponse s'affiche avec la position sourcée de chaque candidat, et ce ${esc(queN(n))} avait répondu.</li><li>Mêmes ${N} manches ${esc(queN(n))} : faites mieux que ${s} pour gagner.</li></ol>
-      <div class="actions"><button class="btn" id="btGo">Accepter le duel</button><button class="btn ghost" id="btLater">Plus tard</button></div>
+      ${scoreTable(dc.rounds)}
+      <div class="actions"><button class="btn" id="btGo">${mine ? "Rejouer ces manches" : "Accepter le duel"}</button><button class="btn ghost" id="btLater">Plus tard</button></div>
       <p class="small">Le défi est contenu dans le lien. Rien n'est envoyé sur un serveur.</p></div>`;
     $("btPool").innerHTML = "";
     show("v-battle");
@@ -3149,6 +3219,7 @@ footer p { max-width: none; }
     else if (dv === "methode") show("v-method");
     else if (dv === "mentions" || dv === "confidentialite") { show("v-method"); setTimeout(() => $(dv === "mentions" ? "t-legal" : "t-privacy").scrollIntoView({ block: "start" }), 30); }
     else if (dv === "express") $("express").click();
+    else if (dv === "approfondi") $("deep").click();
     else if (dv === "duel") openBattle();
   }
 })();

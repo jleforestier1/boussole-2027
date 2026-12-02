@@ -4,155 +4,46 @@
   "parti": "Horizons",
   "programme_url": "https://www.edouardphilippe.fr/programme",
   "positions": {
-    "q1": {
-      "v": -2,
-      "note": "Programme 2027 : départ à 65 ans et 45 ans de cotisation, départs précoces maintenus, part de capitalisation collective.",
-      "src": "https://www.edouardphilippe.fr/programme/retraites",
-      "date": "2026-11"
-    },
-    "q2": {
-      "v": null,
-      "note": "Pas de proposition de hausse du SMIC trouvée ; le programme vise une hausse du net via la baisse de la dépense sociale.",
-      "src": null,
-      "date": null
-    },
-    "q3": {
-      "v": -1,
-      "note": "S'engage à « ne créer aucun nouvel impôt pendant cinq ans » ; pas de mention explicite de l'ISF ou de la taxe Zucman.",
-      "src": "https://www.edouardphilippe.fr/programme/comptes-publics",
-      "date": "2026-11"
-    },
-    "q4": {
-      "v": 2,
-      "note": "Près de 150 Md€ d'économies, déficit sous 2,5 % du PIB, 250 000 postes de fonctionnaires en moins sur le quinquennat (non-remplacement).",
-      "src": "https://www.edouardphilippe.fr/programme/comptes-publics",
-      "date": "2026-11"
-    },
-    "q5": {
-      "v": 2,
-      "note": "Veut que les 35 heures ne soient plus obligatoires : temps de travail fixé par accord d'entreprise, heures au-delà de 35 h exonérées.",
-      "src": "https://www.edouardphilippe.fr/programme/travail",
-      "date": "2026-11"
-    },
-    "q6": {
-      "v": 2,
-      "note": "Baisse de 50 Md€ des impôts de production, compensée par une baisse équivalente des aides publiques aux entreprises.",
-      "src": "https://www.edouardphilippe.fr/programme/entreprises",
-      "date": "2026-11"
-    },
-    "q7": {
-      "v": null,
-      "note": "Aucune proposition de blocage des prix trouvée ; le programme prévoit une baisse du prix de l'électricité pour les industriels.",
-      "src": null,
-      "date": null
-    },
-    "q8": {
-      "v": 2,
-      "note": "Propose de diviser par deux l'immigration légale, des quotas pour l'immigration de travail et un moratoire sur le regroupement familial.",
-      "src": "https://www.edouardphilippe.fr/programme/immigration",
-      "date": "2026-11"
-    },
-    "q9": {
-      "v": null,
-      "note": "AME non mentionnée ; le programme prévoit d'aligner les aides sociales aux étrangers sur la moyenne européenne.",
-      "src": null,
-      "date": null
-    },
-    "q10": {
-      "v": null,
-      "note": "Pas de position trouvée sur une priorité nationale pour le logement social ou les aides.",
-      "src": null,
-      "date": null
-    },
-    "q11": {
-      "v": -1,
-      "note": "« Pas de régularisation massive » ; propose un « verrou Schengen » et des quotas de travail. Métiers en tension non mentionnés.",
-      "src": "https://www.edouardphilippe.fr/programme/immigration",
-      "date": "2026-11"
-    },
-    "q12": {
-      "v": 2,
-      "note": "Propose le rétablissement des peines planchers, notamment pour les violences contre policiers, gendarmes, pompiers, enseignants.",
-      "src": "https://www.edouardphilippe.fr/programme/justice",
-      "date": "2026-11"
-    },
-    "q13": {
-      "v": -1,
-      "note": "Propose des amendes plus fortes pour les consommateurs de stupéfiants ; pas de déclaration explicite sur la légalisation.",
-      "src": "https://www.edouardphilippe.fr/programme/securite",
-      "date": "2026-11"
-    },
-    "q14": {
-      "v": 2,
-      "note": "Relance du nucléaire : 8 EPR supplémentaires en plus des 6 déjà prévus, soit 14 nouveaux réacteurs.",
-      "src": "https://www.edouardphilippe.fr/programme/energie",
-      "date": "2026-11"
-    },
-    "q15": {
-      "v": 0,
-      "note": "Propose de développer les renouvelables « là où elles sont efficaces », aux côtés du nucléaire ; éolien et solaire non détaillés.",
-      "src": "https://www.edouardphilippe.fr/programme/energie",
-      "date": "2026-11"
-    },
-    "q16": {
-      "v": -1,
-      "note": "Se dit opposé à l'« écologie punitive », privilégie l'investissement aux contraintes ; zéro surtransposition des normes agricoles.",
-      "src": "https://www.edouardphilippe.fr/programme/energie",
-      "date": "2026-11"
-    },
-    "q17": {
-      "v": 1,
-      "note": "Propose un volet défense d'environ 100 Md€ dans le budget de l'UE 2028-2034, l'Union des marchés de capitaux ; rejette le fédéralisme.",
-      "src": "https://legrandcontinent.eu/fr/2026/06/18/philippe-moment-gaullien/",
-      "date": "2026-06"
-    },
-    "q18": {
-      "v": null,
-      "note": "Aucune déclaration trouvée sur une sortie de l'OTAN ; le programme indique que l'Ukraine « a vocation à intégrer l'OTAN ».",
-      "src": null,
-      "date": null
-    },
-    "q19": {
-      "v": 2,
-      "note": "« Soutien inébranlable à l'Ukraine » : soutien financier et opérationnel, Ukraine ayant « vocation à intégrer l'OTAN ».",
-      "src": "https://www.edouardphilippe.fr/programme/defense",
-      "date": "2026-11"
-    },
-    "q20": {
-      "v": 1,
-      "note": "Propose une loi de « massification » des armées (soldats, munitions, drones, 250 000 réservistes), sans chiffre de budget.",
-      "src": "https://www.edouardphilippe.fr/programme/defense",
-      "date": "2026-11"
-    },
-    "q21": {
-      "v": -2,
-      "note": "En 2019, Premier ministre, s'est dit opposé au RIC tout en proposant d'assouplir le référendum d'initiative partagée.",
-      "src": "https://www.publicsenat.fr/actualites/politique/grand-debat-pour-philippe-un-referendum-ne-peut-pas-etre-le-seul-point-de-sortie",
-      "date": "2019-04"
-    },
-    "q22": {
-      "v": -2,
-      "note": "Se dit « défavorable » à la proportionnelle aux législatives, qui perpétuerait « une absence de majorité » (22/05/2025).",
-      "src": "https://www.france24.com/fr/info-en-continu/20250522-edouard-philippe-d%C3%A9favorable-%C3%A0-la-proportionnelle-qui-conduirait-%C3%A0-une-absence-de-majorit%C3%A9",
-      "date": "2025-05"
-    },
-    "q23": {
-      "v": -1,
-      "note": "Janv. 2025 : aider à mourir peut relever d'une conviction intime, mais ne souhaite pas l'inscrire dans la loi.",
-      "src": "https://actu.orange.fr/politique/fin-de-vie-edouard-philippe-se-confie-sur-son-parcours-personnel-sans-etre-pour-une-inscription-dans-la-loi-magic-CNT000002hd3Ip.html",
-      "date": "2025-01"
-    },
-    "q24": {
-      "v": -1,
-      "note": "Juge la proposition RN d'interdire le voile dans l'espace public « inconstitutionnelle » : « ça ne veut pas dire que je veux l'interdire ».",
-      "src": "https://www.franceinfo.fr/societe/religion/sanctionner-le-port-du-voile-edouard-philippe-juge-la-proposition-du-rn-inconstitutionnelle-et-scandaleuse_8173319.html",
-      "date": "2026-09"
-    },
-    "q25": {
-      "v": 1,
-      "note": "Obligation pour tous les médecins d'1 semaine/an en zone sous-dotée ; installation en zone dense conditionnée si la négociation échoue.",
-      "src": "https://www.edouardphilippe.fr/programme/sante",
-      "date": "2026-11"
-    }
+    "q1": {"v": -2, "note": "Programme 2027 : départ à 65 ans et 45 ans de cotisation, départs précoces maintenus, part de capitalisation collective.", "src": "https://www.edouardphilippe.fr/programme/retraites", "date": "2026-11"},
+    "q2": {"v": null, "note": "Pas de proposition de hausse du SMIC trouvée ; le programme vise une hausse du net via la baisse de la dépense sociale.", "src": null, "date": null},
+    "q3": {"v": -1, "note": "S'engage à « ne créer aucun nouvel impôt pendant cinq ans » ; pas de mention explicite de l'ISF ou de la taxe Zucman.", "src": "https://www.edouardphilippe.fr/programme/comptes-publics", "date": "2026-11"},
+    "q4": {"v": 2, "note": "Près de 150 Md€ d'économies, déficit sous 2,5 % du PIB, 250 000 postes de fonctionnaires en moins sur le quinquennat (non-remplacement).", "src": "https://www.edouardphilippe.fr/programme/comptes-publics", "date": "2026-11"},
+    "q5": {"v": 2, "note": "Veut que les 35 heures ne soient plus obligatoires : temps de travail fixé par accord d'entreprise, heures au-delà de 35 h exonérées.", "src": "https://www.edouardphilippe.fr/programme/travail", "date": "2026-11"},
+    "q6": {"v": 2, "note": "Baisse de 50 Md€ des impôts de production, compensée par une baisse équivalente des aides publiques aux entreprises.", "src": "https://www.edouardphilippe.fr/programme/entreprises", "date": "2026-11"},
+    "q7": {"v": null, "note": "Aucune proposition de blocage des prix trouvée ; le programme prévoit une baisse du prix de l'électricité pour les industriels.", "src": null, "date": null},
+    "q8": {"v": 2, "note": "Propose de diviser par deux l'immigration légale, des quotas pour l'immigration de travail et un moratoire sur le regroupement familial.", "src": "https://www.edouardphilippe.fr/programme/immigration", "date": "2026-11"},
+    "q9": {"v": null, "note": "AME non mentionnée ; le programme prévoit d'aligner les aides sociales aux étrangers sur la moyenne européenne.", "src": null, "date": null},
+    "q10": {"v": null, "note": "Pas de position trouvée sur une priorité nationale pour le logement social ou les aides.", "src": null, "date": null},
+    "q11": {"v": -1, "note": "« Pas de régularisation massive » ; propose un « verrou Schengen » et des quotas de travail. Métiers en tension non mentionnés.", "src": "https://www.edouardphilippe.fr/programme/immigration", "date": "2026-11"},
+    "q12": {"v": 2, "note": "Propose le rétablissement des peines planchers, notamment pour les violences contre policiers, gendarmes, pompiers, enseignants.", "src": "https://www.edouardphilippe.fr/programme/justice", "date": "2026-11"},
+    "q13": {"v": -1, "note": "Propose des amendes plus fortes pour les consommateurs de stupéfiants ; pas de déclaration explicite sur la légalisation.", "src": "https://www.edouardphilippe.fr/programme/securite", "date": "2026-11"},
+    "q14": {"v": 2, "note": "Relance du nucléaire : 8 EPR supplémentaires en plus des 6 déjà prévus, soit 14 nouveaux réacteurs.", "src": "https://www.edouardphilippe.fr/programme/energie", "date": "2026-11"},
+    "q15": {"v": 0, "note": "Propose de développer les renouvelables « là où elles sont efficaces », aux côtés du nucléaire ; éolien et solaire non détaillés.", "src": "https://www.edouardphilippe.fr/programme/energie", "date": "2026-11"},
+    "q16": {"v": -1, "note": "Se dit opposé à l'« écologie punitive », privilégie l'investissement aux contraintes ; zéro surtransposition des normes agricoles.", "src": "https://www.edouardphilippe.fr/programme/energie", "date": "2026-11"},
+    "q17": {"v": 1, "note": "Propose un volet défense d'environ 100 Md€ dans le budget de l'UE 2028-2034, l'Union des marchés de capitaux ; rejette le fédéralisme.", "src": "https://legrandcontinent.eu/fr/2026/06/18/philippe-moment-gaullien/", "date": "2026-06"},
+    "q18": {"v": null, "note": "Aucune déclaration trouvée sur une sortie de l'OTAN ; le programme indique que l'Ukraine « a vocation à intégrer l'OTAN ».", "src": null, "date": null},
+    "q19": {"v": 2, "note": "« Soutien inébranlable à l'Ukraine » : soutien financier et opérationnel, Ukraine ayant « vocation à intégrer l'OTAN ».", "src": "https://www.edouardphilippe.fr/programme/defense", "date": "2026-11"},
+    "q20": {"v": 1, "note": "Propose une loi de « massification » des armées (soldats, munitions, drones, 250 000 réservistes), sans chiffre de budget.", "src": "https://www.edouardphilippe.fr/programme/defense", "date": "2026-11"},
+    "q21": {"v": -2, "note": "En 2019, Premier ministre, s'est dit opposé au RIC tout en proposant d'assouplir le référendum d'initiative partagée.", "src": "https://www.publicsenat.fr/actualites/politique/grand-debat-pour-philippe-un-referendum-ne-peut-pas-etre-le-seul-point-de-sortie", "date": "2019-04"},
+    "q22": {"v": -2, "note": "Se dit « défavorable » à la proportionnelle aux législatives, qui perpétuerait « une absence de majorité » (22/05/2025).", "src": "https://www.france24.com/fr/info-en-continu/20250522-edouard-philippe-d%C3%A9favorable-%C3%A0-la-proportionnelle-qui-conduirait-%C3%A0-une-absence-de-majorit%C3%A9", "date": "2025-05"},
+    "q23": {"v": -1, "note": "Janv. 2025 : aider à mourir peut relever d'une conviction intime, mais ne souhaite pas l'inscrire dans la loi.", "src": "https://actu.orange.fr/politique/fin-de-vie-edouard-philippe-se-confie-sur-son-parcours-personnel-sans-etre-pour-une-inscription-dans-la-loi-magic-CNT000002hd3Ip.html", "date": "2025-01"},
+    "q24": {"v": -1, "note": "Juge la proposition RN d'interdire le voile dans l'espace public « inconstitutionnelle » : « ça ne veut pas dire que je veux l'interdire ».", "src": "https://www.franceinfo.fr/societe/religion/sanctionner-le-port-du-voile-edouard-philippe-juge-la-proposition-du-rn-inconstitutionnelle-et-scandaleuse_8173319.html", "date": "2026-09"},
+    "q25": {"v": 1, "note": "Obligation pour tous les médecins d'1 semaine/an en zone sous-dotée ; installation en zone dense conditionnée si la négociation échoue.", "src": "https://www.edouardphilippe.fr/programme/sante", "date": "2026-11"},
+    "q26": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q27": {"v": 2, "note": "Programme : limiter à 12 mois (contre 18) l'indemnisation chômage des moins de 50 ans.", "src": "https://www.edouardphilippe.fr/programme/travail", "date": "2026-12", "cite": "Limiter à 12 mois l’indemnisation chômage des moins de 50 ans."},
+    "q28": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q29": {"v": 0, "note": "Programme : laisser aux maires le choix de mettre en place ou non l'encadrement des loyers.", "src": "https://www.edouardphilippe.fr/programme/logement", "date": "2026-12", "cite": "Il veut confier aux maires la responsabilité pleine et entière de mettre en place ou non l’encadrement des loyers"},
+    "q30": {"v": 1, "note": "Programme : suspension du droit du sol à Mayotte ; ailleurs, maintien du droit du sol mais nationalité jamais automatique.", "src": "https://www.edouardphilippe.fr/programme/immigration", "date": "2026-12", "cite": "Mayotte est en état de saturation migratoire. Édouard Philippe propose d’y suspendre le droit du sol"},
+    "q31": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q32": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q33": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q34": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q35": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q36": {"v": 0, "note": "Programme : service national obligatoire et universel, avec option militaire ou civile ; « à ne pas confondre avec un service militaire ».", "src": "https://www.edouardphilippe.fr/programme/defense", "date": "2026-12", "cite": "Édouard Philippe veut rétablir un service national obligatoire et universel, à ne pas confondre avec un service militaire."},
+    "q37": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q38": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q39": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q40": {"v": 0, "note": "Programme : pas d'uniforme imposé nationalement, chaque établissement pourra le décider.", "src": "https://www.edouardphilippe.fr/programme/ecole", "date": "2026-12", "cite": "Édouard Philippe veut laisser ce choix à chaque établissement. Les chefs d’établissement auront la liberté d’imposer l’uniforme"},
+    "q41": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null}
   }
 }
