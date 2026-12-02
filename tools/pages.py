@@ -13,7 +13,7 @@ import unicodedata
 from urllib.parse import urljoin
 from datetime import date
 
-SITE = "https://jleforestier1.github.io/boussole-2027/"
+SITE = "https://avote2027.fr/"
 LABEL = {2: "Tout à fait d'accord", 1: "Plutôt d'accord", 0: "Position nuancée", -1: "Plutôt pas d'accord", -2: "Pas du tout d'accord"}
 ORDER = [2, 1, 0, -1, -2]
 STOP = {"le", "la", "les", "l", "de", "du", "des", "d", "a", "au", "aux", "en", "et", "ou", "un", "une", "devrait", "devraient",
