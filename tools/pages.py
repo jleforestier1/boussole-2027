@@ -90,6 +90,7 @@ def page(*, title: str, desc: str, path: str, prefix: str, body: str, crumbs: li
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<script>try{{var t=localStorage.getItem("avote-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}}catch(e){{}}</script>
 <link rel="icon" href="{ICON}">
 {FONTS}
 <link rel="stylesheet" href="{prefix}pages.css">

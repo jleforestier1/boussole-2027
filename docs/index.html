@@ -8,6 +8,7 @@
 <meta property="og:title" content="A voté ! Quel candidat partage vos idées ? Présidentielle 2027">
 <meta property="og:description" content="25 affirmations, 5 minutes. Gratuit, indépendant, sans inscription.">
 <link rel="canonical" href="https://avote2027.fr/">
+<script>try{var t=localStorage.getItem("avote-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#1E1B33">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -189,7 +190,8 @@ p { margin: 0 0 14px; max-width: 38rem; }
 }
 .opt:hover { border-color: color-mix(in srgb, var(--tc) 55%, var(--sheet)); transform: translateY(-2px); }
 .opt[aria-pressed="true"] { border-color: var(--tc); background: color-mix(in srgb, var(--tc) 16%, var(--sheet)); }
-.dot { border-radius: 50%; background: var(--ink); flex: none; }
+.dot { border-radius: 50%; background: var(--ink); flex: none; display: block; }
+.dotbox { display: grid; place-items: center; min-width: 20px; min-height: 20px; }
 .dot.ring { background: transparent; box-shadow: inset 0 0 0 2.5px var(--ink); }
 .opt .k { font-size: .72rem; color: var(--mute); font-weight: 400; }
 @media (max-width: 620px) {
@@ -808,6 +810,12 @@ header.top.scrolled { background: color-mix(in srgb, var(--sheet) 86%, transpare
 .nl:hover .ico { transform: rotate(-10deg) scale(1.12); }
 .nl:active { transform: scale(.96); }
 .nl[aria-current="page"] { background: var(--ink); color: var(--paper); }
+.theme-t { padding: 9px; }
+.theme-t .ico { width: 19px; height: 19px; transition: transform .5s cubic-bezier(.3,1.6,.5,1), opacity .3s; }
+.theme-t .moon { display: none; }
+.theme-t.is-dark .sun { display: none; }
+.theme-t.is-dark .moon { display: block; }
+.theme-t:hover .ico { transform: rotate(40deg) scale(1.1); }
 .hcta { padding: 9px 16px; font-size: .9rem; max-width: 0; padding-left: 0; padding-right: 0; border-width: 0; opacity: 0; overflow: hidden; white-space: nowrap; pointer-events: none;
   transition: max-width .45s cubic-bezier(.3,1.2,.5,1), padding .45s ease, opacity .3s ease, border-width .3s; }
 .hcta.on { max-width: 12rem; padding-left: 16px; padding-right: 16px; border-width: 2px; opacity: 1; pointer-events: auto; }
@@ -835,6 +843,7 @@ footer p { max-width: none; }
       <button class="nl" id="toCands" aria-label="Les candidats"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.6"/><path d="M17 14.5c2.4 0 4 1.5 4.6 4"/></svg><span>Candidats</span></button>
       <button class="nl" id="toBattleNav" aria-label="Le duel"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 17.5 3 6V3h3l11.5 11.5M13 19l6-6M16 16l4 4M19 21l2-2"/><path d="M9.5 17.5 21 6V3h-3L6.5 14.5M11 19l-6-6M8 16l-4 4M5 21l-2-2"/></svg><span>Le duel</span></button>
       <button class="nl" id="toMethod" aria-label="Méthode et sources"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5A2.5 2.5 0 0 1 4 20.5zM9 8h7M9 11.5h5"/></svg><span>Méthode</span></button>
+      <button class="nl theme-t" id="themeBtn" aria-label="Passer en thème sombre"><svg class="ico sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg><svg class="ico moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg></button>
     </nav>
     <button class="btn sm hcta" id="hdrStart" tabindex="-1">Faire le test</button>
     <span class="hprog" aria-hidden="true"></span>
@@ -2279,6 +2288,22 @@ footer p { max-width: none; }
   $("hdrStart").onclick = () => { resumeLabel(); show("v-intro"); setTimeout(() => $("start").focus({ preventScroll: true }), 50); };
 
   hdrSync("v-intro");
+  // Thème clair / sombre : suit l'appareil par défaut ; le bouton force l'un ou l'autre et s'en souvient.
+  (() => {
+    const btn = $("themeBtn"), mq = matchMedia("(prefers-color-scheme: dark)"), root = document.documentElement;
+    const isDark = () => (root.getAttribute("data-theme") || (mq.matches ? "dark" : "light")) === "dark";
+    const sync = () => { const d = isDark(); btn.classList.toggle("is-dark", d); btn.setAttribute("aria-label", d ? "Passer en thème clair" : "Passer en thème sombre"); btn.title = btn.getAttribute("aria-label");
+      const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = d ? "#14131C" : "#1E1B33"; };
+    btn.onclick = () => {
+      const next = isDark() ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("avote-theme", next); } catch (e) {}
+      if (!reduced) btn.animate([{ transform: "rotate(-90deg) scale(.6)" }, { transform: "none" }], { duration: 450, easing: "cubic-bezier(.3,1.6,.5,1)" });
+      sync();
+    };
+    mq.addEventListener && mq.addEventListener("change", sync);
+    sync();
+  })();
 
   // Liens directs : #c=<candidat> (fiche), #q=<affirmation> (qui pense quoi), #v=candidats|methode|express.
   const dc = params.get("c"), dq = params.get("q"), dv = params.get("v");
