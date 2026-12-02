@@ -904,6 +904,39 @@ header.top::before { display: none; }
 /* Bandeau collé en haut : le contenu qui défile passe dessous sans se voir au-dessus de la barre. */
 .topbar { position: sticky; top: 0; z-index: 40; padding: 10px 0 14px; background: var(--paper); box-shadow: 0 0 0 100vmax var(--paper); clip-path: inset(0 -100vmax); }
 .topbar header.top { position: relative; top: auto; margin: 0; }
+/* Sélecteur sur mesure */
+.cpick { position: relative; min-width: 0; flex: 1; }
+.hrow .cpick { min-width: 12rem; }
+.cp-btn { width: 100%; display: flex; align-items: center; gap: 10px; text-align: left; background: var(--sheet); color: var(--ink); border: 2px solid var(--line); border-radius: 14px; padding: 7px 12px 7px 8px; min-height: 48px; box-shadow: 3px 3px 0 var(--line); font: inherit; transition: transform .1s, box-shadow .1s; }
+.cp-btn:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--line); }
+.cp-btn[aria-expanded="true"] { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--line); }
+.cp-btn .cp-t { flex: 1; min-width: 0; }
+.cp-btn .cp-t b { display: block; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cp-ph { display: block; color: var(--graphite); font-weight: 700; padding-left: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cp-host { position: relative; z-index: 30; }
+.cp-chev { width: 18px; height: 18px; flex: none; transition: transform .2s; }
+.cp-btn[aria-expanded="true"] .cp-chev { transform: rotate(180deg); }
+.avatar.cpa { width: 32px; height: 32px; font-size: .7rem; }
+.cp-pop { position: absolute; left: 0; top: calc(100% + 8px); z-index: 60; width: max(100%, 21rem); max-width: calc(100vw - 32px); background: var(--sheet); border: 2.5px solid var(--line); border-radius: 16px; box-shadow: var(--hard-lg); padding: 8px; animation: popIn .16s cubic-bezier(.2,.9,.3,1.2); }
+.cpick.wide .cp-pop { width: 100%; }
+@media (max-width: 520px) { .cp-pop { width: 100%; box-shadow: 4px 4px 0 var(--line); } }
+@keyframes popIn { from { opacity: 0; transform: translateY(-6px) scale(.98); } }
+.cp-q { width: 100%; font: inherit; padding: 10px 12px; border: 2px solid var(--line); border-radius: 10px; background: var(--paper); color: var(--ink); margin-bottom: 6px; }
+.cp-q:focus { outline: none; box-shadow: 2px 2px 0 var(--line); }
+.cp-list { list-style: none; margin: 0; padding: 2px; max-height: 320px; overflow-y: auto; overscroll-behavior: contain; }
+.cp-list li { display: flex; align-items: center; gap: 10px; padding: 7px 8px; border-radius: 10px; cursor: pointer; border: 2px solid transparent; }
+.cp-list li.act { background: var(--chip); border-color: var(--line); }
+.cp-list li[aria-selected="true"] { background: color-mix(in srgb, var(--c-monde) 18%, var(--sheet)); }
+.cp-list li[aria-selected="true"] .cp-t b::after { content: " ✓"; }
+.cp-list .cp-t { flex: 1; min-width: 0; }
+.cp-list .cp-t b { display: block; font-weight: 800; line-height: 1.2; }
+.cp-list .cp-t small { display: block; color: var(--graphite); font-size: .82rem; line-height: 1.25; }
+.cpick.wide .cp-list .cp-t b { font-weight: 700; font-size: .95rem; }
+.cp-n { font-family: var(--display); font-weight: 800; font-size: .95rem; font-variant-numeric: tabular-nums; background: var(--paper); border: 2px solid var(--line); border-radius: 999px; padding: 1px 8px; white-space: nowrap; }
+.cp-n small { font-size: .7em; color: var(--graphite); }
+.cp-none { cursor: default; color: var(--graphite); }
+.qqhead .cpick { flex: 1; }
+
 /* ---------- Mise en page large (ordinateur) ---------- */
 .wrap { max-width: 76rem; padding: 0 20px; }
 .view { margin-left: auto; margin-right: auto; }
@@ -1108,7 +1141,7 @@ footer p { max-width: none; }
       <button class="btn sm ghost" id="toQQ">Qui pense quoi ?</button>
     </div>
     <ul class="cgrid" id="cGrid"></ul>
-    <p class="small" style="margin-top:18px">Ordre tiré au hasard à chaque visite. Photos : image de l'article Wikipédia de chaque candidat, sous licence libre ; à défaut, ses initiales.</p>
+    <p class="small" style="margin-top:18px">Par ordre alphabétique du nom de famille. Photos : image de l'article Wikipédia de chaque candidat, sous licence libre ; à défaut, ses initiales.</p>
   </section>
 
   <!-- FICHE CANDIDAT -->
@@ -1150,7 +1183,7 @@ footer p { max-width: none; }
     <p id="inclusionRule">Sont inclus toutes les personnes qui ont annoncé publiquement leur candidature et ne l'ont pas retirée, quels que soient leur notoriété ou leurs intentions de vote. Cette règle est appliquée mécaniquement, sans exception. Le Conseil constitutionnel publiera la liste officielle des candidats ayant obtenu leurs 500 parrainages en mars 2027 ; seuls ceux-là resteront alors dans l'outil.</p>
     <p>Pour les candidats peu connus, peu de positions publiques sont parfois disponibles. Leur score n'est alors pas classé, mais il reste consultable.</p>
     <div class="tablewrap"><table class="clist" id="candTable"><thead><tr><th>Candidat</th><th>Formation</th><th>Positions sourcées</th></tr></thead><tbody></tbody></table></div>
-    <p class="small" style="margin-top:8px">Ordre tiré au hasard à chaque visite.</p>
+    <p class="small" style="margin-top:8px">Par ordre alphabétique du nom de famille.</p>
 
     <h2>Comment les positions sont établies</h2>
     <ul>
@@ -1765,6 +1798,80 @@ footer p { max-width: none; }
 
   // Candidat de cœur : la personne choisit un candidat ; on lui montre honnêtement où elle en est avec lui.
   const ordinal = n => n === 1 ? "1re" : `${n}e`;
+  // Sélecteur sur mesure (remplace la liste native du système) : recherche, portraits, clavier.
+  // Le <select> d'origine reste la source de vérité (valeur et événement « change ») ; il est seulement masqué.
+  let cpSeq = 0;
+  function enhancePicker(sel, opts = {}) {
+    if (!sel) return null;
+    const old = sel.nextElementSibling;
+    if (old && old.classList.contains("cpick")) old.remove();
+    sel.hidden = true;
+    const uid = "cp" + (++cpSeq);
+    const items = [...sel.options].filter(o => o.value !== "").map(o => ({ v: o.value, label: o.textContent, c: CANDS.find(x => x.id === o.value) || null }));
+    const ph = sel.options[0] && sel.options[0].value === "" ? sel.options[0].textContent : "Choisir…";
+    const lab = document.querySelector(`label[for="${sel.id}"]`);
+    const name = sel.getAttribute("aria-label") || (lab ? lab.textContent.trim() : ph);
+    const wrap = document.createElement("div");
+    wrap.className = "cpick" + (opts.wide ? " wide" : "");
+    wrap.innerHTML = `<button type="button" class="cp-btn" aria-haspopup="listbox" aria-expanded="false"></button>
+      <div class="cp-pop" hidden><input class="cp-q" type="search" placeholder="${esc(opts.search || "Rechercher un nom ou un parti")}" aria-label="Rechercher" autocomplete="off" role="combobox" aria-expanded="true" aria-controls="${uid}"><ul class="cp-list" role="listbox" id="${uid}" aria-label="${esc(name)}"></ul></div>`;
+    sel.after(wrap);
+    const btn = wrap.querySelector(".cp-btn"), pop = wrap.querySelector(".cp-pop"), q = wrap.querySelector(".cp-q"), list = wrap.querySelector(".cp-list");
+    let act = -1, shown = [];
+    const row = it => it.c
+      ? `${avatar(it.c, "cpa")}<span class="cp-t"><b>${esc(it.c.nom)}</b><small>${esc(it.c.parti)}</small></span><span class="cp-n" title="Positions sourcées">${nKnown(it.c)}<small>/${Q.length}</small></span>`
+      : `<span class="cp-t"><b>${esc(it.label)}</b></span>`;
+    const paintBtn = () => {
+      const it = items.find(i => i.v === sel.value);
+      btn.setAttribute("aria-label", `${name} : ${it ? it.label : "aucun choix"}`);
+      btn.innerHTML = (it ? (it.c ? `${avatar(it.c, "cpa")}<span class="cp-t"><b>${esc(it.c.nom)}</b></span>` : `<span class="cp-t"><b>${esc(it.label)}</b></span>`) : `<span class="cp-t cp-ph">${esc(ph)}</span>`)
+        + `<svg class="ico cp-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>`;
+    };
+    const draw = () => {
+      const f = norm(q.value.trim());
+      shown = items.filter(it => !f || norm(it.label + " " + (it.c ? it.c.parti : "")).includes(f));
+      if (act >= shown.length) act = shown.length - 1;
+      list.innerHTML = shown.length
+        ? shown.map((it, k) => `<li role="option" id="${uid}-${k}" data-k="${k}" aria-selected="${it.v === sel.value}" class="${k === act ? "act" : ""}">${row(it)}</li>`).join("")
+        : `<li class="cp-none">Aucun résultat pour « ${esc(q.value)} »</li>`;
+      q.setAttribute("aria-activedescendant", act >= 0 && shown.length ? `${uid}-${act}` : "");
+    };
+    const scrollAct = () => { const li = list.querySelector(".act"); if (li) li.scrollIntoView({ block: "nearest" }); };
+    const outside = e => { if (!wrap.contains(e.target)) close(false); };
+    // Le bloc qui contient la liste passe au premier plan tant qu'elle est ouverte (sinon la carte suivante la couvrirait).
+    const host = wrap.parentElement.closest(".hcard, .hres, .hpick, .vsbar, .qqhead") || wrap.parentElement;
+    const open = () => {
+      host.classList.add("cp-host");
+      pop.hidden = false; btn.setAttribute("aria-expanded", "true"); q.value = "";
+      act = Math.max(0, items.findIndex(i => i.v === sel.value)); draw();
+      q.focus({ preventScroll: true }); scrollAct();
+      document.addEventListener("pointerdown", outside, true);
+    };
+    function close(focusBtn = true) {
+      host.classList.remove("cp-host");
+      pop.hidden = true; btn.setAttribute("aria-expanded", "false");
+      document.removeEventListener("pointerdown", outside, true);
+      if (focusBtn) btn.focus({ preventScroll: true });
+    }
+    const pick = it => { if (!it) return; sel.value = it.v; paintBtn(); close(); sel.dispatchEvent(new Event("change", { bubbles: true })); };
+    btn.onclick = () => (pop.hidden ? open() : close());
+    btn.onkeydown = e => { if (e.key === "ArrowDown" && pop.hidden) { e.preventDefault(); open(); } };
+    q.oninput = () => { act = 0; draw(); };
+    q.onkeydown = e => {
+      if (e.key === "ArrowDown") { e.preventDefault(); act = Math.min(shown.length - 1, act + 1); draw(); scrollAct(); }
+      else if (e.key === "ArrowUp") { e.preventDefault(); act = Math.max(0, act - 1); draw(); scrollAct(); }
+      else if (e.key === "Enter") { e.preventDefault(); pick(shown[act]); }
+      else if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); close(); }
+      else if (e.key === "Tab") close(false);
+    };
+    list.onclick = e => { const li = e.target.closest("[data-k]"); if (li) pick(shown[Number(li.dataset.k)]); };
+    list.onpointermove = e => {
+      const li = e.target.closest("[data-k]");
+      if (li && Number(li.dataset.k) !== act) { act = Number(li.dataset.k); list.querySelectorAll(".act").forEach(x => x.classList.remove("act")); li.classList.add("act"); }
+    };
+    paintBtn();
+    return wrap;
+  }
   function heartOptions(sel) {
     return `<option value="">Choisir un candidat…</option>` + BY_NAME.map(c => `<option value="${esc(c.id)}"${c.id === sel ? " selected" : ""}>${esc(c.nom)}</option>`).join("");
   }
@@ -1774,6 +1881,7 @@ footer p { max-width: none; }
     if (!h) {
       el.innerHTML = `<div class="hpick"><label for="heartSel2"><b>Vous aviez un candidat en tête ?</b> Comparez vos réponses avec les siennes :</label><select class="select" id="heartSel2">${heartOptions("")}</select></div>`;
       $("heartSel2").onchange = e => { state.heart = e.target.value || null; save(); renderResults("instant"); $("heartRes").scrollIntoView({ block: "start", behavior: reduced ? "auto" : "smooth" }); };
+      enhancePicker($("heartSel2"));
       return;
     }
     const r = res.find(x => x.c.id === h.id), rel = res.filter(reliable);
@@ -1796,6 +1904,7 @@ footer p { max-width: none; }
       <div class="hact"><button class="btn sm ghost" data-cand="${esc(h.id)}">Toutes ses positions et ses sources</button><label class="small">Changer : <select class="select" id="heartSel2">${heartOptions(h.id)}</select></label></div>
     </div>`;
     $("heartSel2").onchange = e => { state.heart = e.target.value || null; save(); const y = window.scrollY; renderResults("instant"); window.scrollTo(0, y); };
+    enhancePicker($("heartSel2"));
     requestAnimationFrame(() => animateGauges(el));
   }
   // Résultat express : proposer d'affiner avec les affirmations restantes (réponses conservées).
@@ -2001,7 +2110,7 @@ footer p { max-width: none; }
     const draw = anim => {
       $("cGrid").classList.toggle("anim", anim === true);
       const f = norm($("cSearch").value.trim());
-      const list = CANDS.filter(c => !f || norm(c.nom + " " + c.parti).includes(f));
+      const list = BY_NAME.filter(c => !f || norm(c.nom + " " + c.parti).includes(f));
       $("cGrid").innerHTML = list.length ? list.map((c, k) => {
         const n = nKnown(c), r = sc && sc[c.id];
         return `${cardTo(c, k)}${r && reliable(r) ? `<span class="match">${pct(r.score)} % d'accord avec vous</span>` : ""}
@@ -2071,7 +2180,8 @@ footer p { max-width: none; }
       <div class="legend"><span>${avatar(c, "mk a")}${esc(c.nom)}</span>${b ? `<span>${avatar(b, "mk b")}${esc(b.nom)}</span>` : ""}${hasMe ? `<span>${youMk()}Vos réponses</span>` : ""}</div>
       ${sections || `<p class="empty">Aucune position sourcée pour l'instant. La fiche sera complétée dès qu'une source sera trouvée.</p>`}
       ${unknownQs.length && n ? `<details class="unknown"><summary>${plural(unknownQs.length, "affirmation")} sans position connue de ${esc(c.nom)}</summary><ul>${unknownQs.map(q => `<li>${esc(q.texte)}</li>`).join("")}</ul></details>` : ""}`;
-    $("vsSel").onchange = e => { cmpId = e.target.value; renderCand(c.id); $("vsSel").focus(); };
+    $("vsSel").onchange = e => { cmpId = e.target.value; renderCand(c.id); const b = document.querySelector("#vsSel + .cpick .cp-btn"); if (b) b.focus({ preventScroll: true }); };
+    enhancePicker($("vsSel"));
     requestAnimationFrame(() => requestAnimationFrame(() => animateGauges($("candBody"))));
   }
 
@@ -2087,9 +2197,10 @@ footer p { max-width: none; }
     const top = sc ? Object.values(sc).filter(reliable).sort((a, b) => b.score - a.score).slice(0, 8).map(r => r.c.id) : null;
     $("qqFilter").hidden = !top;
     if (!top) qqFilter = "all";
-    const pool = qqFilter === "top" ? CANDS.filter(c => top.includes(c.id)) : CANDS;
+    const pool = qqFilter === "top" ? BY_NAME.filter(c => top.includes(c.id)) : BY_NAME;
     const u = state.answers[q.id];
     $("qqSel").innerHTML = order.map((id, k) => `<option value="${k}"${k === qqIdx ? " selected" : ""}>${k + 1}. ${esc(QBY[id].texte)}</option>`).join("");
+    enhancePicker($("qqSel"), { wide: true, search: "Rechercher une affirmation" });
     $("qqPrev").disabled = qqIdx === 0;
     $("qqNext").disabled = qqIdx === order.length - 1;
     let kk = 0;
@@ -2284,7 +2395,7 @@ footer p { max-width: none; }
     if (t) setTimeout(() => t.scrollIntoView({ block: "start" }), 30);
   });
   $("journal").innerHTML = (D.journal || []).map(j => `<li><time datetime="${esc(j.date)}">${esc(fmtDate(j.date))}</time><span>${esc(j.texte)}</span></li>`).join("") || `<li><span class="small">Aucune modification pour l'instant.</span></li>`;
-  $("candTable").querySelector("tbody").innerHTML = CANDS.map(c => {
+  $("candTable").querySelector("tbody").innerHTML = BY_NAME.map(c => {
     const n = Q.filter(q => known(c, q.id)).length;
     const prog = safeUrl(c.programme_url);
     return `<tr><td>${prog ? `<a href="${esc(prog)}" target="_blank" rel="noopener noreferrer">${esc(c.nom)}</a>` : esc(c.nom)}${c.statut ? `<br><span class="small">${esc(c.statut)}</span>` : ""}</td><td>${esc(c.parti)}</td><td>${n} / ${Q.length}</td></tr>`;
@@ -2297,6 +2408,7 @@ footer p { max-width: none; }
 
   // ---------- Candidat de cœur : accueil ----------
   $("heartSel").innerHTML = heartOptions("");
+  enhancePicker($("heartSel"));
   $("heartSel").onchange = () => {
     const c = CANDS.find(x => x.id === $("heartSel").value);
     const n = c ? nKnown(c) : 0;
