@@ -4,6 +4,10 @@ window.QUIZ_DATA = {
  "journal": [
   {
    "date": "2026-12-02",
+   "texte": "Jean-Luc Mélenchon : position complétée sur la priorité nationale pour le logement social (déclaration du 14/09/2026)."
+  },
+  {
+   "date": "2026-12-02",
    "texte": "Première publication : tous les candidats déclarés à ce jour, 25 affirmations, positions sourcées."
   }
  ],
@@ -4586,10 +4590,10 @@ window.QUIZ_DATA = {
      "date": "2026-11"
     },
     "q10": {
-     "v": null,
-     "note": "Aucune déclaration explicite trouvée ; L'Avenir en commun ne mentionne pas la priorité nationale.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "À propos de réserver les HLM aux Français : « faire des ghettos de riches » (message sur X, 14/09/2026).",
+     "src": "https://lcp.fr/actualites/reserver-les-logements-hlm-aux-francais-la-proposition-de-marine-le-pen-provoque-une",
+     "date": "2026-09"
     },
     "q11": {
      "v": 2,
