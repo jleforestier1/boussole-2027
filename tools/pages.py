@@ -10,6 +10,7 @@ import json
 import re
 import shutil
 import unicodedata
+from urllib.parse import urljoin
 from datetime import date
 
 SITE = "https://jleforestier1.github.io/boussole-2027/"
@@ -69,6 +70,9 @@ def avatar(c: dict, prefix: str, cls: str = "") -> str:
 
 def page(*, title: str, desc: str, path: str, prefix: str, body: str, crumbs: list[tuple[str, str | None]]) -> str:
     url = SITE + path
+    ld = json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i + 1, "name": t, "item": urljoin(url, h) if h else url} for i, (t, h) in enumerate(crumbs)]},
+        ensure_ascii=False).replace("</", "<\\/")
     nav = " <span aria-hidden=\"true\">›</span> ".join(f'<a href="{e(h)}">{e(t)}</a>' if h else f'<span>{e(t)}</span>' for t, h in crumbs)
     return f"""<!doctype html>
 <html lang="fr">
@@ -91,6 +95,7 @@ def page(*, title: str, desc: str, path: str, prefix: str, body: str, crumbs: li
 <link rel="icon" href="{ICON}">
 {FONTS}
 <link rel="stylesheet" href="{prefix}pages.css">
+<script type="application/ld+json">{ld}</script>
 </head>
 <body>
 <div class="wrap">

@@ -1,6 +1,6 @@
 /* Pages publiques (candidats, sujets). Couleurs : thèmes uniquement ; portraits en noir et blanc. */
 :root {
-  --paper: #F4F3F8; --sheet: #FFFFFF; --ink: #1E1B33; --graphite: #57546B; --mute: #8D8AA0; --rule: #E3E1EC; --chip: #ECEAF4;
+  --paper: #F4F3F8; --sheet: #FFFFFF; --ink: #1E1B33; --graphite: #57546B; --mute: #6C6982; --rule: #E3E1EC; --chip: #ECEAF4;
   --c-eco: #F4A62A; --c-immi: #22A196; --c-eco_logie: #58B555; --c-monde: #4C7DF0; --c-instit: #9A67E3; --c-societe: #F0657A;
   --shadow: 0 1px 2px rgba(30,27,51,.06), 0 10px 30px rgba(30,27,51,.08);
   --font: "Atkinson Hyperlegible Next", system-ui, -apple-system, "Segoe UI", sans-serif;

@@ -8,6 +8,10 @@
 <meta property="og:title" content="Boussole 2027 : quel candidat partage vos idées ?">
 <meta property="og:description" content="25 affirmations, 5 minutes. Gratuit, indépendant, sans inscription.">
 <link rel="canonical" href="https://jleforestier1.github.io/boussole-2027/">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1E1B33">
+<link rel="apple-touch-icon" href="icon-180.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Boussole 2027","url":"https://jleforestier1.github.io/boussole-2027/","description":"Questionnaire gratuit et indépendant : comparez vos idées aux positions sourcées des candidats à l'élection présidentielle 2027.","applicationCategory":"EducationalApplication","operatingSystem":"Tous","inLanguage":"fr","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}</script>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Boussole 2027">
@@ -30,7 +34,7 @@
   --sheet: #FFFFFF;
   --ink: #1E1B33;
   --graphite: #57546B;
-  --mute: #8D8AA0;
+  --mute: #6C6982;
   --rule: #E3E1EC;
   --chip: #ECEAF4;
   --focus: #F4A62A;
@@ -450,6 +454,8 @@ a.pill:hover { box-shadow: var(--shadow-lg); }
 .themes-res .twl span { display: flex; align-items: center; font-family: var(--display); font-weight: 800; font-size: 1.08rem; line-height: 1.15; }
 @media (prefers-reduced-motion: reduce) { .xcard, .xcard:hover { transition: none; transform: none; } }
 
+.embed { background: var(--sheet); border-radius: 18px; box-shadow: var(--shadow); padding: 14px 16px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; max-width: 40rem; }
+.embed code { flex: 1; min-width: 0; font-size: .8rem; color: var(--graphite); word-break: break-all; }
 .credits { margin-top: 10px; }
 .credits summary { cursor: pointer; font-weight: 700; }
 .credits ul { list-style: none; padding: 0; margin: 10px 0 0; font-size: .86rem; color: var(--graphite); max-width: none; }
@@ -579,6 +585,14 @@ h1[tabindex="-1"]:focus { outline: none; }
 .qqst { animation: rise .35s cubic-bezier(.2,.8,.2,1) both; }
 .tsec h2 .ti { background: var(--c); color: #fff; }
 
+/* Accueil : répondre tout de suite */
+.tryit { margin: 30px 0 0; background: var(--sheet); border-radius: 24px; box-shadow: var(--shadow-lg); overflow: hidden; border-top: 8px solid var(--tc); padding: 18px 20px 16px; max-width: 40rem; animation: rise .55s cubic-bezier(.2,.8,.2,1) both .15s; }
+.tryl { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: center; margin: 0 0 8px; max-width: none; }
+.tryl .tn { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: .92rem; }
+.tryl .tn .ico { color: var(--tc); width: 20px; height: 20px; }
+.tq { font-size: clamp(1.35rem, 3.6vw, 1.75rem); line-height: 1.15; margin: 0 0 16px; }
+.tryit .opt { box-shadow: none; border-color: var(--rule); min-height: 88px; }
+.tryit .trys { margin: 12px 0 0; }
 /* Boutons d'accueil : durée */
 .btn .bt { font-size: .78rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; background: color-mix(in srgb, var(--paper) 22%, transparent); }
 .btn.ghost .bt { background: var(--chip); color: var(--graphite); }
@@ -652,6 +666,12 @@ footer p { max-width: none; }
       </div>
       <div class="compass" id="compass" aria-hidden="true"></div>
     </div>
+    <section class="tryit" id="tryit" aria-labelledby="tryQ">
+      <p class="tryl"><span class="tn" id="tryTheme"></span><span class="small">Votre avis, tout de suite</span></p>
+      <h2 class="tq" id="tryQ"></h2>
+      <div class="scale" id="tryOpts" role="group" aria-label="Votre avis sur cette affirmation"></div>
+      <p class="small trys">Votre réponse lance la version express : 9 autres affirmations, environ 2 minutes.</p>
+    </section>
     <button class="faces" id="facesBtn"><span class="stack" id="faceStack" aria-hidden="true"></span><span class="ft"><b id="facesTitle">Tous les candidats déclarés</b><span>Leurs positions sur chaque sujet, avec la source, et un face-à-face entre deux d'entre eux.</span></span></button>
     <ul class="promises">
       <li style="--c:var(--c-monde)"><span class="pi"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M7 7l-3 7a3 3 0 0 0 6 0zM17 7l-3 7a3 3 0 0 0 6 0z"/></svg></span><b>Indépendant</b><span>Aucun lien avec un parti ou un candidat. Tous sont traités selon les mêmes règles, publiées dans la méthode.</span></li>
@@ -826,6 +846,10 @@ footer p { max-width: none; }
 
     <h2>Vos données</h2>
     <p>Aucune réponse n'est envoyée sur un serveur. Elles sont gardées dans votre navigateur pour vous permettre de reprendre plus tard ; « Recommencer à zéro » les efface. La seule ressource externe est la police de caractères, chargée depuis Google Fonts. Les photos sont copiées sur ce site : les consulter ne contacte aucun autre serveur.</p>
+
+    <h2>Intégrer le questionnaire</h2>
+    <p>Médias, associations, enseignants : vous pouvez intégrer Boussole 2027 gratuitement sur votre site, tel quel. Collez ce code dans votre page :</p>
+    <div class="embed"><code id="embedCode"></code><button class="btn sm ghost" id="copyEmbed">Copier le code</button></div>
 
     <h2>Une erreur ?</h2>
     <p>Si une position vous semble mal reportée, signalez-la avec la source correcte : elle sera vérifiée et corrigée selon les mêmes règles pour tous.</p>
@@ -1017,9 +1041,25 @@ footer p { max-width: none; }
     }
     el.addEventListener("click", () => { if (!reduced) turn(cur - (cur % 360) + 720); });
   })();
+  // Accueil : une affirmation tirée au hasard parmi celles de la version express ; y répondre lance la version express.
+  (() => {
+    const ids = expressIds(), qid = ids[Math.floor(Math.random() * ids.length)], q = QBY[qid];
+    $("tryit").style.setProperty("--tc", tColor(q.theme));
+    $("tryTheme").innerHTML = tIcon(q.theme) + `<span>${esc(THEMES[q.theme].nom)}</span>`;
+    $("tryQ").textContent = q.texte;
+    $("tryOpts").innerHTML = SCALE.map(s => `<button class="opt" data-v="${s.v}"><span class="dotbox"><span class="dot${s.ring ? " ring" : ""}" style="width:${s.size}px;height:${s.size}px"></span></span><span>${s.label}</span></button>`).join("");
+    $("tryOpts").querySelectorAll(".opt").forEach(b => b.onclick = () => {
+      const f = state.friend; state = fresh(true); state.friend = f;
+      state.order = [qid, ...state.order.filter(id => QBY[id].theme === q.theme && id !== qid), ...state.order.filter(id => QBY[id].theme !== q.theme)];
+      state.answers[qid] = Number(b.dataset.v); state.idx = 1; justIdx = 0; save();
+      b.classList.add("picked");
+      setTimeout(() => { renderQ(true); show("v-q"); }, reduced ? 0 : 220);
+    });
+  })();
   const resumeLabel = () => {
     const n = Object.keys(state.answers).length;
     $("resume").hidden = !n;
+    $("tryit").hidden = n > 0; // ne jamais écraser un questionnaire en cours
     $("resume").textContent = state.order.every(id => id in state.answers) ? "Revoir mon résultat" : `Reprendre où j'en étais (${n} sur ${state.order.length})`;
   };
   $("paletteNote").innerHTML = D.themes.map(t => `<span style="--c:${tColor(t.id)}"><i></i>${esc(t.nom)}</span>`).join("");
@@ -1724,6 +1764,9 @@ footer p { max-width: none; }
   }).join("");
   $("photoCredits").innerHTML = BY_NAME.filter(c => c.photo).map(c => `<li><b>${esc(c.nom)}</b> : ${esc(c.photo.auteur)}, ${esc(c.photo.licence)}, ${safeUrl(c.photo.source) ? `<a href="${esc(c.photo.source)}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>` : "Wikimedia Commons"}</li>`).join("");
   $("toMethod").onclick = () => show("v-method");
+  const EMBED = `<iframe src="https://jleforestier1.github.io/boussole-2027/" title="Boussole 2027 : quel candidat partage vos idées ?" width="100%" height="760" style="border:0;border-radius:16px" loading="lazy"></iframe>`;
+  $("embedCode").textContent = EMBED;
+  $("copyEmbed").onclick = async () => { try { await navigator.clipboard.writeText(EMBED); toast("Code copié."); } catch (e) { prompt("Copiez ce code :", EMBED); } };
 
   // Liens directs : #c=<candidat> (fiche), #q=<affirmation> (qui pense quoi), #v=candidats|methode|express.
   const dc = params.get("c"), dq = params.get("q"), dv = params.get("v");
