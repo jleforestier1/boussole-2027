@@ -29,7 +29,7 @@ tools/og.html    ← maquette de l'aperçu de partage (neutre : aucun candidat) 
 
 ## Mettre à jour les données
 
-1. Modifier ou ajouter une fiche dans `research/` (même format que les autres : `v` de -2 à 2, ou `null` si aucune source ; `src` obligatoire dès qu'il y a une position).
+1. Modifier ou ajouter une fiche dans `research/` (même format que les autres : `v` de -2 à 2, ou `null` si aucune source ; `src` obligatoire dès qu'il y a une position ; `cite` = citation exacte, recommandée).
 2. Lancer :
 
 ```bash
