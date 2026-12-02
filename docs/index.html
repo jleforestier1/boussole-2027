@@ -108,18 +108,6 @@ p { margin: 0 0 14px; max-width: 38rem; }
 .banner b { font-weight: 800; }
 
 /* ---------- Accueil ---------- */
-.fan { position: relative; height: 150px; margin: 4px 0 30px; }
-.fan .fc {
-  position: absolute; top: 18px; width: 92px; height: 118px; border-radius: 16px; background: var(--sheet);
-  box-shadow: var(--shadow); display: grid; place-items: center; color: var(--c);
-  border-top: 8px solid var(--c);
-  transform: translateX(calc(var(--i) * 62px)) rotate(calc((var(--i) - 2.5) * 6deg));
-  animation: deal .7s cubic-bezier(.2,.8,.2,1.15) both; animation-delay: calc(var(--i) * 70ms);
-}
-.fan .fc .ico { width: 38px; height: 38px; stroke-width: 2.2; }
-@keyframes deal { from { opacity: 0; transform: translateX(150px) translateY(30px) rotate(0); } }
-@media (max-width: 480px) { .fan .fc { width: 70px; height: 92px; transform: translateX(calc(var(--i) * 46px)) rotate(calc((var(--i) - 2.5) * 6deg)); } .fan { height: 122px; } .fan .fc .ico { width: 30px; height: 30px; } }
-@media (prefers-reduced-motion: reduce) { .fan .fc { animation: none; } }
 .promises { list-style: none; padding: 0; margin: 44px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .promises li { background: var(--sheet); border-radius: 18px; padding: 18px 18px 16px; }
 .promises .pi { width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; margin-bottom: 10px; color: var(--c); background: color-mix(in srgb, var(--c) 16%, var(--sheet)); }
@@ -483,12 +471,124 @@ table.clist th { font-weight: 700; color: var(--graphite); font-size: .85rem; }
 .palette-note span { display: inline-flex; align-items: center; gap: 6px; font-size: .85rem; background: var(--sheet); border-radius: 999px; padding: 4px 10px 4px 6px; }
 .palette-note span i { width: 14px; height: 14px; border-radius: 50%; background: var(--c); }
 
+/* ---------- Mouvement et couleur (couleurs = thèmes uniquement) ---------- */
+@property --a1 { syntax: "<color>"; inherits: true; initial-value: #F4A62A; }
+@property --a2 { syntax: "<color>"; inherits: true; initial-value: #4C7DF0; }
+@property --a3 { syntax: "<color>"; inherits: true; initial-value: #F0657A; }
+.aura { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; opacity: .8;
+  --a1: var(--c-eco); --a2: var(--c-monde); --a3: var(--c-societe);
+  transition: --a1 1s ease, --a2 1s ease, --a3 1s ease; }
+.aura i { position: absolute; width: 74vmax; height: 74vmax; border-radius: 50%; will-change: transform; }
+.aura i:nth-child(1) { background: radial-gradient(closest-side, color-mix(in srgb, var(--a1) 42%, transparent), transparent); right: -34vmax; top: -40vmax; animation: drift1 34s ease-in-out infinite alternate; }
+.aura i:nth-child(2) { background: radial-gradient(closest-side, color-mix(in srgb, var(--a2) 34%, transparent), transparent); left: -40vmax; top: 18vh; animation: drift2 41s ease-in-out infinite alternate; }
+.aura i:nth-child(3) { background: radial-gradient(closest-side, color-mix(in srgb, var(--a3) 30%, transparent), transparent); right: -30vmax; bottom: -52vmax; animation: drift1 47s ease-in-out infinite alternate-reverse; }
+@keyframes drift1 { to { transform: translate(-9vmax, 7vmax) scale(1.12); } }
+@keyframes drift2 { to { transform: translate(8vmax, -6vmax) scale(.9); } }
+:root[data-theme="dark"] .aura { opacity: .5; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .aura { opacity: .5; } }
+
+.brand .logo { background: conic-gradient(from -30deg, var(--c-eco) 0 60deg, var(--c-immi) 0 120deg, var(--c-eco_logie) 0 180deg, var(--c-monde) 0 240deg, var(--c-instit) 0 300deg, var(--c-societe) 0); position: relative; color: var(--ink); }
+.brand .logo::before { content: ""; position: absolute; inset: 3.5px; border-radius: 6px; background: var(--sheet); }
+.brand .logo svg { position: relative; transition: transform .5s cubic-bezier(.3,1.6,.5,1); }
+.brand .logo svg circle { display: none; }
+.brand:hover .logo svg { transform: rotate(360deg); }
+
+.view.on.vin { animation: viewIn .38s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes viewIn { from { opacity: 0; transform: translateY(10px); } }
+@keyframes rise { from { opacity: 0; transform: translateY(14px) scale(.98); } }
+@keyframes pop { 0% { transform: scale(.4); opacity: 0; } 70% { transform: scale(1.12); opacity: 1; } 100% { transform: none; } }
+h1[tabindex="-1"]:focus { outline: none; }
+
+/* Accueil : la boussole */
+.hero { display: grid; grid-template-columns: 1fr auto; gap: 8px 28px; align-items: center; }
+.hero h1 { margin-top: 0; }
+.compass { width: 236px; height: 236px; position: relative; }
+.compass svg { width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 14px 26px rgba(30,27,51,.13)); }
+.compass .dial { fill: var(--sheet); }
+.compass .tickm { stroke: var(--rule); stroke-width: 2; stroke-linecap: round; }
+.compass .arc { fill: none; stroke-width: 15; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw .7s cubic-bezier(.4,0,.2,1) forwards; animation-delay: calc(var(--i) * 90ms + 120ms); }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+.compass .ti { transform-box: fill-box; transform-origin: center; animation: pop .45s cubic-bezier(.2,.8,.2,1.2) both; animation-delay: calc(var(--i) * 90ms + 520ms); }
+.compass .ti path, .compass .ti rect, .compass .ti circle { fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.compass .nIn, .compass .nPt, .compass .nWob { transform-box: view-box; transform-origin: 100px 100px; }
+.compass .nIn { animation: spinIn 1.5s cubic-bezier(.25,.9,.3,1.12) .55s both; }
+@keyframes spinIn { from { transform: rotate(-660deg); opacity: 0; } 12% { opacity: 1; } }
+.compass .nPt { transition: transform .9s cubic-bezier(.3,1.4,.4,1); }
+.compass .nWob { animation: wob 5s ease-in-out 2.1s infinite; }
+@keyframes wob { 0%, 100% { transform: rotate(0); } 30% { transform: rotate(7deg); } 65% { transform: rotate(-5deg); } }
+.compass .north { fill: var(--ink); }
+.compass .south { fill: var(--chip); stroke: var(--ink); stroke-width: 2; stroke-linejoin: round; }
+.compass .pin { fill: var(--sheet); stroke: var(--ink); stroke-width: 3; }
+@media (max-width: 640px) {
+  .hero { grid-template-columns: 1fr; }
+  .compass { width: 150px; height: 150px; order: -1; margin: -6px 0 18px; }
+}
+.fresh { display: inline-flex; align-items: center; gap: 10px; margin: 22px 0 0; font-size: .9rem; color: var(--graphite); background: color-mix(in srgb, var(--sheet) 70%, transparent); padding: 6px 14px 6px 10px; border-radius: 999px; max-width: none; }
+.pulse { width: 9px; height: 9px; border-radius: 50%; background: var(--ink); position: relative; flex: none; }
+.pulse::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--ink); animation: ping 2.2s cubic-bezier(0,0,.2,1) infinite; }
+@keyframes ping { 75%, 100% { transform: scale(2.6); opacity: 0; } }
+.promises li { background: color-mix(in srgb, var(--c) 9%, var(--sheet)); animation: rise .5s cubic-bezier(.2,.8,.2,1) both; }
+.promises li:nth-child(2) { animation-delay: 70ms; } .promises li:nth-child(3) { animation-delay: 140ms; } .promises li:nth-child(4) { animation-delay: 210ms; }
+.promises .pi { background: var(--c); color: #fff; }
+.faces .stack .avatar { transition: transform .25s cubic-bezier(.3,1.5,.5,1); }
+.faces:hover .stack .avatar { transform: translateY(-4px); }
+.faces:hover .stack .avatar:nth-child(even) { transform: translateY(3px); }
+
+/* Thèmes */
+.theme { background: color-mix(in srgb, var(--c) 7%, var(--sheet)); }
+.theme.bump .ti { animation: pop .4s cubic-bezier(.2,.8,.2,1.3); }
+
+/* Questions */
+.tick.just { animation: tickPop .5s cubic-bezier(.3,1.6,.5,1); }
+@keyframes tickPop { 0% { transform: scaleY(1); } 40% { transform: scaleY(2.2); } }
+.tgroup.fin .tick { animation: glow .9s ease-out; }
+@keyframes glow { 30% { transform: scaleY(2); filter: brightness(1.15); } }
+.opt.picked { animation: picked .3s cubic-bezier(.3,1.6,.5,1); border-color: var(--tc); background: color-mix(in srgb, var(--tc) 22%, var(--sheet)); }
+@keyframes picked { 50% { transform: scale(1.07); } }
+.opt .dot { transition: transform .2s cubic-bezier(.3,1.6,.5,1); }
+.opt:hover .dot { transform: scale(1.25); }
+.mile { position: absolute; z-index: 3; left: 50%; top: -34px; transform: translateX(-50%); margin: 0; white-space: nowrap; max-width: calc(100vw - 40px); overflow: hidden; text-overflow: ellipsis;
+  background: var(--sheet); border: 2.5px solid var(--mc, var(--ink)); color: var(--ink); border-radius: 999px; padding: 7px 16px 7px 10px; font-weight: 800; font-size: .92rem; box-shadow: var(--shadow-lg);
+  display: inline-flex; gap: 8px; align-items: center; pointer-events: none; opacity: 0; }
+.mile .ico { color: var(--mc); width: 20px; height: 20px; }
+.mile.on { animation: mile 2.3s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes mile { 0% { opacity: 0; transform: translate(-50%, 10px) scale(.8); } 12% { opacity: 1; transform: translate(-50%, 0) scale(1.04); } 18% { transform: translate(-50%, 0) scale(1); } 82% { opacity: 1; transform: translate(-50%, 0); } 100% { opacity: 0; transform: translate(-50%, -12px); } }
+
+/* Résultats */
+.halo { position: relative; display: grid; place-items: center; padding: 6px; border-radius: 50%; flex: none; }
+.halo::before { content: ""; position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(var(--c-eco) 0 60deg, var(--c-immi) 0 120deg, var(--c-eco_logie) 0 180deg, var(--c-monde) 0 240deg, var(--c-instit) 0 300deg, var(--c-societe) 0); animation: haloSpin 1.6s cubic-bezier(.2,.8,.2,1) both; }
+.halo .avatar { position: relative; box-shadow: 0 0 0 4px var(--sheet); }
+.verdict.shown .halo { animation: pop .55s cubic-bezier(.2,.8,.2,1.2) both; }
+@keyframes haloSpin { from { transform: rotate(-270deg); opacity: 0; } }
+.bar i { transition-delay: calc(var(--k, 0) * 45ms); }
+.themes-res li, .xcard { animation: rise .5s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(var(--k, 0) * 60ms); }
+.themes-res li { background: color-mix(in srgb, var(--c) 8%, var(--sheet)); }
+.xcard { background: color-mix(in srgb, var(--c) 8%, var(--sheet)); }
+.xcard .pi { background: var(--c); color: #fff; }
+.avote .urn { animation: pop .5s cubic-bezier(.2,.8,.2,1.3) both; }
+
+/* Candidats, fiches, qui pense quoi */
+.cgrid.anim > li { animation: rise .45s cubic-bezier(.2,.8,.2,1) both; animation-delay: calc(var(--k, 0) * 35ms); }
+.ccard .avatar { transition: transform .3s cubic-bezier(.3,1.5,.5,1); }
+.ccard:hover .avatar { transform: scale(1.07) rotate(-3deg); }
+.ccard:hover { box-shadow: var(--shadow-lg); }
+.track .mk { animation: pop .45s cubic-bezier(.2,.8,.2,1.3) both; animation-delay: .15s; }
+.track .mk.you { animation-delay: .3s; }
+.qqrows .pchip { animation: pop .38s cubic-bezier(.2,.8,.2,1.25) both; animation-delay: calc(var(--k, 0) * 22ms); }
+.qqst { animation: rise .35s cubic-bezier(.2,.8,.2,1) both; }
+.tsec h2 .ti { background: var(--c); color: #fff; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; transition-delay: 0s !important; }
+}
+
 footer { border-top: 1px solid var(--rule); padding: 22px 0 40px; color: var(--mute); font-size: .85rem; }
 footer p { max-width: none; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 </style>
 </head>
 <body>
+<div class="aura" id="aura" aria-hidden="true"><i></i><i></i><i></i></div>
 <div class="wrap">
   <header class="top">
     <a class="brand" href="#" id="home">
@@ -504,12 +604,17 @@ footer p { max-width: none; }
   <!-- ACCUEIL -->
   <section class="view on" id="v-intro" aria-labelledby="t-intro">
     <div class="banner" id="friendBanner" hidden><b>Un proche vous a envoyé son questionnaire.</b> Répondez à votre tour : à la fin, vous verrez sur quels sujets vous êtes d'accord.</div>
-    <div class="fan" id="fan" aria-hidden="true"></div>
-    <h1 id="t-intro">Quel candidat partage le plus vos idées ?</h1>
-    <p class="lead">25 affirmations, 5 minutes. Dites si vous êtes d'accord ou non, puis découvrez de quels candidats vous êtes le plus proche, sources à l'appui.</p>
-    <div class="actions">
-      <button class="btn" id="start">Commencer</button>
-      <button class="btn ghost" id="resume" hidden>Reprendre où j'en étais</button>
+    <div class="hero">
+      <div>
+        <h1 id="t-intro">Quel candidat partage le plus vos idées ?</h1>
+        <p class="lead">25 affirmations, 5 minutes. Dites si vous êtes d'accord ou non, puis découvrez de quels candidats vous êtes le plus proche, sources à l'appui.</p>
+        <div class="actions">
+          <button class="btn" id="start">Commencer</button>
+          <button class="btn ghost" id="resume" hidden>Reprendre où j'en étais</button>
+        </div>
+        <p class="fresh"><span class="pulse" aria-hidden="true"></span><span id="freshTxt"></span></p>
+      </div>
+      <div class="compass" id="compass" aria-hidden="true"></div>
     </div>
     <button class="faces" id="facesBtn"><span class="stack" id="faceStack" aria-hidden="true"></span><span class="ft"><b id="facesTitle">Tous les candidats déclarés</b><span>Leurs positions sur chaque sujet, avec la source, et un face-à-face entre deux d'entre eux.</span></span></button>
     <ul class="promises">
@@ -533,6 +638,7 @@ footer p { max-width: none; }
   <section class="view" id="v-q" aria-label="Questionnaire">
     <div class="ticks" id="ticks" aria-hidden="true"></div>
     <div class="deck" id="deck">
+      <p class="mile" id="mile" role="status"></p>
       <div class="ghost-card g2"></div><div class="ghost-card g1"></div>
       <article class="card" id="card" aria-live="polite">
         <span class="stamp yes" id="stampYes">D'accord</span>
@@ -722,7 +828,7 @@ footer p { max-width: none; }
   };
   const gauge = (x, cls = "") => {
     const r = 42, C = 2 * Math.PI * r;
-    return `<span class="gauge ${cls}"><svg viewBox="0 0 100 100" aria-hidden="true"><circle class="trk" cx="50" cy="50" r="${r}"/><circle class="val" cx="50" cy="50" r="${r}" stroke-dasharray="${C.toFixed(1)}" stroke-dashoffset="${C.toFixed(1)}" data-off="${(C * (1 - x)).toFixed(1)}"/></svg><span class="num">${pct(x)}<small>%</small></span></span>`;
+    return `<span class="gauge ${cls}"><svg viewBox="0 0 100 100" aria-hidden="true"><circle class="trk" cx="50" cy="50" r="${r}"/><circle class="val" cx="50" cy="50" r="${r}" stroke-dasharray="${C.toFixed(1)}" stroke-dashoffset="${C.toFixed(1)}" data-off="${(C * (1 - x)).toFixed(1)}"/></svg><span class="num"><span class="nv" data-to="${pct(x)}">${pct(x)}</span><small>%</small></span></span>`;
   };
   const SCALE = [
     { v: 2,  label: "Tout à fait d'accord", size: 18 },
@@ -737,6 +843,7 @@ footer p { max-width: none; }
   const MAX_THEMES = 3, LEAD_GAP = 0.08, LEAD_MIN = 0.60, COVER_MIN = 0.60, MIN_ANSWERS = 5, THEME_MIN = 3;
   const STORE = "boussole2027";
   const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const coarse = matchMedia("(pointer: coarse)").matches;
 
   const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   // Neutralité : ordre des candidats tiré au hasard à chaque visite (sert aussi à départager les égalités).
@@ -765,9 +872,18 @@ footer p { max-width: none; }
   // Navigation : chaque écran est une entrée de l'historique, pour que le bouton « retour » du téléphone fonctionne.
   let lastView = "v-intro";
   const SIDE = ["v-method", "v-cands", "v-cand", "v-qq"];
+  // Fond : trois halos aux couleurs des thèmes, qui changent d'un écran à l'autre (aucune couleur de parti).
+  const AURA = { "v-intro": ["eco", "monde", "societe"], "v-themes": ["immi", "instit", "eco_logie"], "v-res": ["eco_logie", "monde", "eco"],
+    "v-cands": ["societe", "immi", "instit"], "v-cand": ["monde", "eco", "immi"], "v-qq": ["instit", "societe", "monde"], "v-method": ["eco_logie", "instit", "eco"] };
+  const aura = ids => ids.forEach((t, i) => $("aura").style.setProperty(`--a${i + 1}`, tColor(t)));
   function show(id, extra = {}, fromHistory = false) {
-    document.querySelectorAll(".view").forEach(v => v.classList.toggle("on", v.id === id));
+    document.querySelectorAll(".view").forEach(v => { v.classList.toggle("on", v.id === id); v.classList.toggle("vin", v.id === id); });
     if (!SIDE.includes(id)) lastView = id;
+    if (AURA[id]) aura(AURA[id]);
+    // Accessibilité : titre de l'onglet et focus sur le titre de l'écran (lecteurs d'écran, clavier).
+    const h = document.querySelector(`#${id} h1`);
+    document.title = h && id !== "v-intro" ? `${h.textContent.trim()} – Boussole 2027` : "Boussole 2027";
+    if (h) { h.tabIndex = -1; try { h.focus({ preventScroll: true }); } catch (e) {} }
     if (!fromHistory) {
       const d = ((history.state && history.state.d) || 0) + 1;
       try { history.pushState({ v: id, d, ...extra }, ""); } catch (e) {}
@@ -779,7 +895,8 @@ footer p { max-width: none; }
     else show(lastView);
   }
   function route(s) {
-    if (s.v === "v-themes") renderThemes();
+    if (s.v === "v-intro") resumeLabel();
+    else if (s.v === "v-themes") renderThemes();
     else if (s.v === "v-q") renderQ();
     else if (s.v === "v-res") { if (!Object.keys(state.answers).length) s = { v: "v-intro" }; else renderResults("instant"); }
     else if (s.v === "v-cands") renderCands();
@@ -809,14 +926,46 @@ footer p { max-width: none; }
   window.addEventListener("hashchange", () => { if (/[#&]r=/.test(location.hash)) location.reload(); });
 
   // ---------- Accueil ----------
-  $("fan").innerHTML = D.themes.map((t, i) => `<span class="fc" style="--i:${i};--c:${tColor(t.id)}">${tIcon(t.id)}</span>`).join("");
+  // La boussole : les six thèmes autour du cadran, l'aiguille suit le pointeur (pure décoration).
+  (() => {
+    const P = (a, r) => [100 + r * Math.sin(a * Math.PI / 180), 100 - r * Math.cos(a * Math.PI / 180)].map(n => n.toFixed(2));
+    const R = 84, step = 360 / D.themes.length, gap = 9;
+    const ticks = Array.from({ length: 24 }, (_, i) => { const [x1, y1] = P(i * 15, 68), [x2, y2] = P(i * 15, i % 4 ? 71 : 74); return `<line class="tickm" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`; }).join("");
+    const arcs = D.themes.map((t, i) => {
+      const a0 = i * step + gap / 2, a1 = (i + 1) * step - gap / 2, [ix, iy] = P((i + .5) * step, 50);
+      return `<path class="arc" pathLength="1" style="--i:${i};stroke:${tColor(t.id)}" d="M${P(a0, R).join(" ")}A${R} ${R} 0 0 1 ${P(a1, R).join(" ")}"/>
+        <g class="ti" style="--i:${i};color:${tColor(t.id)}"><svg x="${(ix - 10).toFixed(1)}" y="${(iy - 10).toFixed(1)}" width="20" height="20" viewBox="0 0 24 24">${ICONS[t.id]}</svg></g>`;
+    }).join("");
+    $("compass").innerHTML = `<svg viewBox="0 0 200 200"><circle class="dial" cx="100" cy="100" r="98"/>${ticks}${arcs}
+      <g class="nIn"><g class="nPt"><g class="nWob"><path class="north" d="M100 40 109 100H91Z"/><path class="south" d="M100 160 109 100H91Z"/></g></g></g><circle class="pin" cx="100" cy="100" r="6.5"/></svg>`;
+    const el = $("compass"), pt = el.querySelector(".nPt");
+    let cur = 0, raf = 0;
+    const turn = deg => { cur = deg; pt.style.transform = `rotate(${cur}deg)`; };
+    if (!reduced && matchMedia("(hover: hover) and (pointer: fine)").matches) {
+      window.addEventListener("pointermove", e => {
+        if (raf || !$("v-intro").classList.contains("on")) return;
+        raf = requestAnimationFrame(() => {
+          raf = 0;
+          const b = el.getBoundingClientRect(); if (!b.width) return;
+          const ang = Math.atan2(e.clientX - b.left - b.width / 2, b.top + b.height / 2 - e.clientY) * 180 / Math.PI;
+          turn(cur + (((ang - (cur % 360)) + 540) % 360) - 180);
+        });
+      });
+    }
+    el.addEventListener("click", () => { if (!reduced) turn(cur - (cur % 360) + 720); });
+  })();
+  const resumeLabel = () => {
+    const n = Object.keys(state.answers).length;
+    $("resume").hidden = !n;
+    $("resume").textContent = Q.every(q => q.id in state.answers) ? "Revoir mon résultat" : `Reprendre où j'en étais (${n} sur ${Q.length})`;
+  };
   $("paletteNote").innerHTML = D.themes.map(t => `<span style="--c:${tColor(t.id)}"><i></i>${esc(t.nom)}</span>`).join("");
   $("faceStack").innerHTML = CANDS.slice(0, 9).map(c => avatar(c)).join("");
   $("facesTitle").textContent = `Les ${CANDS.length} candidats déclarés`;
   const saved = load();
   if (saved) state = saved;
   if (incomingFriend) { state.friend = incomingFriend; save(); $("friendBanner").hidden = false; }
-  if (saved && Object.keys(saved.answers).length) $("resume").hidden = false;
+  resumeLabel();
 
   $("start").onclick = () => { const f = state.friend; state = fresh(); state.friend = f; save(); renderThemes(); show("v-themes"); };
   $("resume").onclick = () => {
@@ -824,7 +973,7 @@ footer p { max-width: none; }
     if (done) { showResults(true); }
     else { state.idx = state.order.findIndex(id => !(id in state.answers)); renderQ(); show("v-q"); }
   };
-  $("home").onclick = e => { e.preventDefault(); $("resume").hidden = !Object.keys(state.answers).length; show("v-intro"); };
+  $("home").onclick = e => { e.preventDefault(); resumeLabel(); show("v-intro"); };
 
   // ---------- Thèmes ----------
   function renderThemes() {
@@ -843,7 +992,7 @@ footer p { max-width: none; }
       else if (state.themes.length < MAX_THEMES) state.themes.push(t);
       else { toast("3 thèmes maximum. Retirez-en un d'abord."); return; }
       save(); renderThemes();
-      const nb = $("themeList").querySelector(`[data-t="${t}"]`); if (nb) nb.focus();
+      const nb = $("themeList").querySelector(`[data-t="${t}"]`); if (nb) { nb.focus(); if (i < 0) nb.classList.add("bump"); }
     });
     const n = state.themes.length;
     $("themeCount").textContent = n === 0 ? "Aucun thème choisi : toutes les affirmations auront le même poids."
@@ -853,14 +1002,16 @@ footer p { max-width: none; }
 
   // ---------- Questions ----------
   const curQ = () => QBY[state.order[state.idx]];
+  let justIdx = null, finTheme = null;
   function renderTicks() {
     const groups = [];
     state.order.forEach((id, i) => { const t = QBY[id].theme; const g = groups[groups.length - 1]; if (g && g.theme === t) g.items.push(i); else groups.push({ theme: t, items: [i] }); });
-    $("ticks").innerHTML = groups.map(g => `<div class="tgroup" style="flex:${g.items.length};--c:${tColor(g.theme)}">${g.items.map(i => {
+    $("ticks").innerHTML = groups.map(g => `<div class="tgroup${g.theme === finTheme ? " fin" : ""}" style="flex:${g.items.length};--c:${tColor(g.theme)}">${g.items.map(i => {
       const a = state.answers[state.order[i]];
-      const cls = i === state.idx ? "cur" : a === SKIP ? "skip" : a !== undefined ? "done" : "";
+      const cls = (i === state.idx ? "cur" : a === SKIP ? "skip" : a !== undefined ? "done" : "") + (i === justIdx && i !== state.idx ? " just" : "");
       return `<span class="tick ${cls}"></span>`;
     }).join("")}</div>`).join("");
+    justIdx = null; finTheme = null;
   }
   function renderQ(enter) {
     const q = curQ();
@@ -871,6 +1022,7 @@ footer p { max-width: none; }
     card.style.transform = "";
     $("stampYes").style.opacity = 0; $("stampNo").style.opacity = 0;
     $("v-q").style.setProperty("--tc", tColor(q.theme));
+    aura([q.theme, q.theme, q.theme]);
     $("qTheme").innerHTML = tIcon(q.theme) + `<span>${esc(THEMES[q.theme].nom)}</span>` + (state.themes.includes(q.theme) ? `<span class="prio">×2</span>` : "");
     $("qCount").textContent = `${state.idx + 1} / ${Q.length}`;
     $("qText").textContent = q.texte;
@@ -893,12 +1045,26 @@ footer p { max-width: none; }
   function answer(v) {
     if (busy) return;
     busy = true;
-    state.answers[curQ().id] = v; save();
-    $("scale").querySelectorAll(".opt").forEach(b => b.setAttribute("aria-pressed", Number(b.dataset.v) === v));
+    const q = curQ(), was = state.answers[q.id];
+    state.answers[q.id] = v; save();
+    justIdx = state.idx;
+    const grp = state.order.filter(id => QBY[id].theme === q.theme);
+    if (was === undefined && state.idx < Q.length - 1 && grp.every(id => id in state.answers)) milestone(q.theme);
+    try { if (v !== SKIP && navigator.vibrate && coarse && navigator.userActivation && navigator.userActivation.isActive) navigator.vibrate(8); } catch (e) {}
+    $("scale").querySelectorAll(".opt").forEach(b => { b.setAttribute("aria-pressed", Number(b.dataset.v) === v); b.classList.toggle("picked", Number(b.dataset.v) === v); });
     $("skip").setAttribute("aria-pressed", v === SKIP);
     const dir = v === SKIP ? "fly-u" : v > 0 ? "fly-r" : v < 0 ? "fly-l" : "fly-d";
     $("card").classList.add(dir);
     setTimeout(() => { busy = false; next(); }, reduced ? 120 : 300);
+  }
+  // Encouragement à la fin de chaque thème.
+  function milestone(t) {
+    const left = new Set(state.order.filter(id => !(id in state.answers)).map(id => QBY[id].theme)).size;
+    const m = $("mile");
+    finTheme = t;
+    m.style.setProperty("--mc", tColor(t));
+    m.innerHTML = `${tIcon(t)}<span>${esc(THEMES[t].nom)} : bouclé${left ? `. Plus que ${plural(left, "thème")}` : ""}</span>`;
+    m.classList.remove("on"); void m.offsetWidth; m.classList.add("on");
   }
   function next() {
     if (state.idx < Q.length - 1) { state.idx++; save(); renderQ(true); }
@@ -999,13 +1165,13 @@ footer p { max-width: none; }
     if (L.clear) {
       const a = res[0], b = res[1];
       V.innerHTML = `<p class="lab">Le candidat le plus proche de vos idées</p>
-        <div class="lead-row">${avatar(a.c, "xl")}<div class="lw"><div class="who">${esc(a.c.nom)}</div>
+        <div class="lead-row"><span class="halo">${avatar(a.c, "xl")}</span><div class="lw"><div class="who">${esc(a.c.nom)}</div>
         <p class="party">${esc(a.c.parti)}${b ? `. ${pct(a.score) - pct(b.score)} points devant ${esc(b.c.nom)}.` : ""}</p>
         <button class="linkbtn" data-cand="${esc(a.c.id)}">Voir sa fiche et ses sources</button></div>${gauge(a.score)}</div>`;
     } else {
       const g = L.group;
       V.innerHTML = `<p class="lab">${g.length > 1 ? `Au coude-à-coude : ${g.length} candidats sont proches de vos idées, avec moins de 8 points d'écart` : "Le candidat le plus proche de vos idées, sans se détacher nettement"}</p>
-        <ul class="grp">${g.map(r => `<li>${avatar(r.c, "lg")}<span class="nm"><b>${esc(r.c.nom)}</b><span class="small">${esc(r.c.parti)}</span><button class="linkbtn" data-cand="${esc(r.c.id)}">Voir sa fiche</button></span>${gauge(r.score, "sm")}</li>`).join("")}</ul>`;
+        <ul class="grp">${g.map(r => `<li><span class="halo">${avatar(r.c, "lg")}</span><span class="nm"><b>${esc(r.c.nom)}</b><span class="small">${esc(r.c.parti)}</span><button class="linkbtn" data-cand="${esc(r.c.id)}">Voir sa fiche</button></span>${gauge(r.score, "sm")}</li>`).join("")}</ul>`;
     }
     if (reveal) V.insertAdjacentHTML("beforeend", `<div class="confetti" aria-hidden="true">${Array.from({ length: 36 }, (_, i) => `<i style="--c:${tColor(D.themes[i % D.themes.length].id)};--x:${Math.round(Math.random() * 100)}%;--d:${1150 + Math.round(Math.random() * 500)}ms;--r:${Math.round(Math.random() * 720 - 360)}deg"></i>`).join("")}</div>`);
     if (!state.boost.length) { state.tieIds = !L.clear && L.group.length > 1 ? L.group.slice(0, 3).map(r => r.c.id) : null; save(); }
@@ -1028,13 +1194,25 @@ footer p { max-width: none; }
 
     const finish = () => {
       V.classList.add("shown");
-      requestAnimationFrame(() => V.querySelectorAll(".gauge .val").forEach(c => c.style.strokeDashoffset = c.dataset.off));
+      requestAnimationFrame(() => animateGauges(V));
       $("avote").classList.remove("counting");
       $("avoteSub").textContent = `${nAnswered} réponse${nAnswered > 1 ? "s" : ""} comparée${nAnswered > 1 ? "s" : ""} aux positions de ${CANDS.length} candidats.`;
     };
     if (reveal) { V.classList.remove("shown"); setTimeout(finish, 1150); } else finish();
   }
 
+  // Jauges : l'arc se remplit et le pourcentage défile jusqu'à sa valeur.
+  function animateGauges(root) {
+    root.querySelectorAll(".gauge").forEach(g => {
+      const c = g.querySelector(".val"), nv = g.querySelector(".nv");
+      c.style.strokeDashoffset = c.dataset.off;
+      if (!nv || reduced) return;
+      const to = Number(nv.dataset.to), t0 = performance.now(), dur = 1100;
+      const step = now => { const k = Math.min(1, (now - t0) / dur); nv.textContent = Math.round(to * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(step); };
+      nv.textContent = "0"; requestAnimationFrame(step);
+      setTimeout(() => { nv.textContent = to; }, dur + 300); // valeur finale garantie, même si l'onglet est en arrière-plan
+    });
+  }
   // « Départagez-les » : les sujets où les candidats au coude-à-coude s'opposent.
   function renderTie(cands) {
     const rows = Q.filter(q => isNum(state.answers[q.id]) && cands.every(c => known(c, q.id)))
@@ -1069,7 +1247,7 @@ footer p { max-width: none; }
     $("ranking").querySelectorAll(".cand").forEach(li => prev[li.dataset.id] = li.querySelector(".bar i").style.width);
     const firstWeak = res.findIndex(r => !reliable(r));
     const nWeak = firstWeak < 0 ? 0 : res.length - firstWeak;
-    $("ranking").innerHTML = res.map((r, i) => `${i === firstWeak ? `<li class="weak-head"><h3>Non classés</h3><p class="small">Pour ${nWeak} candidat${nWeak > 1 ? "s" : ""}, trop peu de positions publiques sont connues sur les sujets où vous avez répondu pour établir un score fiable.</p><button class="btn sm ghost" id="showWeak" aria-expanded="${weakOpen}">${weakOpen ? "Masquer" : "Afficher"} ces ${nWeak} candidat${nWeak > 1 ? "s" : ""}</button></li>` : ""}<li class="cand ${topIds.includes(r.c.id) ? "top" : ""}${!reliable(r) ? " weak" : ""}" data-id="${esc(r.c.id)}" ${!reliable(r) && !weakOpen ? "hidden" : ""}>
+    $("ranking").innerHTML = res.map((r, i) => `${i === firstWeak ? `<li class="weak-head"><h3>Non classés</h3><p class="small">Pour ${nWeak} candidat${nWeak > 1 ? "s" : ""}, trop peu de positions publiques sont connues sur les sujets où vous avez répondu pour établir un score fiable.</p><button class="btn sm ghost" id="showWeak" aria-expanded="${weakOpen}">${weakOpen ? "Masquer" : "Afficher"} ces ${nWeak} candidat${nWeak > 1 ? "s" : ""}</button></li>` : ""}<li class="cand ${topIds.includes(r.c.id) ? "top" : ""}${!reliable(r) ? " weak" : ""}" style="--k:${Math.min(i, 16)}" data-id="${esc(r.c.id)}" ${!reliable(r) && !weakOpen ? "hidden" : ""}>
         <button class="crow" aria-expanded="false" data-i="${i}">
           <span class="rank">${reliable(r) ? i + 1 : "–"}</span>
           ${avatar(r.c)}
@@ -1141,6 +1319,7 @@ footer p { max-width: none; }
   }
 
   function renderThemeRes() {
+    let k = 0;
     const items = D.themes.map(t => {
       const qs = Q.filter(q => q.theme === t.id);
       const { res, nAnswered } = scoreOn(state.answers, state, qs);
@@ -1148,7 +1327,7 @@ footer p { max-width: none; }
       const ok = res.filter(r => r.cover >= COVER_MIN);
       if (!ok.length) return null;
       const best = ok.filter(r => pct(r.score) === pct(ok[0].score));
-      return `<li style="--c:${tColor(t.id)}"><span class="th">${tIcon(t.id)}${esc(t.nom)}</span><span class="twl">${best.map(r => `<span>${avatar(r.c)}${esc(r.c.nom)}</span>`).join("")}</span><span class="tp">${pct(ok[0].score)} %</span> <span class="tsub">sur ${nAnswered} réponses</span></li>`;
+      return `<li style="--c:${tColor(t.id)};--k:${k++}"><span class="th">${tIcon(t.id)}${esc(t.nom)}</span><span class="twl">${best.map(r => `<span>${avatar(r.c)}${esc(r.c.nom)}</span>`).join("")}</span><span class="tp">${pct(ok[0].score)} %</span> <span class="tsub">sur ${nAnswered} réponses</span></li>`;
     }).filter(Boolean);
     $("themeSec").hidden = !items.length;
     $("themeRes").innerHTML = items.join("");
@@ -1185,22 +1364,23 @@ footer p { max-width: none; }
   const lastName = n => n.split(" ").slice(1).join(" ").replace(/^(de|du|d')\s*/, "") || n;
   const BY_NAME = CANDS.slice().sort((a, b) => lastName(a.nom).localeCompare(lastName(b.nom), "fr"));
   const T_ORDER = shuffle(D.themes);
-  const cardTo = c => `<li><button class="ccard" data-cand="${esc(c.id)}">${avatar(c, "xl")}<b>${esc(c.nom)}</b><span class="p">${esc(c.parti)}</span>`;
+  const cardTo = (c, k = 0) => `<li style="--k:${Math.min(k, 18)}"><button class="ccard" data-cand="${esc(c.id)}">${avatar(c, "xl")}<b>${esc(c.nom)}</b><span class="p">${esc(c.parti)}</span>`;
 
   function renderCands() {
     const sc = myScores();
     $("candsLead").textContent = `Les ${CANDS.length} personnes qui ont annoncé leur candidature à l'élection présidentielle de 2027. Ouvrez une fiche pour voir chaque position et sa source${sc ? ", et votre accord avec chacun" : ""}.`;
-    const draw = () => {
+    const draw = anim => {
+      $("cGrid").classList.toggle("anim", anim === true);
       const f = norm($("cSearch").value.trim());
       const list = CANDS.filter(c => !f || norm(c.nom + " " + c.parti).includes(f));
-      $("cGrid").innerHTML = list.length ? list.map(c => {
+      $("cGrid").innerHTML = list.length ? list.map((c, k) => {
         const n = nKnown(c), r = sc && sc[c.id];
-        return `${cardTo(c)}${r && reliable(r) ? `<span class="match">${pct(r.score)} % d'accord avec vous</span>` : ""}
+        return `${cardTo(c, k)}${r && reliable(r) ? `<span class="match">${pct(r.score)} % d'accord avec vous</span>` : ""}
           <span class="meter">${plural(n, "position")} sourcée${n > 1 ? "s" : ""} sur ${Q.length}<i style="--w:${Math.round(n / Q.length * 100)}%"></i></span></button></li>`;
       }).join("") : `<li class="empty">Aucun candidat ne correspond à « ${esc($("cSearch").value)} ».</li>`;
     };
-    $("cSearch").oninput = draw;
-    draw();
+    $("cSearch").oninput = () => draw(false);
+    draw(true);
   }
 
   // ---------- Fiche candidat et face-à-face ----------
@@ -1253,7 +1433,7 @@ footer p { max-width: none; }
       ${sections || `<p class="empty">Aucune position sourcée pour l'instant. La fiche sera complétée dès qu'une source sera trouvée.</p>`}
       ${unknownQs.length && n ? `<details class="unknown"><summary>${plural(unknownQs.length, "affirmation")} sans position connue de ${esc(c.nom)}</summary><ul>${unknownQs.map(q => `<li>${esc(q.texte)}</li>`).join("")}</ul></details>` : ""}`;
     $("vsSel").onchange = e => { cmpId = e.target.value; renderCand(c.id); $("vsSel").focus(); };
-    requestAnimationFrame(() => requestAnimationFrame(() => $("candBody").querySelectorAll(".gauge .val").forEach(x => x.style.strokeDashoffset = x.dataset.off)));
+    requestAnimationFrame(() => requestAnimationFrame(() => animateGauges($("candBody"))));
   }
 
   // ---------- Qui pense quoi ? ----------
@@ -1273,7 +1453,8 @@ footer p { max-width: none; }
     $("qqSel").innerHTML = order.map((id, k) => `<option value="${k}"${k === qqIdx ? " selected" : ""}>${k + 1}. ${esc(QBY[id].texte)}</option>`).join("");
     $("qqPrev").disabled = qqIdx === 0;
     $("qqNext").disabled = qqIdx === order.length - 1;
-    const chip = c => `<button class="pchip" data-cand="${esc(c.id)}">${avatar(c)}${esc(c.nom)}</button>`;
+    let kk = 0;
+    const chip = c => `<button class="pchip" style="--k:${Math.min(kk++, 30)}" data-cand="${esc(c.id)}">${avatar(c)}${esc(c.nom)}</button>`;
     const unk = pool.filter(c => !known(c, q.id));
     $("qqCard").style.setProperty("--tc", tColor(q.theme));
     $("qqCard").innerHTML = `<div class="band"><span class="tn">${tIcon(q.theme)}<span>${esc(THEMES[q.theme].nom)}</span></span><span class="count">${qqIdx + 1} / ${order.length}</span></div>
@@ -1309,8 +1490,19 @@ footer p { max-width: none; }
   });
 
   // ---------- Partage ----------
+  // Sur téléphone : feuille de partage du système (WhatsApp, SMS…). Sinon : copie du lien.
+  const mobile = coarse;
+  const canShareLink = mobile && typeof navigator.share === "function";
+  let canShareFile = false;
+  try { canShareFile = mobile && !!navigator.canShare && navigator.canShare({ files: [new File([""], "x.png", { type: "image/png" })] }); } catch (e) {}
+  if (canShareLink) $("copyLink").textContent = "Partager le lien";
+  if (canShareFile) $("dlImg").textContent = "Partager l'image du résultat";
   $("copyLink").onclick = async () => {
     const url = location.origin + location.pathname + "#r=" + encode(state.answers);
+    if (canShareLink) {
+      try { await navigator.share({ title: "Boussole 2027", text: "Et toi, de quels candidats es-tu le plus proche ? Compare nos réponses :", url }); return; }
+      catch (e) { if (e && e.name === "AbortError") return; }
+    }
     try { await navigator.clipboard.writeText(url); toast("Lien copié. Envoyez-le à qui vous voulez."); }
     catch (e) { prompt("Copiez ce lien :", url); }
   };
@@ -1390,16 +1582,24 @@ footer p { max-width: none; }
     x.fillText("Outil indépendant et gratuit. Ce n'est pas une consigne de vote.", 80, H - 130);
     x.fillStyle = INK; x.font = F(700, 32);
     x.fillText("Faites le test : " + (location.host || "Boussole 2027"), 80, H - 78);
+    if (canShareFile) {
+      try {
+        const blob = await new Promise(r => cv.toBlob(r, "image/png"));
+        await navigator.share({ files: [new File([blob], "boussole-2027.png", { type: "image/png" })], title: "Boussole 2027" });
+        return;
+      } catch (e) { if (e && e.name === "AbortError") return; }
+    }
     const a = document.createElement("a");
     a.download = "boussole-2027.png"; a.href = cv.toDataURL("image/png"); a.click();
   };
 
   $("edit").onclick = () => { state.idx = 0; save(); renderQ(true); show("v-q"); };
-  $("restart").onclick = () => { wipe(); state = fresh(); $("resume").hidden = true; $("friendBanner").hidden = true; show("v-intro"); };
+  $("restart").onclick = () => { wipe(); state = fresh(); resumeLabel(); $("friendBanner").hidden = true; show("v-intro"); };
 
   // ---------- Méthode ----------
   const fmtDate = d => new Date(d).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
   $("majDate").textContent = fmtDate(D.maj);
+  $("freshTxt").textContent = `Données mises à jour le ${fmtDate(D.maj)}`;
   $("journal").innerHTML = (D.journal || []).map(j => `<li><time datetime="${esc(j.date)}">${esc(fmtDate(j.date))}</time><span>${esc(j.texte)}</span></li>`).join("") || `<li><span class="small">Aucune modification pour l'instant.</span></li>`;
   $("candTable").querySelector("tbody").innerHTML = CANDS.map(c => {
     const n = Q.filter(q => known(c, q.id)).length;
