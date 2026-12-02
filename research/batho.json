@@ -4,155 +4,30 @@
   "parti": "Génération écologie",
   "programme_url": "https://www.delphinebatho.fr/priorites/",
   "positions": {
-    "q1": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q2": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q3": {
-      "v": 2,
-      "note": "Proposait le « rétablissement d'un impôt de solidarité sur la fortune au bénéfice de l'écologie » (Reporterre, 2021, non réitéré depuis).",
-      "src": "https://reporterre.net/Delphine-Batho-La-decroissance-est-le-seul-projet-politique-reellement-alternatif",
-      "date": "2021-09"
-    },
-    "q4": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q5": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q6": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q7": {
-      "v": null,
-      "note": "Aucune proposition de blocage des prix trouvée ; veut s'attaquer aux causes de la vie chère et interdire le Black Friday.",
-      "src": null,
-      "date": null
-    },
-    "q8": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q9": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q10": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q11": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q12": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q13": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q14": {
-      "v": -2,
-      "note": "Voulait « un coup d'arrêt » aux six EPR et sortir progressivement du nucléaire (2021). En 2026, dit que le débat sur le mix « occulte l'essentiel ».",
-      "src": "https://reporterre.net/Delphine-Batho-La-decroissance-est-le-seul-projet-politique-reellement-alternatif",
-      "date": "2021-09"
-    },
-    "q15": {
-      "v": 1,
-      "note": "Veut « développer massivement » géothermie et autoconsommation collective ; a fait voter le refus d'éoliennes pour saturation paysagère.",
-      "src": "https://www.delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/",
-      "date": "2026-10"
-    },
-    "q16": {
-      "v": 2,
-      "note": "Appelle à un effort « comparable à la reconstruction » ; retrait immédiat des pesticides CMR, aides agricoles conditionnées au bio en fin de mandat.",
-      "src": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
-      "date": "2026-10"
-    },
-    "q17": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q18": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q19": {
-      "v": null,
-      "note": "Aucune position explicite trouvée sur l'aide militaire à l'Ukraine ; veut une « défense en profondeur » face à la Russie.",
-      "src": null,
-      "date": null
-    },
-    "q20": {
-      "v": 1,
-      "note": "Dit avoir été la « seule écologiste à avoir voté » pour la révision de la loi de programmation militaire.",
-      "src": "https://www.delphinebatho.fr/delphine-batho-en-actes/",
-      "date": "2026-10"
-    },
-    "q21": {
-      "v": null,
-      "note": "Aucune position trouvée sur le RIC ; propose de mettre fin au « présidentialisme » et de faire place à la délibération citoyenne.",
-      "src": null,
-      "date": null
-    },
-    "q22": {
-      "v": null,
-      "note": "Pas de position explicite trouvée ; voulait en 2021 « changer le mode d'élection du Parlement » sans préciser.",
-      "src": null,
-      "date": null
-    },
-    "q23": {
-      "v": 2,
-      "note": "A voté pour la proposition de loi sur le droit à l'aide à mourir en lecture définitive (scrutin n°8280, 15/07/2026).",
-      "src": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8280",
-      "date": "2026-07"
-    },
-    "q24": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q25": {
-      "v": 1,
-      "note": "Porte une loi pour « réguler l'installation des médecins » contre les déserts médicaux (régulation, pas obligation d'installation).",
-      "src": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
-      "date": "2026-10"
-    }
+    "q1": {"v": 1, "note": "A voté pour la résolution invitant à abroger la réforme des retraites de 2023 (scrutin n°2257, 5/6/2025) ; contre la PPL RN d'abrogation en 2024 (n°217).", "src": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2257", "date": "2025-06", "cite": "Scrutin public n°2257 sur la proposition de résolution visant à abroger la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023 dite réforme des retraites."},
+    "q2": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
+    "q3": {"v": 2, "note": "Proposait le « rétablissement d'un impôt de solidarité sur la fortune au bénéfice de l'écologie » (Reporterre, 2021, non réitéré depuis).", "src": "https://reporterre.net/Delphine-Batho-La-decroissance-est-le-seul-projet-politique-reellement-alternatif", "date": "2021-09"},
+    "q4": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
+    "q5": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
+    "q6": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
+    "q7": {"v": null, "note": "Aucune proposition de blocage des prix trouvée ; veut s'attaquer aux causes de la vie chère et interdire le Black Friday.", "src": null, "date": null},
+    "q8": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
+    "q9": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
+    "q10": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
+    "q11": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
+    "q12": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
+    "q13": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
+    "q14": {"v": -2, "note": "Voulait « un coup d'arrêt » aux six EPR et sortir progressivement du nucléaire (2021). En 2026, dit que le débat sur le mix « occulte l'essentiel ».", "src": "https://reporterre.net/Delphine-Batho-La-decroissance-est-le-seul-projet-politique-reellement-alternatif", "date": "2021-09"},
+    "q15": {"v": 1, "note": "Veut « développer massivement » géothermie et autoconsommation collective ; a fait voter le refus d'éoliennes pour saturation paysagère.", "src": "https://www.delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/", "date": "2026-10"},
+    "q16": {"v": 2, "note": "Appelle à un effort « comparable à la reconstruction » ; retrait immédiat des pesticides CMR, aides agricoles conditionnées au bio en fin de mandat.", "src": "https://www.delphinebatho.fr/priorites/la-pleine-sante/", "date": "2026-10"},
+    "q17": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
+    "q18": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
+    "q19": {"v": 2, "note": "A voté pour la résolution appelant à accroître le « soutien politique, économique et militaire » à l'Ukraine (scrutin n°988, 12/3/2025).", "src": "https://www.assemblee-nationale.fr/dyn/17/scrutins/988", "date": "2025-03", "cite": "Scrutin public n°988 sur l'article unique de la proposition de résolution européenne appelant au renforcement du soutien à l'Ukraine."},
+    "q20": {"v": 1, "note": "Dit avoir été la « seule écologiste à avoir voté » pour la révision de la loi de programmation militaire.", "src": "https://www.delphinebatho.fr/delphine-batho-en-actes/", "date": "2026-10"},
+    "q21": {"v": null, "note": "Aucune position trouvée sur le RIC ; propose de mettre fin au « présidentialisme » et de faire place à la délibération citoyenne.", "src": null, "date": null},
+    "q22": {"v": null, "note": "Pas de position explicite trouvée ; voulait en 2021 « changer le mode d'élection du Parlement » sans préciser.", "src": null, "date": null},
+    "q23": {"v": 2, "note": "A voté pour la proposition de loi sur le droit à l'aide à mourir en lecture définitive (scrutin n°8280, 15/07/2026).", "src": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8280", "date": "2026-07"},
+    "q24": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
+    "q25": {"v": 1, "note": "Porte une loi pour « réguler l'installation des médecins » contre les déserts médicaux (régulation, pas obligation d'installation).", "src": "https://www.delphinebatho.fr/priorites/la-pleine-sante/", "date": "2026-10"}
   }
 }

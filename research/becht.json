@@ -2,157 +2,32 @@
   "id": "becht",
   "nom": "Olivier Becht",
   "parti": "Sans étiquette",
-  "programme_url": null,
+  "programme_url": "https://becht2027.fr/projet-france/les-5-refondations/",
   "positions": {
-    "q1": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q2": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q3": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q4": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q5": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q6": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q7": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q8": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q9": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q10": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q11": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q12": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q13": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q14": {
-      "v": null,
-      "note": "Veut une énergie « 100 % produite en France et 100 % décarbonée » sans nommer le nucléaire (ICI Alsace, 11/2026).",
-      "src": null,
-      "date": null
-    },
-    "q15": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q16": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q17": {
-      "v": null,
-      "note": "Évoque une Europe autour d'un « noyau dur » de six à huit États, sans préciser les compétences visées (Sud Radio).",
-      "src": null,
-      "date": null
-    },
-    "q18": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q19": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q20": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q21": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q22": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q23": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q24": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q25": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    }
+    "q1": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q2": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q3": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q4": {"v": 1, "note": "Livre-programme : « rabot » de 3 % sur toutes les dépenses publiques (environ 50 Md€) ; rien sur le nombre de fonctionnaires.", "src": "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-10-35f1f9c6d62b4e2a.pdf", "date": "2026-10", "cite": "un abattement égalitaire sur toutes les dépenses. Appliqué à hauteur de 3 %, il représente environ 50 milliards d’économies immédiates"},
+    "q5": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q6": {"v": -1, "note": "Livre-programme : taux des impôts ni augmentés ni baissés, pour les ménages comme pour les entreprises ; rien sur les cotisations.", "src": "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-10-35f1f9c6d62b4e2a.pdf", "date": "2026-10", "cite": "Nous aurons donc le courage de dire ce que personne n’a osé : le taux des impôts n’augmentera pas, mais ne baissera pas non plus. Ni hausse ni baisse. Les règles sont claires et ne changeront pas, et ménages comme entreprises auront enfin un horizon stable."},
+    "q7": {"v": -1, "note": "Site de campagne : rejette le blocage des prix des carburants, jugé risqué pour l'approvisionnement ; préfère une éventuelle baisse de la TICPE.", "src": "https://becht2027.fr/actualites/cop31-antalya-a-echoue-la-france-elle-peut-agir/", "date": "2026-11", "cite": "D’ici là, face à la flambée des prix à la pompe, Olivier Becht rejette le blocage des prix, qu’il juge risqué pour l’approvisionnement, ainsi que la baisse de la TVA"},
+    "q8": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q9": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q10": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q11": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q12": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q13": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q14": {"v": null, "note": "Veut une énergie « 100 % produite en France et 100 % décarbonée » sans nommer le nucléaire (ICI Alsace, 11/2026).", "src": null, "date": null},
+    "q15": {"v": 1, "note": "Livre-programme : « développement massif » de la production électrique nucléaire et renouvelable, sans détailler éolien et solaire.", "src": "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-4-d23eb5f5d21db80b.pdf", "date": "2026-10", "cite": "C’est un effort colossal, qui mobilisera la Nation pendant 20 ans, près de 150 milliards d’investissement et un développement massif de notre production électrique, nucléaire et renouvelable."},
+    "q16": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q17": {"v": null, "note": "Évoque une Europe autour d'un « noyau dur » de six à huit États, sans préciser les compétences visées (Sud Radio).", "src": null, "date": null},
+    "q18": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q19": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q20": {"v": 1, "note": "Livre-programme : armée de Terre à 150 000 hommes, 2e porte-avions, 300 avions de combat ; effort « sans équivalent depuis 80 ans », en partie européen.", "src": "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-7-a99af3a0434069da.pdf", "date": "2026-10", "cite": "Dans le prolongement des lois de programmation militaire, l’armée de Terre sera portée à 150 000 hommes, 300 chars lourds et 400 blindés Jaguar, l’armée de l’Air à 300 avions de combat, et la Marine dotée d’un deuxième porte-avions de nouvelle génération"},
+    "q21": {"v": 2, "note": "Livre-programme : instauration d'un RIC permettant aux citoyens de soumettre directement une réforme au vote ; le site parle de saisir l'Assemblée.", "src": "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-8-51a3e2d478b8f0ba.pdf", "date": "2026-10", "cite": "Mais la plus grande réforme sera l’instauration d’un référendum d’initiative citoyenne. Les citoyens doivent pouvoir soumettre directement une réforme au vote quand ils jugent leurs représentants immobiles."},
+    "q22": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q23": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q24": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q25": {"v": -1, "note": "Livre-programme : une faculté de médecine par département pour fixer les médecins, « plutôt que » de les contraindre à déménager.", "src": "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf", "date": "2026-10", "cite": "Je veux une faculté de médecine dans presque chaque département, adossée à un hôpital, pour fixer les médecins là où ils étudient et font leur vie, plutôt que de concentrer la formation avant de les contraindre à déménager."}
   }
 }

@@ -4,6 +4,86 @@ window.QUIZ_DATA = {
  "journal": [
   {
    "date": "2026-12-02",
+   "texte": "François Asselineau : 2 positions complétées, avec citation exacte et source.",
+   "h": "fda3dfe9f44c2688517f94d322a69c537b2b20d15e85a37b180511321ef629dc"
+  },
+  {
+   "date": "2026-12-02",
+   "texte": "Delphine Batho : 2 positions complétées, avec citation exacte et source.",
+   "h": "fe1346e016085441aa2292555cc17ff53f54b737c53679a92726fc03c52d494b"
+  },
+  {
+   "date": "2026-12-02",
+   "texte": "Olivier Becht : 7 positions complétées, avec citation exacte et source.",
+   "h": "82a30c90492cc71b55bca1fd5f4d11180131d428a415cc9e55328de46d6441a7"
+  },
+  {
+   "date": "2026-12-02",
+   "texte": "Xavier Bertrand : 6 positions complétées, avec citation exacte et source.",
+   "h": "c8e6fd6c1a9746571041921ec22000bd680b9bca367b910e3917a32d11532a07"
+  },
+  {
+   "date": "2026-12-02",
+   "texte": "Nicolas Dupont-Aignan : 1 position complétée, avec citation exacte et source.",
+   "h": "307e61b3b72d0abd95123fda2e9adefbe7f0557cf6ce8d10372a35a5a5eff5d5"
+  },
+  {
+   "date": "2026-12-02",
+   "texte": "Raphaël Glucksmann : 2 positions complétées, avec citation exacte et source.",
+   "h": "c499b05aab46d984f19eb66cc9f8061dd51f2a384faa13dc92997556ffa45da5"
+  },
+  {
+   "date": "2026-12-02",
+   "texte": "Anasse Kazib : 3 positions complétées, avec citation exacte et source.",
+   "h": "0185e4f32d4947242a7a44e666778859ebd741c14b6c427a0e9ce8dd1d29d00a"
+  },
+  {
+   "date": "2026-12-02",
+   "texte": "Antoine Mikolajczak : 2 positions complétées, avec citation exacte et source.",
+   "h": "3d3cef5d31b507b2e11ff6df3b00a6fce721195107747ac6b94036d035c21082"
+  },
+  {
+   "date": "2026-12-02",
+   "texte": "Alain Mourguy : 1 position complétée, avec citation exacte et source.",
+   "h": "5e531e101b80eb48d79628d1588366efa76bf68b24139ccd69e45dac3f09a1a8"
+  },
+  {
+   "date": "2026-12-02",
+   "texte": "Florian Philippot : 1 position complétée, avec citation exacte et source.",
+   "h": "2fa142716c47109b8a6496b04263e4ca444594649fca888ad80491a901c777c3"
+  },
+  {
+   "date": "2026-12-02",
+   "texte": "Gilles Platret : 2 positions complétées, avec citation exacte et source.",
+   "h": "a7b80b881035db37819b8645e7128e72a4b3ece0b9bfe81c586d44ed214db7c7"
+  },
+  {
+   "date": "2026-12-02",
+   "texte": "Erwan Rohou : 1 position complétée, avec citation exacte et source.",
+   "h": "a331ab970dd6aa9ef5ad32c119b098d110fee164cb5bbd59b083e68ad14febb3"
+  },
+  {
+   "date": "2026-12-02",
+   "texte": "Fabien Roussel : 1 position complétée, avec citation exacte et source.",
+   "h": "a7ed5995f770586444f7faa4bb11fbf163240f55145f972219058cef82975a92"
+  },
+  {
+   "date": "2026-12-02",
+   "texte": "Éric Zemmour : 2 positions complétées, avec citation exacte et source.",
+   "h": "d16bed92dbf98dc86e8a306f618e2bf8e62d0adea0a1bdde3e52715f5f57f12e"
+  },
+  {
+   "date": "2026-12-02",
+   "texte": "Dominique de Villepin : 1 position complétée, avec citation exacte et source.",
+   "h": "cfae11afe1135d45545d9d3fed5d92c65e78671e148c09b1d3fa8525e04870a7"
+  },
+  {
+   "date": "2026-12-02",
+   "texte": "Programme officiel ajouté pour Teddy Riner et Olivier Becht.",
+   "h": "f42bc433a452808e4e0bb7296b5c0afe7b0caaa65ef3ccfba022d8a400fa8585"
+  },
+  {
+   "date": "2026-12-02",
    "texte": "Correction : la position de Jean-Luc Mélenchon sur la priorité nationale (logement social) redevient inconnue, la source citée ne l'énonçait pas explicitement.",
    "h": "6e8b8509b838364b1f22d260648a704341dc15d552d75d7d458783e29b78d9d1"
   },
@@ -13,7 +93,7 @@ window.QUIZ_DATA = {
    "h": "95312576474d9ec290a9ec1ec83c690c2b19c100d970d9f22872f1d939b45e88"
   }
  ],
- "empreinte": "38eb9fcdae6f7a3f4eeb6d2793f5267706f2f0f5c8849030f1b71f08853664e5",
+ "empreinte": "affb9f7aeae961b058c90c6bf3ab1bcc297c7db723f0025c28c60cad2fb1f7c9",
  "themes": [
   {
    "id": "eco",
@@ -510,10 +590,11 @@ window.QUIZ_DATA = {
      "date": "2022"
     },
     "q19": {
-     "v": null,
-     "note": "Aucune source primaire ou de presse de référence trouvée (programme 2022 muet sur l'Ukraine).",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "Sur LCI (européennes 2024) : demande l'arrêt des versements d'argent et d'armes à l'Ukraine et un retour aux négociations.",
+     "src": "https://x.com/LCI/status/1791815461279064557",
+     "date": "2024-05",
+     "cite": "Nous demanderons l'arrêt de versements d'argent et d'armes à l'Ukraine, que la France favorise un retour des négociations."
     },
     "q20": {
      "v": 2,
@@ -534,10 +615,11 @@ window.QUIZ_DATA = {
      "date": "2022"
     },
     "q23": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "Site de l'UPR : qualifie de « monstrueux » le projet de loi sur l'euthanasie, jugé « laxiste » et dépassant les « cas exceptionnels ».",
+     "src": "https://upr.fr/analyses/le-monstrueux-projet-de-loi-sur-leuthanasie",
+     "date": "2026-06",
+     "cite": "Il ne s’agit en effet plus d’ouvrir un droit à l’euthanasie dans des cas exceptionnels mais bien de jeter les bases légales et laxistes d’une véritable machine à tuer industrielle"
     },
     "q24": {
      "v": null,
@@ -738,10 +820,11 @@ window.QUIZ_DATA = {
    },
    "positions": {
     "q1": {
-     "v": null,
-     "note": "Aucune position publique vérifiable trouvée.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "A voté pour la résolution invitant à abroger la réforme des retraites de 2023 (scrutin n°2257, 5/6/2025) ; contre la PPL RN d'abrogation en 2024 (n°217).",
+     "src": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2257",
+     "date": "2025-06",
+     "cite": "Scrutin public n°2257 sur la proposition de résolution visant à abroger la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023 dite réforme des retraites."
     },
     "q2": {
      "v": null,
@@ -846,10 +929,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q19": {
-     "v": null,
-     "note": "Aucune position explicite trouvée sur l'aide militaire à l'Ukraine ; veut une « défense en profondeur » face à la Russie.",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "A voté pour la résolution appelant à accroître le « soutien politique, économique et militaire » à l'Ukraine (scrutin n°988, 12/3/2025).",
+     "src": "https://www.assemblee-nationale.fr/dyn/17/scrutins/988",
+     "date": "2025-03",
+     "cite": "Scrutin public n°988 sur l'article unique de la proposition de résolution européenne appelant au renforcement du soutien à l'Ukraine."
     },
     "q20": {
      "v": 1,
@@ -894,7 +978,7 @@ window.QUIZ_DATA = {
    "id": "becht",
    "nom": "Olivier Becht",
    "parti": "Sans étiquette",
-   "programme_url": null,
+   "programme_url": "https://becht2027.fr/projet-france/les-5-refondations/",
    "statut": null,
    "photo": {
     "fichier": "img/becht.jpg",
@@ -924,10 +1008,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q4": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Livre-programme : « rabot » de 3 % sur toutes les dépenses publiques (environ 50 Md€) ; rien sur le nombre de fonctionnaires.",
+     "src": "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-10-35f1f9c6d62b4e2a.pdf",
+     "date": "2026-10",
+     "cite": "un abattement égalitaire sur toutes les dépenses. Appliqué à hauteur de 3 %, il représente environ 50 milliards d’économies immédiates"
     },
     "q5": {
      "v": null,
@@ -936,16 +1021,18 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q6": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "Livre-programme : taux des impôts ni augmentés ni baissés, pour les ménages comme pour les entreprises ; rien sur les cotisations.",
+     "src": "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-10-35f1f9c6d62b4e2a.pdf",
+     "date": "2026-10",
+     "cite": "Nous aurons donc le courage de dire ce que personne n’a osé : le taux des impôts n’augmentera pas, mais ne baissera pas non plus. Ni hausse ni baisse. Les règles sont claires et ne changeront pas, et ménages comme entreprises auront enfin un horizon stable."
     },
     "q7": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "Site de campagne : rejette le blocage des prix des carburants, jugé risqué pour l'approvisionnement ; préfère une éventuelle baisse de la TICPE.",
+     "src": "https://becht2027.fr/actualites/cop31-antalya-a-echoue-la-france-elle-peut-agir/",
+     "date": "2026-11",
+     "cite": "D’ici là, face à la flambée des prix à la pompe, Olivier Becht rejette le blocage des prix, qu’il juge risqué pour l’approvisionnement, ainsi que la baisse de la TVA"
     },
     "q8": {
      "v": null,
@@ -990,10 +1077,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q15": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Livre-programme : « développement massif » de la production électrique nucléaire et renouvelable, sans détailler éolien et solaire.",
+     "src": "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-4-d23eb5f5d21db80b.pdf",
+     "date": "2026-10",
+     "cite": "C’est un effort colossal, qui mobilisera la Nation pendant 20 ans, près de 150 milliards d’investissement et un développement massif de notre production électrique, nucléaire et renouvelable."
     },
     "q16": {
      "v": null,
@@ -1020,16 +1108,18 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q20": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Livre-programme : armée de Terre à 150 000 hommes, 2e porte-avions, 300 avions de combat ; effort « sans équivalent depuis 80 ans », en partie européen.",
+     "src": "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-7-a99af3a0434069da.pdf",
+     "date": "2026-10",
+     "cite": "Dans le prolongement des lois de programmation militaire, l’armée de Terre sera portée à 150 000 hommes, 300 chars lourds et 400 blindés Jaguar, l’armée de l’Air à 300 avions de combat, et la Marine dotée d’un deuxième porte-avions de nouvelle génération"
     },
     "q21": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "Livre-programme : instauration d'un RIC permettant aux citoyens de soumettre directement une réforme au vote ; le site parle de saisir l'Assemblée.",
+     "src": "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-8-51a3e2d478b8f0ba.pdf",
+     "date": "2026-10",
+     "cite": "Mais la plus grande réforme sera l’instauration d’un référendum d’initiative citoyenne. Les citoyens doivent pouvoir soumettre directement une réforme au vote quand ils jugent leurs représentants immobiles."
     },
     "q22": {
      "v": null,
@@ -1050,10 +1140,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q25": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "Livre-programme : une faculté de médecine par département pour fixer les médecins, « plutôt que » de les contraindre à déménager.",
+     "src": "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-6-4d6eceb640fa0fad.pdf",
+     "date": "2026-10",
+     "cite": "Je veux une faculté de médecine dans presque chaque département, adossée à un hôpital, pour fixer les médecins là où ils étudient et font leur vie, plutôt que de concentrer la formation avant de les contraindre à déménager."
     }
    },
    "slug": "olivier-becht"
@@ -1140,10 +1231,11 @@ window.QUIZ_DATA = {
      "date": "2021-11"
     },
     "q12": {
-     "v": null,
-     "note": "Cite les peines planchers parmi les sujets possibles d'un référendum (10/2025), sans position propre exprimée.",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "2021 : propose une « peine minimum » assurant une sanction certaine, quitte à réviser la Constitution (Public Sénat). Position antérieure à 2025.",
+     "src": "https://www.publicsenat.fr/actualites/politique/apres-le-beauvau-de-la-securite-xavier-bertrand-repond-a-emmanuel-macron-en",
+     "date": "2021-09",
+     "cite": "Pour éviter cela, l’équipe de Xavier Bertrand a pensé à une « individualisation de la peine entre un minimum et un maximum », ce qui supposerait effectivement une « modification constitutionnelle ». « J’y suis prêt, les Français aussi » affirme solennellement Xavier Bertrand"
     },
     "q13": {
      "v": null,
@@ -1152,16 +1244,18 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q14": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "Dit s'être « battu » pour les EPR (nouveaux réacteurs) dans sa région « à une époque où le programme nucléaire était en pause » (ICI, 2024).",
+     "src": "https://www.nousfrance.fr/2024/02/candidat-a-lelection-presidentielle-xavier-bertrand-president-des-hauts-de-france-annonce-se-lancer-dans-la-bataille-sur-le-plateau-dici-19-20/",
+     "date": "2024-02",
+     "cite": "Je me suis battu avec mon équipe pour la transformation industrielle, les batteries électriques, les EPR, 8 000 emplois directs en plus à partir de 2026 et je me suis battu à une époque où le programme nucléaire était en pause !"
     },
     "q15": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "2022 : « Les énergies renouvelables, il en faut », mais opposé à l'éolien terrestre ; ouvert à l'éolien flottant en mer. Position antérieure à 2025.",
+     "src": "https://www.nousfrance.fr/2022/11/video-il-faut-en-terminer-avec-lere-de-la-naivete-xavier-bertrand-replonge-dans-le-bain-politique-nice-matin-tv5-monde/",
+     "date": "2022-11",
+     "cite": "Les énergies renouvelables, il en faut, mais je suis opposé au déploiement de l’éolien terrestre: on est en train de détruire les paysages de la France. En revanche, on peut envisager de l’éolien flottant au large de nos côtes."
     },
     "q16": {
      "v": null,
@@ -1182,10 +1276,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q19": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "Veut livrer à l'Ukraine « les munitions et les équipements promis », sans envoi de troupes (Le Parisien, 2024).",
+     "src": "https://www.nousfrance.fr/2024/03/xavier-bertrand-courir-apres-lextreme-droite-cest-courir-a-notre-perte/",
+     "date": "2024-03",
+     "cite": "ce que l’Ukraine attend, ce sont les munitions et les équipements promis , elle ne demande pas d’envoi de troupes. Commençons par les lui livrer si l’on ne veut pas la victoire de la Russie car c’est aussi notre sécurité qui se joue."
     },
     "q20": {
      "v": 1,
@@ -1200,10 +1295,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q22": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "2022 : ne veut pas de la proportionnelle aux législatives, par crainte d'un hémicycle « ingouvernable » (franceinfo). Position antérieure à 2025.",
+     "src": "https://www.nousfrance.fr/2022/06/video-elections-legislatives-xavier-bertrand-se-veut-rassembleur-france-info/",
+     "date": "2022-06",
+     "cite": "Xavier Bertrand ne veut pas l’instauration de la proportionnelle pour les élections législatives de peur de voir un hémicycle ingouvernable."
     },
     "q23": {
      "v": null,
@@ -1218,10 +1314,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q25": {
-     "v": null,
-     "note": "Rejette des méthodes « punitives » envers la médecine libérale (01/2026), sans position explicite sur une obligation d'installation.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "2022 : veut « mieux penser la répartition des médecins » mais « il ne faut pas les contraindre ». Position antérieure à 2025.",
+     "src": "https://www.nousfrance.fr/2022/11/video-il-faut-en-terminer-avec-lere-de-la-naivete-xavier-bertrand-replonge-dans-le-bain-politique-nice-matin-tv5-monde/",
+     "date": "2022-11",
+     "cite": "Il faut mieux penser la répartition des médecins sur les territoires, mais il ne faut pas les contraindre. Les jeunes médecins ne sont pas des pions qu’on déplace sur un échiquier."
     }
    },
    "slug": "xavier-bertrand"
@@ -2462,10 +2559,11 @@ window.QUIZ_DATA = {
      "date": "2026-06"
     },
     "q13": {
-     "v": null,
-     "note": "Aucune position trouvée ; le projet 2026 ne traite que du narcotrafic.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "Propos tenus pendant la présidentielle 2022 (Konbini, repris par franceinfo en 2023) : contre la légalisation ; pas de déclaration contraire trouvée.",
+     "src": "https://www.franceinfo.fr/replay-radio/entre-les-lignes/faut-il-legaliser-le-cannabis_5603534.html",
+     "date": "2023-01",
+     "cite": "\"Je suis contre , disait Nicolas Dupont-Aignan, tout simplement parce que ce n'est pas bon pour la santé.\""
     },
     "q14": {
      "v": 1,
@@ -2936,10 +3034,11 @@ window.QUIZ_DATA = {
      "date": "2026-10"
     },
     "q8": {
-     "v": null,
-     "note": "Aucune déclaration explicite sur le niveau d'immigration ; l'Acte I prévoit des voies légales d'immigration de travail et l'abrogation de la loi 2024.",
-     "src": null,
-     "date": null
+     "v": 0,
+     "note": "Rejette l'« immigration zéro » comme le droit universel à s'installer ; propose une convention citoyenne sur l'immigration (livre, mai 2026).",
+     "src": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
+     "date": "2026-05",
+     "cite": "\" Non, l'immigration zéro n'est ni souhaitable, ni possible. Et non, s'installer en France n'est pas un droit universel \", défend le leader de Place publique."
     },
     "q9": {
      "v": null,
@@ -3008,10 +3107,11 @@ window.QUIZ_DATA = {
      "date": "2026-10"
     },
     "q20": {
-     "v": null,
-     "note": "Aucune position chiffrée trouvée sur le budget national de la défense (l'Acte I porte sur un fonds européen de 500 Md€).",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Propose d'investir massivement dans la défense, sans chiffrage, tout en voulant réduire dette et déficits.",
+     "src": "https://www.franceinfo.fr/politique/raphael-glucksmann/soutiens-sondages-programme-sur-quoi-s-appuie-la-candidature-de-raphael-glucksmann-qui-lance-sa-campagne-pour-la-presidentielle-2027_8153303.html",
+     "date": "2026-08",
+     "cite": "Sans avancer de chiffrage précis, il propose aussi d'investir massivement dans l'école, la défense, la réindustrialisation et la transition écologique, mais souhaite dans le même temps réduire la dette et les déficits."
     },
     "q21": {
      "v": 1,
@@ -3235,10 +3335,11 @@ window.QUIZ_DATA = {
      "date": "2026"
     },
     "q3": {
-     "v": null,
-     "note": "Le programme estime que « taxer les riches ne suffit pas » et prône l'expropriation de secteurs ; pas d'impôt sur la fortune explicite.",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "Programme 2022, toujours publié sur le site de campagne 2027 : « Rétablissement de l'impôt sur les grandes fortunes ».",
+     "src": "https://anasse2027.fr/programme/programme-2022.pdf",
+     "date": "2021-11",
+     "cite": "Rétablissement de l’impôt sur les grandes fortunes."
     },
     "q4": {
      "v": -2,
@@ -3259,10 +3360,11 @@ window.QUIZ_DATA = {
      "date": "2026"
     },
     "q7": {
-     "v": null,
-     "note": "Aucune position sur un blocage des prix alimentaires ou de l'énergie ; le programme prévoit un « gel des loyers ».",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "Programme 2022, toujours publié sur le site de campagne 2027 : gel des prix des produits de première nécessité, sous contrôle de comités.",
+     "src": "https://anasse2027.fr/programme/programme-2022.pdf",
+     "date": "2021-11",
+     "cite": "Gel des prix sur les produits de première nécessité, mise en place de comités de contrôle et indexation des salaires sur le coût de la vie"
     },
     "q8": {
      "v": -2,
@@ -3295,10 +3397,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q13": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "Programme 2022, toujours publié sur le site de campagne 2027 : légaliser sous contrôle de l'État les stupéfiants, « à commencer par le cannabis ».",
+     "src": "https://anasse2027.fr/programme/programme-2022.pdf",
+     "date": "2021-11",
+     "cite": "il faut légaliser, sous contrôle de l’État et avec un suivi médical, lorsque cela l’exige, l’ensemble des substances stupéfiantes et addictives, à commencer par le cannabis"
     },
     "q14": {
      "v": null,
@@ -4796,10 +4899,11 @@ window.QUIZ_DATA = {
      "date": "2026-11"
     },
     "q17": {
-     "v": null,
-     "note": "Aucune position publique vérifiable trouvée.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Position officielle d'Équinoxe (mars 2026) : force d'interposition européenne (PSDC), achats d'armement en commun, « conseil de sécurité européen ».",
+     "src": "https://parti-equinoxe.fr/positionnement-russie-ukraine/",
+     "date": "2026-03",
+     "cite": "l’UE se dote d’une force d’interposition européenne dans le cadre de la Politique de sécurité et de défense commune (PSDC), susceptible d’être déployée au sein d’opérations militaires autonomes ou en appui à l’ONU."
     },
     "q18": {
      "v": null,
@@ -4808,10 +4912,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q19": {
-     "v": null,
-     "note": "Aucune position publique vérifiable trouvée.",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "Position officielle d'Équinoxe (mars 2026) : « soutien maximal » à l'Ukraine, défense antiaérienne et formation, sans escalade directe.",
+     "src": "https://parti-equinoxe.fr/positionnement-russie-ukraine/",
+     "date": "2026-03",
+     "cite": "Sur le plan sécuritaire, Équinoxe propose un soutien maximal à l’Ukraine pour protéger son territoire et ses civils, en priorisant la défense passive"
     },
     "q20": {
      "v": 1,
@@ -5082,10 +5187,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q11": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Programme : juge « indispensable » de régulariser les immigrés présents sur le sol depuis plusieurs années (page non datée).",
+     "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
+     "date": "2026-12",
+     "cite": "dans la mesure où des immigrés sont sur notre sol depuis plusieurs années, il nous semble indispensable de RÉGULARISER enfin ces enfants, femmes et hommes."
     },
     "q12": {
      "v": null,
@@ -5490,10 +5596,11 @@ window.QUIZ_DATA = {
      "date": "2022"
     },
     "q23": {
-     "v": null,
-     "note": "Le projet refuse « toute politique d'incitation à l'euthanasie » des personnes handicapées, sans position générale sur l'aide à mourir.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "Pétition des Patriotes : opposition « ferme » à la loi « aide à mourir » et demande de son abandon au profit d'une loi « aide à vivre ».",
+     "src": "https://les-patriotes.fr/contre-la-loi-aide-a-mourir-et-pour-une-grande-loi-aide-a-vivre/",
+     "date": "2025-06",
+     "cite": "Nous nous opposons fermement à la proposition de loi sur l’« aide à mourir », adoptée en première lecture par l’Assemblée nationale le 27 mai 2025."
     },
     "q24": {
      "v": null,
@@ -5550,10 +5657,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q5": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "Annonce de candidature : abolition de la loi des 35 heures et retour aux 39 heures hebdomadaires (CNews, reprenant son communiqué).",
+     "src": "https://www.cnews.fr/france/2026-10-10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-annonce-sa",
+     "date": "2026-10",
+     "cite": "pour réhabiliter la valeur Travail et sauver les retraites, abolition de la loi des 35 heures et retour aux 39 heures hebdomadaires de travail"
     },
     "q6": {
      "v": null,
@@ -5568,10 +5676,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q8": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "Annonce de candidature : rétablissement des frontières et « réduction drastique » de la délivrance des titres de séjour (CNews).",
+     "src": "https://www.cnews.fr/france/2026-10-10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-annonce-sa",
+     "date": "2026-10",
+     "cite": "rétablissement des frontières pour juguler l'immigration irrégulière et politique de réduction drastique de la délivrance des titres de séjour"
     },
     "q9": {
      "v": null,
@@ -6018,7 +6127,7 @@ window.QUIZ_DATA = {
    "id": "riner",
    "nom": "Teddy Riner",
    "parti": "Sans étiquette",
-   "programme_url": null,
+   "programme_url": "https://www.riner2027.fr/",
    "statut": null,
    "photo": {
     "fichier": "img/riner.jpg",
@@ -6251,10 +6360,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q11": {
-     "v": null,
-     "note": "Aucune position publique vérifiable trouvée.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Position adoptée par le MEI (sept. 2025) : régulariser les sans-papiers au travail depuis au moins un an, après examen de chaque dossier.",
+     "src": "https://les-ecologistes-mei.org/migrations-reflexions-et-propositions-du-mei/",
+     "date": "2025-09",
+     "cite": "8. Accord pour régulariser les sans-papiers au travail depuis au moins un an après examen de chaque dossier."
     },
     "q12": {
      "v": null,
@@ -6491,10 +6601,11 @@ window.QUIZ_DATA = {
      "date": "2022"
     },
     "q23": {
-     "v": null,
-     "note": "Aucune déclaration vérifiable trouvée (non député lors des votes 2025-2026).",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Se dit « sensible et plutôt favorable » à l'euthanasie (franceinfo, mars 2022) ; pas de déclaration contraire trouvée depuis.",
+     "src": "https://www.franceinfo.fr/elections/presidentielle/fabien-roussel-se-dit-favorable-a-l-euthanasie-mais-veut-travailler-au-consensus-le-plus-large_5024106.html",
+     "date": "2022-03",
+     "cite": "Le candidat PCF à l'élection présidentielle Fabien Roussel se dit \"sensible et plutôt favorable\" à l'euthanasie ce vendredi sur franceinfo."
     },
     "q24": {
      "v": null,
@@ -6749,10 +6860,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q10": {
-     "v": null,
-     "note": "Seule source trouvée : paraphrase d'un site d'information non référencé ; en attente d'une source directe.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "Chronique : juge que la préférence nationale « bouleverserait l'égalité devant la loi » ; la disait aussi anticonstitutionnelle et coûteuse (déc. 2025).",
+     "src": "https://lafrancehumaniste.fr/articles/chemin-gaulliste.html",
+     "date": "2026-05",
+     "cite": "Dans l’autre, on demande au peuple de placer au-dessus des garanties constitutionnelles ordinaires une préférence nationale qui bouleverserait l’égalité devant la loi, les droits fondamentaux et nos engagements européens et internationaux."
     },
     "q11": {
      "v": null,
@@ -6863,10 +6975,11 @@ window.QUIZ_DATA = {
    },
    "positions": {
     "q1": {
-     "v": null,
-     "note": "Seule source trouvée : site d'information non référencé ; en attente d'une source directe.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "Propose de repousser l'âge légal de départ à 64 voire 65 ans et d'introduire progressivement la capitalisation.",
+     "src": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/changement-de-systeme-passage-a-60-ou-a-65-ans-capitalisation-que-proposent-les-principaux-candidats-a-l-election-presidentielle-pour-les-retraites_8215784.html",
+     "date": "2026-09",
+     "cite": "Eric Zemmour est en faveur d'un allongement de la durée du travail et propose de repousser l'âge légal de départ à la retraite à \"64 voire 65 ans\" ."
     },
     "q2": {
      "v": null,
@@ -6881,10 +6994,11 @@ window.QUIZ_DATA = {
      "date": "2026"
     },
     "q4": {
-     "v": null,
-     "note": "Seule source trouvée : site d'information non référencé ; en attente d'une source directe.",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "Propose de ne pas renouveler 800 000 emplois publics en cinq ans, en sanctuarisant enseignants, militaires, policiers et soignants.",
+     "src": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-eric-zemmour-souhaite-supprimer-800-000-postes-dans-la-fonction-publique_8279303.html",
+     "date": "2026-11",
+     "cite": "Eric Zemmour, candidat Reconquête à la présidentielle, compte sanctuariser 2,2 millions d'emplois dans la fonction publique et compte ne pas renouveler 800 000 emplois dans ce secteur."
     },
     "q5": {
      "v": null,

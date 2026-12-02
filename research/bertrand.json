@@ -4,156 +4,31 @@
   "parti": "Nous France",
   "programme_url": "https://www.nousfrance.fr/",
   "positions": {
-    "q1": {
-      "v": -2,
-      "note": "« Il faut accepter de travailler plus longtemps, de repousser l'âge légal » ; envisage un départ avant cet âge avec décote (L'Opinion).",
-      "src": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
-      "date": "2026-08"
-    },
-    "q2": {
-      "v": null,
-      "note": "Aucune position trouvée sur le Smic ; proposait en 2021 une « prime au travail » garantissant 1 500 € nets à temps complet.",
-      "src": null,
-      "date": null
-    },
-    "q3": {
-      "v": -2,
-      "note": "Qualifie la taxe Zucman de « connerie fiscale » ; dit préférer un relèvement de la « flat tax » (Le Point).",
-      "src": "https://www.nousfrance.fr/2025/10/que-letat-arrete-de-nous-faire-les-poches-a-saint-quentin-xavier-bertrand-sechauffe-pour-la-presidentielle-le-point/",
-      "date": "2025-10"
-    },
-    "q4": {
-      "v": 2,
-      "note": "Veut réduire la dépense publique de 20 Md€ par an pendant cinq ans et baisser le nombre de fonctionnaires (L'Opinion).",
-      "src": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
-      "date": "2026-08"
-    },
-    "q5": {
-      "v": 1,
-      "note": "Propose que les heures travaillées au-delà de 35 h soient « sans impôt et sans charge sociale » (campagne 2022).",
-      "src": "https://www.nousfrance.fr/2021/10/pour-une-societe-du-travail/",
-      "date": "2021-10"
-    },
-    "q6": {
-      "v": 2,
-      "note": "« Toutes les entreprises bénéficieront d'un allégement de cotisations sociales » (campagne 2022).",
-      "src": "https://www.nousfrance.fr/2021/10/pour-une-societe-du-travail/",
-      "date": "2021-10"
-    },
-    "q7": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q8": {
-      "v": 2,
-      "note": "2021 : diviser par trois l'immigration familiale, réduire d'un tiers les titres « travail » ; prône encore des « quotas migratoires » en 2025.",
-      "src": "https://www.nousfrance.fr/2021/11/immigration-reprenons-le-controle/",
-      "date": "2021-11"
-    },
-    "q9": {
-      "v": 2,
-      "note": "« Il est impératif de supprimer l'aide médicale d'État pour les adultes » et de la limiter aux « soins urgents et vitaux » (2021).",
-      "src": "https://www.nousfrance.fr/2021/11/immigration-reprenons-le-controle/",
-      "date": "2021-11"
-    },
-    "q10": {
-      "v": 1,
-      "note": "Propose de réserver les aides au logement aux étrangers « durablement installés de façon légale » ; pas de priorité selon la nationalité (2021).",
-      "src": "https://www.nousfrance.fr/2021/11/immigration-reprenons-le-controle/",
-      "date": "2021-11"
-    },
-    "q11": {
-      "v": -2,
-      "note": "Veut abroger la circulaire de régularisation de 2012 : « plus aucun étranger entré illégalement » ne serait régularisé (2021).",
-      "src": "https://www.nousfrance.fr/2021/11/immigration-reprenons-le-controle/",
-      "date": "2021-11"
-    },
-    "q12": {
-      "v": null,
-      "note": "Cite les peines planchers parmi les sujets possibles d'un référendum (10/2025), sans position propre exprimée.",
-      "src": null,
-      "date": null
-    },
-    "q13": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q14": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q15": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q16": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q17": {
-      "v": null,
-      "note": "Se dit « Européens convaincus » et souhaite que l'Europe « s'affirme comme puissance », sans proposition précise sur ses compétences.",
-      "src": null,
-      "date": null
-    },
-    "q18": {
-      "v": null,
-      "note": "Aucune déclaration sur une sortie de l'OTAN ; demandait en 01/2026 un sommet de l'Otan sur le Groenland.",
-      "src": null,
-      "date": null
-    },
-    "q19": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q20": {
-      "v": 1,
-      "note": "Appelle à voter la LPM 2024-2030 : « l'effort de défense est indispensable » (tribune de 2023).",
-      "src": "https://www.nousfrance.fr/2023/05/xavier-bertrand-pourquoi-il-faut-voter-la-loi-de-programmation-militaire/",
-      "date": "2023-05"
-    },
-    "q21": {
-      "v": null,
-      "note": "Propose des référendums (quotas, peines planchers) à l'initiative de l'exécutif ; aucune position trouvée sur le RIC.",
-      "src": null,
-      "date": null
-    },
-    "q22": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q23": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q24": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q25": {
-      "v": null,
-      "note": "Rejette des méthodes « punitives » envers la médecine libérale (01/2026), sans position explicite sur une obligation d'installation.",
-      "src": null,
-      "date": null
-    }
+    "q1": {"v": -2, "note": "« Il faut accepter de travailler plus longtemps, de repousser l'âge légal » ; envisage un départ avant cet âge avec décote (L'Opinion).", "src": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/", "date": "2026-08"},
+    "q2": {"v": null, "note": "Aucune position trouvée sur le Smic ; proposait en 2021 une « prime au travail » garantissant 1 500 € nets à temps complet.", "src": null, "date": null},
+    "q3": {"v": -2, "note": "Qualifie la taxe Zucman de « connerie fiscale » ; dit préférer un relèvement de la « flat tax » (Le Point).", "src": "https://www.nousfrance.fr/2025/10/que-letat-arrete-de-nous-faire-les-poches-a-saint-quentin-xavier-bertrand-sechauffe-pour-la-presidentielle-le-point/", "date": "2025-10"},
+    "q4": {"v": 2, "note": "Veut réduire la dépense publique de 20 Md€ par an pendant cinq ans et baisser le nombre de fonctionnaires (L'Opinion).", "src": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/", "date": "2026-08"},
+    "q5": {"v": 1, "note": "Propose que les heures travaillées au-delà de 35 h soient « sans impôt et sans charge sociale » (campagne 2022).", "src": "https://www.nousfrance.fr/2021/10/pour-une-societe-du-travail/", "date": "2021-10"},
+    "q6": {"v": 2, "note": "« Toutes les entreprises bénéficieront d'un allégement de cotisations sociales » (campagne 2022).", "src": "https://www.nousfrance.fr/2021/10/pour-une-societe-du-travail/", "date": "2021-10"},
+    "q7": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q8": {"v": 2, "note": "2021 : diviser par trois l'immigration familiale, réduire d'un tiers les titres « travail » ; prône encore des « quotas migratoires » en 2025.", "src": "https://www.nousfrance.fr/2021/11/immigration-reprenons-le-controle/", "date": "2021-11"},
+    "q9": {"v": 2, "note": "« Il est impératif de supprimer l'aide médicale d'État pour les adultes » et de la limiter aux « soins urgents et vitaux » (2021).", "src": "https://www.nousfrance.fr/2021/11/immigration-reprenons-le-controle/", "date": "2021-11"},
+    "q10": {"v": 1, "note": "Propose de réserver les aides au logement aux étrangers « durablement installés de façon légale » ; pas de priorité selon la nationalité (2021).", "src": "https://www.nousfrance.fr/2021/11/immigration-reprenons-le-controle/", "date": "2021-11"},
+    "q11": {"v": -2, "note": "Veut abroger la circulaire de régularisation de 2012 : « plus aucun étranger entré illégalement » ne serait régularisé (2021).", "src": "https://www.nousfrance.fr/2021/11/immigration-reprenons-le-controle/", "date": "2021-11"},
+    "q12": {"v": 2, "note": "2021 : propose une « peine minimum » assurant une sanction certaine, quitte à réviser la Constitution (Public Sénat). Position antérieure à 2025.", "src": "https://www.publicsenat.fr/actualites/politique/apres-le-beauvau-de-la-securite-xavier-bertrand-repond-a-emmanuel-macron-en", "date": "2021-09", "cite": "Pour éviter cela, l’équipe de Xavier Bertrand a pensé à une « individualisation de la peine entre un minimum et un maximum », ce qui supposerait effectivement une « modification constitutionnelle ». « J’y suis prêt, les Français aussi » affirme solennellement Xavier Bertrand"},
+    "q13": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q14": {"v": 2, "note": "Dit s'être « battu » pour les EPR (nouveaux réacteurs) dans sa région « à une époque où le programme nucléaire était en pause » (ICI, 2024).", "src": "https://www.nousfrance.fr/2024/02/candidat-a-lelection-presidentielle-xavier-bertrand-president-des-hauts-de-france-annonce-se-lancer-dans-la-bataille-sur-le-plateau-dici-19-20/", "date": "2024-02", "cite": "Je me suis battu avec mon équipe pour la transformation industrielle, les batteries électriques, les EPR, 8 000 emplois directs en plus à partir de 2026 et je me suis battu à une époque où le programme nucléaire était en pause !"},
+    "q15": {"v": -1, "note": "2022 : « Les énergies renouvelables, il en faut », mais opposé à l'éolien terrestre ; ouvert à l'éolien flottant en mer. Position antérieure à 2025.", "src": "https://www.nousfrance.fr/2022/11/video-il-faut-en-terminer-avec-lere-de-la-naivete-xavier-bertrand-replonge-dans-le-bain-politique-nice-matin-tv5-monde/", "date": "2022-11", "cite": "Les énergies renouvelables, il en faut, mais je suis opposé au déploiement de l’éolien terrestre: on est en train de détruire les paysages de la France. En revanche, on peut envisager de l’éolien flottant au large de nos côtes."},
+    "q16": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q17": {"v": null, "note": "Se dit « Européens convaincus » et souhaite que l'Europe « s'affirme comme puissance », sans proposition précise sur ses compétences.", "src": null, "date": null},
+    "q18": {"v": null, "note": "Aucune déclaration sur une sortie de l'OTAN ; demandait en 01/2026 un sommet de l'Otan sur le Groenland.", "src": null, "date": null},
+    "q19": {"v": 2, "note": "Veut livrer à l'Ukraine « les munitions et les équipements promis », sans envoi de troupes (Le Parisien, 2024).", "src": "https://www.nousfrance.fr/2024/03/xavier-bertrand-courir-apres-lextreme-droite-cest-courir-a-notre-perte/", "date": "2024-03", "cite": "ce que l’Ukraine attend, ce sont les munitions et les équipements promis , elle ne demande pas d’envoi de troupes. Commençons par les lui livrer si l’on ne veut pas la victoire de la Russie car c’est aussi notre sécurité qui se joue."},
+    "q20": {"v": 1, "note": "Appelle à voter la LPM 2024-2030 : « l'effort de défense est indispensable » (tribune de 2023).", "src": "https://www.nousfrance.fr/2023/05/xavier-bertrand-pourquoi-il-faut-voter-la-loi-de-programmation-militaire/", "date": "2023-05"},
+    "q21": {"v": null, "note": "Propose des référendums (quotas, peines planchers) à l'initiative de l'exécutif ; aucune position trouvée sur le RIC.", "src": null, "date": null},
+    "q22": {"v": -2, "note": "2022 : ne veut pas de la proportionnelle aux législatives, par crainte d'un hémicycle « ingouvernable » (franceinfo). Position antérieure à 2025.", "src": "https://www.nousfrance.fr/2022/06/video-elections-legislatives-xavier-bertrand-se-veut-rassembleur-france-info/", "date": "2022-06", "cite": "Xavier Bertrand ne veut pas l’instauration de la proportionnelle pour les élections législatives de peur de voir un hémicycle ingouvernable."},
+    "q23": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q24": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q25": {"v": -2, "note": "2022 : veut « mieux penser la répartition des médecins » mais « il ne faut pas les contraindre ». Position antérieure à 2025.", "src": "https://www.nousfrance.fr/2022/11/video-il-faut-en-terminer-avec-lere-de-la-naivete-xavier-bertrand-replonge-dans-le-bain-politique-nice-matin-tv5-monde/", "date": "2022-11", "cite": "Il faut mieux penser la répartition des médecins sur les territoires, mais il ne faut pas les contraindre. Les jeunes médecins ne sont pas des pions qu’on déplace sur un échiquier."}
   },
   "statut": "A annoncé son intention de se présenter ; candidature officielle annoncée pour fin 2026"
 }

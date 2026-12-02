@@ -4,155 +4,30 @@
   "parti": "Les Patriotes",
   "programme_url": "https://les-patriotes.fr/projetpourlafrance/",
   "positions": {
-    "q1": {
-      "v": 1,
-      "note": "Projet Les Patriotes 2026-2027 : « Baisser l'âge de départ à la retraite » après le Frexit, sans âge cible précisé.",
-      "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-      "date": "2026-09"
-    },
-    "q2": {
-      "v": null,
-      "note": "Aucune mesure sur le SMIC ; le programme 2022 visait une « augmentation générale des salaires » par la relance.",
-      "src": null,
-      "date": null
-    },
-    "q3": {
-      "v": null,
-      "note": "Aucune position sur un impôt sur la fortune ; le projet vise la « justice fiscale » et la lutte contre l'optimisation des grands groupes.",
-      "src": null,
-      "date": null
-    },
-    "q4": {
-      "v": 0,
-      "note": "Projet : réduire le « train de vie de l'État » (ministères non régaliens, doublons territoriaux) mais « mettre un terme aux plans d'austérité ».",
-      "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-      "date": "2026-09"
-    },
-    "q5": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q6": {
-      "v": 1,
-      "note": "Projet : allègement des impôts des indépendants et petites entreprises ; lutte contre l'optimisation fiscale des grands groupes.",
-      "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-      "date": "2026-09"
-    },
-    "q7": {
-      "v": 1,
-      "note": "Projet (volet outre-mer) : « encadrement plus strict des prix des produits de première nécessité » ; rien de tel pour la métropole.",
-      "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-      "date": "2026-09"
-    },
-    "q8": {
-      "v": 2,
-      "note": "Projet : mettre fin à l'immigration massive en revenant à « des flux extrêmement limités ».",
-      "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-      "date": "2026-09"
-    },
-    "q9": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q10": {
-      "v": null,
-      "note": "Aucune mention de la priorité nationale trouvée dans le projet 2026-2027.",
-      "src": null,
-      "date": null
-    },
-    "q11": {
-      "v": -2,
-      "note": "Projet : « Mettre fin à l'immigration de travail » et « Renvoyer les clandestins chez eux ».",
-      "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-      "date": "2026-09"
-    },
-    "q12": {
-      "v": 2,
-      "note": "Projet : « réinstaurer les peines planchers » et généraliser les sanctions dès la première infraction.",
-      "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-      "date": "2026-09"
-    },
-    "q13": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q14": {
-      "v": 2,
-      "note": "Projet : « plan d'investissement massif dans le nucléaire de nouvelle génération ».",
-      "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-      "date": "2026-09"
-    },
-    "q15": {
-      "v": -2,
-      "note": "Projet : moratoire « total et définitif » sur les éoliennes terrestres et en mer, et plan de démantèlement.",
-      "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-      "date": "2026-09"
-    },
-    "q16": {
-      "v": -1,
-      "note": "Projet : préserver la voiture thermique au-delà de 2035, critique du Pacte vert ; soutient en parallèle bio et circuits courts.",
-      "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-      "date": "2026-09"
-    },
-    "q17": {
-      "v": -2,
-      "note": "Projet : sortie de l'UE (Frexit), de l'euro et de Schengen ; rejette la création d'une armée européenne.",
-      "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-      "date": "2026-09"
-    },
-    "q18": {
-      "v": 2,
-      "note": "Projet : « Quitter l'OTAN », condition de « notre indépendance sur la scène internationale ».",
-      "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-      "date": "2026-09"
-    },
-    "q19": {
-      "v": -2,
-      "note": "Projet : « Cesser d'entretenir la guerre en Ukraine » et couper les financements de la guerre.",
-      "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-      "date": "2026-09"
-    },
-    "q20": {
-      "v": 2,
-      "note": "Programme présidentiel 2022 : « Doublement du budget de la défense en 5 ans ». Le projet 2026-2027 ne chiffre pas ce budget.",
-      "src": "https://www.politique-animaux.fr/sites/www.politique-animaux.fr/fichiers/prises-de-positions/pieces-jointes/programme2022.pdf",
-      "date": "2022"
-    },
-    "q21": {
-      "v": 2,
-      "note": "Projet : « Créer le référendum d'initiative citoyenne (RIC) sur tout sujet et l'inscrire dans la Constitution ».",
-      "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-      "date": "2026-09"
-    },
-    "q22": {
-      "v": 2,
-      "note": "Programme présidentiel 2022 : « Proportionnelle intégrale à toutes les élections ». Rien de plus récent trouvé.",
-      "src": "https://www.politique-animaux.fr/sites/www.politique-animaux.fr/fichiers/prises-de-positions/pieces-jointes/programme2022.pdf",
-      "date": "2022"
-    },
-    "q23": {
-      "v": null,
-      "note": "Le projet refuse « toute politique d'incitation à l'euthanasie » des personnes handicapées, sans position générale sur l'aide à mourir.",
-      "src": null,
-      "date": null
-    },
-    "q24": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q25": {
-      "v": null,
-      "note": "Aucune position publique vérifiable trouvée.",
-      "src": null,
-      "date": null
-    }
+    "q1": {"v": 1, "note": "Projet Les Patriotes 2026-2027 : « Baisser l'âge de départ à la retraite » après le Frexit, sans âge cible précisé.", "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf", "date": "2026-09"},
+    "q2": {"v": null, "note": "Aucune mesure sur le SMIC ; le programme 2022 visait une « augmentation générale des salaires » par la relance.", "src": null, "date": null},
+    "q3": {"v": null, "note": "Aucune position sur un impôt sur la fortune ; le projet vise la « justice fiscale » et la lutte contre l'optimisation des grands groupes.", "src": null, "date": null},
+    "q4": {"v": 0, "note": "Projet : réduire le « train de vie de l'État » (ministères non régaliens, doublons territoriaux) mais « mettre un terme aux plans d'austérité ».", "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf", "date": "2026-09"},
+    "q5": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
+    "q6": {"v": 1, "note": "Projet : allègement des impôts des indépendants et petites entreprises ; lutte contre l'optimisation fiscale des grands groupes.", "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf", "date": "2026-09"},
+    "q7": {"v": 1, "note": "Projet (volet outre-mer) : « encadrement plus strict des prix des produits de première nécessité » ; rien de tel pour la métropole.", "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf", "date": "2026-09"},
+    "q8": {"v": 2, "note": "Projet : mettre fin à l'immigration massive en revenant à « des flux extrêmement limités ».", "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf", "date": "2026-09"},
+    "q9": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
+    "q10": {"v": null, "note": "Aucune mention de la priorité nationale trouvée dans le projet 2026-2027.", "src": null, "date": null},
+    "q11": {"v": -2, "note": "Projet : « Mettre fin à l'immigration de travail » et « Renvoyer les clandestins chez eux ».", "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf", "date": "2026-09"},
+    "q12": {"v": 2, "note": "Projet : « réinstaurer les peines planchers » et généraliser les sanctions dès la première infraction.", "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf", "date": "2026-09"},
+    "q13": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
+    "q14": {"v": 2, "note": "Projet : « plan d'investissement massif dans le nucléaire de nouvelle génération ».", "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf", "date": "2026-09"},
+    "q15": {"v": -2, "note": "Projet : moratoire « total et définitif » sur les éoliennes terrestres et en mer, et plan de démantèlement.", "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf", "date": "2026-09"},
+    "q16": {"v": -1, "note": "Projet : préserver la voiture thermique au-delà de 2035, critique du Pacte vert ; soutient en parallèle bio et circuits courts.", "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf", "date": "2026-09"},
+    "q17": {"v": -2, "note": "Projet : sortie de l'UE (Frexit), de l'euro et de Schengen ; rejette la création d'une armée européenne.", "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf", "date": "2026-09"},
+    "q18": {"v": 2, "note": "Projet : « Quitter l'OTAN », condition de « notre indépendance sur la scène internationale ».", "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf", "date": "2026-09"},
+    "q19": {"v": -2, "note": "Projet : « Cesser d'entretenir la guerre en Ukraine » et couper les financements de la guerre.", "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf", "date": "2026-09"},
+    "q20": {"v": 2, "note": "Programme présidentiel 2022 : « Doublement du budget de la défense en 5 ans ». Le projet 2026-2027 ne chiffre pas ce budget.", "src": "https://www.politique-animaux.fr/sites/www.politique-animaux.fr/fichiers/prises-de-positions/pieces-jointes/programme2022.pdf", "date": "2022"},
+    "q21": {"v": 2, "note": "Projet : « Créer le référendum d'initiative citoyenne (RIC) sur tout sujet et l'inscrire dans la Constitution ».", "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf", "date": "2026-09"},
+    "q22": {"v": 2, "note": "Programme présidentiel 2022 : « Proportionnelle intégrale à toutes les élections ». Rien de plus récent trouvé.", "src": "https://www.politique-animaux.fr/sites/www.politique-animaux.fr/fichiers/prises-de-positions/pieces-jointes/programme2022.pdf", "date": "2022"},
+    "q23": {"v": -2, "note": "Pétition des Patriotes : opposition « ferme » à la loi « aide à mourir » et demande de son abandon au profit d'une loi « aide à vivre ».", "src": "https://les-patriotes.fr/contre-la-loi-aide-a-mourir-et-pour-une-grande-loi-aide-a-vivre/", "date": "2025-06", "cite": "Nous nous opposons fermement à la proposition de loi sur l’« aide à mourir », adoptée en première lecture par l’Assemblée nationale le 27 mai 2025."},
+    "q24": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
+    "q25": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null}
   }
 }

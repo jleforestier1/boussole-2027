@@ -2,157 +2,32 @@
   "id": "riner",
   "nom": "Teddy Riner",
   "parti": "Sans étiquette",
-  "programme_url": null,
+  "programme_url": "https://www.riner2027.fr/",
   "positions": {
-    "q1": {
-      "v": null,
-      "note": "Juge une réforme des retraites « incontournable », par répartition avec une part de capitalisation possible ; aucun âge précisé.",
-      "src": null,
-      "date": null
-    },
-    "q2": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q3": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q4": {
-      "v": null,
-      "note": "Veut « savoir dépenser moins et réinjecter mieux » face à la dette, sans mesure précise ni position sur les effectifs publics.",
-      "src": null,
-      "date": null
-    },
-    "q5": {
-      "v": 1,
-      "note": "Veut « sortir du carcan figé des 35 heures, mais sans le remettre en question » et permettre de gagner plus en travaillant plus.",
-      "src": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
-      "date": "2026-11"
-    },
-    "q6": {
-      "v": 1,
-      "note": "Souhaite « alléger les charges » pour réduire l'écart entre salaire brut et net ; aucun chiffrage.",
-      "src": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
-      "date": "2026-11"
-    },
-    "q7": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q8": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q9": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q10": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q11": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q12": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q13": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q14": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q15": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q16": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q17": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q18": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q19": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q20": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q21": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q22": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q23": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    },
-    "q24": {
-      "v": null,
-      "note": "Aucune position explicite trouvée sur l'extension de l'interdiction du voile.",
-      "src": null,
-      "date": null
-    },
-    "q25": {
-      "v": null,
-      "note": "Aucune position publique trouvée.",
-      "src": null,
-      "date": null
-    }
+    "q1": {"v": null, "note": "Juge une réforme des retraites « incontournable », par répartition avec une part de capitalisation possible ; aucun âge précisé.", "src": null, "date": null},
+    "q2": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q3": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q4": {"v": null, "note": "Veut « savoir dépenser moins et réinjecter mieux » face à la dette, sans mesure précise ni position sur les effectifs publics.", "src": null, "date": null},
+    "q5": {"v": 1, "note": "Veut « sortir du carcan figé des 35 heures, mais sans le remettre en question » et permettre de gagner plus en travaillant plus.", "src": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935", "date": "2026-11"},
+    "q6": {"v": 1, "note": "Souhaite « alléger les charges » pour réduire l'écart entre salaire brut et net ; aucun chiffrage.", "src": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935", "date": "2026-11"},
+    "q7": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q8": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q9": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q10": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q11": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q12": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q13": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q14": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q15": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q16": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q17": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q18": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q19": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q20": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q21": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q22": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q23": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null},
+    "q24": {"v": null, "note": "Aucune position explicite trouvée sur l'extension de l'interdiction du voile.", "src": null, "date": null},
+    "q25": {"v": null, "note": "Aucune position publique trouvée.", "src": null, "date": null}
   }
 }
