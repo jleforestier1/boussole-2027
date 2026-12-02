@@ -6,6 +6,9 @@ Ce fichier est le mode d'emploi de la routine qui met à jour Boussole 2027. Il 
 
 1. **Inclusion** : toute personne ayant annoncé publiquement sa candidature et ne l'ayant pas retirée. Aucune autre condition (notoriété, sondages, parti). Après la publication officielle par le Conseil constitutionnel (fin mars 2027), seuls les candidats officiels restent.
 2. **Jamais de déduction** : une position n'est codée que sur la base d'une source explicite (programme, déclaration, vote). Sinon `null`.
+   Test à appliquer à chaque position : la source contient-elle une phrase du candidat (ou de son programme) sur **la mesure elle-même**, ou sur son contraire direct ? Critiquer un adversaire, une formule polémique, la ligne de son parti ou le vote d'un autre élu ne suffit pas. Si on doit raisonner « donc il est pour / contre », c'est une déduction : `null`.
+   Lire la source avant de coder : ouvrir la page (programme officiel en priorité, puis article). Un extrait de moteur de recherche ne suffit que s'il contient lui-même l'énoncé explicite.
+   Avant de publier, relire chaque position modifiée avec sa source et annuler celles qui ne passent pas le test.
 3. **Même exigence pour tous** : même niveau de preuve, mêmes types de sources, même effort de recherche.
 4. **Sources** : site officiel du candidat ou du parti, interview, compte rendu officiel, scrutin public, presse de référence. Les comparateurs (monvote2027, ElyséeScope, votons-2027, candidator…) servent à trouver des pistes, jamais de source.
 5. **Position la plus récente** : si un candidat change d'avis, on code la nouvelle position et on le dit dans la note.
