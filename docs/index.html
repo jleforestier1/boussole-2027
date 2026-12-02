@@ -585,6 +585,75 @@ h1[tabindex="-1"]:focus { outline: none; }
 .qqst { animation: rise .35s cubic-bezier(.2,.8,.2,1) both; }
 .tsec h2 .ti { background: var(--c); color: #fff; }
 
+/* Accueil : candidat de cœur et duel */
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; max-width: 40rem; }
+@media (max-width: 620px) { .duo { grid-template-columns: 1fr; } }
+.hcard { text-align: left; background: color-mix(in srgb, var(--c) 9%, var(--sheet)); border: 0; border-radius: 22px; box-shadow: var(--shadow); padding: 18px; display: flex; flex-direction: column; gap: 6px; animation: rise .5s cubic-bezier(.2,.8,.2,1) both .25s; }
+button.hcard { transition: transform .15s ease; }
+button.hcard:hover { transform: translateY(-2px); }
+.hcard .pi { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: var(--c); color: #fff; }
+.hcard h2 { margin: 6px 0 0; font-size: 1.3rem; }
+.hcard p { margin: 0; color: var(--graphite); font-size: .95rem; }
+.hrow { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+.hrow .select { flex: 1; min-width: 10rem; }
+.hwarn { margin: 2px 0 0 !important; min-height: 0; }
+.hwarn:empty { display: none; }
+.hgo { margin-top: auto; padding-top: 8px; font-weight: 800; font-family: var(--display); font-size: 1.05rem; display: inline-flex; align-items: center; gap: 8px; }
+.hgo::after { content: ""; width: 9px; height: 9px; border-right: 2.5px solid currentColor; border-top: 2.5px solid currentColor; transform: rotate(45deg); transition: transform .2s; }
+button.hcard:hover .hgo::after { transform: translateX(4px) rotate(45deg); }
+/* Résultats : candidat de cœur */
+.hpick { margin-top: 16px; background: color-mix(in srgb, var(--c-societe) 9%, var(--sheet)); border-radius: 20px; padding: 14px 16px; display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; }
+.hpick label { flex: 1; min-width: 14rem; }
+.hres { margin-top: 16px; background: var(--sheet); border-radius: 24px; box-shadow: var(--shadow-lg); padding: 20px; border-top: 8px solid var(--c-societe); animation: rise .5s cubic-bezier(.2,.8,.2,1) both .15s; }
+.hres .lab { color: var(--graphite); margin: 0 0 12px; }
+.hhead { display: flex; align-items: center; gap: 14px; }
+.hhead > div { flex: 1; min-width: 0; }
+.hn { display: block; font-family: var(--display); font-size: 1.5rem; letter-spacing: -0.02em; line-height: 1.1; }
+.hv { margin: 14px 0 0; max-width: none; }
+.hv b { font-family: var(--display); font-size: 1.15em; }
+.hcols { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
+@media (max-width: 600px) { .hcols { grid-template-columns: 1fr; } }
+.hcols > div { background: var(--paper); border-radius: 16px; padding: 12px 14px; }
+.hcols h4 { margin: 0 0 8px; font-family: var(--display); font-size: 1rem; }
+.hcols ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.hcols li { display: flex; gap: 8px; font-size: .92rem; line-height: 1.3; }
+.hcols li .ico { width: 17px; height: 17px; color: var(--c); margin-top: 2px; }
+.hcols small { display: block; color: var(--graphite); font-size: .82rem; margin-top: 2px; }
+.hact { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin-top: 14px; }
+.hact .select { padding: 6px 10px; font-size: .9rem; }
+.hb { font-weight: 800; color: var(--ink); }
+.hb::before { content: "♥ "; color: var(--c-societe); }
+/* Le duel */
+.btbar { display: flex; gap: 6px; margin: 4px 0 18px; }
+.btbar i { flex: 1; height: 8px; border-radius: 9px; background: color-mix(in srgb, var(--tc) 22%, var(--paper)); transition: background .3s; }
+.btbar i.c { background: var(--tc); }
+.btbar i.w { background: var(--ink); }
+.btbar i.l { background: repeating-linear-gradient(135deg, var(--mute) 0 3px, transparent 3px 6px); }
+.btcard { background: var(--sheet); border-radius: 26px; box-shadow: var(--shadow-lg); overflow: hidden; animation: rise .4s cubic-bezier(.2,.8,.2,1) both; }
+.btq { font-family: var(--display); font-size: clamp(1.45rem, 4.2vw, 2.1rem); line-height: 1.12; letter-spacing: -0.025em; font-weight: 700; margin: 0; padding: 22px 22px 6px; max-width: none; }
+.btask { margin: 0; padding: 4px 22px 16px; color: var(--graphite); max-width: none; }
+.btask b { color: var(--ink); font-family: var(--display); font-size: 1.1rem; }
+.btpair { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; align-items: stretch; padding: 0 18px 20px; }
+.vs { align-self: center; font-family: var(--display); font-weight: 800; color: var(--mute); }
+.btc { background: var(--paper); border: 3px solid transparent; border-radius: 22px; padding: 18px 12px 16px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; transition: transform .15s ease, border-color .2s, background .2s; }
+.btc:not([disabled]):hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--tc) 60%, var(--sheet)); }
+.btc[disabled] { cursor: default; color: inherit; }
+.btc .avatar { margin-bottom: 8px; }
+.btc > b { font-family: var(--display); font-size: 1.15rem; line-height: 1.15; }
+.btc.ok { border-color: var(--ink); background: var(--sheet); animation: pop .45s cubic-bezier(.2,.8,.2,1.3); position: relative; }
+.btc.ok::after { content: "D'accord"; position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: var(--ink); color: var(--paper); font-size: .75rem; font-weight: 800; padding: 3px 10px; border-radius: 999px; }
+.btc.ko { border-color: var(--rule); border-style: dashed; }
+.btv { margin-top: 10px; display: flex; flex-direction: column; gap: 4px; font-size: .86rem; color: var(--graphite); }
+.btv b { color: var(--ink); font-size: .95rem; }
+.btnext { padding: 0 22px 22px; display: flex; justify-content: flex-end; }
+.btend { position: relative; overflow: hidden; background: var(--sheet); border-radius: 26px; box-shadow: var(--shadow-lg); padding: 26px 24px; text-align: center; animation: rise .45s cubic-bezier(.2,.8,.2,1) both; }
+.btend::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 8px; background: linear-gradient(90deg, var(--c-eco) 0 16.66%, var(--c-immi) 0 33.33%, var(--c-eco_logie) 0 50%, var(--c-monde) 0 66.66%, var(--c-instit) 0 83.33%, var(--c-societe) 0); }
+.btend .lab { color: var(--graphite); margin: 6px auto 0; }
+.btscore { font-family: var(--display); font-weight: 800; font-size: 5rem; line-height: 1; letter-spacing: -0.04em; margin: 6px auto 10px; }
+.btscore small { font-size: .4em; color: var(--graphite); }
+.btend p { margin-left: auto; margin-right: auto; }
+.btend .actions { justify-content: center; }
+@media (max-width: 520px) { .btpair { grid-template-columns: 1fr 1fr; } .vs { display: none; } .btc .avatar.xl { width: 76px; height: 76px; } .btc { padding: 14px 8px; } }
 /* Accueil : répondre tout de suite */
 .tryit { margin: 30px 0 0; background: var(--sheet); border-radius: 24px; box-shadow: var(--shadow-lg); overflow: hidden; border-top: 8px solid var(--tc); padding: 18px 20px 16px; max-width: 40rem; animation: rise .55s cubic-bezier(.2,.8,.2,1) both .15s; }
 .tryl { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: center; margin: 0 0 8px; max-width: none; }
@@ -672,6 +741,21 @@ footer p { max-width: none; }
       <div class="scale" id="tryOpts" role="group" aria-label="Votre avis sur cette affirmation"></div>
       <p class="small trys">Votre réponse lance la version express : 9 autres affirmations, environ 2 minutes.</p>
     </section>
+    <div class="duo">
+      <section class="hcard heart" id="heartCard" aria-labelledby="heartT" style="--c:var(--c-societe)">
+        <span class="pi" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span>
+        <h2 id="heartT">Vous avez un candidat en tête ?</h2>
+        <p>Vérifiez si vous êtes vraiment d'accord avec son programme. Choisissez-le, donnez votre avis sans voir ses positions, puis comparez.</p>
+        <div class="hrow"><select class="select" id="heartSel" aria-label="Choisir votre candidat"><option value="">Choisir un candidat…</option></select><button class="btn sm" id="heartGo">Vérifier <span class="bt">2 min</span></button></div>
+        <p class="small hwarn" id="heartWarn" aria-live="polite"></p>
+      </section>
+      <button class="hcard" id="toBattle" style="--c:var(--c-monde)">
+        <span class="pi" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M14.5 17.5 3 6V3h3l11.5 11.5M13 19l6-6M16 16l4 4M19 21l2-2"/><path d="M9.5 17.5 21 6V3h-3L6.5 14.5M11 19l-6-6M8 16l-4 4M5 21l-2-2"/></svg></span>
+        <h2>Le duel</h2>
+        <p>Une affirmation, deux candidats : lequel est d'accord ? Dix manches pour tester ce que vous savez vraiment des programmes.</p>
+        <span class="hgo">Jouer</span>
+      </button>
+    </div>
     <button class="faces" id="facesBtn"><span class="stack" id="faceStack" aria-hidden="true"></span><span class="ft"><b id="facesTitle">Tous les candidats déclarés</b><span>Leurs positions sur chaque sujet, avec la source, et un face-à-face entre deux d'entre eux.</span></span></button>
     <ul class="promises">
       <li style="--c:var(--c-monde)"><span class="pi"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M7 7l-3 7a3 3 0 0 0 6 0zM17 7l-3 7a3 3 0 0 0 6 0z"/></svg></span><b>Indépendant</b><span>Aucun lien avec un parti ou un candidat. Tous sont traités selon les mêmes règles, publiées dans la méthode.</span></li>
@@ -728,6 +812,7 @@ footer p { max-width: none; }
       <p><b>A voté !</b><span id="avoteSub">Dépouillement de vos réponses…</span></p>
     </div>
     <div class="verdict" id="verdict"></div>
+    <div id="heartRes"></div>
     <div id="refine"></div>
     <ul class="bref" id="bref"></ul>
     <div class="duel" id="duel">
@@ -744,6 +829,7 @@ footer p { max-width: none; }
 
     <h2>Pour aller plus loin</h2>
     <div class="explore">
+      <button class="xcard" id="toBattle2" style="--c:var(--c-eco)"><span class="pi"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 17.5 3 6V3h3l11.5 11.5M13 19l6-6M16 16l4 4M19 21l2-2"/><path d="M9.5 17.5 21 6V3h-3L6.5 14.5M11 19l-6-6M8 16l-4 4M5 21l-2-2"/></svg></span><span><b>Le duel</b><span class="t">Une affirmation, deux candidats : devinez lequel est d'accord. Dix manches, réponses sourcées.</span></span></button>
       <button class="xcard" id="toQQ2" style="--c:var(--c-monde)"><span class="pi"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="currentColor"/><circle cx="15" cy="12" r="2" fill="currentColor"/><circle cx="10" cy="18" r="2" fill="currentColor"/></svg></span><span><b>Qui pense quoi ?</b><span class="t">Affirmation par affirmation, où se place chaque candidat par rapport à vous.</span></span></button>
       <button class="xcard" id="toCands2" style="--c:var(--c-societe)"><span class="pi"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.6"/><path d="M17 14.5c2.4 0 4 1.5 4.6 4"/></svg></span><span><b>Fiches et face-à-face</b><span class="t">Toutes les positions sourcées de chaque candidat, et deux candidats comparés côte à côte.</span></span></button>
     </div>
@@ -801,6 +887,14 @@ footer p { max-width: none; }
     <article class="qqcard" id="qqCard" aria-live="polite"></article>
   </section>
 
+  <!-- LE DUEL -->
+  <section class="view" id="v-battle" aria-labelledby="t-battle">
+    <a class="back" href="#" data-back>‹ Retour</a>
+    <h1 id="t-battle">Le duel</h1>
+    <p class="lead">Une affirmation, deux candidats : lequel est d'accord ? Chaque réponse est vérifiée dans ses sources.</p>
+    <div id="btStage"></div>
+  </section>
+
   <!-- MÉTHODE -->
   <section class="view method" id="v-method" aria-labelledby="t-method">
     <h1 id="t-method">Méthode et sources</h1>
@@ -841,6 +935,10 @@ footer p { max-width: none; }
     </div>
     <h3>La version express</h3>
     <p>Elle compte 10 affirmations, choisies par une règle mécanique appliquée à toutes de la même façon : on mesure à quel point chaque affirmation départage les candidats (dispersion de leurs positions connues, multipliée par la part de candidats dont la position est connue). On retient la plus départageante de chaque thème, puis les plus départageantes parmi les autres. La sélection est recalculée à chaque mise à jour des données. Le résultat express peut ensuite être affiné avec les 15 autres affirmations.</p>
+    <h3>« Vous avez un candidat en tête ? »</h3>
+    <p>Si vous choisissez un candidat avant de répondre, les 10 affirmations sont tirées, selon la même règle que la version express, parmi celles où sa position est connue : sinon la comparaison serait vide. Vous ne voyez pas ses positions avant d'avoir répondu. Le calcul est le même que pour tous les autres candidats.</p>
+    <h3>Le duel</h3>
+    <p>Chaque manche est tirée au hasard : une affirmation, puis un candidat qui est d'accord et un candidat qui ne l'est pas, d'après leurs positions sourcées. Un candidat déjà apparu est moins souvent retiré, pour que tous aient leur chance. Après chaque réponse, les deux positions s'affichent avec leur source.</p>
     <h3>Quand un candidat « se détache »</h3>
     <p>Un candidat est présenté seul s'il dépasse 60 %, devance le suivant d'au moins 8 points, et si ses positions sont connues sur au moins 60 % de vos réponses. Sinon, les candidats à moins de 8 points du premier sont présentés ensemble : en dessous de cet écart, la différence ne veut pas dire grand-chose.</p>
 
@@ -928,7 +1026,9 @@ footer p { max-width: none; }
   // elle départage les candidats (écart-type des positions connues × part des candidats dont la position est connue).
   // On garde la plus départageante de chaque thème, puis les plus départageantes parmi les autres, jusqu'à 10.
   const EXPRESS_N = 10;
-  function expressIds() {
+  // Avec un « candidat de cœur », la sélection se fait parmi les affirmations où sa position est connue
+  // (sinon la comparaison serait vide), selon la même règle ; complétée par les autres s'il en manque.
+  function expressIds(heart = null) {
     const disc = q => {
       const vs = D.candidats.map(c => c.positions[q.id]).filter(p => p && typeof p.v === "number").map(p => p.v);
       if (vs.length < 2) return 0;
@@ -937,10 +1037,14 @@ footer p { max-width: none; }
     };
     const sc = Object.fromEntries(Q.map(q => [q.id, disc(q)]));
     const byDisc = (a, b) => sc[b.id] - sc[a.id];
-    const best = D.themes.map(t => Q.filter(q => q.theme === t.id).sort(byDisc)[0]).filter(Boolean);
-    return best.concat(Q.filter(q => !best.includes(q)).sort(byDisc)).slice(0, EXPRESS_N).map(q => q.id);
+    const hk = q => !!heart && !!heart.positions[q.id] && typeof heart.positions[q.id].v === "number";
+    const pool = heart ? Q.filter(hk) : Q;
+    const best = D.themes.map(t => pool.filter(q => q.theme === t.id).sort(byDisc)[0]).filter(Boolean);
+    let ids = best.concat(pool.filter(q => !best.includes(q)).sort(byDisc));
+    if (heart) ids = ids.concat(Q.filter(q => !hk(q)).sort(byDisc));
+    return ids.slice(0, EXPRESS_N).map(q => q.id);
   }
-  const fresh = (express = false) => ({ themes: [], answers: {}, idx: 0, order: express ? orderOf(expressIds()) : randomOrder(), express, boost: [], friend: null });
+  const fresh = (express = false, heart = null) => ({ themes: [], answers: {}, idx: 0, order: express ? orderOf(expressIds(heart)) : randomOrder(), express, heart: heart ? heart.id : null, boost: [], friend: null });
   let state = fresh();
 
   const load = () => { try { const s = JSON.parse(localStorage.getItem(STORE)); if (s && s.answers && Array.isArray(s.order) && s.order.length >= 1 && s.order.length <= Q.length && s.order.every(id => QBY[id])) return s; } catch (e) {} return null; };
@@ -958,7 +1062,7 @@ footer p { max-width: none; }
 
   // Navigation : chaque écran est une entrée de l'historique, pour que le bouton « retour » du téléphone fonctionne.
   let lastView = "v-intro";
-  const SIDE = ["v-method", "v-cands", "v-cand", "v-qq"];
+  const SIDE = ["v-method", "v-cands", "v-cand", "v-qq", "v-battle"];
   // Fond : trois halos aux couleurs des thèmes, qui changent d'un écran à l'autre (aucune couleur de parti).
   const AURA = { "v-intro": ["eco", "monde", "societe"], "v-themes": ["immi", "instit", "eco_logie"], "v-res": ["eco_logie", "monde", "eco"],
     "v-cands": ["societe", "immi", "instit"], "v-cand": ["monde", "eco", "immi"], "v-qq": ["instit", "societe", "monde"], "v-method": ["eco_logie", "instit", "eco"] };
@@ -992,6 +1096,7 @@ footer p { max-width: none; }
       else { s = { v: "v-cands" }; renderCands(); }
     }
     else if (s.v === "v-qq") renderQQ(s.qi || 0);
+    else if (s.v === "v-battle") { if (!bt) newBattle(); renderBattle(); }
     show(s.v, {}, true);
   }
   window.addEventListener("popstate", e => { if (e.state && e.state.v) route(e.state); });
@@ -1293,6 +1398,7 @@ footer p { max-width: none; }
     notes.push(`Ce résultat compare des positions sur ${state.order.length} sujets ; il ne remplace pas la lecture des programmes et n'est pas une consigne de vote.`);
     $("resNotice").textContent = notes.join(" ");
 
+    renderHeart(res);
     renderRefine(nAnswered);
     renderBref(res);
     renderFriend(res);
@@ -1308,6 +1414,41 @@ footer p { max-width: none; }
     if (reveal) { V.classList.remove("shown"); setTimeout(finish, 1150); } else finish();
   }
 
+  // Candidat de cœur : la personne choisit un candidat ; on lui montre honnêtement où elle en est avec lui.
+  const ordinal = n => n === 1 ? "1re" : `${n}e`;
+  function heartOptions(sel) {
+    return `<option value="">Choisir un candidat…</option>` + BY_NAME.map(c => `<option value="${esc(c.id)}"${c.id === sel ? " selected" : ""}>${esc(c.nom)}</option>`).join("");
+  }
+  function renderHeart(res) {
+    const el = $("heartRes");
+    const h = state.heart && CANDS.find(c => c.id === state.heart);
+    if (!h) {
+      el.innerHTML = `<div class="hpick"><label for="heartSel2"><b>Vous aviez un candidat en tête ?</b> Comparez vos réponses avec les siennes :</label><select class="select" id="heartSel2">${heartOptions("")}</select></div>`;
+      $("heartSel2").onchange = e => { state.heart = e.target.value || null; save(); renderResults("instant"); $("heartRes").scrollIntoView({ block: "start", behavior: reduced ? "auto" : "smooth" }); };
+      return;
+    }
+    const r = res.find(x => x.c.id === h.id), rel = res.filter(reliable);
+    const rank = rel.indexOf(r) + 1, top = rel[0];
+    const both = Q.filter(q => isNum(state.answers[q.id]) && known(h, q.id)).map(q => ({ q, u: state.answers[q.id], v: h.positions[q.id].v, gap: Math.abs(state.answers[q.id] - h.positions[q.id].v) }));
+    const same = both.filter(x => x.gap === 0), far = both.filter(x => x.gap >= 2).sort((a, b) => b.gap - a.gap);
+    const close = both.filter(x => x.gap <= 1).sort((a, b) => a.gap - b.gap);
+    let verdict;
+    if (both.length < 3) verdict = `La position de ${esc(h.nom)} n'est connue que sur ${both.length} de vos réponses : impossible de conclure pour l'instant.`;
+    else if (!reliable(r)) verdict = `Sur les ${both.length} sujets où sa position est connue, vous êtes d'accord à <b>${pct(r.score)} %</b>. C'est trop peu de sujets pour que ${esc(h.nom)} soit classé parmi les autres candidats.`;
+    else if (rank === 1) verdict = `Vous êtes d'accord à <b>${pct(r.score)} %</b> avec ${esc(h.nom)}, qui est aussi le candidat le plus proche de vos réponses.`;
+    else verdict = `Vous êtes d'accord à <b>${pct(r.score)} %</b> avec ${esc(h.nom)}, ${ordinal(rank)} sur ${rel.length} candidats classés. Le plus proche de vos réponses est ${esc(top.c.nom)} (${pct(top.score)} %).`;
+    const row = x => `<li style="--c:${tColor(x.q.theme)}">${tIcon(x.q.theme)}<span>${esc(x.q.texte)}<small>Vous : ${esc(USER_LABEL[x.u].toLowerCase())} ; ${esc(h.nom)} : ${esc(CAND_LABEL[x.v].toLowerCase())}</small></span></li>`;
+    el.innerHTML = `<div class="hres">
+      <p class="lab">Votre candidat de cœur</p>
+      <div class="hhead">${avatar(h, "lg")}<div><b class="hn">${esc(h.nom)}</b><span class="small">${esc(h.parti)}</span></div>${both.length >= 3 ? gauge(r.score, "sm") : ""}</div>
+      <p class="hv">${verdict}</p>
+      ${both.length ? `<div class="hcols"><div><h4>D'accord sur ${plural(close.length, "sujet")}</h4>${close.length ? `<ul>${close.slice(0, 4).map(row).join("")}</ul>` : `<p class="small">Aucun.</p>`}</div>
+      <div><h4>En désaccord sur ${plural(far.length, "sujet")}</h4>${far.length ? `<ul>${far.slice(0, 4).map(row).join("")}</ul>` : `<p class="small">Aucun.</p>`}</div></div>` : ""}
+      <div class="hact"><button class="btn sm ghost" data-cand="${esc(h.id)}">Toutes ses positions et ses sources</button><label class="small">Changer : <select class="select" id="heartSel2">${heartOptions(h.id)}</select></label></div>
+    </div>`;
+    $("heartSel2").onchange = e => { state.heart = e.target.value || null; save(); const y = window.scrollY; renderResults("instant"); window.scrollTo(0, y); };
+    requestAnimationFrame(() => animateGauges(el));
+  }
   // Résultat express : proposer d'affiner avec les affirmations restantes (réponses conservées).
   function renderRefine(nAnswered) {
     const left = Q.length - state.order.length;
@@ -1395,6 +1536,7 @@ footer p { max-width: none; }
           <span class="cflags">
             ${!reliable(r) ? `<span class="warn">Position connue sur ${r.n} de vos réponses seulement</span>` : `<span>Comparé sur ${r.n} affirmation${r.n > 1 ? "s" : ""}</span>`}
             ${r.c.statut ? `<span>${esc(r.c.statut)}</span>` : ""}
+            ${r.c.id === state.heart ? `<span class="hb">Votre candidat de cœur</span>` : ""}
           </span>
         </button>
         <div class="detail" hidden></div>
@@ -1768,6 +1910,80 @@ footer p { max-width: none; }
   $("embedCode").textContent = EMBED;
   $("copyEmbed").onclick = async () => { try { await navigator.clipboard.writeText(EMBED); toast("Code copié."); } catch (e) { prompt("Copiez ce code :", EMBED); } };
 
+  // ---------- Candidat de cœur : accueil ----------
+  $("heartSel").innerHTML = heartOptions("");
+  $("heartSel").onchange = () => {
+    const c = CANDS.find(x => x.id === $("heartSel").value);
+    const n = c ? nKnown(c) : 0;
+    $("heartWarn").textContent = c && n < 10 ? `Position connue sur ${n} sujet${n > 1 ? "s" : ""} seulement : la comparaison sera ${n < 5 ? "très " : ""}limitée.` : "";
+  };
+  $("heartGo").onclick = () => {
+    const c = CANDS.find(x => x.id === $("heartSel").value);
+    if (!c) { toast("Choisissez d'abord un candidat."); $("heartSel").focus(); return; }
+    if (Object.keys(state.answers).length && !confirm("Vos réponses en cours seront remplacées. Continuer ?")) return;
+    const f = state.friend; state = fresh(true, c); state.friend = f; save();
+    renderQ(); show("v-q");
+  };
+
+  // ---------- Le duel : qui est d'accord ? ----------
+  // Tirage au hasard : une affirmation, un candidat d'accord et un candidat pas d'accord (positions sourcées).
+  // Les candidats déjà apparus sont moins souvent retirés, pour que tous aient leur chance.
+  const BT_N = 10;
+  let bt = null;
+  function newBattle() {
+    const pos = (c, q) => known(c, q.id) ? c.positions[q.id].v : 0;
+    const qs = shuffle(Q.filter(q => CANDS.some(c => pos(c, q) > 0) && CANDS.some(c => pos(c, q) < 0))).slice(0, BT_N);
+    const seen = {};
+    const pick = list => { const m = Math.min(...list.map(c => seen[c.id] || 0)); const c = shuffle(list.filter(x => (seen[x.id] || 0) === m))[0]; seen[c.id] = m + 1; return c; };
+    bt = { i: 0, score: 0, streak: 0, done: false, answered: false, rounds: qs.map(q => {
+      const yes = pick(CANDS.filter(c => pos(c, q) > 0)), no = pick(CANDS.filter(c => pos(c, q) < 0));
+      return { q, pair: shuffle([yes, no]), yes: yes.id };
+    }) };
+  }
+  function btSide(c, q, revealed, cls) {
+    const p = c.positions[q.id], src = safeUrl(p.src);
+    return `<button class="btc ${cls}" data-pick="${esc(c.id)}" ${revealed ? "disabled" : ""}>${avatar(c, "xl")}<b>${esc(c.nom)}</b><span class="small">${esc(c.parti)}</span>
+      ${revealed ? `<span class="btv"><b>${esc(CAND_LABEL[p.v])}</b>${p.note ? `<span>${esc(p.note)}</span>` : ""}${src ? `<a href="${esc(src)}" target="_blank" rel="noopener noreferrer">Source</a>` : ""}</span>` : ""}</button>`;
+  }
+  function renderBattle() {
+    const st = $("btStage");
+    if (bt.done) {
+      const s = bt.score, msg = s === BT_N ? "Sans faute ! Vous connaissez les programmes sur le bout des doigts." : s >= 7 ? "Très bonne connaissance des programmes." : s >= 4 ? "Pas mal, mais les programmes réservent des surprises." : "Les programmes réservent bien des surprises : le questionnaire vous aidera à y voir clair.";
+      st.innerHTML = `<div class="btend"><p class="lab">Votre score</p><p class="btscore"><span class="nv" data-to="${s}">${s}</span><small> / ${BT_N}</small></p><p>${msg}</p>
+        <div class="actions"><button class="btn" id="btShare">Défier un proche</button><button class="btn ghost" id="btAgain">Rejouer</button><button class="btn ghost" id="btQuiz">Faire le questionnaire</button></div></div>`;
+      $("btShare").onclick = () => shareUrl(base() + "#v=duel", `J'ai eu ${s}/${BT_N} au duel des candidats de Boussole 2027. À toi : qui est d'accord avec quoi ?`, "Lien du duel copié. Envoyez-le à un proche.");
+      $("btAgain").onclick = () => { newBattle(); renderBattle(); };
+      $("btQuiz").onclick = () => { goBack(); setTimeout(() => $("start").click(), 0); };
+      if (!reduced) { const nv = st.querySelector(".nv"); let k = 0; nv.textContent = "0"; const t = setInterval(() => { nv.textContent = ++k; if (k >= s) clearInterval(t); }, 90); if (!s) clearInterval(t); }
+      if (s >= 7 && !reduced) st.querySelector(".btend").insertAdjacentHTML("beforeend", `<div class="confetti" aria-hidden="true">${Array.from({ length: 36 }, (_, i) => `<i style="--c:${tColor(D.themes[i % D.themes.length].id)};--x:${Math.round(Math.random() * 100)}%;--d:${Math.round(Math.random() * 400)}ms;--r:${Math.round(Math.random() * 720 - 360)}deg"></i>`).join("")}</div>`);
+      return;
+    }
+    const r = bt.rounds[bt.i], q = r.q, rev = bt.answered;
+    $("v-battle").style.setProperty("--tc", tColor(q.theme));
+    aura([q.theme, q.theme, q.theme]);
+    const cls = c => !rev ? "" : c.id === r.yes ? "ok" : "ko";
+    const right = rev && bt.last === r.yes;
+    st.innerHTML = `<div class="btbar" aria-hidden="true">${bt.rounds.map((x, k) => `<i class="${k < bt.i || (k === bt.i && rev) ? (x.res ? "w" : "l") : k === bt.i ? "c" : ""}"></i>`).join("")}</div>
+      <article class="btcard">
+        <div class="band"><span class="tn">${tIcon(q.theme)}<span>${esc(THEMES[q.theme].nom)}</span></span><span class="count">Manche ${bt.i + 1} sur ${BT_N}, ${plural(bt.score, "point")}</span></div>
+        <p class="btq">${esc(q.texte)}</p>
+        <p class="btask">${rev ? (right ? `<b>Bien vu !</b>${bt.streak >= 3 ? ` ${bt.streak} bonnes réponses d'affilée.` : ""}` : `<b>Raté :</b> c'est ${esc(CANDS.find(c => c.id === r.yes).nom)} qui est d'accord.`) : "Lequel des deux est d'accord avec cette affirmation ?"}</p>
+        <div class="btpair">${btSide(r.pair[0], q, rev, cls(r.pair[0]))}<span class="vs" aria-hidden="true">ou</span>${btSide(r.pair[1], q, rev, cls(r.pair[1]))}</div>
+        ${rev ? `<div class="btnext"><button class="btn" id="btNext">${bt.i < BT_N - 1 ? "Manche suivante" : "Voir mon score"}</button></div>` : ""}
+      </article>`;
+    st.querySelectorAll("[data-pick]").forEach(b => b.onclick = () => {
+      if (bt.answered) return;
+      bt.answered = true; bt.last = b.dataset.pick; r.res = bt.last === r.yes;
+      if (r.res) { bt.score++; bt.streak++; } else bt.streak = 0;
+      try { if (coarse && navigator.vibrate && navigator.userActivation && navigator.userActivation.isActive) navigator.vibrate(r.res ? 12 : [10, 60, 10]); } catch (e) {}
+      renderBattle();
+      $("btNext").focus({ preventScroll: true });
+    });
+    if (rev) $("btNext").onclick = () => { bt.answered = false; if (bt.i < BT_N - 1) bt.i++; else bt.done = true; renderBattle(); window.scrollTo({ top: 0, behavior: reduced ? "auto" : "smooth" }); };
+  }
+  const openBattle = () => { newBattle(); renderBattle(); show("v-battle"); aura(Array(3).fill(bt.rounds[0].q.theme)); };
+  $("toBattle").onclick = openBattle; $("toBattle2").onclick = openBattle;
+
   // Liens directs : #c=<candidat> (fiche), #q=<affirmation> (qui pense quoi), #v=candidats|methode|express.
   const dc = params.get("c"), dq = params.get("q"), dv = params.get("v");
   if (!incomingFriend) {
@@ -1776,6 +1992,7 @@ footer p { max-width: none; }
     else if (dv === "candidats") openCands();
     else if (dv === "methode") show("v-method");
     else if (dv === "express") $("express").click();
+    else if (dv === "duel") openBattle();
   }
 })();
 </script>
