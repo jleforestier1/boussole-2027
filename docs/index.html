@@ -456,6 +456,17 @@ a.pill:hover { box-shadow: var(--shadow-lg); }
 
 .embed { background: var(--sheet); border-radius: 18px; box-shadow: var(--shadow); padding: 14px 16px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; max-width: 40rem; }
 .embed code { flex: 1; min-width: 0; font-size: .8rem; color: var(--graphite); word-break: break-all; }
+.cite { display: block; margin: 8px 0 0; padding: 8px 12px; border-left: 4px solid var(--c, var(--tc, var(--rule))); background: var(--paper); border-radius: 0 10px 10px 0; font-style: italic; font-size: .9rem; color: var(--ink); quotes: "« " " »"; max-width: 38rem; }
+.btv .cite { text-align: left; font-size: .82rem; margin-top: 4px; }
+.rep { font-size: .8rem; color: var(--mute); margin-left: 8px; white-space: nowrap; }
+.rep:hover { color: var(--ink); }
+.proof { background: var(--sheet); border-radius: 18px; box-shadow: var(--shadow); padding: 14px 18px; max-width: 40rem; margin: 10px 0 14px; }
+.proof p { margin: 0 0 8px; }
+.proof p:last-child { margin: 0; }
+.proof code, .legal code { font-size: .85em; background: var(--chip); padding: 1px 6px; border-radius: 6px; }
+.legal { padding-left: 1.2em; max-width: 40rem; }
+.legal li { margin-bottom: 8px; }
+.flinks { display: flex; flex-wrap: wrap; gap: 6px 16px; }
 .credits { margin-top: 10px; }
 .credits summary { cursor: pointer; font-weight: 700; }
 .credits ul { list-style: none; padding: 0; margin: 10px 0 0; font-size: .86rem; color: var(--graphite); max-width: none; }
@@ -619,6 +630,51 @@ button.hcard:hover .hgo::after { transform: translateX(4px) rotate(45deg); }
 .hb { font-weight: 800; color: var(--ink); }
 .hb::before { content: "♥ "; color: var(--c-societe); }
 /* Le duel */
+/* Le duel : habillage jeu de combat */
+.hud { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; align-items: end; margin: 6px 0 18px; }
+.hpw { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.hpw.cpu { align-items: flex-end; }
+.hn { font-family: var(--display); font-weight: 800; font-style: italic; text-transform: none; font-size: 1rem; letter-spacing: .01em; }
+.hp { position: relative; width: 100%; height: 22px; border: 3px solid var(--ink); border-radius: 5px; background: var(--chip); overflow: hidden; transform: skewX(-16deg); box-shadow: 3px 3px 0 var(--ink); }
+.hp.cpu { transform: skewX(16deg); box-shadow: -3px 3px 0 var(--ink); }
+.hp b, .hp i { position: absolute; top: 0; bottom: 0; left: 0; }
+.hp.cpu b, .hp.cpu i { left: auto; right: 0; }
+.hp b { background: #fff; transition: width .7s ease .45s; }
+.hp i { background: linear-gradient(180deg, #FFE27A, var(--c-eco) 60%, #E08A12); transition: width .35s cubic-bezier(.3,1.3,.5,1) .12s; }
+.hp.low i { background: linear-gradient(180deg, #FF9AA8, var(--c-societe) 60%, #C9455A); animation: lowpulse .7s ease-in-out infinite alternate; }
+@keyframes lowpulse { to { filter: brightness(1.25); } }
+.hp.hit { animation: hpHit .45s ease; }
+@keyframes hpHit { 20% { transform: skewX(-16deg) translateX(-5px); } 45% { transform: skewX(-16deg) translateX(4px); } 70% { transform: skewX(-16deg) translateX(-2px); } }
+.hp.cpu.hit { animation-name: hpHitR; }
+@keyframes hpHitR { 20% { transform: skewX(16deg) translateX(5px); } 45% { transform: skewX(16deg) translateX(-4px); } 70% { transform: skewX(16deg) translateX(2px); } }
+.rd { min-width: 64px; text-align: center; font-family: var(--display); font-weight: 800; font-size: 1.6rem; line-height: 1; background: var(--ink); color: var(--paper); border-radius: 12px; padding: 6px 10px 8px; box-shadow: 0 3px 0 color-mix(in srgb, var(--ink) 55%, transparent); }
+.rd small { display: block; font-size: .62rem; font-weight: 700; letter-spacing: .04em; opacity: .75; margin-bottom: 2px; font-family: var(--font); }
+.rd span { font-size: .6em; opacity: .7; }
+.btcard.enter .btc:first-child { animation: inL .5s cubic-bezier(.2,.9,.3,1.25) both .08s; }
+.btcard.enter .btc:last-child { animation: inR .5s cubic-bezier(.2,.9,.3,1.25) both .08s; }
+@keyframes inL { from { transform: translateX(-110%) rotate(-6deg); opacity: 0; } }
+@keyframes inR { from { transform: translateX(110%) rotate(6deg); opacity: 0; } }
+.vs { font-family: var(--display); font-style: italic; font-weight: 800; font-size: 2rem; color: #FFE27A; -webkit-text-stroke: 2px var(--ink); paint-order: stroke fill; text-shadow: 3px 3px 0 var(--ink); transform: rotate(-8deg); }
+.btcard.enter .vs { animation: vsSlam .55s cubic-bezier(.2,.9,.3,1.4) both .45s; }
+@keyframes vsSlam { from { transform: scale(3.2) rotate(-25deg); opacity: 0; } 60% { opacity: 1; } }
+.btcard.shake { animation: shake .45s cubic-bezier(.36,.07,.19,.97); }
+@keyframes shake { 15%, 85% { transform: translateX(-3px); } 30%, 70% { transform: translateX(6px) rotate(.4deg); } 45%, 60% { transform: translateX(-8px) rotate(-.4deg); } }
+.btc.picked.ok { animation: punch .45s cubic-bezier(.2,.9,.3,1.3); }
+@keyframes punch { 35% { transform: scale(1.08) rotate(-2deg); } }
+.btc.ok { position: relative; overflow: visible; }
+.btcard.win .btc.ok::before { content: ""; position: absolute; inset: -24px; pointer-events: none; border-radius: 50%;
+  background: repeating-conic-gradient(from 0deg, #FFE27A 0 6deg, transparent 6deg 22deg); -webkit-mask: radial-gradient(circle, transparent 38%, #000 40%, #000 62%, transparent 64%); mask: radial-gradient(circle, transparent 38%, #000 40%, #000 62%, transparent 64%);
+  animation: burst .55s ease-out both; z-index: -1; }
+@keyframes burst { from { transform: scale(.4) rotate(-20deg); opacity: 1; } to { transform: scale(1.35) rotate(10deg); opacity: 0; } }
+.ann { position: fixed; inset: 0; z-index: 60; pointer-events: none; display: grid; place-items: center; }
+.ann span { grid-area: 1 / 1; font-family: var(--display); font-weight: 800; font-style: italic; font-size: clamp(3rem, 13vw, 6.5rem); line-height: 1; letter-spacing: -0.02em; text-align: center; padding: 0 16px;
+  color: #FFE27A; -webkit-text-stroke: 3px #1E1B33; paint-order: stroke fill; text-shadow: 5px 5px 0 #1E1B33; opacity: 0;
+  animation: annIn .95s cubic-bezier(.2,.9,.3,1.3) both; animation-delay: calc(var(--k) * .52s); }
+.ann.bad span { color: #fff; }
+@keyframes annIn { 0% { transform: scale(2.8) rotate(-10deg); opacity: 0; } 14% { transform: scale(.92) rotate(-4deg); opacity: 1; } 22% { transform: scale(1) rotate(-4deg); } 72% { transform: scale(1.02) rotate(-4deg); opacity: 1; } 100% { transform: scale(1.12) rotate(-4deg); opacity: 0; } }
+.btt { font-family: var(--display); font-weight: 800; font-style: italic; font-size: clamp(2.4rem, 9vw, 3.6rem); line-height: 1; margin: 10px auto 0; color: #FFE27A; -webkit-text-stroke: 2.5px var(--ink); paint-order: stroke fill; text-shadow: 4px 4px 0 var(--ink); }
+.btend.lose .btt { color: var(--sheet); }
+@media (max-width: 520px) { .hn { font-size: .85rem; } .rd { min-width: 52px; font-size: 1.3rem; } .hp { height: 18px; } }
 .btbar { display: flex; gap: 6px; margin: 4px 0 18px; }
 .btbar i { flex: 1; height: 8px; border-radius: 9px; background: color-mix(in srgb, var(--tc) 22%, var(--paper)); transition: background .3s; }
 .btbar i.c { background: var(--tc); }
@@ -629,7 +685,8 @@ button.hcard:hover .hgo::after { transform: translateX(4px) rotate(45deg); }
 .btask { margin: 0; padding: 4px 22px 16px; color: var(--graphite); max-width: none; }
 .btask b { color: var(--ink); font-family: var(--display); font-size: 1.1rem; }
 .btpair { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; align-items: stretch; padding: 0 18px 20px; }
-.vs { align-self: center; font-family: var(--display); font-weight: 800; color: var(--mute); }
+.vs { align-self: center; z-index: 2; }
+.btpair { position: relative; }
 .btc { background: var(--paper); border: 3px solid transparent; border-radius: 22px; padding: 18px 12px 16px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; transition: transform .15s ease, border-color .2s, background .2s; }
 .btc:not([disabled]):hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--tc) 60%, var(--sheet)); }
 .btc[disabled] { cursor: default; color: inherit; }
@@ -648,7 +705,7 @@ button.hcard:hover .hgo::after { transform: translateX(4px) rotate(45deg); }
 .btscore small { font-size: .4em; color: var(--graphite); }
 .btend p { margin-left: auto; margin-right: auto; }
 .btend .actions { justify-content: center; }
-@media (max-width: 520px) { .btpair { grid-template-columns: 1fr 1fr; } .vs { display: none; } .btc .avatar.xl { width: 76px; height: 76px; } .btc { padding: 14px 8px; } }
+@media (max-width: 520px) { .btpair { grid-template-columns: 1fr 1fr; } .vs { position: absolute; left: 50%; top: 58px; margin-left: -1.1rem; font-size: 1.6rem; } .btc .avatar.xl { width: 76px; height: 76px; } .btc { padding: 14px 8px; } }
 /* Accueil : répondre tout de suite */
 .tryit { margin: 30px 0 0; background: var(--sheet); border-radius: 24px; box-shadow: var(--shadow-lg); overflow: hidden; border-top: 8px solid var(--tc); padding: 18px 20px 16px; max-width: 40rem; animation: rise .55s cubic-bezier(.2,.8,.2,1) both .15s; }
 .tryl { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: center; margin: 0 0 8px; max-width: none; }
@@ -938,23 +995,48 @@ footer p { max-width: none; }
     <p>Un candidat est présenté seul s'il dépasse 60 %, devance le suivant d'au moins 8 points, et si ses positions sont connues sur au moins 60 % de vos réponses. Sinon, les candidats à moins de 8 points du premier sont présentés ensemble : en dessous de cet écart, la différence ne veut pas dire grand-chose.</p>
 
     <h2>Vos données</h2>
-    <p>Aucune réponse n'est envoyée sur un serveur. Elles sont gardées dans votre navigateur pour vous permettre de reprendre plus tard ; « Recommencer à zéro » les efface. La seule ressource externe est la police de caractères, chargée depuis Google Fonts. Les photos sont copiées sur ce site : les consulter ne contacte aucun autre serveur.</p>
+    <p>Aucune réponse n'est envoyée sur un serveur. Elles sont gardées dans votre navigateur pour vous permettre de reprendre plus tard ; « Recommencer à zéro » les efface. La seule ressource externe est la police de caractères, chargée depuis Google Fonts. Les photos sont copiées sur ce site : les consulter ne contacte aucun autre serveur. Détails dans la <a href="#" data-goto="t-privacy">politique de confidentialité</a>.</p>
 
     <h2>Intégrer le questionnaire</h2>
     <p>Médias, associations, enseignants : vous pouvez intégrer le questionnaire « A voté ! » gratuitement sur votre site, tel quel. Collez ce code dans votre page :</p>
     <div class="embed"><code id="embedCode"></code><button class="btn sm ghost" id="copyEmbed">Copier le code</button></div>
 
-    <h2>Une erreur ?</h2>
+    <h2 id="t-error">Une erreur ?</h2>
     <p>Si une position vous semble mal reportée, signalez-la avec la source correcte : elle sera vérifiée et corrigée selon les mêmes règles pour tous.</p>
     <h2>Journal des mises à jour</h2>
     <p>Les données sont vérifiées deux fois par jour : nouvelles candidatures, retraits, nouvelles positions publiées. Chaque modification est publiée ici et dans l'historique public du code source.</p>
     <p class="small">Dernière mise à jour : <span id="majDate"></span>.</p>
+    <div class="proof">
+      <p id="chain">Vérification de la chaîne du journal…</p>
+      <p class="small">Chaque entrée du journal contient l'empreinte de la précédente : modifier ou supprimer une entrée passée casse la chaîne, et votre navigateur vient de la recalculer lui-même. Toutes les versions des données sont aussi archivées, datées, dans <a href="https://github.com/jleforestier1/boussole-2027/commits/main/research" target="_blank" rel="noopener noreferrer">l'historique public du projet</a>.</p>
+      <p class="small">Empreinte des données actuelles : <code id="fp"></code></p>
+    </div>
     <ul class="journal" id="journal"></ul>
+
+    <h2 id="t-legal">Mentions légales</h2>
+    <ul class="legal">
+      <li><b>Éditeur</b> : site non professionnel édité par un particulier, sans lien avec un parti, un candidat ou une organisation. Conformément à l'article 6, III, 2 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique, l'éditeur a choisi de ne pas publier son identité ; elle est connue de l'hébergeur et du registre du nom de domaine.</li>
+      <li><b>Hébergeur</b> : GitHub, Inc. (service GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</li>
+      <li><b>Nom de domaine</b> : avote2027.fr, enregistré auprès d'IONOS SE.</li>
+      <li><b>Contact</b> : par un <a href="https://github.com/jleforestier1/boussole-2027/issues/new" target="_blank" rel="noopener noreferrer">ticket public sur le dépôt du projet</a>.</li>
+      <li><b>Nature du service</b> : un questionnaire d'information. Il ne publie aucun résultat agrégé et n'est pas un sondage au sens de la loi n° 77-808 du 19 juillet 1977. Ce n'est pas une consigne de vote.</li>
+      <li><b>Contenus</b> : les positions renvoient à leurs sources publiques ; les photos sont des images sous licence libre (crédits ci-dessus).</li>
+    </ul>
+
+    <h2 id="t-privacy">Confidentialité</h2>
+    <ul class="legal">
+      <li><b>Aucune collecte</b> : pas de compte, pas de cookie, pas de mesure d'audience, pas de publicité, aucune revente de données.</li>
+      <li><b>Vos réponses</b> restent dans votre navigateur (stockage local), pour reprendre plus tard. « Recommencer à zéro » les efface ; vider les données du site dans votre navigateur aussi.</li>
+      <li><b>Les liens de partage</b> contiennent vos réponses, encodées dans le lien : ne les envoyez qu'aux personnes de votre choix.</li>
+      <li><b>Ressources externes</b> : la police de caractères est chargée depuis Google Fonts, ce qui transmet votre adresse IP à Google. L'hébergeur (GitHub) peut conserver des journaux techniques de connexion pour la sécurité de son service.</li>
+      <li><b>Signaler une erreur</b> ouvre un ticket public sur GitHub : n'y mettez pas d'informations personnelles.</li>
+    </ul>
     <div class="actions"><button class="btn ghost" data-back>Retour</button></div>
   </section>
 
   <footer>
     <p>Outil indépendant et gratuit, sans affiliation politique. Les positions des candidats évoluent pendant la campagne : lisez aussi leurs programmes.</p>
+    <p class="flinks"><a href="#" data-goto="t-method">Méthode</a><a href="#" data-goto="t-error">Signaler une erreur</a><a href="#" data-goto="t-legal">Mentions légales</a><a href="#" data-goto="t-privacy">Confidentialité</a></p>
     <p>Toutes les positions sourcées : <a href="candidats/">par candidat</a>, <a href="sujets/">par sujet</a>.</p>
   </footer>
 </div>
@@ -1575,7 +1657,7 @@ footer p { max-width: none; }
         return `<li style="--c:${tColor(q.theme)}"><div class="qt">${tIcon(q.theme)}<span>${esc(q.texte)}</span></div>
           <div class="pair"><div><span>Vous</span>${esc(isNum(u) ? USER_LABEL[u] : "Sans avis")}</div>
           <div><span>${esc(c.nom)}</span>${esc(known(c, q.id) ? CAND_LABEL[p.v] : "Position inconnue")}${isNum(u) && known(c, q.id) && u === p.v ? `<span class="same">= identique</span>` : ""}</div></div>
-          ${p.note || src ? `<div class="note">${esc(p.note || "")}${src ? ` <a href="${esc(src)}" target="_blank" rel="noopener noreferrer">Source</a>` : ""}${p.date ? ` (${esc(p.date)})` : ""}</div>` : ""}</li>`;
+          ${p.note || src ? `<div class="note">${esc(p.note || "")}${src ? ` <a href="${esc(src)}" target="_blank" rel="noopener noreferrer">Source</a>` : ""}${p.date ? ` (${esc(p.date)})` : ""}</div>` : ""}${p.cite ? `<q class="cite">${esc(p.cite)}</q>` : ""}</li>`;
       }).join("") : `<li class="small">Aucune affirmation dans cette catégorie.</li>`;
       el.querySelectorAll(".chip").forEach(ch => ch.setAttribute("aria-pressed", ch.dataset.f === filter));
     };
@@ -1667,7 +1749,17 @@ footer p { max-width: none; }
   function posLine(x, q, named) {
     if (!known(x, q.id)) return `<p class="pv">${esc(x.nom)} : <b>position inconnue</b> (aucune source trouvée)</p>`;
     const p = x.positions[q.id], src = safeUrl(p.src);
-    return `<p class="pv">${named ? `${esc(x.nom)} : ` : ""}<b>${esc(CAND_LABEL[p.v])}</b>${p.note ? `. ${esc(p.note)}` : ""}${src ? ` <a href="${esc(src)}" target="_blank" rel="noopener noreferrer">Source</a>` : ""}${p.date ? ` (${esc(p.date)})` : ""}</p>`;
+    return `<p class="pv">${named ? `${esc(x.nom)} : ` : ""}<b>${esc(CAND_LABEL[p.v])}</b>${p.note ? `. ${esc(p.note)}` : ""}${src ? ` <a href="${esc(src)}" target="_blank" rel="noopener noreferrer">Source</a>` : ""}${p.date ? ` (${esc(p.date)})` : ""}
+      <a class="rep" href="${esc(reportUrl(x, q))}" target="_blank" rel="noopener noreferrer">Signaler une erreur</a></p>${p.cite ? `<q class="cite">${esc(p.cite)}</q>` : ""}`;
+  }
+  // Signalement d'erreur : ticket public pré-rempli sur le dépôt du projet (aucune donnée envoyée par le site).
+  const REPO = "https://github.com/jleforestier1/boussole-2027";
+  function reportUrl(c, q) {
+    const p = (c && q && c.positions[q.id]) || {};
+    const title = c && q ? `Position à vérifier : ${c.nom}, ${q.id}` : "Erreur à signaler";
+    const body = c && q ? `Candidat : ${c.nom}\nAffirmation : ${q.texte}\nPosition affichée : ${isNum(p.v) ? CAND_LABEL[p.v] : "inconnue"}\nSource affichée : ${p.src || "aucune"}\n\nCe qui est inexact, et la source qui le montre :\n`
+      : "Page concernée :\nCe qui est inexact, et la source qui le montre :\n";
+    return `${REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
   }
   function renderCand(id) {
     const c = CANDS.find(x => x.id === id);
@@ -1895,6 +1987,26 @@ footer p { max-width: none; }
   const fmtDate = d => new Date(d).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
   $("majDate").textContent = fmtDate(D.maj);
   $("freshTxt").textContent = `Données mises à jour le ${fmtDate(D.maj)}`;
+  $("fp").textContent = (D.empreinte || "").slice(0, 16);
+  (async () => {
+    const J = D.journal || [];
+    try {
+      const sha = async t => [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(t)))].map(b => b.toString(16).padStart(2, "0")).join("");
+      if (!J.length || J.some(j => !j.h)) { $("chain").textContent = "Vérification indisponible : votre navigateur affiche une ancienne copie des données. Rechargez la page."; return; }
+      let h = await sha("A voté ! journal"), ok = true;
+      for (const j of J.slice().reverse()) { h = await sha(`${h}|${j.date}|${j.texte}`); if (j.h !== h) { ok = false; break; } }
+      $("chain").innerHTML = ok ? `<b>Journal vérifié dans votre navigateur</b> : ${plural(J.length, "entrée")}, chaîne intacte. Empreinte de tête : <code>${esc(h.slice(0, 16))}</code>.`
+        : `<b>Attention</b> : la chaîne du journal ne correspond pas. Signalez-le.`;
+    } catch (e) { $("chain").textContent = "Votre navigateur ne permet pas de recalculer la chaîne du journal."; }
+  })();
+  document.addEventListener("click", e => {
+    const a = e.target.closest("[data-goto]");
+    if (!a) return;
+    e.preventDefault();
+    show("v-method");
+    const t = $(a.dataset.goto);
+    if (t) setTimeout(() => t.scrollIntoView({ block: "start" }), 30);
+  });
   $("journal").innerHTML = (D.journal || []).map(j => `<li><time datetime="${esc(j.date)}">${esc(fmtDate(j.date))}</time><span>${esc(j.texte)}</span></li>`).join("") || `<li><span class="small">Aucune modification pour l'instant.</span></li>`;
   $("candTable").querySelector("tbody").innerHTML = CANDS.map(c => {
     const n = Q.filter(q => known(c, q.id)).length;
@@ -1940,19 +2052,39 @@ footer p { max-width: none; }
   function btSide(c, q, revealed, cls) {
     const p = c.positions[q.id], src = safeUrl(p.src);
     return `<button class="btc ${cls}" data-pick="${esc(c.id)}" ${revealed ? "disabled" : ""}>${avatar(c, "xl")}<b>${esc(c.nom)}</b><span class="small">${esc(c.parti)}</span>
-      ${revealed ? `<span class="btv"><b>${esc(CAND_LABEL[p.v])}</b>${p.note ? `<span>${esc(p.note)}</span>` : ""}${src ? `<a href="${esc(src)}" target="_blank" rel="noopener noreferrer">Source</a>` : ""}</span>` : ""}</button>`;
+      ${revealed ? `<span class="btv"><b>${esc(CAND_LABEL[p.v])}</b>${p.cite ? `<q class="cite">${esc(p.cite.length > 180 ? p.cite.slice(0, 177).replace(/\s\S*$/, "") + "…" : p.cite)}</q>` : p.note ? `<span>${esc(p.note)}</span>` : ""}${src ? `<a href="${esc(src)}" target="_blank" rel="noopener noreferrer">Source</a>` : ""}</span>` : ""}</button>`;
   }
-  function renderBattle() {
+  // Habillage « jeu de combat » : c'est vous contre le jeu (jamais un candidat contre un autre).
+  // Chaque bonne réponse entame la barre du jeu, chaque erreur la vôtre.
+  function announce(lines, cls = "") {
+    if (reduced) return;
+    document.querySelectorAll(".ann").forEach(x => x.remove());
+    const a = document.createElement("div");
+    a.className = "ann " + cls;
+    a.setAttribute("aria-hidden", "true");
+    a.innerHTML = lines.map((l, k) => `<span style="--k:${k}">${esc(l)}</span>`).join("");
+    document.body.appendChild(a);
+    setTimeout(() => a.remove(), 950 + lines.length * 520);
+  }
+  const hud = (you, cpu, round) => `<div class="hud" aria-hidden="true">
+      <div class="hpw"><span class="hn">Vous</span><div class="hp you${you <= 30 ? " low" : ""}"><b style="width:${you}%"></b><i style="width:${you}%"></i></div></div>
+      <div class="rd"><small>Manche</small>${round}</div>
+      <div class="hpw cpu"><span class="hn">Le jeu</span><div class="hp cpu${cpu <= 30 ? " low" : ""}"><b style="width:${cpu}%"></b><i style="width:${cpu}%"></i></div></div>
+    </div>`;
+  function renderBattle(fx = "") {
     const st = $("btStage");
+    const wrong = bt.rounds.filter(x => x.res === false).length;
     if (bt.done) {
-      const s = bt.score, msg = s === BT_N ? "Sans faute ! Vous connaissez les programmes sur le bout des doigts." : s >= 7 ? "Très bonne connaissance des programmes." : s >= 4 ? "Pas mal, mais les programmes réservent des surprises." : "Les programmes réservent bien des surprises : le questionnaire vous aidera à y voir clair.";
-      st.innerHTML = `<div class="btend"><p class="lab">Votre score</p><p class="btscore"><span class="nv" data-to="${s}">${s}</span><small> / ${BT_N}</small></p><p>${msg}</p>
-        <div class="actions"><button class="btn" id="btShare">Défier un proche</button><button class="btn ghost" id="btAgain">Rejouer</button><button class="btn ghost" id="btQuiz">Faire le questionnaire</button></div></div>`;
-      $("btShare").onclick = () => shareUrl(base() + "#v=duel", `J'ai eu ${s}/${BT_N} au duel des candidats sur « A voté ! ». À toi : qui est d'accord avec quoi ?`, "Lien du duel copié. Envoyez-le à un proche.");
-      $("btAgain").onclick = () => { newBattle(); renderBattle(); };
+      const s = bt.score, title = s === BT_N ? "Parfait !" : s >= 6 ? "Victoire !" : s === 5 ? "Match nul" : "K.O. !";
+      const msg = s === BT_N ? "Sans faute : vous connaissez les programmes sur le bout des doigts." : s >= 7 ? "Très bonne connaissance des programmes." : s >= 5 ? "Pas mal, mais les programmes réservent des surprises." : "Le jeu l'emporte cette fois : les programmes réservent bien des surprises. Le questionnaire vous aidera à y voir clair.";
+      st.innerHTML = hud(100 - wrong * 10, 100 - s * 10, "Fin") + `<div class="btend ${s >= 6 ? "win" : s === 5 ? "draw" : "lose"}"><p class="btt">${title}</p><p class="btscore"><span class="nv" data-to="${s}">${s}</span><small> / ${BT_N}</small></p><p>${msg}</p>
+        <div class="actions"><button class="btn" id="btShare">Défier un proche</button><button class="btn ghost" id="btAgain">Revanche</button><button class="btn ghost" id="btQuiz">Faire le questionnaire</button></div></div>`;
+      $("btShare").onclick = () => shareUrl(base() + "#v=duel", `${title} J'ai eu ${s}/${BT_N} au duel des candidats sur « A voté ! ». À toi : qui est d'accord avec quoi ?`, "Lien du duel copié. Envoyez-le à un proche.");
+      $("btAgain").onclick = () => { newBattle(); renderBattle("enter"); announce(["Manche 1", "C'est parti !"]); };
       $("btQuiz").onclick = () => { goBack(); setTimeout(() => $("start").click(), 0); };
+      announce([title], s >= 5 ? "good" : "bad");
       if (!reduced) { const nv = st.querySelector(".nv"); let k = 0; nv.textContent = "0"; const t = setInterval(() => { nv.textContent = ++k; if (k >= s) clearInterval(t); }, 90); if (!s) clearInterval(t); }
-      if (s >= 7 && !reduced) st.querySelector(".btend").insertAdjacentHTML("beforeend", `<div class="confetti" aria-hidden="true">${Array.from({ length: 36 }, (_, i) => `<i style="--c:${tColor(D.themes[i % D.themes.length].id)};--x:${Math.round(Math.random() * 100)}%;--d:${Math.round(Math.random() * 400)}ms;--r:${Math.round(Math.random() * 720 - 360)}deg"></i>`).join("")}</div>`);
+      if (s >= 6 && !reduced) st.querySelector(".btend").insertAdjacentHTML("beforeend", `<div class="confetti" aria-hidden="true">${Array.from({ length: 40 }, (_, i) => `<i style="--c:${tColor(D.themes[i % D.themes.length].id)};--x:${Math.round(Math.random() * 100)}%;--d:${600 + Math.round(Math.random() * 500)}ms;--r:${Math.round(Math.random() * 720 - 360)}deg"></i>`).join("")}</div>`);
       return;
     }
     const r = bt.rounds[bt.i], q = r.q, rev = bt.answered;
@@ -1960,25 +2092,41 @@ footer p { max-width: none; }
     aura([q.theme, q.theme, q.theme]);
     const cls = c => !rev ? "" : c.id === r.yes ? "ok" : "ko";
     const right = rev && bt.last === r.yes;
-    st.innerHTML = `<div class="btbar" aria-hidden="true">${bt.rounds.map((x, k) => `<i class="${k < bt.i || (k === bt.i && rev) ? (x.res ? "w" : "l") : k === bt.i ? "c" : ""}"></i>`).join("")}</div>
-      <article class="btcard">
-        <div class="band"><span class="tn">${tIcon(q.theme)}<span>${esc(THEMES[q.theme].nom)}</span></span><span class="count">Manche ${bt.i + 1} sur ${BT_N}, ${plural(bt.score, "point")}</span></div>
+    // Les barres partent de leur valeur précédente puis descendent : l'impact se voit.
+    const prevYou = 100 - (wrong - (rev && !right ? 1 : 0)) * 10, prevCpu = 100 - (bt.score - (rev && right ? 1 : 0)) * 10;
+    st.innerHTML = hud(prevYou, prevCpu, `${bt.i + 1}<span>/${BT_N}</span>`) + `
+      <article class="btcard ${fx}">
+        <div class="band"><span class="tn">${tIcon(q.theme)}<span>${esc(THEMES[q.theme].nom)}</span></span><span class="count">${plural(bt.score, "point")}${bt.streak >= 2 ? `, combo ×${bt.streak}` : ""}</span></div>
         <p class="btq">${esc(q.texte)}</p>
-        <p class="btask">${rev ? (right ? `<b>Bien vu !</b>${bt.streak >= 3 ? ` ${bt.streak} bonnes réponses d'affilée.` : ""}` : `<b>Raté :</b> c'est ${esc(CANDS.find(c => c.id === r.yes).nom)} qui est d'accord.`) : "Lequel des deux est d'accord avec cette affirmation ?"}</p>
-        <div class="btpair">${btSide(r.pair[0], q, rev, cls(r.pair[0]))}<span class="vs" aria-hidden="true">ou</span>${btSide(r.pair[1], q, rev, cls(r.pair[1]))}</div>
-        ${rev ? `<div class="btnext"><button class="btn" id="btNext">${bt.i < BT_N - 1 ? "Manche suivante" : "Voir mon score"}</button></div>` : ""}
+        <p class="btask">${rev ? (right ? `<b>Bien vu !</b>${bt.streak >= 2 ? ` Combo ×${bt.streak}.` : ""}` : `<b>Raté :</b> c'est ${esc(CANDS.find(c => c.id === r.yes).nom)} qui est d'accord.`) : "Lequel des deux est d'accord avec cette affirmation ?"}</p>
+        <div class="btpair">${btSide(r.pair[0], q, rev, cls(r.pair[0]) + (rev && bt.last === r.pair[0].id ? " picked" : ""))}<span class="vs" aria-hidden="true">VS</span>${btSide(r.pair[1], q, rev, cls(r.pair[1]) + (rev && bt.last === r.pair[1].id ? " picked" : ""))}</div>
+        ${rev ? `<div class="btnext"><button class="btn" id="btNext">${bt.i < BT_N - 1 ? "Manche suivante" : "Résultat du combat"}</button></div>` : ""}
       </article>`;
+    if (rev) setTimeout(() => {
+      const you = 100 - wrong * 10, cpu = 100 - bt.score * 10;
+      st.querySelectorAll(".hp.you b, .hp.you i").forEach(x => x.style.width = you + "%");
+      st.querySelectorAll(".hp.cpu b, .hp.cpu i").forEach(x => x.style.width = cpu + "%");
+      st.querySelector(right ? ".hp.cpu" : ".hp.you").classList.add("hit");
+      if (you <= 30) st.querySelector(".hp.you").classList.add("low");
+      if (cpu <= 30) st.querySelector(".hp.cpu").classList.add("low");
+    }, 60);
     st.querySelectorAll("[data-pick]").forEach(b => b.onclick = () => {
       if (bt.answered) return;
       bt.answered = true; bt.last = b.dataset.pick; r.res = bt.last === r.yes;
       if (r.res) { bt.score++; bt.streak++; } else bt.streak = 0;
-      try { if (coarse && navigator.vibrate && navigator.userActivation && navigator.userActivation.isActive) navigator.vibrate(r.res ? 12 : [10, 60, 10]); } catch (e) {}
-      renderBattle();
+      try { if (coarse && navigator.vibrate && navigator.userActivation && navigator.userActivation.isActive) navigator.vibrate(r.res ? 14 : [14, 50, 30]); } catch (e) {}
+      renderBattle(r.res ? "win" : "shake");
+      announce(r.res ? (bt.streak >= 2 ? ["Bien vu !", `Combo ×${bt.streak}`] : ["Bien vu !"]) : ["Raté !"], r.res ? "good" : "bad");
       $("btNext").focus({ preventScroll: true });
     });
-    if (rev) $("btNext").onclick = () => { bt.answered = false; if (bt.i < BT_N - 1) bt.i++; else bt.done = true; renderBattle(); window.scrollTo({ top: 0, behavior: reduced ? "auto" : "smooth" }); };
+    if (rev) $("btNext").onclick = () => {
+      bt.answered = false;
+      if (bt.i < BT_N - 1) { bt.i++; renderBattle("enter"); announce([bt.i === BT_N - 1 ? "Dernière manche" : `Manche ${bt.i + 1}`]); }
+      else { bt.done = true; renderBattle(); }
+      window.scrollTo({ top: 0, behavior: reduced ? "auto" : "smooth" });
+    };
   }
-  const openBattle = () => { newBattle(); renderBattle(); show("v-battle"); aura(Array(3).fill(bt.rounds[0].q.theme)); };
+  const openBattle = () => { newBattle(); renderBattle("enter"); show("v-battle"); aura(Array(3).fill(bt.rounds[0].q.theme)); announce(["Manche 1", "C'est parti !"]); };
   $("toBattle").onclick = openBattle; $("toBattle2").onclick = openBattle;
 
   // Liens directs : #c=<candidat> (fiche), #q=<affirmation> (qui pense quoi), #v=candidats|methode|express.
@@ -1988,6 +2136,7 @@ footer p { max-width: none; }
     else if (dq && QBY[dq]) { const i = qqOrder().indexOf(dq); renderQQ(i); show("v-qq", { qi: i }); }
     else if (dv === "candidats") openCands();
     else if (dv === "methode") show("v-method");
+    else if (dv === "mentions" || dv === "confidentialite") { show("v-method"); setTimeout(() => $(dv === "mentions" ? "t-legal" : "t-privacy").scrollIntoView({ block: "start" }), 30); }
     else if (dv === "express") $("express").click();
     else if (dv === "duel") openBattle();
   }

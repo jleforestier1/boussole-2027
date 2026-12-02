@@ -105,6 +105,7 @@ def page(*, title: str, desc: str, path: str, prefix: str, body: str, crumbs: li
 </main>
 <footer>
 <p>« A voté ! » est un outil indépendant et gratuit, sans affiliation politique. Chaque position est établie d'après une source publique (programme, déclaration, vote) ; sans source, elle est indiquée comme inconnue. <a href="{prefix}#v=methode">Méthode</a>.</p>
+<p class="flinks"><a href="{prefix}#v=mentions">Mentions légales</a><a href="{prefix}#v=confidentialite">Confidentialité</a><a href="https://github.com/jleforestier1/boussole-2027/issues/new" rel="noopener" target="_blank">Signaler une erreur</a></p>
 </footer>
 </div>
 </body>
@@ -139,6 +140,8 @@ def generate(data: dict, docs) -> list[str]:
             bits.append(f' <a href="{e(src)}" rel="noopener nofollow" target="_blank">Source</a>')
         if p.get("date"):
             bits.append(f' ({e(p["date"])})')
+        if p.get("cite"):
+            bits.append(f'<q class="cite">{e(p["cite"])}</q>')
         return "".join(bits)
 
     # ---------- Pages candidats ----------

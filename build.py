@@ -4,6 +4,7 @@
 Usage : python3 build.py
 Vérifie au passage que chaque fiche candidat est complète et cohérente.
 """
+import hashlib
 import json
 import pathlib
 import sys
@@ -55,6 +56,10 @@ def main() -> int:
                 errors.append(f"{path.name}: {qid} valeur invalide {v!r}")
             if v is not None and not p.get("src"):
                 errors.append(f"{path.name}: {qid} position sans source")
+            if p.get("cite") and len(p["cite"]) > 400:
+                errors.append(f"{path.name}: {qid} citation trop longue (400 caractères maximum)")
+            if p.get("cite") and v is None:
+                errors.append(f"{path.name}: {qid} citation sans position")
         connues = sum(1 for qid in qids if pos.get(qid, {}).get("v") is not None)
         candidats.append({
             "id": c["id"],
@@ -73,10 +78,21 @@ def main() -> int:
 
     pages.add_slugs(q["questions"], candidats)
     journal = json.loads(JOURNAL.read_text(encoding="utf-8")) if JOURNAL.exists() else []
-    journal = sorted(journal, key=lambda j: j["date"], reverse=True)[:60]
+    # Journal chaîné : chaque entrée porte l'empreinte SHA-256 de la précédente et de son propre texte.
+    # Le navigateur recalcule la chaîne (page Méthode) ; l'historique public du dépôt Git en garde toutes les versions.
+    chrono = list(reversed(journal))  # le fichier est du plus récent au plus ancien
+    chrono.sort(key=lambda j: j["date"])  # tri stable : l'ordre d'écriture est conservé pour une même date
+    h = hashlib.sha256("A voté ! journal".encode()).hexdigest()
+    for j in chrono:
+        h = hashlib.sha256(f"{h}|{j['date']}|{j['texte']}".encode()).hexdigest()
+        j["h"] = h
+    journal = list(reversed(chrono))
+    empreinte = hashlib.sha256(json.dumps([[c["id"], c["positions"]] for c in sorted(candidats, key=lambda c: c["id"])],
+                                          ensure_ascii=False, sort_keys=True).encode()).hexdigest()
     data = {
         "maj": date.today().isoformat(),
         "journal": journal,
+        "empreinte": empreinte,
         "themes": q["themes"],
         "questions": q["questions"],
         "candidats": candidats,

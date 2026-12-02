@@ -88,3 +88,5 @@ h2 { font-family: var(--display); font-size: 1.4rem; letter-spacing: -0.02em; ma
 footer { border-top: 1px solid var(--rule); padding: 22px 0 40px; color: var(--mute); font-size: .85rem; }
 @media (max-width: 560px) { .hero { flex-direction: column; align-items: flex-start; } .header-cta { display: none; } }
 @media (prefers-reduced-motion: reduce) { .card { transition: none; } }
+.cite { display: block; margin: 8px 0 0; padding: 8px 12px; border-left: 4px solid var(--c, var(--rule)); background: var(--paper); border-radius: 0 10px 10px 0; font-style: italic; color: var(--ink); quotes: "« " " »"; }
+.flinks { display: flex; flex-wrap: wrap; gap: 6px 16px; }

@@ -4,13 +4,16 @@ window.QUIZ_DATA = {
  "journal": [
   {
    "date": "2026-12-02",
-   "texte": "Correction : la position de Jean-Luc Mélenchon sur la priorité nationale (logement social) redevient inconnue, la source citée ne l'énonçait pas explicitement."
+   "texte": "Correction : la position de Jean-Luc Mélenchon sur la priorité nationale (logement social) redevient inconnue, la source citée ne l'énonçait pas explicitement.",
+   "h": "6e8b8509b838364b1f22d260648a704341dc15d552d75d7d458783e29b78d9d1"
   },
   {
    "date": "2026-12-02",
-   "texte": "Première publication : tous les candidats déclarés à ce jour, 25 affirmations, positions sourcées."
+   "texte": "Première publication : tous les candidats déclarés à ce jour, 25 affirmations, positions sourcées.",
+   "h": "95312576474d9ec290a9ec1ec83c690c2b19c100d970d9f22872f1d939b45e88"
   }
  ],
+ "empreinte": "38eb9fcdae6f7a3f4eeb6d2793f5267706f2f0f5c8849030f1b71f08853664e5",
  "themes": [
   {
    "id": "eco",
