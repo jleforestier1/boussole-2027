@@ -13,7 +13,7 @@ data/
 research/
   <candidat>.json ← positions sourcées de chaque candidat (une fiche par candidat)
   questions.md    ← grille de codage utilisée pour la recherche
-build.py         ← vérifie les fiches et assemble site/data.js
+build.py         ← vérifie les fiches et assemble docs/data.js
 ```
 
 ## Mettre à jour les données
