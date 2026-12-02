@@ -1070,6 +1070,7 @@ header.top::before { display: none; }
 @keyframes popIn { from { opacity: 0; transform: translateY(-6px) scale(.98); } }
 .cp-q { width: 100%; font: inherit; padding: 10px 12px; border: 2px solid var(--line); border-radius: 10px; background: var(--paper); color: var(--ink); margin-bottom: 6px; }
 .cp-q:focus { outline: none; box-shadow: 2px 2px 0 var(--line); }
+.cp-list:focus { outline: none; }
 .cp-list { list-style: none; margin: 0; padding: 2px; max-height: 320px; overflow-y: auto; overscroll-behavior: contain; }
 .cp-list li { display: flex; align-items: center; gap: 10px; padding: 7px 8px; border-radius: 10px; cursor: pointer; border: 2px solid transparent; }
 .cp-list li.act { background: var(--chip); border-color: var(--line); }
@@ -2010,11 +2011,15 @@ footer p { max-width: none; }
     const outside = e => { if (!wrap.contains(e.target)) close(false); };
     // Le bloc qui contient la liste passe au premier plan tant qu'elle est ouverte (sinon la carte suivante la couvrirait).
     const host = wrap.parentElement.closest(".hcard, .hres, .hpick, .vsbar, .qqhead") || wrap.parentElement;
+    // Au doigt (téléphone, tablette), on ne place pas le curseur dans la recherche : le clavier ne s'ouvre
+    // que si la personne touche le champ. À la souris ou au clavier, on peut taper tout de suite.
+    let touchOpen = false;
     const open = () => {
       host.classList.add("cp-host");
       pop.hidden = false; btn.setAttribute("aria-expanded", "true"); q.value = "";
       act = Math.max(0, items.findIndex(i => i.v === sel.value)); draw();
-      q.focus({ preventScroll: true }); scrollAct();
+      if (touchOpen) { list.tabIndex = -1; list.focus({ preventScroll: true }); } else q.focus({ preventScroll: true });
+      scrollAct();
       document.addEventListener("pointerdown", outside, true);
     };
     function close(focusBtn = true) {
@@ -2024,8 +2029,10 @@ footer p { max-width: none; }
       if (focusBtn) btn.focus({ preventScroll: true });
     }
     const pick = it => { if (!it) return; sel.value = it.v; paintBtn(); close(); sel.dispatchEvent(new Event("change", { bubbles: true })); };
-    btn.onclick = () => (pop.hidden ? open() : close());
-    btn.onkeydown = e => { if (e.key === "ArrowDown" && pop.hidden) { e.preventDefault(); open(); } };
+    btn.onpointerdown = e => { touchOpen = e.pointerType === "touch" || e.pointerType === "pen"; };
+    btn.onclick = e => { if (e.detail === 0) touchOpen = false; pop.hidden ? open() : close(); };
+    btn.onkeydown = e => { if (e.key === "ArrowDown" && pop.hidden) { e.preventDefault(); touchOpen = false; open(); } };
+    list.onkeydown = e => { if (e.key === "Escape") { e.preventDefault(); close(); } };
     q.oninput = () => { act = 0; draw(); };
     q.onkeydown = e => {
       if (e.key === "ArrowDown") { e.preventDefault(); act = Math.min(shown.length - 1, act + 1); draw(); scrollAct(); }
