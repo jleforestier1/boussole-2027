@@ -13,13 +13,28 @@ ROOT = pathlib.Path(__file__).parent
 QUESTIONS = ROOT / "data" / "questions.json"
 RESEARCH = ROOT / "research"
 JOURNAL = ROOT / "data" / "journal.json"
+PHOTOS = ROOT / "data" / "photos.json"
 OUT = ROOT / "docs" / "data.js"
+
+
+def photo_of(cid: str, ph: dict | None, errors: list) -> dict | None:
+    """Photo libre (Wikimedia Commons) avec ses crédits ; None si le candidat n'en a pas."""
+    if not ph:
+        return None
+    if not (ROOT / "docs" / ph["fichier"]).exists():
+        errors.append(f"photos.json: {cid} fichier manquant {ph['fichier']}")
+        return None
+    for k in ("auteur", "licence", "source"):
+        if not ph.get(k):
+            errors.append(f"photos.json: {cid} crédit incomplet ({k})")
+    return {k: ph.get(k) for k in ("fichier", "auteur", "licence", "source", "pos", "zoom")}
 
 
 def main() -> int:
     q = json.loads(QUESTIONS.read_text(encoding="utf-8"))
     qids = [x["id"] for x in q["questions"]]
     candidats, errors = [], []
+    photos = json.loads(PHOTOS.read_text(encoding="utf-8")) if PHOTOS.exists() else {}
 
     for path in sorted(RESEARCH.glob("*.json")):
         c = json.loads(path.read_text(encoding="utf-8"))
@@ -44,6 +59,7 @@ def main() -> int:
             "parti": c["parti"],
             "programme_url": c.get("programme_url"),
             "statut": c.get("statut"),
+            "photo": photo_of(c["id"], photos.get(c["id"]), errors),
             "positions": {qid: pos[qid] for qid in qids if qid in pos},
         })
         print(f"  + {c['nom']:<28} {connues}/{len(qids)} positions sourcées")

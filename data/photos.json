@@ -1,0 +1,254 @@
+{
+ "arthaud": {
+  "fichier": "img/arthaud.jpg",
+  "auteur": "Kokluts",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Nathalie_Arthaud_(LO)_19-05-2024.jpg",
+  "article": "https://fr.wikipedia.org/wiki/Nathalie_Arthaud",
+  "pos": "50% 30%",
+  "zoom": 1.1
+ },
+ "asselineau": {
+  "fichier": "img/asselineau.jpg",
+  "auteur": "Union Populaire Républicaine",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_ASSELINEAU.jpg",
+  "article": "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_Asselineau",
+  "pos": "50% 28%",
+  "zoom": 1.1
+ },
+ "attal": {
+  "fichier": "img/attal.jpg",
+  "auteur": "Ismail Aissoub",
+  "licence": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gabriel_Attal_2025_(close_crop).jpg",
+  "article": "https://fr.wikipedia.org/wiki/Gabriel_Attal",
+  "pos": "50% 28%",
+  "zoom": 1.05
+ },
+ "batho": {
+  "fichier": "img/batho.jpg",
+  "auteur": "DeuxSevres79",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Delphine_Batho_(cropped-2).png",
+  "article": "https://fr.wikipedia.org/wiki/Delphine_Batho",
+  "pos": "50% 30%",
+  "zoom": 1.05
+ },
+ "becht": {
+  "fichier": "img/becht.jpg",
+  "auteur": "Palácio do Planalto from Brasilia, Brasil",
+  "licence": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Olivier_Becht_2023_(cropped).jpg",
+  "article": "https://fr.wikipedia.org/wiki/Olivier_Becht",
+  "pos": "50% 26%",
+  "zoom": 1.25
+ },
+ "bertrand": {
+  "fichier": "img/bertrand.jpg",
+  "auteur": "Claudio Centonze / European Union, 2025 / EC - Audiovisual Service",
+  "licence": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Xavier_Bertrand_-_2025_(cropped).jpg",
+  "article": "https://fr.wikipedia.org/wiki/Xavier_Bertrand",
+  "pos": "50% 28%",
+  "zoom": 1.1
+ },
+ "bouamrane": {
+  "fichier": "img/bouamrane.jpg",
+  "auteur": "Oumma",
+  "licence": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Karim_Bouamrane_en_2026_(cropped).jpg",
+  "article": "https://fr.wikipedia.org/wiki/Karim_Bouamrane",
+  "pos": "50% 26%",
+  "zoom": 1.25
+ },
+ "branco": {
+  "fichier": "img/branco.jpg",
+  "auteur": "Web Summit",
+  "licence": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2019_-_Centre_Stage_-_Day_2_VJR21625_(49024215596).jpg",
+  "article": "https://fr.wikipedia.org/wiki/Juan_Branco",
+  "pos": "50% 30%",
+  "zoom": 1
+ },
+ "cazeneuve": {
+  "fichier": "img/cazeneuve.jpg",
+  "auteur": "Jérémy Barande",
+  "licence": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bernard_Cazeneuve,_(42399145362)_(cropped).jpg",
+  "article": "https://fr.wikipedia.org/wiki/Bernard_Cazeneuve",
+  "pos": "50% 28%",
+  "zoom": 1.05
+ },
+ "dupontaignan": {
+  "fichier": "img/dupontaignan.jpg",
+  "auteur": "Debout la France",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Nicolas_Dupont-Aignan,_homme_politique_fran%C3%A7ais.jpg",
+  "article": "https://fr.wikipedia.org/wiki/Nicolas_Dupont-Aignan",
+  "pos": "50% 26%",
+  "zoom": 1.25
+ },
+ "durif": {
+  "fichier": "img/durif.jpg",
+  "auteur": "chatzefratz",
+  "licence": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sylvain_Durif,_sur_une_aire_d%27autoroute,_en_2013.png",
+  "article": "https://fr.wikipedia.org/wiki/Sylvain_Durif",
+  "pos": "48% 34%",
+  "zoom": 1.8
+ },
+ "egger": {
+  "fichier": "img/egger.jpg",
+  "auteur": "Thomas Binet",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Clara_Egger.jpg",
+  "article": "https://fr.wikipedia.org/wiki/Clara_Egger",
+  "pos": "50% 28%",
+  "zoom": 1.1
+ },
+ "glucksmann": {
+  "fichier": "img/glucksmann.jpg",
+  "auteur": "European Union 2024 - Source : EP",
+  "licence": "European Parliament",
+  "source": "https://commons.wikimedia.org/wiki/File:1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg",
+  "article": "https://fr.wikipedia.org/wiki/Rapha%C3%ABl_Glucksmann",
+  "pos": "50% 18%",
+  "zoom": 1.4
+ },
+ "kazib": {
+  "fichier": "img/kazib.jpg",
+  "auteur": "PabloMorao27",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Anasse_Kazib,_d%C3%A9cembre_2021.jpg",
+  "article": "https://fr.wikipedia.org/wiki/Anasse_Kazib",
+  "pos": "50% 20%",
+  "zoom": 2.1
+ },
+ "lalanne": {
+  "fichier": "img/lalanne.jpg",
+  "auteur": "Thomas Bresson",
+  "licence": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lalanne_2021_(cropped).jpg",
+  "article": "https://fr.wikipedia.org/wiki/Francis_Lalanne",
+  "pos": "50% 24%",
+  "zoom": 1.2
+ },
+ "lepen": {
+  "fichier": "img/lepen.jpg",
+  "auteur": "Vox España",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_2025_(cropped).jpg",
+  "article": "https://fr.wikipedia.org/wiki/Marine_Le_Pen",
+  "pos": "50% 28%",
+  "zoom": 1.05
+ },
+ "lisnard": {
+  "fichier": "img/lisnard.jpg",
+  "auteur": "Grégor Sauvagère",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:David_Lisnard_en_2026.jpg",
+  "article": "https://fr.wikipedia.org/wiki/David_Lisnard",
+  "pos": "50% 28%",
+  "zoom": 1.1
+ },
+ "melenchon": {
+  "fichier": "img/melenchon.jpg",
+  "auteur": "jlm2017.fr",
+  "licence": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Jean_Luc_M%C3%A9lenchon_en_mai_2026-_55261894422_(cropped).jpg",
+  "article": "https://fr.wikipedia.org/wiki/Jean-Luc_M%C3%A9lenchon",
+  "pos": "50% 24%",
+  "zoom": 1.25
+ },
+ "philippe": {
+  "fichier": "img/philippe.jpg",
+  "auteur": "Wasasaq8",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Edouard_Philippe_3x4_crop.jpg",
+  "article": "https://fr.wikipedia.org/wiki/%C3%89douard_Philippe",
+  "pos": "50% 22%",
+  "zoom": 1.25
+ },
+ "philippot": {
+  "fichier": "img/philippot.jpg",
+  "auteur": "Thomas Bresson",
+  "licence": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2022-04-16_16-49-26_MAM-Paris_02.jpg",
+  "article": "https://fr.wikipedia.org/wiki/Florian_Philippot",
+  "pos": "50% 22%",
+  "zoom": 1.45
+ },
+ "platret": {
+  "fichier": "img/platret.jpg",
+  "auteur": "Jérémy Viger",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:GPlatret.jpg",
+  "article": "https://fr.wikipedia.org/wiki/Gilles_Platret",
+  "pos": "44% 27%",
+  "zoom": 1.9
+ },
+ "polony": {
+  "fichier": "img/polony.jpg",
+  "auteur": "Georges Biard",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Natacha_Polony_Cannes_2015.jpg",
+  "article": "https://fr.wikipedia.org/wiki/Natacha_Polony",
+  "pos": "50% 22%",
+  "zoom": 1.35
+ },
+ "retailleau": {
+  "fichier": "img/retailleau.jpg",
+  "auteur": "Anthonymontardyfr",
+  "licence": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bruno_Retailleau_-_Ministre_de_l%27Int%C3%A9rieur_fran%C3%A7ais_(cropped).jpg",
+  "article": "https://fr.wikipedia.org/wiki/Bruno_Retailleau",
+  "pos": "50% 28%",
+  "zoom": 1.1
+ },
+ "riner": {
+  "fichier": "img/riner.jpg",
+  "auteur": "Georges Biard",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Teddy_Riner_Cannes_2016.jpg",
+  "article": "https://fr.wikipedia.org/wiki/Teddy_Riner",
+  "pos": "50% 22%",
+  "zoom": 1.35
+ },
+ "roussel": {
+  "fichier": "img/roussel.jpg",
+  "auteur": "Zouhair NAKARA",
+  "licence": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Roussel_Fabien_1.jpg",
+  "article": "https://fr.wikipedia.org/wiki/Fabien_Roussel",
+  "pos": "50% 28%",
+  "zoom": 1.1
+ },
+ "tondelier": {
+  "fichier": "img/tondelier.jpg",
+  "auteur": "Selbymay",
+  "licence": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Huma2023MarineTondelier_(cropped).jpg",
+  "article": "https://fr.wikipedia.org/wiki/Marine_Tondelier",
+  "pos": "50% 24%",
+  "zoom": 1.35
+ },
+ "villepin": {
+  "fichier": "img/villepin.jpg",
+  "auteur": "Georges Seguin (Okki)",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_2_cropped.jpg",
+  "article": "https://fr.wikipedia.org/wiki/Dominique_de_Villepin",
+  "pos": "50% 28%",
+  "zoom": 1.1
+ },
+ "zemmour": {
+  "fichier": "img/zemmour.jpg",
+  "auteur": "Anh De France",
+  "licence": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Portrait_d%27%C3%89ric_Zemmour,_avril_2022.jpg",
+  "article": "https://fr.wikipedia.org/wiki/%C3%89ric_Zemmour",
+  "pos": "50% 20%",
+  "zoom": 1.65
+ }
+}

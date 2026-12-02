@@ -145,11 +145,11 @@ p { margin: 0 0 14px; max-width: 38rem; }
   position: relative; min-height: 18rem; display: flex; flex-direction: column; overflow: hidden;
   user-select: none; -webkit-user-select: none;
 }
-.card .band { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 22px; background: color-mix(in srgb, var(--tc) 15%, var(--sheet)); color: var(--ink); font-weight: 700; font-size: .95rem; }
-.card .band .tn { display: inline-flex; align-items: center; gap: 10px; }
-.card .band .tn .ico { color: var(--tc); }
-.card .band .prio { background: var(--tc); color: #fff; border-radius: 999px; padding: 1px 9px; font-size: .78rem; margin-left: 4px; }
-.card .band .count { font-variant-numeric: tabular-nums; color: var(--graphite); font-weight: 500; }
+.band { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 22px; background: color-mix(in srgb, var(--tc) 15%, var(--sheet)); color: var(--ink); font-weight: 700; font-size: .95rem; }
+.band .tn { display: inline-flex; align-items: center; gap: 10px; }
+.band .tn .ico { color: var(--tc); }
+.band .prio { background: var(--tc); color: #fff; border-radius: 999px; padding: 1px 9px; font-size: .78rem; margin-left: 4px; }
+.band .count { font-variant-numeric: tabular-nums; color: var(--graphite); font-weight: 500; }
 .card .body { padding: 24px 24px 22px; display: flex; flex-direction: column; flex: 1; }
 .deck .ghost-card { position: absolute; inset: 0; border-radius: 24px; background: color-mix(in srgb, var(--tc) 22%, var(--sheet)); box-shadow: var(--shadow); }
 .deck .g1 { transform: translateY(12px) scale(.96); opacity: .9; }
@@ -220,7 +220,8 @@ p { margin: 0 0 14px; max-width: 38rem; }
 .verdict.shown { opacity: 1; transform: none; }
 .verdict::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 8px; background: linear-gradient(90deg, var(--c-eco) 0 16.66%, var(--c-immi) 0 33.33%, var(--c-eco_logie) 0 50%, var(--c-monde) 0 66.66%, var(--c-instit) 0 83.33%, var(--c-societe) 0); }
 .verdict .lab { color: var(--graphite); font-size: 1rem; margin-bottom: 16px; }
-.lead-row { display: flex; align-items: center; gap: 18px; }
+.lead-row { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 18px; }
+.lead-row .linkbtn, .verdict .grp .linkbtn { margin-top: 6px; font-size: .9rem; }
 .lead-row .who { font-family: var(--display); font-size: clamp(2rem, 6.5vw, 3.2rem); line-height: 1; font-weight: 800; letter-spacing: -0.035em; }
 .lead-row .party { color: var(--graphite); margin: 8px 0 0; }
 .gauge { position: relative; width: 116px; height: 116px; flex: none; }
@@ -232,15 +233,21 @@ p { margin: 0 0 14px; max-width: 38rem; }
 .gauge.sm { width: 66px; height: 66px; }
 .gauge.sm .trk, .gauge.sm .val { stroke-width: 9; }
 .gauge.sm .num { font-size: 1.05rem; }
-@media (max-width: 480px) { .lead-row { flex-direction: column; align-items: flex-start; } }
+@media (max-width: 520px) { .lead-row { grid-template-columns: auto 1fr; } .lead-row .lw { grid-column: 1 / -1; grid-row: 2; } .lead-row .gauge { justify-self: end; } }
 .verdict .grp { list-style: none; padding: 0; margin: 0; }
 .verdict .grp li { display: flex; align-items: center; gap: 14px; padding: 12px 0; border-top: 1px solid var(--rule); }
 .verdict .grp li:first-child { border-top: 0; padding-top: 0; }
 .verdict .grp .nm { flex: 1; min-width: 0; }
 .verdict .grp b { font-family: var(--display); font-size: clamp(1.25rem, 4vw, 1.6rem); letter-spacing: -0.02em; display: block; line-height: 1.15; }
 .verdict .grp .small { display: block; }
-.avatar { width: 46px; height: 46px; border-radius: 50%; background: var(--chip); color: var(--ink); display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 1rem; flex: none; letter-spacing: -0.02em; }
+.verdict .grp .linkbtn { padding: 0; }
+@media (max-width: 420px) { .verdict .grp .avatar.lg { width: 56px; height: 56px; } }
+/* Portraits : tous en noir et blanc, même cercle, même taille (aucune couleur ne doit évoquer un parti). */
+.avatar { width: 46px; height: 46px; border-radius: 50%; background: var(--chip); color: var(--graphite); display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 1rem; flex: none; letter-spacing: -0.02em; overflow: hidden; position: relative; }
+.avatar img { width: 100%; height: 100%; object-fit: cover; display: block; filter: grayscale(1) contrast(1.06); }
 .avatar.lg { width: 76px; height: 76px; font-size: 1.6rem; }
+.avatar.xl { width: 96px; height: 96px; font-size: 2rem; }
+.avatar.xxl { width: 136px; height: 136px; font-size: 2.8rem; }
 @media (prefers-reduced-motion: reduce) { .verdict { transition: none; } .counting .slip { animation: none; } .gauge .val { transition: none; } }
 
 .confetti { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
@@ -322,6 +329,130 @@ p { margin: 0 0 14px; max-width: 38rem; }
 .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%) translateY(20px); background: var(--ink); color: var(--paper); padding: 11px 20px; border-radius: 999px; font-size: .95rem; font-weight: 700; opacity: 0; transition: all .25s; pointer-events: none; z-index: 10; }
 .toast.on { opacity: 1; transform: translateX(-50%); }
 
+/* ---------- Navigation ---------- */
+.nav { display: flex; gap: 18px; align-items: center; white-space: nowrap; }
+.brand { white-space: nowrap; }
+.narrow { display: none; }
+@media (max-width: 400px) { .wide { display: none; } .narrow { display: inline; } .nav { gap: 14px; } .nav .linkbtn { font-size: .9rem; } }
+.back { margin: 0 0 20px; display: inline-flex; align-items: center; gap: 6px; text-decoration: none; font-weight: 700; color: var(--graphite); }
+.back:hover { color: var(--ink); }
+
+/* ---------- Accueil : trombinoscope ---------- */
+.faces { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin: 30px 0 0; background: var(--sheet); border: 0; border-radius: 22px; padding: 14px 20px 14px 14px; box-shadow: var(--shadow); text-align: left; max-width: 40rem; width: 100%; transition: transform .15s ease; }
+.faces:hover { transform: translateY(-2px); }
+.faces .stack { display: flex; flex: none; }
+.faces .stack .avatar { width: 44px; height: 44px; margin-left: -13px; box-shadow: 0 0 0 3px var(--sheet); font-size: .8rem; }
+.faces .stack .avatar:first-child { margin-left: 0; }
+.faces .ft { flex: 1; min-width: 12rem; }
+.faces b { display: block; font-family: var(--display); font-size: 1.12rem; }
+.faces .ft span { color: var(--graphite); font-size: .92rem; }
+@media (prefers-reduced-motion: reduce) { .faces, .faces:hover { transition: none; transform: none; } }
+
+/* ---------- Les candidats ---------- */
+.ctools { display: flex; gap: 10px; flex-wrap: wrap; margin: 22px 0 18px; }
+.search { flex: 1; min-width: 13rem; font: inherit; padding: 12px 18px; border-radius: 999px; border: 2px solid var(--rule); background: var(--sheet); color: var(--ink); }
+.search:focus { outline: none; border-color: var(--ink); }
+.cgrid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); gap: 12px; }
+.ccard { width: 100%; height: 100%; background: var(--sheet); border: 0; border-radius: 22px; box-shadow: var(--shadow); padding: 20px 14px 16px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 3px; transition: transform .15s ease; }
+.ccard:hover { transform: translateY(-3px); }
+.ccard .avatar { margin-bottom: 10px; }
+.ccard b { font-family: var(--display); font-size: 1.1rem; line-height: 1.15; letter-spacing: -0.01em; }
+.ccard .p { color: var(--graphite); font-size: .85rem; line-height: 1.3; }
+.ccard .meter { margin-top: auto; padding-top: 12px; width: 100%; font-size: .78rem; color: var(--mute); }
+.meter i { display: block; height: 5px; border-radius: 9px; background: var(--chip); margin-top: 5px; overflow: hidden; }
+.meter i::before { content: ""; display: block; height: 100%; width: var(--w); background: var(--graphite); border-radius: 9px; }
+.ccard .match { margin-top: 6px; font-weight: 800; font-size: .88rem; background: var(--paper); border-radius: 999px; padding: 2px 10px; }
+.empty { color: var(--graphite); padding: 20px 0; }
+@media (prefers-reduced-motion: reduce) { .ccard, .ccard:hover { transition: none; transform: none; } }
+
+/* ---------- Fiche candidat ---------- */
+.chero { display: flex; gap: 24px; align-items: center; }
+.chero h1 { margin: 0 0 6px; font-size: clamp(2.1rem, 6.5vw, 3.3rem); }
+.chero .party { color: var(--graphite); margin: 0; font-size: 1.1rem; }
+.facts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.pill { background: var(--sheet); border-radius: 999px; padding: 6px 13px; font-size: .86rem; font-weight: 700; box-shadow: var(--shadow); text-decoration: none; }
+a.pill:hover { box-shadow: var(--shadow-lg); }
+.gwrap { margin-left: auto; display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: .85rem; color: var(--graphite); font-weight: 700; white-space: nowrap; }
+.credit { font-size: .78rem; color: var(--mute); margin: 12px 0 0; max-width: none; }
+.credit a { color: inherit; }
+.cstatut { margin: 18px 0 0; background: color-mix(in srgb, var(--c-eco) 16%, var(--sheet)); border-radius: 14px; padding: 10px 14px; font-size: .95rem; }
+@media (max-width: 600px) { .chero { flex-direction: column; align-items: flex-start; gap: 16px; } .gwrap { margin-left: 0; flex-direction: row; gap: 12px; } }
+.vsbar { margin: 28px 0 0; background: var(--sheet); border-radius: 22px; padding: 16px 18px; box-shadow: var(--shadow); display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+.vsbar label { font-weight: 800; font-family: var(--display); font-size: 1.1rem; }
+.select { font: inherit; padding: 10px 14px; border-radius: 14px; border: 2px solid var(--rule); background: var(--paper); color: var(--ink); max-width: 100%; min-width: 0; }
+.select:focus { outline: none; border-color: var(--ink); }
+.vsres { width: 100%; margin: 4px 0 0; font-size: .98rem; }
+.vsres b { font-family: var(--display); font-size: 1.25rem; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: .88rem; color: var(--graphite); margin: 18px 0 0; }
+.legend > span { display: inline-flex; align-items: center; gap: 8px; }
+.tsec { --c: var(--mute); }
+.tsec h2 { display: flex; align-items: center; gap: 12px; margin: 40px 0 12px; font-size: 1.4rem; }
+.tsec h2 .ti { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; color: var(--c); background: color-mix(in srgb, var(--c) 16%, var(--sheet)); }
+.plist { list-style: none; margin: 0; background: var(--sheet); border-radius: 22px; box-shadow: var(--shadow); padding: 4px 20px; border-top: 6px solid var(--c); }
+.plist > li { padding: 18px 0 16px; border-bottom: 1px solid var(--rule); }
+.plist > li:last-child { border-bottom: 0; }
+.plist .st { font-weight: 700; margin: 0 0 4px; max-width: none; }
+.pv { font-size: .9rem; color: var(--graphite); margin: 8px 0 0; max-width: none; }
+.pv b { color: var(--ink); }
+.unknown { margin-top: 26px; }
+.unknown summary { cursor: pointer; font-weight: 700; color: var(--graphite); }
+.unknown ul { margin: 10px 0 0; padding-left: 1.2em; color: var(--graphite); font-size: .93rem; }
+
+/* Échelle à 5 crans avec les portraits placés dessus */
+.track { position: relative; display: grid; grid-template-columns: repeat(5, 1fr); align-items: center; height: 46px; margin: 10px 0 0; }
+.track::before { content: ""; position: absolute; left: 10%; right: 10%; top: 50%; height: 4px; margin-top: -2px; border-radius: 4px; background: var(--chip); }
+.slot { position: relative; display: flex; justify-content: center; align-items: center; height: 100%; }
+.slot::before { content: ""; position: absolute; width: 12px; height: 12px; border-radius: 50%; background: var(--sheet); box-shadow: inset 0 0 0 3px var(--rule); left: 50%; top: 50%; margin: -6px 0 0 -6px; }
+.mk { position: relative; width: 34px; height: 34px; margin: 0 -7px; border-radius: 50%; box-shadow: 0 0 0 3px var(--sheet); font-size: .72rem; }
+.mk.a { box-shadow: 0 0 0 3px var(--sheet), 0 0 0 5.5px var(--ink); }
+.mk.b { box-shadow: 0 0 0 3px var(--sheet); outline: 2.5px dashed var(--ink); outline-offset: 2.5px; }
+.mk.you { display: grid; place-items: center; background: var(--ink); color: var(--paper); box-shadow: 0 0 0 3px var(--sheet), 0 0 0 5.5px var(--tc, var(--ink)); font-family: var(--display); font-weight: 800; font-size: .66rem; letter-spacing: 0; }
+.tlabels { display: flex; justify-content: space-between; font-size: .74rem; color: var(--mute); margin-top: 2px; }
+.legend .mk { margin: 0 2px 0 4px; width: 30px; height: 30px; font-size: .56rem; }
+
+/* ---------- Qui pense quoi ? ---------- */
+.qqhead { display: flex; align-items: center; gap: 10px; margin: 22px 0 14px; }
+.qqhead .select { flex: 1; }
+.rbtn { width: 46px; height: 46px; flex: none; border-radius: 50%; border: 0; background: var(--sheet); box-shadow: var(--shadow); display: grid; place-items: center; font-size: 1.4rem; font-weight: 800; }
+.rbtn:disabled { opacity: .35; cursor: default; }
+.qqcard { background: var(--sheet); border-radius: 26px; box-shadow: var(--shadow-lg); overflow: hidden; }
+.qqcard .qqst { font-family: var(--display); font-size: clamp(1.35rem, 3.8vw, 1.9rem); line-height: 1.15; letter-spacing: -0.02em; font-weight: 700; margin: 0; padding: 22px 22px 18px; max-width: none; }
+.qqrows { list-style: none; margin: 0; padding: 0; }
+.qqrows > li { display: grid; grid-template-columns: 10rem 1fr; gap: 12px; padding: 14px 22px; border-top: 1px solid var(--rule); align-items: start; }
+.qqrows > li.me { background: color-mix(in srgb, var(--tc) 11%, var(--sheet)); }
+.rl { font-weight: 800; font-size: .93rem; display: flex; align-items: flex-start; gap: 9px; line-height: 1.2; padding-top: 7px; }
+.rl .dotbox { width: 18px; height: 18px; display: grid; place-items: center; flex: none; }
+.rl .rt { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; padding-top: 1px; }
+.you { display: inline-flex; background: var(--ink); color: var(--paper); border-radius: 999px; padding: 2px 9px; font-size: .74rem; font-weight: 800; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; min-height: 34px; align-items: center; }
+.pchip { display: inline-flex; align-items: center; gap: 7px; background: var(--paper); border: 0; border-radius: 999px; padding: 3px 12px 3px 3px; font-size: .88rem; font-weight: 700; }
+.pchip:hover { background: var(--chip); }
+.pchip .avatar { width: 28px; height: 28px; font-size: .62rem; }
+.chips .none { color: var(--mute); font-size: .88rem; }
+.qqfoot { padding: 14px 22px 18px; border-top: 1px solid var(--rule); font-size: .9rem; color: var(--graphite); }
+.qqfoot details summary { cursor: pointer; font-weight: 700; }
+.qqfoot .chips { margin-top: 10px; }
+@media (max-width: 600px) { .qqrows > li { grid-template-columns: 1fr; gap: 8px; padding: 14px 16px; } .rl { padding-top: 0; } .rl .rt { flex-direction: row; align-items: center; gap: 8px; } .qqcard .qqst { padding: 20px 16px 16px; } .qqfoot { padding: 14px 16px 18px; } }
+
+/* ---------- Résultats : pour aller plus loin ---------- */
+.explore { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
+@media (max-width: 600px) { .explore { grid-template-columns: 1fr; } }
+.xcard { text-align: left; background: var(--sheet); border: 0; border-radius: 22px; box-shadow: var(--shadow); padding: 18px; display: flex; gap: 14px; align-items: flex-start; transition: transform .15s ease; }
+.xcard:hover { transform: translateY(-2px); }
+.xcard .pi { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; flex: none; color: var(--c); background: color-mix(in srgb, var(--c) 16%, var(--sheet)); }
+.xcard b { display: block; font-family: var(--display); font-size: 1.15rem; margin-bottom: 2px; }
+.xcard span.t { color: var(--graphite); font-size: .93rem; }
+.fiche-link { margin: 0 0 14px; }
+.themes-res .twl .avatar { width: 32px; height: 32px; font-size: .62rem; margin-right: 9px; }
+.themes-res .twl { display: flex; flex-direction: column; gap: 6px; margin-bottom: 6px; }
+.themes-res .twl span { display: flex; align-items: center; font-family: var(--display); font-weight: 800; font-size: 1.08rem; line-height: 1.15; }
+@media (prefers-reduced-motion: reduce) { .xcard, .xcard:hover { transition: none; transform: none; } }
+
+.credits { margin-top: 10px; }
+.credits summary { cursor: pointer; font-weight: 700; }
+.credits ul { list-style: none; padding: 0; margin: 10px 0 0; font-size: .86rem; color: var(--graphite); max-width: none; }
+.credits li { padding: 5px 0; border-bottom: 1px solid var(--rule); }
+
 /* ---------- Méthode ---------- */
 .method h2:first-of-type { margin-top: 36px; }
 .method ul { padding-left: 1.2em; max-width: 38rem; }
@@ -351,7 +482,10 @@ footer p { max-width: none; }
       <span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 5.5 14.4 12 12 18.5 9.6 12Z" fill="currentColor"/></svg></span>
       Boussole 2027
     </a>
-    <button class="linkbtn" id="toMethod">Méthode et sources</button>
+    <nav class="nav" aria-label="Menu">
+      <button class="linkbtn" id="toCands"><span class="wide">Les candidats</span><span class="narrow">Candidats</span></button>
+      <button class="linkbtn" id="toMethod">Méthode</button>
+    </nav>
   </header>
 
   <!-- ACCUEIL -->
@@ -364,6 +498,7 @@ footer p { max-width: none; }
       <button class="btn" id="start">Commencer</button>
       <button class="btn ghost" id="resume" hidden>Reprendre où j'en étais</button>
     </div>
+    <button class="faces" id="facesBtn"><span class="stack" id="faceStack" aria-hidden="true"></span><span class="ft"><b id="facesTitle">Tous les candidats déclarés</b><span>Leurs positions sur chaque sujet, avec la source, et un face-à-face entre deux d'entre eux.</span></span></button>
     <ul class="promises">
       <li style="--c:var(--c-monde)"><span class="pi"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M7 7l-3 7a3 3 0 0 0 6 0zM17 7l-3 7a3 3 0 0 0 6 0z"/></svg></span><b>Indépendant</b><span>Aucun lien avec un parti ou un candidat. Tous sont traités selon les mêmes règles, publiées dans la méthode.</span></li>
       <li style="--c:var(--c-eco_logie)"><span class="pi"><svg class="ico" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 14l2.5 2.5L16 11"/></svg></span><b>Sourcé</b><span>Chaque position renvoie à un programme ou une déclaration publique. Sans source, la question ne compte pas.</span></li>
@@ -426,6 +561,12 @@ footer p { max-width: none; }
     <p class="small">Ouvrez un candidat pour voir ce qui vous rapproche, ce qui vous sépare, et chaque source.</p>
     <ol class="ranking" id="ranking"></ol>
 
+    <h2>Pour aller plus loin</h2>
+    <div class="explore">
+      <button class="xcard" id="toQQ2" style="--c:var(--c-monde)"><span class="pi"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="currentColor"/><circle cx="15" cy="12" r="2" fill="currentColor"/><circle cx="10" cy="18" r="2" fill="currentColor"/></svg></span><span><b>Qui pense quoi ?</b><span class="t">Affirmation par affirmation, où se place chaque candidat par rapport à vous.</span></span></button>
+      <button class="xcard" id="toCands2" style="--c:var(--c-societe)"><span class="pi"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.6"/><path d="M17 14.5c2.4 0 4 1.5 4.6 4"/></svg></span><span><b>Fiches et face-à-face</b><span class="t">Toutes les positions sourcées de chaque candidat, et deux candidats comparés côte à côte.</span></span></button>
+    </div>
+
     <div id="themeSec">
       <h2>Thème par thème</h2>
       <p class="small">Le candidat le plus proche de vous sur chaque thème. Seuls les thèmes où vous avez répondu à au moins 3 affirmations sont affichés.</p>
@@ -443,6 +584,40 @@ footer p { max-width: none; }
       <button class="btn ghost sm" id="edit">Modifier mes réponses</button>
       <button class="btn ghost sm" id="restart">Recommencer à zéro</button>
     </div>
+  </section>
+
+  <!-- LES CANDIDATS -->
+  <section class="view" id="v-cands" aria-labelledby="t-cands">
+    <h1 id="t-cands">Les candidats</h1>
+    <p class="lead" id="candsLead"></p>
+    <div class="ctools">
+      <input class="search" id="cSearch" type="search" placeholder="Rechercher un nom ou un parti" aria-label="Rechercher un candidat">
+      <button class="btn sm ghost" id="toQQ">Qui pense quoi ?</button>
+    </div>
+    <ul class="cgrid" id="cGrid"></ul>
+    <p class="small" style="margin-top:18px">Ordre tiré au hasard à chaque visite. Photos : image de l'article Wikipédia de chaque candidat, sous licence libre ; à défaut, ses initiales.</p>
+  </section>
+
+  <!-- FICHE CANDIDAT -->
+  <section class="view" id="v-cand" aria-labelledby="t-cand">
+    <a class="back" href="#" data-back>‹ Retour</a>
+    <div id="candBody"></div>
+  </section>
+
+  <!-- QUI PENSE QUOI -->
+  <section class="view" id="v-qq" aria-labelledby="t-qq">
+    <a class="back" href="#" data-back>‹ Retour</a>
+    <h1 id="t-qq">Qui pense quoi ?</h1>
+    <p class="lead">Pour chaque affirmation, la position de chaque candidat d'après ses sources. Touchez un nom pour ouvrir sa fiche.</p>
+    <div class="filter" id="qqFilter" role="group" aria-label="Candidats affichés" hidden>
+      <button class="chip" data-f="all">Tous les candidats</button><button class="chip" data-f="top">Mes 8 plus proches</button>
+    </div>
+    <div class="qqhead">
+      <button class="rbtn" id="qqPrev" aria-label="Affirmation précédente">‹</button>
+      <select class="select" id="qqSel" aria-label="Choisir une affirmation"></select>
+      <button class="rbtn" id="qqNext" aria-label="Affirmation suivante">›</button>
+    </div>
+    <article class="qqcard" id="qqCard" aria-live="polite"></article>
   </section>
 
   <!-- MÉTHODE -->
@@ -469,9 +644,13 @@ footer p { max-width: none; }
       <li>Les 25 affirmations portent sur des propositions concrètes qui distinguent les candidats.</li>
       <li>Elles sont formulées tantôt dans un sens, tantôt dans l'autre, pour qu'être souvent « d'accord » ne favorise aucun camp.</li>
       <li>L'ordre des thèmes et des questions est tiré au hasard pour chaque personne.</li>
-      <li>Les couleurs du site désignent uniquement les thèmes, jamais un parti ni un candidat. Tous les candidats sont affichés de la même façon, sans photo ni logo.</li>
+      <li>Les couleurs du site désignent uniquement les thèmes, jamais un parti ni un candidat. Aucun logo de parti n'est affiché.</li>
     </ul>
     <div class="palette-note" id="paletteNote"></div>
+
+    <h2>Les photos</h2>
+    <p>Une seule règle pour tous : la photo est celle que Wikipédia a choisie pour l'article du candidat, hébergée sur Wikimedia Commons, qui n'accepte que des images sous licence libre. Un candidat sans article Wikipédia illustré est représenté par ses initiales. Toutes les photos sont affichées en noir et blanc, dans le même cercle et à la même taille, pour qu'aucune couleur n'évoque un parti.</p>
+    <details class="credits"><summary>Crédits des photos</summary><ul id="photoCredits"></ul></details>
 
     <h2>Comment le score est calculé</h2>
     <div class="formula">
@@ -483,7 +662,7 @@ footer p { max-width: none; }
     <p>Un candidat est présenté seul s'il dépasse 60 %, devance le suivant d'au moins 8 points, et si ses positions sont connues sur au moins 60 % de vos réponses. Sinon, les candidats à moins de 8 points du premier sont présentés ensemble : en dessous de cet écart, la différence ne veut pas dire grand-chose.</p>
 
     <h2>Vos données</h2>
-    <p>Aucune réponse n'est envoyée sur un serveur. Elles sont gardées dans votre navigateur pour vous permettre de reprendre plus tard ; « Recommencer à zéro » les efface. La seule ressource externe est la police de caractères, chargée depuis Google Fonts.</p>
+    <p>Aucune réponse n'est envoyée sur un serveur. Elles sont gardées dans votre navigateur pour vous permettre de reprendre plus tard ; « Recommencer à zéro » les efface. La seule ressource externe est la police de caractères, chargée depuis Google Fonts. Les photos sont copiées sur ce site : les consulter ne contacte aucun autre serveur.</p>
 
     <h2>Une erreur ?</h2>
     <p>Si une position vous semble mal reportée, signalez-la avec la source correcte : elle sera vérifiée et corrigée selon les mêmes règles pour tous.</p>
@@ -491,7 +670,7 @@ footer p { max-width: none; }
     <p>Les données sont vérifiées deux fois par jour : nouvelles candidatures, retraits, nouvelles positions publiées. Chaque modification est publiée ici et dans l'historique public du code source.</p>
     <p class="small">Dernière mise à jour : <span id="majDate"></span>.</p>
     <ul class="journal" id="journal"></ul>
-    <div class="actions"><button class="btn ghost" id="backFromMethod">Retour</button></div>
+    <div class="actions"><button class="btn ghost" data-back>Retour</button></div>
   </section>
 
   <footer>
@@ -520,7 +699,14 @@ footer p { max-width: none; }
   const tColor = id => `var(--c-${id}, var(--mute))`;
   const tIcon = (id, extra = "") => `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" ${extra}>${ICONS[id] || '<circle cx="12" cy="12" r="8"/>'}</svg>`;
   const initials = nom => nom.replace(/^(de|du|le|la)\s+/i, "").split(/[\s-]+/).filter(w => /^[A-ZÀ-ÖØ-Þ]/.test(w)).map(w => w[0]).join("").slice(0, 2) || nom[0];
-  const avatar = (c, cls = "") => `<span class="avatar ${cls}" aria-hidden="true">${esc(initials(c.nom))}</span>`;
+  // Portrait : photo libre (même traitement pour tous) ou, à défaut, initiales.
+  const avatar = (c, cls = "") => {
+    const ph = c.photo;
+    if (!ph || !ph.fichier) return `<span class="avatar ${cls}" aria-hidden="true">${esc(initials(c.nom))}</span>`;
+    const pos = /^[\d.]+% [\d.]+%$/.test(ph.pos || "") ? ph.pos : "50% 28%";
+    const z = Math.min(3, Math.max(1, Number(ph.zoom) || 1));
+    return `<span class="avatar ${cls}" aria-hidden="true"><img src="${esc(ph.fichier)}" alt="" loading="lazy" decoding="async" style="object-position:${pos};transform-origin:${pos};transform:scale(${z})"></span>`;
+  };
   const gauge = (x, cls = "") => {
     const r = 42, C = 2 * Math.PI * r;
     return `<span class="gauge ${cls}"><svg viewBox="0 0 100 100" aria-hidden="true"><circle class="trk" cx="50" cy="50" r="${r}"/><circle class="val" cx="50" cy="50" r="${r}" stroke-dasharray="${C.toFixed(1)}" stroke-dashoffset="${C.toFixed(1)}" data-off="${(C * (1 - x)).toFixed(1)}"/></svg><span class="num">${pct(x)}<small>%</small></span></span>`;
@@ -563,12 +749,37 @@ footer p { max-width: none; }
   let toastT;
   function toast(msg) { $("toast").textContent = msg; $("toast").classList.add("on"); clearTimeout(toastT); toastT = setTimeout(() => $("toast").classList.remove("on"), 2200); }
 
+  // Navigation : chaque écran est une entrée de l'historique, pour que le bouton « retour » du téléphone fonctionne.
   let lastView = "v-intro";
-  function show(id) {
+  const SIDE = ["v-method", "v-cands", "v-cand", "v-qq"];
+  function show(id, extra = {}, fromHistory = false) {
     document.querySelectorAll(".view").forEach(v => v.classList.toggle("on", v.id === id));
-    if (id !== "v-method") lastView = id;
+    if (!SIDE.includes(id)) lastView = id;
+    if (!fromHistory) {
+      const d = ((history.state && history.state.d) || 0) + 1;
+      try { history.pushState({ v: id, d, ...extra }, ""); } catch (e) {}
+    }
     window.scrollTo(0, 0);
   }
+  function goBack() {
+    if (history.state && history.state.d > 0) history.back();
+    else show(lastView);
+  }
+  function route(s) {
+    if (s.v === "v-themes") renderThemes();
+    else if (s.v === "v-q") renderQ();
+    else if (s.v === "v-res") { if (!Object.keys(state.answers).length) s = { v: "v-intro" }; else renderResults("instant"); }
+    else if (s.v === "v-cands") renderCands();
+    else if (s.v === "v-cand") {
+      if (CANDS.some(c => c.id === s.c)) renderCand(s.c);
+      else { s = { v: "v-cands" }; renderCands(); }
+    }
+    else if (s.v === "v-qq") renderQQ(s.qi || 0);
+    show(s.v, {}, true);
+  }
+  window.addEventListener("popstate", e => { if (e.state && e.state.v) route(e.state); });
+  try { history.replaceState({ v: "v-intro", d: 0 }, ""); } catch (e) {}
+  document.addEventListener("click", e => { const b = e.target.closest("[data-back]"); if (b) { e.preventDefault(); goBack(); } });
 
   // ---------- Partage : réponses encodées dans le lien ----------
   const ENC = { 2: "a", 1: "b", 0: "c", "-1": "d", "-2": "e" };
@@ -581,12 +792,14 @@ footer p { max-width: none; }
   }
   const params = new URLSearchParams(location.hash.slice(1));
   const incomingFriend = decode(params.get("r"));
-  if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+  if (location.hash) history.replaceState({ v: "v-intro", d: 0 }, "", location.pathname + location.search);
   window.addEventListener("hashchange", () => { if (/[#&]r=/.test(location.hash)) location.reload(); });
 
   // ---------- Accueil ----------
   $("fan").innerHTML = D.themes.map((t, i) => `<span class="fc" style="--i:${i};--c:${tColor(t.id)}">${tIcon(t.id)}</span>`).join("");
   $("paletteNote").innerHTML = D.themes.map(t => `<span style="--c:${tColor(t.id)}"><i></i>${esc(t.nom)}</span>`).join("");
+  $("faceStack").innerHTML = CANDS.slice(0, 9).map(c => avatar(c)).join("");
+  $("facesTitle").textContent = `Les ${CANDS.length} candidats déclarés`;
   const saved = load();
   if (saved) state = saved;
   if (incomingFriend) { state.friend = incomingFriend; save(); $("friendBanner").hidden = false; }
@@ -773,12 +986,13 @@ footer p { max-width: none; }
     if (L.clear) {
       const a = res[0], b = res[1];
       V.innerHTML = `<p class="lab">Le candidat le plus proche de vos idées</p>
-        <div class="lead-row">${gauge(a.score)}<div><div class="who">${esc(a.c.nom)}</div>
-        <p class="party">${esc(a.c.parti)}${b ? `. ${pct(a.score) - pct(b.score)} points devant ${esc(b.c.nom)}.` : ""}</p></div></div>`;
+        <div class="lead-row">${avatar(a.c, "xl")}<div class="lw"><div class="who">${esc(a.c.nom)}</div>
+        <p class="party">${esc(a.c.parti)}${b ? `. ${pct(a.score) - pct(b.score)} points devant ${esc(b.c.nom)}.` : ""}</p>
+        <button class="linkbtn" data-cand="${esc(a.c.id)}">Voir sa fiche et ses sources</button></div>${gauge(a.score)}</div>`;
     } else {
       const g = L.group;
       V.innerHTML = `<p class="lab">${g.length > 1 ? `Au coude-à-coude : ${g.length} candidats sont proches de vos idées, avec moins de 8 points d'écart` : "Le candidat le plus proche de vos idées, sans se détacher nettement"}</p>
-        <ul class="grp">${g.map(r => `<li>${avatar(r.c)}<span class="nm"><b>${esc(r.c.nom)}</b><span class="small">${esc(r.c.parti)}</span></span>${gauge(r.score, "sm")}</li>`).join("")}</ul>`;
+        <ul class="grp">${g.map(r => `<li>${avatar(r.c, "lg")}<span class="nm"><b>${esc(r.c.nom)}</b><span class="small">${esc(r.c.parti)}</span><button class="linkbtn" data-cand="${esc(r.c.id)}">Voir sa fiche</button></span>${gauge(r.score, "sm")}</li>`).join("")}</ul>`;
     }
     if (reveal) V.insertAdjacentHTML("beforeend", `<div class="confetti" aria-hidden="true">${Array.from({ length: 36 }, (_, i) => `<i style="--c:${tColor(D.themes[i % D.themes.length].id)};--x:${Math.round(Math.random() * 100)}%;--d:${1150 + Math.round(Math.random() * 500)}ms;--r:${Math.round(Math.random() * 720 - 360)}deg"></i>`).join("")}</div>`);
     if (!state.boost.length) { state.tieIds = !L.clear && L.group.length > 1 ? L.group.slice(0, 3).map(r => r.c.id) : null; save(); }
@@ -901,7 +1115,7 @@ footer p { max-width: none; }
       ? `Tous deux : ${USER_LABEL[state.answers[x.q.id]].toLowerCase()}`
       : `Vous : ${USER_LABEL[state.answers[x.q.id]].toLowerCase()} ; ${c.nom} : ${CAND_LABEL[c.positions[x.q.id].v].toLowerCase()}`;
     const li = arr => arr.length ? `<ul>${arr.map(x => `<li>${esc(x.q.texte)} <i>(${esc(stance(x))})</i></li>`).join("")}</ul>` : `<p class="small" style="margin:0">Aucun sujet.</p>`;
-    el.innerHTML = `<div class="sumgrid">
+    el.innerHTML = `<p class="fiche-link"><button class="btn sm ghost" data-cand="${esc(c.id)}">Fiche complète de ${esc(c.nom)}</button></p><div class="sumgrid">
         <div><h4>Ce qui vous rapproche</h4>${li(close)}</div>
         <div><h4>Ce qui vous sépare</h4>${li(far)}</div>
       </div>
@@ -921,7 +1135,7 @@ footer p { max-width: none; }
       const ok = res.filter(r => r.cover >= COVER_MIN);
       if (!ok.length) return null;
       const best = ok.filter(r => pct(r.score) === pct(ok[0].score));
-      return `<li style="--c:${tColor(t.id)}"><span class="th">${tIcon(t.id)}${esc(t.nom)}</span><span class="tw">${best.map(r => esc(r.c.nom)).join(", ")}</span><span class="tp">${pct(ok[0].score)} %</span> <span class="tsub">sur ${nAnswered} réponses</span></li>`;
+      return `<li style="--c:${tColor(t.id)}"><span class="th">${tIcon(t.id)}${esc(t.nom)}</span><span class="twl">${best.map(r => `<span>${avatar(r.c)}${esc(r.c.nom)}</span>`).join("")}</span><span class="tp">${pct(ok[0].score)} %</span> <span class="tsub">sur ${nAnswered} réponses</span></li>`;
     }).filter(Boolean);
     $("themeSec").hidden = !items.length;
     $("themeRes").innerHTML = items.join("");
@@ -946,46 +1160,223 @@ footer p { max-width: none; }
     $("forgetFriend").onclick = () => { state.friend = null; save(); $("friendRes").innerHTML = ""; };
   }
 
+  // ---------- Les candidats ----------
+  const nKnown = c => Q.filter(q => known(c, q.id)).length;
+  const plural = (n, w) => `${n} ${w}${n > 1 ? "s" : ""}`;
+  function myScores() {
+    if (Q.filter(q => isNum(state.answers[q.id])).length < MIN_ANSWERS) return null;
+    return Object.fromEntries(scoreOn(state.answers, state, Q).res.map(r => [r.c.id, r]));
+  }
+  const norm = s => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  // Liste déroulante : ordre alphabétique du nom de famille (convention neutre).
+  const lastName = n => n.split(" ").slice(1).join(" ").replace(/^(de|du|d')\s*/, "") || n;
+  const BY_NAME = CANDS.slice().sort((a, b) => lastName(a.nom).localeCompare(lastName(b.nom), "fr"));
+  const T_ORDER = shuffle(D.themes);
+  const cardTo = c => `<li><button class="ccard" data-cand="${esc(c.id)}">${avatar(c, "xl")}<b>${esc(c.nom)}</b><span class="p">${esc(c.parti)}</span>`;
+
+  function renderCands() {
+    const sc = myScores();
+    $("candsLead").textContent = `Les ${CANDS.length} personnes qui ont annoncé leur candidature à l'élection présidentielle de 2027. Ouvrez une fiche pour voir chaque position et sa source${sc ? ", et votre accord avec chacun" : ""}.`;
+    const draw = () => {
+      const f = norm($("cSearch").value.trim());
+      const list = CANDS.filter(c => !f || norm(c.nom + " " + c.parti).includes(f));
+      $("cGrid").innerHTML = list.length ? list.map(c => {
+        const n = nKnown(c), r = sc && sc[c.id];
+        return `${cardTo(c)}${r && reliable(r) ? `<span class="match">${pct(r.score)} % d'accord avec vous</span>` : ""}
+          <span class="meter">${plural(n, "position")} sourcée${n > 1 ? "s" : ""} sur ${Q.length}<i style="--w:${Math.round(n / Q.length * 100)}%"></i></span></button></li>`;
+      }).join("") : `<li class="empty">Aucun candidat ne correspond à « ${esc($("cSearch").value)} ».</li>`;
+    };
+    $("cSearch").oninput = draw;
+    draw();
+  }
+
+  // ---------- Fiche candidat et face-à-face ----------
+  let cmpId = "";
+  const youMk = () => `<span class="mk you" aria-hidden="true">Vous</span>`;
+  const track = entries => `<div class="track" aria-hidden="true">${[-2, -1, 0, 1, 2].map(v => `<span class="slot">${entries.filter(e => e.v === v).map(e => e.html).join("")}</span>`).join("")}</div><div class="tlabels" aria-hidden="true"><span>Pas du tout d'accord</span><span>Tout à fait d'accord</span></div>`;
+  function posLine(x, q, named) {
+    if (!known(x, q.id)) return `<p class="pv">${esc(x.nom)} : <b>position inconnue</b> (aucune source trouvée)</p>`;
+    const p = x.positions[q.id], src = safeUrl(p.src);
+    return `<p class="pv">${named ? `${esc(x.nom)} : ` : ""}<b>${esc(CAND_LABEL[p.v])}</b>${p.note ? `. ${esc(p.note)}` : ""}${src ? ` <a href="${esc(src)}" target="_blank" rel="noopener noreferrer">Source</a>` : ""}${p.date ? ` (${esc(p.date)})` : ""}</p>`;
+  }
+  function renderCand(id) {
+    const c = CANDS.find(x => x.id === id);
+    if (!c) return;
+    if (cmpId === id) cmpId = "";
+    const b = CANDS.find(x => x.id === cmpId) || null;
+    const sc = myScores(), r = sc && sc[c.id];
+    const n = nKnown(c), prog = safeUrl(c.programme_url), ph = c.photo;
+    const hasMe = Q.some(q => isNum(state.answers[q.id]));
+    let vs = "";
+    if (b) {
+      const both = Q.filter(q => known(c, q.id) && known(b, q.id));
+      const d = q => Math.abs(c.positions[q.id].v - b.positions[q.id].v);
+      const agree = both.length ? both.reduce((s, q) => s + 1 - d(q) / 4, 0) / both.length : 0;
+      vs = both.length
+        ? `<p class="vsres"><b>${pct(agree)} % d'accord</b> entre ${esc(c.nom)} et ${esc(b.nom)}, sur les ${both.length} affirmations où leurs deux positions sont connues : même position sur ${both.filter(q => d(q) === 0).length}, opposés sur ${both.filter(q => d(q) >= 3).length}.</p>`
+        : `<p class="vsres">Aucune affirmation où les positions des deux candidats sont connues.</p>`;
+    }
+    const opts = BY_NAME.filter(x => x.id !== c.id).map(x => `<option value="${esc(x.id)}"${x.id === cmpId ? " selected" : ""}>${esc(x.nom)}</option>`).join("");
+    const sections = T_ORDER.map(t => {
+      const qs = Q.filter(q => q.theme === t.id && (known(c, q.id) || (b && known(b, q.id))));
+      if (!qs.length) return "";
+      return `<section class="tsec" style="--c:${tColor(t.id)};--tc:${tColor(t.id)}"><h2><span class="ti">${tIcon(t.id)}</span>${esc(t.nom)}</h2><ul class="plist">${qs.map(q => {
+        const u = state.answers[q.id], ent = [];
+        if (known(c, q.id)) ent.push({ v: c.positions[q.id].v, html: avatar(c, "mk a") });
+        if (b && known(b, q.id)) ent.push({ v: b.positions[q.id].v, html: avatar(b, "mk b") });
+        if (isNum(u)) ent.push({ v: u, html: youMk() });
+        return `<li><p class="st">${esc(q.texte)}</p>${track(ent)}${posLine(c, q, !!b)}${b ? posLine(b, q, true) : ""}${isNum(u) ? `<p class="pv">Vous : <b>${esc(USER_LABEL[u])}</b></p>` : ""}</li>`;
+      }).join("")}</ul></section>`;
+    }).join("");
+    const unknownQs = Q.filter(q => !known(c, q.id));
+    $("candBody").innerHTML = `
+      <div class="chero">${avatar(c, "xxl")}<div><h1 id="t-cand">${esc(c.nom)}</h1><p class="party">${esc(c.parti)}</p>
+        <div class="facts"><span class="pill">${plural(n, "position")} sourcée${n > 1 ? "s" : ""} sur ${Q.length}</span>${prog ? `<a class="pill" href="${esc(prog)}" target="_blank" rel="noopener noreferrer">Programme et site officiel</a>` : ""}</div></div>
+        ${r && reliable(r) ? `<div class="gwrap">${gauge(r.score, "sm")}<span>d'accord avec vous</span></div>` : ""}</div>
+      ${c.statut ? `<p class="cstatut">${esc(c.statut)}</p>` : ""}
+      ${ph ? `<p class="credit">Photo : ${esc(ph.auteur)}, ${esc(ph.licence)}, ${safeUrl(ph.source) ? `<a href="${esc(ph.source)}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>` : "Wikimedia Commons"}.</p>` : ""}
+      <div class="vsbar"><label for="vsSel">Face-à-face</label><select class="select" id="vsSel"><option value="">Comparer avec un autre candidat…</option>${opts}</select>${vs}</div>
+      <div class="legend"><span>${avatar(c, "mk a")}${esc(c.nom)}</span>${b ? `<span>${avatar(b, "mk b")}${esc(b.nom)}</span>` : ""}${hasMe ? `<span>${youMk()}Vos réponses</span>` : ""}</div>
+      ${sections || `<p class="empty">Aucune position sourcée pour l'instant. La fiche sera complétée dès qu'une source sera trouvée.</p>`}
+      ${unknownQs.length && n ? `<details class="unknown"><summary>${plural(unknownQs.length, "affirmation")} sans position connue de ${esc(c.nom)}</summary><ul>${unknownQs.map(q => `<li>${esc(q.texte)}</li>`).join("")}</ul></details>` : ""}`;
+    $("vsSel").onchange = e => { cmpId = e.target.value; renderCand(c.id); $("vsSel").focus(); };
+    requestAnimationFrame(() => requestAnimationFrame(() => $("candBody").querySelectorAll(".gauge .val").forEach(x => x.style.strokeDashoffset = x.dataset.off)));
+  }
+
+  // ---------- Qui pense quoi ? ----------
+  let qqFilter = "all", qqIdx = 0;
+  const qqOrder = () => (Array.isArray(state.order) && state.order.length === Q.length ? state.order : Q.map(q => q.id));
+  const keepQi = () => { try { history.replaceState({ ...(history.state || {}), qi: qqIdx }, ""); } catch (e) {} };
+  function renderQQ(i) {
+    const order = qqOrder();
+    qqIdx = Math.max(0, Math.min(order.length - 1, i | 0));
+    const q = QBY[order[qqIdx]];
+    const sc = myScores();
+    const top = sc ? Object.values(sc).filter(reliable).sort((a, b) => b.score - a.score).slice(0, 8).map(r => r.c.id) : null;
+    $("qqFilter").hidden = !top;
+    if (!top) qqFilter = "all";
+    const pool = qqFilter === "top" ? CANDS.filter(c => top.includes(c.id)) : CANDS;
+    const u = state.answers[q.id];
+    $("qqSel").innerHTML = order.map((id, k) => `<option value="${k}"${k === qqIdx ? " selected" : ""}>${k + 1}. ${esc(QBY[id].texte)}</option>`).join("");
+    $("qqPrev").disabled = qqIdx === 0;
+    $("qqNext").disabled = qqIdx === order.length - 1;
+    const chip = c => `<button class="pchip" data-cand="${esc(c.id)}">${avatar(c)}${esc(c.nom)}</button>`;
+    const unk = pool.filter(c => !known(c, q.id));
+    $("qqCard").style.setProperty("--tc", tColor(q.theme));
+    $("qqCard").innerHTML = `<div class="band"><span class="tn">${tIcon(q.theme)}<span>${esc(THEMES[q.theme].nom)}</span></span><span class="count">${qqIdx + 1} / ${order.length}</span></div>
+      <p class="qqst">${esc(q.texte)}</p>
+      <ul class="qqrows">${SCALE.map(s => {
+        const cs = pool.filter(c => known(c, q.id) && c.positions[q.id].v === s.v);
+        return `<li class="${u === s.v ? "me" : ""}"><span class="rl"><span class="dotbox"><span class="dot${s.ring ? " ring" : ""}" style="width:${s.size}px;height:${s.size}px"></span></span><span class="rt">${s.v === 0 ? "Neutre ou nuancé" : esc(s.label)}${u === s.v ? `<span class="you">Vous</span>` : ""}</span></span>
+          <span class="chips">${cs.length ? cs.map(chip).join("") : `<span class="none">Aucun candidat</span>`}</span></li>`;
+      }).join("")}</ul>
+      <div class="qqfoot">${unk.length ? `<details><summary>Position inconnue pour ${plural(unk.length, "candidat")}</summary><span class="chips">${unk.map(chip).join("")}</span></details>` : "Position connue pour tous les candidats affichés."}</div>`;
+    $("qqFilter").querySelectorAll(".chip").forEach(ch => ch.setAttribute("aria-pressed", ch.dataset.f === qqFilter));
+  }
+  $("qqPrev").onclick = () => { renderQQ(qqIdx - 1); keepQi(); };
+  $("qqNext").onclick = () => { renderQQ(qqIdx + 1); keepQi(); };
+  $("qqSel").onchange = e => { renderQQ(Number(e.target.value)); keepQi(); };
+  $("qqFilter").querySelectorAll(".chip").forEach(ch => ch.onclick = () => { qqFilter = ch.dataset.f; renderQQ(qqIdx); });
+  document.addEventListener("keydown", e => {
+    if (!$("v-qq").classList.contains("on") || e.metaKey || e.ctrlKey || e.altKey || e.target.closest("select, input")) return;
+    if (e.key === "ArrowLeft" && qqIdx > 0) $("qqPrev").click();
+    else if (e.key === "ArrowRight") $("qqNext").click();
+  });
+  const openQQ = () => { renderQQ(0); show("v-qq", { qi: 0 }); };
+  const openCands = () => { $("cSearch").value = ""; renderCands(); show("v-cands"); };
+  $("toQQ").onclick = openQQ; $("toQQ2").onclick = openQQ;
+  $("toCands").onclick = openCands; $("toCands2").onclick = openCands; $("facesBtn").onclick = openCands;
+  document.addEventListener("click", e => {
+    const b = e.target.closest("[data-cand]");
+    if (!b) return;
+    e.preventDefault();
+    cmpId = "";
+    renderCand(b.dataset.cand);
+    show("v-cand", { c: b.dataset.cand });
+  });
+
   // ---------- Partage ----------
   $("copyLink").onclick = async () => {
     const url = location.origin + location.pathname + "#r=" + encode(state.answers);
     try { await navigator.clipboard.writeText(url); toast("Lien copié. Envoyez-le à qui vous voulez."); }
     catch (e) { prompt("Copiez ce lien :", url); }
   };
+  // Image de partage : mêmes règles que le site (portraits en noir et blanc, couleurs réservées aux thèmes).
+  const loadImg = src => new Promise(res => { const im = new Image(); im.onload = () => res(im); im.onerror = () => res(null); im.src = src; });
+  async function drawFace(x, c, cx, cy, r) {
+    const S = Math.round(2 * r), oc = document.createElement("canvas"); oc.width = oc.height = S;
+    const o = oc.getContext("2d");
+    const im = c.photo && c.photo.fichier ? await loadImg(c.photo.fichier) : null;
+    if (im) {
+      // Reproduit le cadrage CSS : object-fit cover + object-position + agrandissement autour du même point.
+      const [px, py] = (/^[\d.]+% [\d.]+%$/.test(c.photo.pos || "") ? c.photo.pos : "50% 28%").split(" ").map(v => parseFloat(v) / 100);
+      const z = Math.min(3, Math.max(1, Number(c.photo.zoom) || 1));
+      const k = Math.max(S / im.width, S / im.height), w = im.width * k, h = im.height * k, ox = px * S, oy = py * S;
+      o.drawImage(im, ox + ((S - w) * px - ox) * z, oy + ((S - h) * py - oy) * z, w * z, h * z);
+      try {
+        const d = o.getImageData(0, 0, S, S), a = d.data;
+        for (let i = 0; i < a.length; i += 4) { const g = Math.max(0, Math.min(255, (0.299 * a[i] + 0.587 * a[i + 1] + 0.114 * a[i + 2] - 128) * 1.06 + 128)); a[i] = a[i + 1] = a[i + 2] = g; }
+        o.putImageData(d, 0, 0);
+      } catch (e) {}
+    } else {
+      o.fillStyle = "#ECEAF4"; o.fillRect(0, 0, S, S);
+      o.fillStyle = "#57546B"; o.textAlign = "center"; o.textBaseline = "middle";
+      o.font = `800 ${Math.round(S * 0.36)}px "Bricolage Grotesque", system-ui, sans-serif`;
+      o.fillText(initials(c.nom), S / 2, S / 2 + S * 0.03);
+    }
+    x.save(); x.beginPath(); x.arc(cx, cy, r, 0, Math.PI * 2); x.clip(); x.drawImage(oc, cx - r, cy - r); x.restore();
+  }
   $("dlImg").onclick = async () => {
-    try { await document.fonts.ready; } catch (e) {}
+    try { await Promise.all(['800 80px "Bricolage Grotesque"', '400 30px "Atkinson Hyperlegible Next"', '700 30px "Atkinson Hyperlegible Next"'].map(f => document.fonts.load(f))); } catch (e) {}
     const { res } = scoreOn(state.answers, state, Q);
     const L = leaders(res);
     const W = 1080, H = 1350, cv = document.createElement("canvas"); cv.width = W; cv.height = H;
     const x = cv.getContext("2d");
     const F = (w, s) => `${w} ${s}px "Atkinson Hyperlegible Next", system-ui, sans-serif`;
-    x.fillStyle = "#F4F5F3"; x.fillRect(0, 0, W, H);
-    x.fillStyle = "#1B1E23"; x.font = F(800, 40); x.fillText("Boussole 2027", 80, 120);
-    x.fillStyle = "#555B65"; x.font = F(400, 34);
-    x.fillText(L.clear ? "Le candidat le plus proche de mes idées" : "Les candidats les plus proches de mes idées", 80, 250);
-    let y = 340;
-    x.fillStyle = "#1B1E23";
-    L.group.slice(0, 3).forEach(r => {
-      x.font = F(800, L.clear ? 96 : 68); x.fillText(r.c.nom, 80, y);
-      x.font = F(800, L.clear ? 96 : 68); x.fillStyle = "#8A9099";
-      const p = pct(r.score) + " %"; x.fillText(p, W - 80 - x.measureText(p).width, y); x.fillStyle = "#1B1E23";
-      y += L.clear ? 120 : 92;
-    });
-    y += 30;
-    x.fillStyle = "#DADDE1"; x.fillRect(80, y, W - 160, 2); y += 70;
-    const rows = res.filter(reliable);
-    const fit = Math.max(0, Math.floor((H - 190 - y) / 96));
-    rows.slice(0, Math.min(6, fit)).forEach(r => {
-      x.fillStyle = "#1B1E23"; x.font = F(700, 32); x.fillText(r.c.nom, 80, y);
-      const p = pct(r.score) + " %"; x.fillText(p, W - 80 - x.measureText(p).width, y);
-      x.fillStyle = "#DADDE1"; x.fillRect(80, y + 18, W - 160, 14);
-      x.fillStyle = "#555B65"; x.fillRect(80, y + 18, (W - 160) * r.score, 14);
-      y += 96;
-    });
-    x.fillStyle = "#555B65"; x.font = F(400, 28);
-    x.fillText("Outil indépendant. Ce n'est pas une consigne de vote.", 80, H - 130);
-    x.fillStyle = "#1B1E23"; x.font = F(700, 30);
-    x.fillText("Faites le test : " + (location.host || "boussole 2027"), 80, H - 80);
+    const DF = s => `800 ${s}px "Bricolage Grotesque", system-ui, sans-serif`;
+    const INK = "#1E1B33", GR = "#57546B", RULE = "#E3E1EC";
+    const fitText = (txt, font, size, max) => { let z = size; x.font = font(z); while (x.measureText(txt).width > max && z > 22) { z -= 2; x.font = font(z); } };
+    const right = (txt, xr, y) => x.fillText(txt, xr - x.measureText(txt).width, y);
+    x.fillStyle = "#F4F3F8"; x.fillRect(0, 0, W, H);
+    ["#F4A62A", "#22A196", "#58B555", "#4C7DF0", "#9A67E3", "#F0657A"].forEach((c, i) => { x.fillStyle = c; x.fillRect(i * W / 6, 0, W / 6 + 1, 16); });
+    x.fillStyle = INK; x.font = DF(46); x.fillText("Boussole 2027", 80, 112);
+    x.fillStyle = GR; x.font = F(400, 34);
+    x.fillText(L.clear ? "Le candidat le plus proche de mes idées" : "Les candidats les plus proches de mes idées", 80, 214);
+    let y;
+    const shown = L.group.slice(0, 3);
+    if (L.clear) {
+      const a = shown[0];
+      await drawFace(x, a.c, 210, 410, 130);
+      x.fillStyle = INK; x.font = DF(150); right(pct(a.score) + " %", W - 80, 470);
+      fitText(a.c.nom, DF, 96, W - 160); x.fillText(a.c.nom, 80, 640);
+      x.fillStyle = GR; fitText(a.c.parti, s => F(400, s), 36, W - 160); x.fillText(a.c.parti, 80, 696);
+      y = 770;
+    } else {
+      y = 270;
+      for (const r of shown) {
+        await drawFace(x, r.c, 140, y + 60, 60);
+        x.fillStyle = INK; x.font = DF(64); const p = pct(r.score) + " %"; const pw = x.measureText(p).width; right(p, W - 80, y + 82);
+        fitText(r.c.nom, DF, 60, W - 80 - pw - 40 - 230); x.fillText(r.c.nom, 230, y + 74);
+        x.fillStyle = GR; fitText(r.c.parti, s => F(400, s), 28, W - 80 - pw - 40 - 230); x.fillText(r.c.parti, 230, y + 116);
+        y += 150;
+      }
+      y += 10;
+    }
+    x.fillStyle = RULE; x.fillRect(80, y, W - 160, 3); y += 80;
+    const rows = res.filter(reliable).filter(r => !shown.includes(r));
+    const fit = Math.max(0, Math.floor((H - 200 - y) / 92) + 1);
+    for (const r of rows.slice(0, Math.min(5, fit))) {
+      await drawFace(x, r.c, 108, y - 10, 28);
+      x.fillStyle = INK; x.font = F(700, 32); const p = pct(r.score) + " %"; right(p, W - 80, y);
+      fitText(r.c.nom, s => F(700, s), 32, W - 80 - x.measureText(p).width - 40 - 152); x.fillText(r.c.nom, 152, y);
+      x.fillStyle = RULE; x.fillRect(152, y + 20, W - 232, 12);
+      x.fillStyle = GR; x.fillRect(152, y + 20, (W - 232) * r.score, 12);
+      y += 92;
+    }
+    x.fillStyle = GR; x.font = F(400, 28);
+    x.fillText("Outil indépendant et gratuit. Ce n'est pas une consigne de vote.", 80, H - 130);
+    x.fillStyle = INK; x.font = F(700, 32);
+    x.fillText("Faites le test : " + (location.host || "Boussole 2027"), 80, H - 78);
     const a = document.createElement("a");
     a.download = "boussole-2027.png"; a.href = cv.toDataURL("image/png"); a.click();
   };
@@ -1002,8 +1393,8 @@ footer p { max-width: none; }
     const prog = safeUrl(c.programme_url);
     return `<tr><td>${prog ? `<a href="${esc(prog)}" target="_blank" rel="noopener noreferrer">${esc(c.nom)}</a>` : esc(c.nom)}${c.statut ? `<br><span class="small">${esc(c.statut)}</span>` : ""}</td><td>${esc(c.parti)}</td><td>${n} / ${Q.length}</td></tr>`;
   }).join("");
+  $("photoCredits").innerHTML = BY_NAME.filter(c => c.photo).map(c => `<li><b>${esc(c.nom)}</b> : ${esc(c.photo.auteur)}, ${esc(c.photo.licence)}, ${safeUrl(c.photo.source) ? `<a href="${esc(c.photo.source)}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>` : "Wikimedia Commons"}</li>`).join("");
   $("toMethod").onclick = () => show("v-method");
-  $("backFromMethod").onclick = () => show(lastView);
 })();
 </script>
 </body>

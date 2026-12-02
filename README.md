@@ -8,12 +8,16 @@ Questionnaire gratuit, indépendant et strictement apolitique : 25 affirmations 
 docs/            ← le site publié (statique, aucune dépendance)
   index.html     ← page unique : accueil, thèmes, questions, résultats, méthode
   data.js        ← généré par build.py, ne pas modifier à la main
+  img/           ← photos des candidats (Wikimedia Commons, licences libres)
 data/
   questions.json ← les 25 affirmations, thèmes et textes d'aide
+  photos.json    ← crédits (auteur, licence, source) et cadrage de chaque photo
+  journal.json   ← journal public des mises à jour
 research/
   <candidat>.json ← positions sourcées de chaque candidat (une fiche par candidat)
   questions.md    ← grille de codage utilisée pour la recherche
 build.py         ← vérifie les fiches et assemble docs/data.js
+tools/photos.py  ← récupère la photo de l'article Wikipédia d'un candidat
 ```
 
 ## Mettre à jour les données
@@ -48,5 +52,5 @@ Le dossier `docs/` suffit : deux fichiers statiques, aucun serveur.
 - Inclusion des candidats par une règle objective unique, appliquée sans exception (voir la page Méthode).
 - Une position n'est jamais déduite de l'étiquette politique : sans source vérifiable, `null`.
 - Affirmations formulées dans les deux sens ; ordre des thèmes, des questions et des candidats tiré au hasard.
-- Aucune couleur, logo ou photo de parti.
+- Aucune couleur ni logo de parti. Photos : uniquement l'image de l'article Wikipédia du candidat (licence libre), toutes en noir et blanc, même cercle, même taille ; à défaut, les initiales.
 - Même règle de calcul pour tous, publiée sur la page Méthode.

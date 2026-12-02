@@ -16,7 +16,9 @@ Ce fichier est le mode d'emploi de la routine qui met à jour Boussole 2027. Il 
 
 1. **Liste des candidats** : vérifier les candidatures annoncées et les retraits depuis la dernière mise à jour (presse de référence, recensements comme candidator.fr ou Touteleurope pour repérer, puis confirmation par une source primaire ou de presse).
    - Nouveau candidat → créer `research/<id>.json` (format identique aux autres fiches, 25 clés `q1`…`q25`).
+     Puis sa photo : `python3 tools/photos.py <id>` (ou `python3 tools/photos.py <id> "Titre exact de l'article Wikipédia"` en cas d'homonymie). Le script ne prend que l'image principale de l'article Wikipédia, hébergée sur Wikimedia Commons, et enregistre auteur et licence dans `data/photos.json`. Ouvrir `docs/img/<id>.jpg` pour vérifier qu'il s'agit bien de la personne, puis régler `pos` et `zoom` dans `data/photos.json` pour que le visage soit centré et occupe environ les deux tiers du cercle, comme pour les autres. Sans article illustré : pas de photo (le site affiche les initiales). Ne jamais prendre une photo ailleurs.
    - Retrait confirmé → ajouter `"exclu": "Retrait le JJ/MM/AAAA (source)"` dans sa fiche (elle est alors ignorée par `build.py`, mais conservée).
+   - Candidat sans photo dont l'article Wikipédia devient illustré → lancer `python3 tools/photos.py --all`, puis vérifier le cadrage de la même façon.
    - Statut particulier (candidature suspendue à un vote, etc.) → champ `"statut"` court, neutre, et le retirer quand il n'est plus d'actualité.
 2. **Positions** : chercher les nouveaux programmes publiés et les déclarations récentes. Ordre de priorité :
    1. combler les `null` (traiter d'abord les candidats ayant le plus de `null`, pour équilibrer l'effort) ;

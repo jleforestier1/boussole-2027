@@ -192,6 +192,14 @@ window.QUIZ_DATA = {
    "parti": "Lutte ouvrière",
    "programme_url": "https://www.nathalie-arthaud.info/",
    "statut": null,
+   "photo": {
+    "fichier": "img/arthaud.jpg",
+    "auteur": "Kokluts",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nathalie_Arthaud_(LO)_19-05-2024.jpg",
+    "pos": "50% 30%",
+    "zoom": 1.1
+   },
    "positions": {
     "q1": {
      "v": 2,
@@ -351,6 +359,14 @@ window.QUIZ_DATA = {
    "parti": "Union populaire républicaine",
    "programme_url": "https://upr.fr/notre-programme",
    "statut": null,
+   "photo": {
+    "fichier": "img/asselineau.jpg",
+    "auteur": "Union Populaire Républicaine",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_ASSELINEAU.jpg",
+    "pos": "50% 28%",
+    "zoom": 1.1
+   },
    "positions": {
     "q1": {
      "v": null,
@@ -510,6 +526,14 @@ window.QUIZ_DATA = {
    "parti": "Renaissance",
    "programme_url": "https://attalpresident.fr/programme",
    "statut": null,
+   "photo": {
+    "fichier": "img/attal.jpg",
+    "auteur": "Ismail Aissoub",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gabriel_Attal_2025_(close_crop).jpg",
+    "pos": "50% 28%",
+    "zoom": 1.05
+   },
    "positions": {
     "q1": {
      "v": 0,
@@ -669,6 +693,14 @@ window.QUIZ_DATA = {
    "parti": "Génération écologie",
    "programme_url": "https://www.delphinebatho.fr/priorites/",
    "statut": null,
+   "photo": {
+    "fichier": "img/batho.jpg",
+    "auteur": "DeuxSevres79",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Delphine_Batho_(cropped-2).png",
+    "pos": "50% 30%",
+    "zoom": 1.05
+   },
    "positions": {
     "q1": {
      "v": null,
@@ -828,6 +860,14 @@ window.QUIZ_DATA = {
    "parti": "Sans étiquette",
    "programme_url": null,
    "statut": null,
+   "photo": {
+    "fichier": "img/becht.jpg",
+    "auteur": "Palácio do Planalto from Brasilia, Brasil",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Olivier_Becht_2023_(cropped).jpg",
+    "pos": "50% 26%",
+    "zoom": 1.25
+   },
    "positions": {
     "q1": {
      "v": null,
@@ -987,6 +1027,14 @@ window.QUIZ_DATA = {
    "parti": "Nous France",
    "programme_url": "https://www.nousfrance.fr/",
    "statut": "A annoncé son intention de se présenter ; candidature officielle annoncée pour fin 2026",
+   "photo": {
+    "fichier": "img/bertrand.jpg",
+    "auteur": "Claudio Centonze / European Union, 2025 / EC - Audiovisual Service",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Xavier_Bertrand_-_2025_(cropped).jpg",
+    "pos": "50% 28%",
+    "zoom": 1.1
+   },
    "positions": {
     "q1": {
      "v": -2,
@@ -1146,6 +1194,7 @@ window.QUIZ_DATA = {
    "parti": "Sans étiquette",
    "programme_url": "https://billetdoux2027.fr/",
    "statut": null,
+   "photo": null,
    "positions": {
     "q1": {
      "v": null,
@@ -1305,6 +1354,7 @@ window.QUIZ_DATA = {
    "parti": "Sans étiquette",
    "programme_url": null,
    "statut": null,
+   "photo": null,
    "positions": {
     "q1": {
      "v": null,
@@ -1464,6 +1514,14 @@ window.QUIZ_DATA = {
    "parti": "Parti socialiste",
    "programme_url": "https://www.karimbouamrane2027.org/manifeste.html",
    "statut": null,
+   "photo": {
+    "fichier": "img/bouamrane.jpg",
+    "auteur": "Oumma",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Karim_Bouamrane_en_2026_(cropped).jpg",
+    "pos": "50% 26%",
+    "zoom": 1.25
+   },
    "positions": {
     "q1": {
      "v": null,
@@ -1623,6 +1681,14 @@ window.QUIZ_DATA = {
    "parti": "Ruches Françaises (Les Ruches)",
    "programme_url": "https://ruches.org/le-projet",
    "statut": null,
+   "photo": {
+    "fichier": "img/branco.jpg",
+    "auteur": "Web Summit",
+    "licence": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_-_Centre_Stage_-_Day_2_VJR21625_(49024215596).jpg",
+    "pos": "50% 30%",
+    "zoom": 1
+   },
    "positions": {
     "q1": {
      "v": null,
@@ -1782,6 +1848,14 @@ window.QUIZ_DATA = {
    "parti": "La Convention",
    "programme_url": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
    "statut": null,
+   "photo": {
+    "fichier": "img/cazeneuve.jpg",
+    "auteur": "Jérémy Barande",
+    "licence": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bernard_Cazeneuve,_(42399145362)_(cropped).jpg",
+    "pos": "50% 28%",
+    "zoom": 1.05
+   },
    "positions": {
     "q1": {
      "v": 0,
@@ -1941,6 +2015,7 @@ window.QUIZ_DATA = {
    "parti": "La France Adulte",
    "programme_url": "https://joelcheve.fr/programme/",
    "statut": null,
+   "photo": null,
    "positions": {
     "q1": {
      "v": null,
@@ -2100,6 +2175,7 @@ window.QUIZ_DATA = {
    "parti": "Sans étiquette",
    "programme_url": "https://dubuisson2027.fr/projet",
    "statut": null,
+   "photo": null,
    "positions": {
     "q1": {
      "v": null,
@@ -2259,6 +2335,14 @@ window.QUIZ_DATA = {
    "parti": "Debout la France",
    "programme_url": "https://www.debout-la-france.fr/notre-projet/",
    "statut": null,
+   "photo": {
+    "fichier": "img/dupontaignan.jpg",
+    "auteur": "Debout la France",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nicolas_Dupont-Aignan,_homme_politique_fran%C3%A7ais.jpg",
+    "pos": "50% 26%",
+    "zoom": 1.25
+   },
    "positions": {
     "q1": {
      "v": 0,
@@ -2418,6 +2502,14 @@ window.QUIZ_DATA = {
    "parti": "Elvita",
    "programme_url": "https://elvita.webflow.io/",
    "statut": null,
+   "photo": {
+    "fichier": "img/durif.jpg",
+    "auteur": "chatzefratz",
+    "licence": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sylvain_Durif,_sur_une_aire_d%27autoroute,_en_2013.png",
+    "pos": "48% 34%",
+    "zoom": 1.8
+   },
    "positions": {
     "q1": {
      "v": null,
@@ -2577,6 +2669,14 @@ window.QUIZ_DATA = {
    "parti": "Solution Démocratique",
    "programme_url": "https://solutiondemocratique.fr/programme-presidentielle/",
    "statut": null,
+   "photo": {
+    "fichier": "img/egger.jpg",
+    "auteur": "Thomas Binet",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Clara_Egger.jpg",
+    "pos": "50% 28%",
+    "zoom": 1.1
+   },
    "positions": {
     "q1": {
      "v": null,
@@ -2736,6 +2836,14 @@ window.QUIZ_DATA = {
    "parti": "Place publique",
    "programme_url": "https://glucks2027.fr/",
    "statut": null,
+   "photo": {
+    "fichier": "img/glucksmann.jpg",
+    "auteur": "European Union 2024 - Source : EP",
+    "licence": "European Parliament",
+    "source": "https://commons.wikimedia.org/wiki/File:1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg",
+    "pos": "50% 18%",
+    "zoom": 1.4
+   },
    "positions": {
     "q1": {
      "v": 0,
@@ -2895,6 +3003,7 @@ window.QUIZ_DATA = {
    "parti": "Sans étiquette",
    "programme_url": "https://www.herlin27.fr/programme",
    "statut": null,
+   "photo": null,
    "positions": {
     "q1": {
      "v": null,
@@ -3054,6 +3163,14 @@ window.QUIZ_DATA = {
    "parti": "Révolution permanente",
    "programme_url": "https://anasse2027.fr/programme",
    "statut": null,
+   "photo": {
+    "fichier": "img/kazib.jpg",
+    "auteur": "PabloMorao27",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Anasse_Kazib,_d%C3%A9cembre_2021.jpg",
+    "pos": "50% 20%",
+    "zoom": 2.1
+   },
    "positions": {
     "q1": {
      "v": 2,
@@ -3213,6 +3330,7 @@ window.QUIZ_DATA = {
    "parti": "NPA-Révolutionnaires",
    "programme_url": "https://npa-revolutionnaires.org/campagnes-presidentielles",
    "statut": null,
+   "photo": null,
    "positions": {
     "q1": {
      "v": null,
@@ -3372,6 +3490,14 @@ window.QUIZ_DATA = {
    "parti": "France Libre",
    "programme_url": "https://dieudolalanne2027.com/programme",
    "statut": null,
+   "photo": {
+    "fichier": "img/lalanne.jpg",
+    "auteur": "Thomas Bresson",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lalanne_2021_(cropped).jpg",
+    "pos": "50% 24%",
+    "zoom": 1.2
+   },
    "positions": {
     "q1": {
      "v": null,
@@ -3531,6 +3657,7 @@ window.QUIZ_DATA = {
    "parti": "À nous maintenant",
    "programme_url": "https://www.anousmaintenant.fr/",
    "statut": null,
+   "photo": null,
    "positions": {
     "q1": {
      "v": -1,
@@ -3690,6 +3817,14 @@ window.QUIZ_DATA = {
    "parti": "Rassemblement national",
    "programme_url": "https://rassemblementnational.fr/",
    "statut": null,
+   "photo": {
+    "fichier": "img/lepen.jpg",
+    "auteur": "Vox España",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_2025_(cropped).jpg",
+    "pos": "50% 28%",
+    "zoom": 1.05
+   },
    "positions": {
     "q1": {
      "v": 2,
@@ -3849,6 +3984,14 @@ window.QUIZ_DATA = {
    "parti": "Nouvelle Énergie",
    "programme_url": "https://www.unenouvelleenergie.fr/notre-programme/",
    "statut": null,
+   "photo": {
+    "fichier": "img/lisnard.jpg",
+    "auteur": "Grégor Sauvagère",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:David_Lisnard_en_2026.jpg",
+    "pos": "50% 28%",
+    "zoom": 1.1
+   },
    "positions": {
     "q1": {
      "v": -2,
@@ -4008,6 +4151,7 @@ window.QUIZ_DATA = {
    "parti": "Parti animaliste",
    "programme_url": "https://parti-animaliste.fr/programme",
    "statut": null,
+   "photo": null,
    "positions": {
     "q1": {
      "v": null,
@@ -4167,6 +4311,7 @@ window.QUIZ_DATA = {
    "parti": "Cap 500 Signatures",
    "programme_url": "https://benoitmathieu2027.fr/programme",
    "statut": null,
+   "photo": null,
    "positions": {
     "q1": {
      "v": null,
@@ -4326,6 +4471,14 @@ window.QUIZ_DATA = {
    "parti": "La France insoumise",
    "programme_url": "https://melenchon2027.fr/programme/livre/",
    "statut": null,
+   "photo": {
+    "fichier": "img/melenchon.jpg",
+    "auteur": "jlm2017.fr",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jean_Luc_M%C3%A9lenchon_en_mai_2026-_55261894422_(cropped).jpg",
+    "pos": "50% 24%",
+    "zoom": 1.25
+   },
    "positions": {
     "q1": {
      "v": 2,
@@ -4485,6 +4638,7 @@ window.QUIZ_DATA = {
    "parti": "Équinoxe",
    "programme_url": "https://parti-equinoxe.fr/programme-2027/",
    "statut": null,
+   "photo": null,
    "positions": {
     "q1": {
      "v": null,
@@ -4644,6 +4798,7 @@ window.QUIZ_DATA = {
    "parti": "Trajectoire",
    "programme_url": "https://trajectoire2027.fr/programme",
    "statut": null,
+   "photo": null,
    "positions": {
     "q1": {
      "v": null,
@@ -4803,6 +4958,7 @@ window.QUIZ_DATA = {
    "parti": "Union des gens de bon sens (UDG)",
    "programme_url": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
    "statut": null,
+   "photo": null,
    "positions": {
     "q1": {
      "v": null,
@@ -4962,6 +5118,14 @@ window.QUIZ_DATA = {
    "parti": "Horizons",
    "programme_url": "https://www.edouardphilippe.fr/programme",
    "statut": null,
+   "photo": {
+    "fichier": "img/philippe.jpg",
+    "auteur": "Wasasaq8",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Edouard_Philippe_3x4_crop.jpg",
+    "pos": "50% 22%",
+    "zoom": 1.25
+   },
    "positions": {
     "q1": {
      "v": -2,
@@ -5121,6 +5285,14 @@ window.QUIZ_DATA = {
    "parti": "Les Patriotes",
    "programme_url": "https://les-patriotes.fr/projetpourlafrance/",
    "statut": null,
+   "photo": {
+    "fichier": "img/philippot.jpg",
+    "auteur": "Thomas Bresson",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2022-04-16_16-49-26_MAM-Paris_02.jpg",
+    "pos": "50% 22%",
+    "zoom": 1.45
+   },
    "positions": {
     "q1": {
      "v": 1,
@@ -5280,6 +5452,14 @@ window.QUIZ_DATA = {
    "parti": "Sans étiquette (divers droite)",
    "programme_url": null,
    "statut": null,
+   "photo": {
+    "fichier": "img/platret.jpg",
+    "auteur": "Jérémy Viger",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:GPlatret.jpg",
+    "pos": "44% 27%",
+    "zoom": 1.9
+   },
    "positions": {
     "q1": {
      "v": null,
@@ -5439,6 +5619,14 @@ window.QUIZ_DATA = {
    "parti": "Nous sommes la France",
    "programme_url": "https://natachapolony2027.fr/natacha-polony/ma-vision",
    "statut": null,
+   "photo": {
+    "fichier": "img/polony.jpg",
+    "auteur": "Georges Biard",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Natacha_Polony_Cannes_2015.jpg",
+    "pos": "50% 22%",
+    "zoom": 1.35
+   },
    "positions": {
     "q1": {
      "v": null,
@@ -5598,6 +5786,14 @@ window.QUIZ_DATA = {
    "parti": "Les Républicains",
    "programme_url": "https://www.avecretailleau.fr/projet",
    "statut": null,
+   "photo": {
+    "fichier": "img/retailleau.jpg",
+    "auteur": "Anthonymontardyfr",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bruno_Retailleau_-_Ministre_de_l%27Int%C3%A9rieur_fran%C3%A7ais_(cropped).jpg",
+    "pos": "50% 28%",
+    "zoom": 1.1
+   },
    "positions": {
     "q1": {
      "v": -2,
@@ -5757,6 +5953,14 @@ window.QUIZ_DATA = {
    "parti": "Sans étiquette",
    "programme_url": null,
    "statut": null,
+   "photo": {
+    "fichier": "img/riner.jpg",
+    "auteur": "Georges Biard",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Teddy_Riner_Cannes_2016.jpg",
+    "pos": "50% 22%",
+    "zoom": 1.35
+   },
    "positions": {
     "q1": {
      "v": null,
@@ -5916,6 +6120,7 @@ window.QUIZ_DATA = {
    "parti": "Mouvement écologiste indépendant",
    "programme_url": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
    "statut": null,
+   "photo": null,
    "positions": {
     "q1": {
      "v": null,
@@ -6075,6 +6280,14 @@ window.QUIZ_DATA = {
    "parti": "PCF",
    "programme_url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
    "statut": null,
+   "photo": {
+    "fichier": "img/roussel.jpg",
+    "auteur": "Zouhair NAKARA",
+    "licence": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Roussel_Fabien_1.jpg",
+    "pos": "50% 28%",
+    "zoom": 1.1
+   },
    "positions": {
     "q1": {
      "v": 2,
@@ -6234,6 +6447,14 @@ window.QUIZ_DATA = {
    "parti": "Les Écologistes",
    "programme_url": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
    "statut": "Candidature en suspens : les adhérents des Écologistes votent jusqu'au 13 décembre sur un accord de soutien à Jean-Luc Mélenchon",
+   "photo": {
+    "fichier": "img/tondelier.jpg",
+    "auteur": "Selbymay",
+    "licence": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Huma2023MarineTondelier_(cropped).jpg",
+    "pos": "50% 24%",
+    "zoom": 1.35
+   },
    "positions": {
     "q1": {
      "v": 2,
@@ -6393,6 +6614,14 @@ window.QUIZ_DATA = {
    "parti": "La France humaniste",
    "programme_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
    "statut": null,
+   "photo": {
+    "fichier": "img/villepin.jpg",
+    "auteur": "Georges Seguin (Okki)",
+    "licence": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_2_cropped.jpg",
+    "pos": "50% 28%",
+    "zoom": 1.1
+   },
    "positions": {
     "q1": {
      "v": 0,
@@ -6552,6 +6781,14 @@ window.QUIZ_DATA = {
    "parti": "Reconquête",
    "programme_url": "https://www.ericzemmour.fr/priorites",
    "statut": null,
+   "photo": {
+    "fichier": "img/zemmour.jpg",
+    "auteur": "Anh De France",
+    "licence": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_d%27%C3%89ric_Zemmour,_avril_2022.jpg",
+    "pos": "50% 20%",
+    "zoom": 1.65
+   },
    "positions": {
     "q1": {
      "v": null,
