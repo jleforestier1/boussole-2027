@@ -98,7 +98,7 @@ def page(*, title: str, desc: str, path: str, prefix: str, body: str, crumbs: li
 </head>
 <body>
 <div class="wrap">
-<header class="top"><a class="brand" href="{prefix}"><span class="logo">{LOGO}</span>A voté !</a><a class="btn sm" href="{prefix}">Faire le test</a></header>
+<div class="topbar"><header class="top"><a class="brand" href="{prefix}"><span class="logo">{LOGO}</span>A voté !</a><a class="btn sm" href="{prefix}">Faire le test</a></header></div>
 <nav class="crumbs" aria-label="Fil d'Ariane">{nav}</nav>
 <main>
 {body}

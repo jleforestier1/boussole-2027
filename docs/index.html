@@ -193,6 +193,7 @@ p { margin: 0 0 14px; max-width: 38rem; }
 .dot { border-radius: 50%; background: var(--ink); flex: none; display: block; }
 .dotbox { display: grid; place-items: center; min-width: 20px; min-height: 20px; }
 .dot.ring { background: transparent; box-shadow: inset 0 0 0 2.5px var(--ink); }
+.opt[aria-pressed="true"] .dot.ring, .opt.picked .dot.ring, .qqrows > li.me .dot.ring { background: var(--ink); }
 .opt .k { font-size: .72rem; color: var(--mute); font-weight: 400; }
 @media (max-width: 620px) {
   .scale { grid-template-columns: repeat(2, 1fr); }
@@ -522,7 +523,7 @@ h1[tabindex="-1"]:focus { outline: none; }
 /* Accueil : l'urne transparente (enveloppes aux couleurs des thèmes, compteur, « A voté ! ») */
 .hero { display: grid; grid-template-columns: 1fr auto; gap: 8px 28px; align-items: center; }
 .hero h1 { margin-top: 0; }
-@media (min-width: 1080px) { .hero { margin-right: -150px; } .hero h1 { max-width: 30rem; } }
+
 .urn { width: 300px; height: 350px; position: relative; cursor: pointer; -webkit-tap-highlight-color: transparent; isolation: isolate; }
 .urn::before { content: ""; position: absolute; left: 4%; right: 4%; top: 22%; bottom: 2%; border-radius: 50%; z-index: -1;
   background: conic-gradient(from var(--ang), var(--c-eco), var(--c-immi), var(--c-eco_logie), var(--c-monde), var(--c-instit), var(--c-societe), var(--c-eco));
@@ -900,6 +901,39 @@ header.top::before { display: none; }
 .hprog { height: 4px; }
 .nl[aria-current="page"] { box-shadow: 2px 2px 0 color-mix(in srgb, var(--line) 40%, transparent); }
 
+/* Bandeau collé en haut : le contenu qui défile passe dessous sans se voir au-dessus de la barre. */
+.topbar { position: sticky; top: 0; z-index: 40; padding: 10px 0 14px; background: var(--paper); box-shadow: 0 0 0 100vmax var(--paper); clip-path: inset(0 -100vmax); }
+.topbar header.top { position: relative; top: auto; margin: 0; }
+/* ---------- Mise en page large (ordinateur) ---------- */
+.wrap { max-width: 76rem; padding: 0 20px; }
+.view { margin-left: auto; margin-right: auto; }
+#v-q { max-width: 54rem; }
+#v-themes { max-width: 66rem; }
+#v-res { max-width: 64rem; }
+#v-cand, #v-qq, #v-battle { max-width: 64rem; }
+#v-method { max-width: 56rem; }
+.homegrid { display: block; }
+.faces, .tryit, .duo { max-width: none; }
+.explore { grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
+@media (min-width: 960px) {
+  .wrap { padding: 0 32px; }
+  .hero { grid-template-columns: minmax(0, 1fr) auto; gap: 24px 48px; }
+  .hero h1 { font-size: clamp(3.4rem, 5.6vw, 5.2rem); max-width: 14ch; }
+  .hero .lead { font-size: 1.3rem; max-width: 34rem; }
+  .urn { width: 380px; height: 444px; }
+  .homegrid { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: 24px; align-items: start; margin-top: 36px; }
+  .homegrid .tryit { margin: 0; padding: 22px 26px 22px; }
+  .homegrid .tq { font-size: clamp(1.7rem, 2.5vw, 2.3rem); margin-bottom: 22px; }
+  .homegrid .tryit .opt { min-height: 116px; }
+  .homegrid .duo { margin: 0; grid-template-columns: 1fr; gap: 24px; }
+  .homegrid:has(#tryit[hidden]) { grid-template-columns: 1fr; }
+  .homegrid:has(#tryit[hidden]) .duo { grid-template-columns: 1fr 1fr; }
+  .faces { margin-top: 24px; }
+  .promises { grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 36px; }
+  .cgrid { grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); gap: 16px; }
+  .themes { grid-template-columns: repeat(3, 1fr); gap: 16px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; transition-delay: 0s !important; }
 }
@@ -912,6 +946,7 @@ footer p { max-width: none; }
 <body>
 <div class="aura" id="aura" aria-hidden="true"><i></i><i></i><i></i></div>
 <div class="wrap">
+  <div class="topbar">
   <header class="top">
     <a class="brand" href="#" id="home" aria-label="A voté ! Accueil">
       <span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect class="le" x="8.5" y="1.6" width="7" height="6.5" rx="1"/><rect x="3.5" y="9" width="17" height="3.2" rx="1.2" fill="currentColor"/><rect x="5.2" y="12.2" width="13.6" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
@@ -926,6 +961,7 @@ footer p { max-width: none; }
     <button class="btn sm hcta" id="hdrStart" tabindex="-1">Faire le test</button>
     <span class="hprog" aria-hidden="true"></span>
   </header>
+  </div>
 
   <!-- ACCUEIL -->
   <section class="view on" id="v-intro" aria-labelledby="t-intro">
@@ -943,6 +979,7 @@ footer p { max-width: none; }
       </div>
       <div class="urn" id="urn" aria-hidden="true"></div>
     </div>
+    <div class="homegrid">
     <section class="tryit" id="tryit" aria-labelledby="tryQ">
       <p class="tryl"><span class="tn" id="tryTheme"></span><span class="small">Votre avis, tout de suite</span></p>
       <h2 class="tq" id="tryQ"></h2>
@@ -963,6 +1000,7 @@ footer p { max-width: none; }
         <p>Une affirmation, deux candidats : lequel est d'accord ? Dix manches pour tester ce que vous savez vraiment des programmes.</p>
         <span class="hgo">Jouer</span>
       </button>
+    </div>
     </div>
     <button class="faces" id="facesBtn"><span class="stack" id="faceStack" aria-hidden="true"></span><span class="ft"><b id="facesTitle">Tous les candidats déclarés</b><span>Leurs positions sur chaque sujet, avec la source, et un face-à-face entre deux d'entre eux.</span></span></button>
     <ul class="promises">
@@ -1127,6 +1165,7 @@ footer p { max-width: none; }
       <li>Les 25 affirmations portent sur des propositions concrètes qui distinguent les candidats.</li>
       <li>Elles sont formulées tantôt dans un sens, tantôt dans l'autre, pour qu'être souvent « d'accord » ne favorise aucun camp.</li>
       <li>L'ordre des thèmes et des questions est tiré au hasard pour chaque personne.</li>
+      <li>Les cinq réponses possibles sont présentées de façon symétrique : même taille, même style, aucune ne ressort plus qu'une autre.</li>
       <li>Les couleurs du site désignent uniquement les thèmes, jamais un parti ni un candidat. Aucun logo de parti n'est affiché.</li>
     </ul>
     <div class="palette-note" id="paletteNote"></div>
@@ -1237,11 +1276,13 @@ footer p { max-width: none; }
     return `<span class="gauge ${cls}"><svg viewBox="0 0 100 100" aria-hidden="true"><circle class="trk" cx="50" cy="50" r="${r}"/><circle class="val" cx="50" cy="50" r="${r}" stroke-dasharray="${C.toFixed(1)}" stroke-dashoffset="${C.toFixed(1)}" data-off="${(C * (1 - x)).toFixed(1)}"/></svg><span class="num"><span class="nv" data-to="${pct(x)}">${pct(x)}</span><small>%</small></span></span>`;
   };
   const SCALE = [
-    { v: 2,  label: "Tout à fait d'accord", size: 18 },
-    { v: 1,  label: "Plutôt d'accord", size: 12 },
-    { v: 0,  label: "Neutre", size: 6 },
-    { v: -1, label: "Plutôt pas d'accord", size: 12, ring: true },
-    { v: -2, label: "Pas du tout d'accord", size: 18, ring: true },
+    // Neutralité : les cinq réponses ont exactement le même repère (même taille, même style) ;
+    // seul le texte indique l'intensité, et le repère ne se remplit que pour la réponse choisie.
+    { v: 2,  label: "Tout à fait d'accord", size: 16, ring: true },
+    { v: 1,  label: "Plutôt d'accord", size: 16, ring: true },
+    { v: 0,  label: "Neutre", size: 16, ring: true },
+    { v: -1, label: "Plutôt pas d'accord", size: 16, ring: true },
+    { v: -2, label: "Pas du tout d'accord", size: 16, ring: true },
   ];
   const USER_LABEL = Object.fromEntries(SCALE.map(s => [s.v, s.label]));
   const CAND_LABEL = { ...USER_LABEL, 0: "Position nuancée" };
