@@ -28,7 +28,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 RESEARCH = ROOT / "research"
 PHOTOS = ROOT / "data" / "photos.json"
 IMG = ROOT / "docs" / "img"
-UA = "Boussole2027/1.0 (outil civique open source; static site build)"
+UA = "AVote2027/1.0 (outil civique open source; static site build)"
 
 
 def get(url: str, params: dict | None = None) -> bytes:

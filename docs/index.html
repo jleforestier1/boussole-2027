@@ -3,28 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Boussole 2027</title>
+<title>A voté ! Quel candidat partage vos idées ? Présidentielle 2027</title>
 <meta name="description" content="Questionnaire gratuit et indépendant : comparez vos idées aux positions des candidats à l'élection présidentielle 2027. 25 affirmations, 5 minutes, aucune donnée collectée.">
-<meta property="og:title" content="Boussole 2027 : quel candidat partage vos idées ?">
+<meta property="og:title" content="A voté ! Quel candidat partage vos idées ? Présidentielle 2027">
 <meta property="og:description" content="25 affirmations, 5 minutes. Gratuit, indépendant, sans inscription.">
 <link rel="canonical" href="https://jleforestier1.github.io/boussole-2027/">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#1E1B33">
 <link rel="apple-touch-icon" href="icon-180.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Boussole 2027","url":"https://jleforestier1.github.io/boussole-2027/","description":"Questionnaire gratuit et indépendant : comparez vos idées aux positions sourcées des candidats à l'élection présidentielle 2027.","applicationCategory":"EducationalApplication","operatingSystem":"Tous","inLanguage":"fr","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"A voté !","url":"https://jleforestier1.github.io/boussole-2027/","description":"Questionnaire gratuit et indépendant : comparez vos idées aux positions sourcées des candidats à l'élection présidentielle 2027.","applicationCategory":"EducationalApplication","operatingSystem":"Tous","inLanguage":"fr","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}</script>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:site_name" content="Boussole 2027">
+<meta property="og:site_name" content="A voté !">
 <meta property="og:url" content="https://jleforestier1.github.io/boussole-2027/">
 <meta property="og:image" content="https://jleforestier1.github.io/boussole-2027/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Boussole 2027 : quel candidat partage le plus vos idées ? 25 affirmations, 5 minutes.">
+<meta property="og:image:alt" content="A voté ! Quel candidat partage le plus vos idées ? 25 affirmations, 5 minutes.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Boussole 2027 : quel candidat partage vos idées ?">
+<meta name="twitter:title" content="A voté ! Quel candidat partage vos idées ? Présidentielle 2027">
 <meta name="twitter:description" content="25 affirmations, 5 minutes. Gratuit, indépendant, sans inscription.">
 <meta name="twitter:image" content="https://jleforestier1.github.io/boussole-2027/og.png">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231E1B33'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23F4F3F8' stroke-width='2'/%3E%3Cpath d='M16 9.5 18.4 16 16 22.5 13.6 16Z' fill='%23F4F3F8'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231E1B33'/%3E%3Crect x='12' y='4.5' width='8' height='7.5' rx='1.2' fill='%23F4A62A'/%3E%3Crect x='5.5' y='12.5' width='21' height='4' rx='1.6' fill='%23F4F3F8'/%3E%3Crect x='7.8' y='16.5' width='16.4' height='10' rx='2.6' fill='none' stroke='%23F4F3F8' stroke-width='2.4'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,500;0,700;0,800;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,600..800&display=swap" rel="stylesheet">
@@ -498,7 +498,7 @@ table.clist th { font-weight: 700; color: var(--graphite); font-size: .85rem; }
 .brand .logo::before { content: ""; position: absolute; inset: 3.5px; border-radius: 6px; background: var(--sheet); }
 .brand .logo svg { position: relative; transition: transform .5s cubic-bezier(.3,1.6,.5,1); }
 .brand .logo svg circle { display: none; }
-.brand:hover .logo svg { transform: rotate(360deg); }
+.brand:hover .logo svg { transform: translateY(-2px) scale(1.08); }
 
 .view.on.vin { animation: viewIn .38s cubic-bezier(.2,.8,.2,1) both; }
 @keyframes viewIn { from { opacity: 0; transform: translateY(10px); } }
@@ -506,29 +506,24 @@ table.clist th { font-weight: 700; color: var(--graphite); font-size: .85rem; }
 @keyframes pop { 0% { transform: scale(.4); opacity: 0; } 70% { transform: scale(1.12); opacity: 1; } 100% { transform: none; } }
 h1[tabindex="-1"]:focus { outline: none; }
 
-/* Accueil : la boussole */
+/* Accueil : l'urne (enveloppes aux couleurs des thèmes) */
 .hero { display: grid; grid-template-columns: 1fr auto; gap: 8px 28px; align-items: center; }
 .hero h1 { margin-top: 0; }
-.compass { width: 236px; height: 236px; position: relative; }
-.compass svg { width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 14px 26px rgba(30,27,51,.13)); }
-.compass .dial { fill: var(--sheet); }
-.compass .tickm { stroke: var(--rule); stroke-width: 2; stroke-linecap: round; }
-.compass .arc { fill: none; stroke-width: 15; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw .7s cubic-bezier(.4,0,.2,1) forwards; animation-delay: calc(var(--i) * 90ms + 120ms); }
-@keyframes draw { to { stroke-dashoffset: 0; } }
-.compass .ti { transform-box: fill-box; transform-origin: center; animation: pop .45s cubic-bezier(.2,.8,.2,1.2) both; animation-delay: calc(var(--i) * 90ms + 520ms); }
-.compass .ti path, .compass .ti rect, .compass .ti circle { fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
-.compass .nIn, .compass .nPt, .compass .nWob { transform-box: view-box; transform-origin: 100px 100px; }
-.compass .nIn { animation: spinIn 1.5s cubic-bezier(.25,.9,.3,1.12) .55s both; }
-@keyframes spinIn { from { transform: rotate(-660deg); opacity: 0; } 12% { opacity: 1; } }
-.compass .nPt { transition: transform .9s cubic-bezier(.3,1.4,.4,1); }
-.compass .nWob { animation: wob 5s ease-in-out 2.1s infinite; }
-@keyframes wob { 0%, 100% { transform: rotate(0); } 30% { transform: rotate(7deg); } 65% { transform: rotate(-5deg); } }
-.compass .north { fill: var(--ink); }
-.compass .south { fill: var(--chip); stroke: var(--ink); stroke-width: 2; stroke-linejoin: round; }
-.compass .pin { fill: var(--sheet); stroke: var(--ink); stroke-width: 3; }
+.urn { width: 230px; height: 250px; position: relative; cursor: pointer; }
+.urn svg { width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 16px 26px rgba(30,27,51,.14)); }
+.urn .tilt { transform-box: view-box; transform-origin: 100px 210px; transition: transform .7s cubic-bezier(.3,1.4,.4,1); }
+.urn .body { fill: var(--sheet); fill-opacity: .5; stroke: var(--ink); stroke-width: 3.5; }
+.urn .glass { fill: #fff; opacity: .55; }
+.urn .lid { fill: var(--ink); }
+.urn .uslot { fill: var(--paper); }
+.urn .flap { fill: none; stroke: #fff; stroke-width: 1.6; stroke-linejoin: round; opacity: .85; }
+.urn .pile .pg { transform-box: fill-box; transform-origin: center; animation: pop .5s cubic-bezier(.2,.8,.2,1.3) both; animation-delay: calc(var(--i) * 90ms + 200ms); }
+.urn .env { opacity: 0; animation: drop 7.2s cubic-bezier(.45,0,.4,1) infinite; animation-delay: calc(var(--i) * 1.2s + .9s); }
+.urn .env.now { animation: drop 2.4s cubic-bezier(.45,0,.4,1) 1 both; }
+@keyframes drop { 0% { transform: translateY(-70px); opacity: 0; } 7% { opacity: 1; } 26% { transform: translateY(0); } 34% { transform: translateY(0); } 52% { transform: translateY(104px); opacity: 1; } 58%, 100% { transform: translateY(112px); opacity: 0; } }
 @media (max-width: 640px) {
   .hero { grid-template-columns: 1fr; }
-  .compass { width: 150px; height: 150px; order: -1; margin: -6px 0 18px; }
+  .urn { width: 140px; height: 152px; order: -1; margin: -4px 0 14px; }
 }
 .fresh { display: inline-flex; align-items: center; gap: 10px; margin: 22px 0 0; font-size: .9rem; color: var(--graphite); background: color-mix(in srgb, var(--sheet) 70%, transparent); padding: 6px 14px 6px 10px; border-radius: 999px; max-width: none; }
 .pulse { width: 9px; height: 9px; border-radius: 50%; background: var(--ink); position: relative; flex: none; }
@@ -710,8 +705,8 @@ footer p { max-width: none; }
 <div class="wrap">
   <header class="top">
     <a class="brand" href="#" id="home">
-      <span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 5.5 14.4 12 12 18.5 9.6 12Z" fill="currentColor"/></svg></span>
-      Boussole 2027
+      <span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="2" width="7" height="6.5" rx="1" fill="currentColor"/><rect x="3.5" y="9" width="17" height="3.2" rx="1.2" fill="currentColor"/><rect x="5.2" y="12.2" width="13.6" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+      A voté !
     </a>
     <nav class="nav" aria-label="Menu">
       <button class="linkbtn" id="toCands"><span class="wide">Les candidats</span><span class="narrow">Candidats</span></button>
@@ -733,7 +728,7 @@ footer p { max-width: none; }
         </div>
         <p class="fresh"><span class="pulse" aria-hidden="true"></span><span id="freshTxt"></span></p>
       </div>
-      <div class="compass" id="compass" aria-hidden="true"></div>
+      <div class="urn" id="urn" aria-hidden="true"></div>
     </div>
     <section class="tryit" id="tryit" aria-labelledby="tryQ">
       <p class="tryl"><span class="tn" id="tryTheme"></span><span class="small">Votre avis, tout de suite</span></p>
@@ -946,7 +941,7 @@ footer p { max-width: none; }
     <p>Aucune réponse n'est envoyée sur un serveur. Elles sont gardées dans votre navigateur pour vous permettre de reprendre plus tard ; « Recommencer à zéro » les efface. La seule ressource externe est la police de caractères, chargée depuis Google Fonts. Les photos sont copiées sur ce site : les consulter ne contacte aucun autre serveur.</p>
 
     <h2>Intégrer le questionnaire</h2>
-    <p>Médias, associations, enseignants : vous pouvez intégrer Boussole 2027 gratuitement sur votre site, tel quel. Collez ce code dans votre page :</p>
+    <p>Médias, associations, enseignants : vous pouvez intégrer le questionnaire « A voté ! » gratuitement sur votre site, tel quel. Collez ce code dans votre page :</p>
     <div class="embed"><code id="embedCode"></code><button class="btn sm ghost" id="copyEmbed">Copier le code</button></div>
 
     <h2>Une erreur ?</h2>
@@ -1073,7 +1068,7 @@ footer p { max-width: none; }
     if (AURA[id]) aura(AURA[id]);
     // Accessibilité : titre de l'onglet et focus sur le titre de l'écran (lecteurs d'écran, clavier).
     const h = document.querySelector(`#${id} h1`);
-    document.title = h && id !== "v-intro" ? `${h.textContent.trim()} – Boussole 2027` : "Boussole 2027";
+    document.title = h && id !== "v-intro" ? `${h.textContent.trim()} – A voté !` : "A voté ! Quel candidat partage vos idées ? Présidentielle 2027";
     if (h) { h.tabIndex = -1; try { h.focus({ preventScroll: true }); } catch (e) {} }
     if (!fromHistory) {
       const d = ((history.state && history.state.d) || 0) + 1;
@@ -1118,33 +1113,35 @@ footer p { max-width: none; }
   window.addEventListener("hashchange", () => { if (/[#&](r|c|q|v)=/.test(location.hash)) location.reload(); });
 
   // ---------- Accueil ----------
-  // La boussole : les six thèmes autour du cadran, l'aiguille suit le pointeur (pure décoration).
+  // L'urne : des enveloppes aux couleurs des thèmes y tombent tour à tour (pure décoration).
   (() => {
-    const P = (a, r) => [100 + r * Math.sin(a * Math.PI / 180), 100 - r * Math.cos(a * Math.PI / 180)].map(n => n.toFixed(2));
-    const R = 84, step = 360 / D.themes.length, gap = 9;
-    const ticks = Array.from({ length: 24 }, (_, i) => { const [x1, y1] = P(i * 15, 68), [x2, y2] = P(i * 15, i % 4 ? 71 : 74); return `<line class="tickm" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`; }).join("");
-    const arcs = D.themes.map((t, i) => {
-      const a0 = i * step + gap / 2, a1 = (i + 1) * step - gap / 2, [ix, iy] = P((i + .5) * step, 50);
-      return `<path class="arc" pathLength="1" style="--i:${i};stroke:${tColor(t.id)}" d="M${P(a0, R).join(" ")}A${R} ${R} 0 0 1 ${P(a1, R).join(" ")}"/>
-        <g class="ti" style="--i:${i};color:${tColor(t.id)}"><svg x="${(ix - 10).toFixed(1)}" y="${(iy - 10).toFixed(1)}" width="20" height="20" viewBox="0 0 24 24">${ICONS[t.id]}</svg></g>`;
-    }).join("");
-    $("compass").innerHTML = `<svg viewBox="0 0 200 200"><circle class="dial" cx="100" cy="100" r="98"/>${ticks}${arcs}
-      <g class="nIn"><g class="nPt"><g class="nWob"><path class="north" d="M100 40 109 100H91Z"/><path class="south" d="M100 160 109 100H91Z"/></g></g></g><circle class="pin" cx="100" cy="100" r="6.5"/></svg>`;
-    const el = $("compass"), pt = el.querySelector(".nPt");
-    let cur = 0, raf = 0;
-    const turn = deg => { cur = deg; pt.style.transform = `rotate(${cur}deg)`; };
+    const cols = D.themes.map(t => tColor(t.id));
+    const env = (x, y, c, extra = "") => `<rect x="${x}" y="${y}" width="34" height="23" rx="3" fill="${c}"/><path class="flap" d="M${x + 2} ${y + 3}l15 10l15 -10"/>${extra}`;
+    const pile = [[44, 168, -14], [74, 176, 8], [104, 166, -5], [128, 178, 12], [58, 186, 4], [100, 188, -9]]
+      .map(([x, y, r], i) => `<g transform="rotate(${r} ${x + 17} ${y + 11})"><g class="pg" style="--i:${i}">${env(x, y, cols[i % cols.length])}</g></g>`).join("");
+    const drops = cols.map((c, i) => `<g class="env" style="--i:${i}">${env(83, 48, c)}</g>`).join("");
+    $("urn").innerHTML = `<svg viewBox="0 0 200 230" aria-hidden="true"><ellipse cx="100" cy="214" rx="78" ry="9" fill="var(--ink)" opacity=".08"/>
+      <g class="tilt"><g class="pile">${pile}</g><g class="drops">${drops}</g>
+      <rect class="body" x="28" y="80" width="144" height="128" rx="16"/><rect class="glass" x="40" y="92" width="9" height="100" rx="4.5"/>
+      <rect class="lid" x="20" y="64" width="160" height="20" rx="7"/><rect class="uslot" x="76" y="71" width="48" height="6" rx="3"/></g></svg>`;
+    const el = $("urn"), tilt = el.querySelector(".tilt");
     if (!reduced && matchMedia("(hover: hover) and (pointer: fine)").matches) {
+      let raf = 0;
       window.addEventListener("pointermove", e => {
         if (raf || !$("v-intro").classList.contains("on")) return;
-        raf = requestAnimationFrame(() => {
-          raf = 0;
-          const b = el.getBoundingClientRect(); if (!b.width) return;
-          const ang = Math.atan2(e.clientX - b.left - b.width / 2, b.top + b.height / 2 - e.clientY) * 180 / Math.PI;
-          turn(cur + (((ang - (cur % 360)) + 540) % 360) - 180);
-        });
+        raf = requestAnimationFrame(() => { raf = 0; const b = el.getBoundingClientRect(); if (!b.width) return;
+          const dx = Math.max(-1, Math.min(1, (e.clientX - b.left - b.width / 2) / 400)); tilt.style.transform = `rotate(${(dx * 5).toFixed(2)}deg)`; });
       });
     }
-    el.addEventListener("click", () => { if (!reduced) turn(cur - (cur % 360) + 720); });
+    // Un clic glisse une enveloppe de plus dans l'urne.
+    el.addEventListener("click", () => {
+      if (reduced) return;
+      const g = document.createElementNS("http://www.w3.org/2000/svg", "g");
+      g.setAttribute("class", "env now");
+      g.innerHTML = env(83, 48, cols[Math.floor(Math.random() * cols.length)]);
+      el.querySelector(".drops").appendChild(g);
+      setTimeout(() => g.remove(), 2600);
+    });
   })();
   // Accueil : une affirmation tirée au hasard parmi celles de la version express ; y répondre lance la version express.
   (() => {
@@ -1779,26 +1776,26 @@ footer p { max-width: none; }
   if (canShareFile) $("dlImg").textContent = "Partager l'image du résultat";
   async function shareUrl(url, text, done = "Lien copié. Envoyez-le à qui vous voulez.") {
     if (canShareLink) {
-      try { await navigator.share({ title: "Boussole 2027", text, url }); return; }
+      try { await navigator.share({ title: "A voté !", text, url }); return; }
       catch (e) { if (e && e.name === "AbortError") return; }
     }
     try { await navigator.clipboard.writeText(url); toast(done); }
     catch (e) { prompt("Copiez ce lien :", url); }
   }
   const base = () => location.origin + location.pathname.replace(/index\.html$/, "");
-  $("duelBtn").onclick = () => shareUrl(base() + "#r=" + encode(state.answers), "Je viens de faire Boussole 2027. À ton tour : on verra sur quels sujets on est d'accord !", "Lien du défi copié. Envoyez-le à un proche.");
+  $("duelBtn").onclick = () => shareUrl(base() + "#r=" + encode(state.answers), "Je viens de faire le test « A voté ! ». À ton tour : on verra sur quels sujets on est d'accord !", "Lien du défi copié. Envoyez-le à un proche.");
   if (canShareLink) $("duelBtn").textContent = "Envoyer le défi";
   // Partager une fiche ou une affirmation : lien vers sa page publique (aperçu lisible sur les réseaux).
   document.addEventListener("click", e => {
     const b = e.target.closest("[data-share]");
     if (!b) return;
     e.preventDefault(); e.stopPropagation();
-    shareUrl(base() + b.dataset.share, b.dataset.text || "Boussole 2027");
+    shareUrl(base() + b.dataset.share, b.dataset.text || "A voté !");
   }, true);
   $("copyLink").onclick = async () => {
     const url = base() + "#r=" + encode(state.answers);
     if (canShareLink) {
-      try { await navigator.share({ title: "Boussole 2027", text: "Je viens de faire Boussole 2027. À ton tour : on verra sur quels sujets on est d'accord !", url }); return; }
+      try { await navigator.share({ title: "A voté !", text: "Je viens de faire le test « A voté ! ». À ton tour : on verra sur quels sujets on est d'accord !", url }); return; }
       catch (e) { if (e && e.name === "AbortError") return; }
     }
     try { await navigator.clipboard.writeText(url); toast("Lien copié. Envoyez-le à qui vous voulez."); }
@@ -1842,7 +1839,7 @@ footer p { max-width: none; }
     const right = (txt, xr, y) => x.fillText(txt, xr - x.measureText(txt).width, y);
     x.fillStyle = "#F4F3F8"; x.fillRect(0, 0, W, H);
     ["#F4A62A", "#22A196", "#58B555", "#4C7DF0", "#9A67E3", "#F0657A"].forEach((c, i) => { x.fillStyle = c; x.fillRect(i * W / 6, 0, W / 6 + 1, 16); });
-    x.fillStyle = INK; x.font = DF(46); x.fillText("Boussole 2027", 80, 112);
+    x.fillStyle = INK; x.font = DF(46); x.fillText("A voté !", 80, 112);
     x.fillStyle = GR; x.font = F(400, 34);
     x.fillText(L.clear ? "Le candidat le plus proche de mes idées" : "Les candidats les plus proches de mes idées", 80, 214);
     let y;
@@ -1879,16 +1876,16 @@ footer p { max-width: none; }
     x.fillStyle = GR; x.font = F(400, 28);
     x.fillText("Outil indépendant et gratuit. Ce n'est pas une consigne de vote.", 80, H - 130);
     x.fillStyle = INK; x.font = F(700, 32);
-    x.fillText("Faites le test : " + (location.host || "Boussole 2027"), 80, H - 78);
+    x.fillText("Faites le test : " + (location.host || "A voté !"), 80, H - 78);
     if (canShareFile) {
       try {
         const blob = await new Promise(r => cv.toBlob(r, "image/png"));
-        await navigator.share({ files: [new File([blob], "boussole-2027.png", { type: "image/png" })], title: "Boussole 2027" });
+        await navigator.share({ files: [new File([blob], "a-vote-2027.png", { type: "image/png" })], title: "A voté !" });
         return;
       } catch (e) { if (e && e.name === "AbortError") return; }
     }
     const a = document.createElement("a");
-    a.download = "boussole-2027.png"; a.href = cv.toDataURL("image/png"); a.click();
+    a.download = "a-vote-2027.png"; a.href = cv.toDataURL("image/png"); a.click();
   };
 
   $("edit").onclick = () => { state.idx = 0; save(); renderQ(true); show("v-q"); };
@@ -1906,7 +1903,7 @@ footer p { max-width: none; }
   }).join("");
   $("photoCredits").innerHTML = BY_NAME.filter(c => c.photo).map(c => `<li><b>${esc(c.nom)}</b> : ${esc(c.photo.auteur)}, ${esc(c.photo.licence)}, ${safeUrl(c.photo.source) ? `<a href="${esc(c.photo.source)}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>` : "Wikimedia Commons"}</li>`).join("");
   $("toMethod").onclick = () => show("v-method");
-  const EMBED = `<iframe src="https://jleforestier1.github.io/boussole-2027/" title="Boussole 2027 : quel candidat partage vos idées ?" width="100%" height="760" style="border:0;border-radius:16px" loading="lazy"></iframe>`;
+  const EMBED = `<iframe src="https://jleforestier1.github.io/boussole-2027/" title="A voté ! Quel candidat partage vos idées ?" width="100%" height="760" style="border:0;border-radius:16px" loading="lazy"></iframe>`;
   $("embedCode").textContent = EMBED;
   $("copyEmbed").onclick = async () => { try { await navigator.clipboard.writeText(EMBED); toast("Code copié."); } catch (e) { prompt("Copiez ce code :", EMBED); } };
 
@@ -1951,7 +1948,7 @@ footer p { max-width: none; }
       const s = bt.score, msg = s === BT_N ? "Sans faute ! Vous connaissez les programmes sur le bout des doigts." : s >= 7 ? "Très bonne connaissance des programmes." : s >= 4 ? "Pas mal, mais les programmes réservent des surprises." : "Les programmes réservent bien des surprises : le questionnaire vous aidera à y voir clair.";
       st.innerHTML = `<div class="btend"><p class="lab">Votre score</p><p class="btscore"><span class="nv" data-to="${s}">${s}</span><small> / ${BT_N}</small></p><p>${msg}</p>
         <div class="actions"><button class="btn" id="btShare">Défier un proche</button><button class="btn ghost" id="btAgain">Rejouer</button><button class="btn ghost" id="btQuiz">Faire le questionnaire</button></div></div>`;
-      $("btShare").onclick = () => shareUrl(base() + "#v=duel", `J'ai eu ${s}/${BT_N} au duel des candidats de Boussole 2027. À toi : qui est d'accord avec quoi ?`, "Lien du duel copié. Envoyez-le à un proche.");
+      $("btShare").onclick = () => shareUrl(base() + "#v=duel", `J'ai eu ${s}/${BT_N} au duel des candidats sur « A voté ! ». À toi : qui est d'accord avec quoi ?`, "Lien du duel copié. Envoyez-le à un proche.");
       $("btAgain").onclick = () => { newBattle(); renderBattle(); };
       $("btQuiz").onclick = () => { goBack(); setTimeout(() => $("start").click(), 0); };
       if (!reduced) { const nv = st.querySelector(".nv"); let k = 0; nv.textContent = "0"; const t = setInterval(() => { nv.textContent = ++k; if (k >= s) clearInterval(t); }, 90); if (!s) clearInterval(t); }

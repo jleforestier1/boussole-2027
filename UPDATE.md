@@ -1,6 +1,6 @@
 # Mise à jour automatique (2 fois par jour)
 
-Ce fichier est le mode d'emploi de la routine qui met à jour Boussole 2027. Il s'applique aussi à toute mise à jour manuelle.
+Ce fichier est le mode d'emploi de la routine qui met à jour « A voté ! ». Il s'applique aussi à toute mise à jour manuelle.
 
 ## Règles de neutralité (non négociables)
 

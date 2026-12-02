@@ -20,9 +20,8 @@ STOP = {"le", "la", "les", "l", "de", "du", "des", "d", "a", "au", "aux", "en", 
         "etre", "il", "faut", "sur", "pour", "par", "qui", "que", "son", "sa", "ses", "y", "dans", "ne", "pas"}
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700..800&display=swap" rel="stylesheet">')
-LOGO = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5 14.4 12 12 18.5 9.6 12Z" fill="currentColor"/></svg>')
-ICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231E1B33'/%3E"
-        "%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23F4F3F8' stroke-width='2'/%3E%3Cpath d='M16 9.5 18.4 16 16 22.5 13.6 16Z' fill='%23F4F3F8'/%3E%3C/svg%3E")
+LOGO = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="2" width="7" height="6.5" rx="1" fill="currentColor"/><rect x="3.5" y="9" width="17" height="3.2" rx="1.2" fill="currentColor"/><rect x="5.2" y="12.2" width="13.6" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="2"/></svg>'
+ICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231E1B33'/%3E%3Crect x='12' y='4.5' width='8' height='7.5' rx='1.2' fill='%23F4A62A'/%3E%3Crect x='5.5' y='12.5' width='21' height='4' rx='1.6' fill='%23F4F3F8'/%3E%3Crect x='7.8' y='16.5' width='16.4' height='10' rx='2.6' fill='none' stroke='%23F4F3F8' stroke-width='2.4'/%3E%3C/svg%3E"
 
 e = lambda s: html.escape(str(s or ""), quote=True)
 
@@ -84,7 +83,7 @@ def page(*, title: str, desc: str, path: str, prefix: str, body: str, crumbs: li
 <link rel="canonical" href="{e(url)}">
 <meta property="og:type" content="article">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:site_name" content="Boussole 2027">
+<meta property="og:site_name" content="A voté !">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{e(url)}">
@@ -99,13 +98,13 @@ def page(*, title: str, desc: str, path: str, prefix: str, body: str, crumbs: li
 </head>
 <body>
 <div class="wrap">
-<header class="top"><a class="brand" href="{prefix}"><span class="logo">{LOGO}</span>Boussole 2027</a><a class="btn sm" href="{prefix}">Faire le test</a></header>
+<header class="top"><a class="brand" href="{prefix}"><span class="logo">{LOGO}</span>A voté !</a><a class="btn sm" href="{prefix}">Faire le test</a></header>
 <nav class="crumbs" aria-label="Fil d'Ariane">{nav}</nav>
 <main>
 {body}
 </main>
 <footer>
-<p>Boussole 2027 est un outil indépendant et gratuit, sans affiliation politique. Chaque position est établie d'après une source publique (programme, déclaration, vote) ; sans source, elle est indiquée comme inconnue. <a href="{prefix}#v=methode">Méthode</a>.</p>
+<p>« A voté ! » est un outil indépendant et gratuit, sans affiliation politique. Chaque position est établie d'après une source publique (programme, déclaration, vote) ; sans source, elle est indiquée comme inconnue. <a href="{prefix}#v=methode">Méthode</a>.</p>
 </footer>
 </div>
 </body>
@@ -162,7 +161,7 @@ def generate(data: dict, docs) -> list[str]:
         body = f"""<div class="hero">{avatar(c, "../", "xl")}<div><h1>{e(c["nom"])}</h1><p class="party">{e(c["parti"])}</p>
 <p class="facts"><span class="pill">{n} position{"s" if n > 1 else ""} sourcée{"s" if n > 1 else ""} sur {len(qs)}</span>{f'<a class="pill" href="{e(prog)}" rel="noopener nofollow" target="_blank">Programme et site officiel</a>' if prog else ""}</p></div></div>
 {f'<p class="statut">{e(c["statut"])}</p>' if c.get("statut") else ""}
-<p class="lead">Les positions de {e(c["nom"])} sur les {len(qs)} sujets du questionnaire Boussole 2027, chacune avec sa source.</p>
+<p class="lead">Les positions de {e(c["nom"])} sur les {len(qs)} sujets du questionnaire « A voté ! », chacune avec sa source.</p>
 {cta("../", f"Répondez aux mêmes affirmations et voyez votre accord avec {e(c['nom'])} et avec chaque autre candidat.", f"#c={c['id']}")}
 {"".join(sections) or '<p class="empty">Aucune position sourcée pour l’instant. Cette page sera complétée dès qu’une source sera publiée.</p>'}
 {f'<details class="unknown"><summary>{len(unknown)} sujet{"s" if len(unknown) > 1 else ""} sans position connue</summary><ul>' + "".join(f'<li><a href="../sujets/{q["slug"]}.html">{e(q["texte"])}</a></li>' for q in unknown) + '</ul></details>' if unknown and n else ""}
@@ -172,7 +171,7 @@ def generate(data: dict, docs) -> list[str]:
                 f"sources à l'appui, et votre accord avec ce candidat en 5 minutes.")
         path = f"candidats/{c['slug']}.html"
         (docs / path).write_text(page(title=f"{c['nom']} : ses positions pour la présidentielle 2027", desc=desc, path=path, prefix="../",
-                                      body=body, crumbs=[("Boussole 2027", "../"), ("Candidats", "./"), (c["nom"], None)]), encoding="utf-8")
+                                      body=body, crumbs=[("A voté !", "../"), ("Candidats", "./"), (c["nom"], None)]), encoding="utf-8")
         paths.append(path)
 
     # ---------- Pages sujets ----------
@@ -202,7 +201,7 @@ def generate(data: dict, docs) -> list[str]:
         desc = f"{short(q['texte'], 110)} Pour : {pour}, contre : {contre}. La position de chaque candidat à la présidentielle 2027, avec sa source."
         path = f"sujets/{q['slug']}.html"
         (docs / path).write_text(page(title=f"{short(q['texte'], 70)} Ce qu'en pensent les candidats 2027", desc=desc, path=path, prefix="../",
-                                      body=body, crumbs=[("Boussole 2027", "../"), ("Sujets", "./"), (t["nom"], None)]), encoding="utf-8")
+                                      body=body, crumbs=[("A voté !", "../"), ("Sujets", "./"), (t["nom"], None)]), encoding="utf-8")
         paths.append(path)
 
     # ---------- Index ----------
@@ -215,7 +214,7 @@ def generate(data: dict, docs) -> list[str]:
 <ul class="cards">{cards}</ul>"""
     (docs / "candidats/index.html").write_text(page(title="Candidats à la présidentielle 2027 : leurs positions sourcées", path="candidats/", prefix="../",
         desc=f"Les {len(cands)} candidats déclarés à la présidentielle 2027 et leurs positions sur 25 sujets, avec les sources.",
-        body=body, crumbs=[("Boussole 2027", "../"), ("Candidats", None)]), encoding="utf-8")
+        body=body, crumbs=[("A voté !", "../"), ("Candidats", None)]), encoding="utf-8")
     paths.append("candidats/")
 
     secs = []
@@ -228,7 +227,7 @@ def generate(data: dict, docs) -> list[str]:
 {"".join(secs)}"""
     (docs / "sujets/index.html").write_text(page(title="Présidentielle 2027 : qui est pour, qui est contre, sujet par sujet", path="sujets/", prefix="../",
         desc="Retraites, SMIC, immigration, nucléaire, Europe, institutions… La position de chaque candidat à la présidentielle 2027 sur 25 sujets.",
-        body=body, crumbs=[("Boussole 2027", "../"), ("Sujets", None)]), encoding="utf-8")
+        body=body, crumbs=[("A voté !", "../"), ("Sujets", None)]), encoding="utf-8")
     paths.append("sujets/")
 
     today = date.today().isoformat()

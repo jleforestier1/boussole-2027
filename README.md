@@ -1,4 +1,4 @@
-# Boussole 2027
+# A voté !
 
 Questionnaire gratuit, indépendant et strictement apolitique : 25 affirmations pour savoir de quels candidats à la présidentielle 2027 on est le plus proche.
 

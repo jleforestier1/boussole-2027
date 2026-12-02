@@ -1,6 +1,6 @@
 {
-  "name": "Boussole 2027 : quel candidat partage vos idées ?",
-  "short_name": "Boussole 2027",
+  "name": "A voté ! Quel candidat partage vos idées ?",
+  "short_name": "A voté !",
   "description": "Questionnaire gratuit et indépendant : comparez vos idées aux positions sourcées des candidats à la présidentielle 2027.",
   "lang": "fr",
   "start_url": "./",
