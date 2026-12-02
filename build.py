@@ -9,6 +9,9 @@ import pathlib
 import sys
 from datetime import date
 
+sys.path.insert(0, str(pathlib.Path(__file__).parent / "tools"))
+import pages  # noqa: E402  (pages publiques : une par candidat, une par sujet)
+
 ROOT = pathlib.Path(__file__).parent
 QUESTIONS = ROOT / "data" / "questions.json"
 RESEARCH = ROOT / "research"
@@ -68,6 +71,7 @@ def main() -> int:
         print("\nErreurs :", *errors, sep="\n  ")
         return 1
 
+    pages.add_slugs(q["questions"], candidats)
     journal = json.loads(JOURNAL.read_text(encoding="utf-8")) if JOURNAL.exists() else []
     journal = sorted(journal, key=lambda j: j["date"], reverse=True)[:60]
     data = {
@@ -82,7 +86,8 @@ def main() -> int:
         "window.QUIZ_DATA = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n",
         encoding="utf-8",
     )
-    print(f"\n{len(candidats)} candidats -> {OUT.relative_to(ROOT)}")
+    published = pages.generate(data, ROOT / "docs")
+    print(f"\n{len(candidats)} candidats -> {OUT.relative_to(ROOT)} ; {len(published)} pages publiques + sitemap.xml")
     return 0
 
 

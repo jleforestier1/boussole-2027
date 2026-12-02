@@ -10,6 +10,10 @@ docs/            ← le site publié (statique, aucune dépendance)
   data.js        ← généré par build.py, ne pas modifier à la main
   img/           ← photos des candidats (Wikimedia Commons, licences libres)
   og.png         ← aperçu affiché quand le lien est partagé (généré par tools/og.sh)
+  candidats/     ← une page publique par candidat (générée par build.py, lisible sans JavaScript)
+  sujets/        ← une page publique par affirmation : qui est pour, qui est contre
+  sitemap.xml    ← plan du site pour les moteurs de recherche (généré)
+  pages.css      ← style des pages publiques
 data/
   questions.json ← les 25 affirmations, thèmes et textes d'aide
   photos.json    ← crédits (auteur, licence, source) et cadrage de chaque photo
@@ -17,7 +21,8 @@ data/
 research/
   <candidat>.json ← positions sourcées de chaque candidat (une fiche par candidat)
   questions.md    ← grille de codage utilisée pour la recherche
-build.py         ← vérifie les fiches et assemble docs/data.js
+build.py         ← vérifie les fiches, assemble docs/data.js et génère les pages publiques
+tools/pages.py   ← gabarits des pages publiques (ordre alphabétique, mêmes rubriques pour tous)
 tools/photos.py  ← récupère la photo de l'article Wikipédia d'un candidat
 tools/og.html    ← maquette de l'aperçu de partage (neutre : aucun candidat) ; tools/og.sh la convertit en docs/og.png
 ```

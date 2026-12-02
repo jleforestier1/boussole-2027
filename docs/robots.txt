@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jleforestier1.github.io/boussole-2027/sitemap.xml

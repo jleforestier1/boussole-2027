@@ -38,151 +38,176 @@ window.QUIZ_DATA = {
    "id": "q1",
    "theme": "eco",
    "texte": "L'âge légal de départ à la retraite devrait être ramené à 62 ans ou moins.",
-   "aide": "La réforme de 2023 l'a porté progressivement de 62 à 64 ans."
+   "aide": "La réforme de 2023 l'a porté progressivement de 62 à 64 ans.",
+   "slug": "age-legal-depart-retraite-ramene-62-ans-moins"
   },
   {
    "id": "q2",
    "theme": "eco",
    "texte": "Le SMIC devrait être augmenté nettement, au-delà de la revalorisation automatique.",
-   "aide": "Le SMIC est revalorisé chaque année selon l'inflation et l'évolution des salaires."
+   "aide": "Le SMIC est revalorisé chaque année selon l'inflation et l'évolution des salaires.",
+   "slug": "smic-augmente-nettement-dela-revalorisation-automatique"
   },
   {
    "id": "q3",
    "theme": "eco",
    "texte": "Il faut créer ou renforcer un impôt sur les très grandes fortunes.",
-   "aide": "Par exemple un rétablissement de l'ISF ou un impôt plancher sur les plus hauts patrimoines (« taxe Zucman »)."
+   "aide": "Par exemple un rétablissement de l'ISF ou un impôt plancher sur les plus hauts patrimoines (« taxe Zucman »).",
+   "slug": "creer-renforcer-impot-tres-grandes-fortunes"
   },
   {
    "id": "q4",
    "theme": "eco",
    "texte": "La priorité budgétaire doit être de réduire fortement la dépense publique, y compris le nombre de fonctionnaires.",
-   "aide": null
+   "aide": null,
+   "slug": "priorite-budgetaire-doit-reduire-fortement-depense-publique-compris"
   },
   {
    "id": "q5",
    "theme": "eco",
    "texte": "Il faut assouplir ou dépasser les 35 heures pour permettre de travailler davantage.",
-   "aide": null
+   "aide": null,
+   "slug": "assouplir-depasser-35-heures-permettre-travailler-davantage"
   },
   {
    "id": "q6",
    "theme": "eco",
    "texte": "Il faut baisser les impôts et cotisations des entreprises pour soutenir leur compétitivité.",
-   "aide": null
+   "aide": null,
+   "slug": "baisser-impots-cotisations-entreprises-soutenir-leur-competitivite"
   },
   {
    "id": "q7",
    "theme": "eco",
    "texte": "L'État devrait bloquer les prix de produits de première nécessité (alimentation, énergie).",
-   "aide": null
+   "aide": null,
+   "slug": "etat-bloquer-prix-produits-premiere-necessite-alimentation-energie"
   },
   {
    "id": "q8",
    "theme": "immi",
    "texte": "L'immigration devrait être fortement réduite.",
-   "aide": null
+   "aide": null,
+   "slug": "immigration-fortement-reduite"
   },
   {
    "id": "q9",
    "theme": "immi",
    "texte": "L'Aide médicale d'État devrait être supprimée ou limitée aux soins urgents.",
-   "aide": "L'AME prend en charge les soins des étrangers en situation irrégulière résidant en France depuis plus de 3 mois, sous conditions de ressources."
+   "aide": "L'AME prend en charge les soins des étrangers en situation irrégulière résidant en France depuis plus de 3 mois, sous conditions de ressources.",
+   "slug": "aide-medicale-etat-supprimee-limitee-soins-urgents"
   },
   {
    "id": "q10",
    "theme": "immi",
    "texte": "Les Français devraient être prioritaires sur les étrangers pour l'accès au logement social et à certaines aides.",
-   "aide": "Ce principe est souvent appelé « priorité nationale » ou « préférence nationale »."
+   "aide": "Ce principe est souvent appelé « priorité nationale » ou « préférence nationale ».",
+   "slug": "francais-prioritaires-etrangers-acces-logement-social-certaines-aides"
   },
   {
    "id": "q11",
    "theme": "immi",
    "texte": "Les travailleurs sans papiers employés dans les métiers qui recrutent difficilement devraient pouvoir être régularisés.",
-   "aide": null
+   "aide": null,
+   "slug": "travailleurs-sans-papiers-employes-metiers-recrutent-difficilement-pouvoir"
   },
   {
    "id": "q12",
    "theme": "immi",
    "texte": "Il faut instaurer des peines minimales obligatoires pour certains délits.",
-   "aide": "On parle aussi de « peines planchers ». Elles ont existé en France entre 2007 et 2014."
+   "aide": "On parle aussi de « peines planchers ». Elles ont existé en France entre 2007 et 2014.",
+   "slug": "instaurer-peines-minimales-obligatoires-certains-delits"
   },
   {
    "id": "q13",
    "theme": "immi",
    "texte": "La consommation de cannabis devrait être légalisée et encadrée.",
-   "aide": null
+   "aide": null,
+   "slug": "consommation-cannabis-legalisee-encadree"
   },
   {
    "id": "q14",
    "theme": "eco_logie",
    "texte": "La France doit construire de nouveaux réacteurs nucléaires.",
-   "aide": null
+   "aide": null,
+   "slug": "france-doit-construire-nouveaux-reacteurs-nucleaires"
   },
   {
    "id": "q15",
    "theme": "eco_logie",
    "texte": "Il faut continuer à développer fortement l'éolien et le solaire.",
-   "aide": null
+   "aide": null,
+   "slug": "continuer-developper-fortement-eolien-solaire"
   },
   {
    "id": "q16",
    "theme": "eco_logie",
    "texte": "La lutte contre le changement climatique justifie des règles plus contraignantes (transports, logement, agriculture), même si cela a un coût.",
-   "aide": null
+   "aide": null,
+   "slug": "lutte-contre-changement-climatique-justifie-regles-plus-contraignantes"
   },
   {
    "id": "q17",
    "theme": "monde",
    "texte": "L'Union européenne devrait avoir davantage de compétences, par exemple une défense commune ou un emprunt commun.",
-   "aide": null
+   "aide": null,
+   "slug": "union-europeenne-avoir-davantage-competences-exemple-defense-commune"
   },
   {
    "id": "q18",
    "theme": "monde",
    "texte": "La France devrait quitter l'OTAN ou son commandement militaire intégré.",
-   "aide": "La France a réintégré le commandement intégré de l'OTAN en 2009."
+   "aide": "La France a réintégré le commandement intégré de l'OTAN en 2009.",
+   "slug": "france-quitter-otan-commandement-militaire-integre"
   },
   {
    "id": "q19",
    "theme": "monde",
    "texte": "La France doit continuer à soutenir militairement l'Ukraine.",
-   "aide": null
+   "aide": null,
+   "slug": "france-doit-continuer-soutenir-militairement-ukraine"
   },
   {
    "id": "q20",
    "theme": "monde",
    "texte": "Le budget de la défense doit continuer à augmenter fortement.",
-   "aide": null
+   "aide": null,
+   "slug": "budget-defense-doit-continuer-augmenter-fortement"
   },
   {
    "id": "q21",
    "theme": "instit",
    "texte": "Il faut instaurer un référendum d'initiative citoyenne (RIC).",
-   "aide": "Un référendum déclenché par une pétition signée par un nombre défini de citoyens."
+   "aide": "Un référendum déclenché par une pétition signée par un nombre défini de citoyens.",
+   "slug": "instaurer-referendum-initiative-citoyenne-ric"
   },
   {
    "id": "q22",
    "theme": "instit",
    "texte": "Les députés devraient être élus à la proportionnelle.",
-   "aide": "Aujourd'hui, ils sont élus au scrutin majoritaire à deux tours, circonscription par circonscription."
+   "aide": "Aujourd'hui, ils sont élus au scrutin majoritaire à deux tours, circonscription par circonscription.",
+   "slug": "deputes-elus-proportionnelle"
   },
   {
    "id": "q23",
    "theme": "societe",
    "texte": "L'aide active à mourir devrait être autorisée, sous conditions strictes.",
-   "aide": null
+   "aide": null,
+   "slug": "aide-active-mourir-autorisee-sous-conditions-strictes"
   },
   {
    "id": "q24",
    "theme": "societe",
    "texte": "Le port du voile devrait être interdit dans davantage de lieux (université, compétitions sportives, sorties scolaires…).",
-   "aide": null
+   "aide": null,
+   "slug": "port-voile-interdit-davantage-lieux-universite-competitions-sportives"
   },
   {
    "id": "q25",
    "theme": "societe",
    "texte": "Les jeunes médecins devraient être obligés d'exercer, pour un temps, dans les zones qui en manquent.",
-   "aide": null
+   "aide": null,
+   "slug": "jeunes-medecins-obliges-exercer-temps-zones-manquent"
   }
  ],
  "candidats": [
@@ -351,7 +376,8 @@ window.QUIZ_DATA = {
      "src": "https://www.lutte-ouvriere.org/medias/presentation/fichiers/2022/03/Deserts-medicaux.pdf",
      "date": "2022-02"
     }
-   }
+   },
+   "slug": "nathalie-arthaud"
   },
   {
    "id": "asselineau",
@@ -518,7 +544,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "francois-asselineau"
   },
   {
    "id": "attal",
@@ -685,7 +712,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "gabriel-attal"
   },
   {
    "id": "batho",
@@ -852,7 +880,8 @@ window.QUIZ_DATA = {
      "src": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
      "date": "2026-10"
     }
-   }
+   },
+   "slug": "delphine-batho"
   },
   {
    "id": "becht",
@@ -1019,7 +1048,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "olivier-becht"
   },
   {
    "id": "bertrand",
@@ -1186,7 +1216,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "xavier-bertrand"
   },
   {
    "id": "billetdoux",
@@ -1346,7 +1377,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "augustin-billetdoux"
   },
   {
    "id": "bonnal",
@@ -1506,7 +1538,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "sebastien-bonnal"
   },
   {
    "id": "bouamrane",
@@ -1673,7 +1706,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "karim-bouamrane"
   },
   {
    "id": "branco",
@@ -1840,7 +1874,8 @@ window.QUIZ_DATA = {
      "src": "https://ruches.org/le-projet",
      "date": "2026"
     }
-   }
+   },
+   "slug": "juan-branco"
   },
   {
    "id": "cazeneuve",
@@ -2007,7 +2042,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "bernard-cazeneuve"
   },
   {
    "id": "cheve",
@@ -2167,7 +2203,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "joel-cheve"
   },
   {
    "id": "dubuisson",
@@ -2327,7 +2364,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "emmanuel-dubuisson"
   },
   {
    "id": "dupontaignan",
@@ -2494,7 +2532,8 @@ window.QUIZ_DATA = {
      "src": "https://www.debout-la-france.fr/projet/sante/",
      "date": "2026"
     }
-   }
+   },
+   "slug": "nicolas-dupont-aignan"
   },
   {
    "id": "durif",
@@ -2661,7 +2700,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "sylvain-durif"
   },
   {
    "id": "egger",
@@ -2828,7 +2868,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "clara-egger"
   },
   {
    "id": "glucksmann",
@@ -2995,7 +3036,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "raphael-glucksmann"
   },
   {
    "id": "herlin",
@@ -3155,7 +3197,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "philippe-herlin"
   },
   {
    "id": "kazib",
@@ -3322,7 +3365,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "anasse-kazib"
   },
   {
    "id": "labib",
@@ -3482,7 +3526,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "selma-labib"
   },
   {
    "id": "lalanne",
@@ -3649,7 +3694,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "francis-lalanne"
   },
   {
    "id": "legendre",
@@ -3809,7 +3855,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "jean-francois-legendre"
   },
   {
    "id": "lepen",
@@ -3976,7 +4023,8 @@ window.QUIZ_DATA = {
      "src": "https://lcp.fr/index%2ephp/actualites/deserts-medicaux-l-assemblee-adopte-la-proposition-de-loi-qui-prevoit-de-reguler-l",
      "date": "2025-05"
     }
-   }
+   },
+   "slug": "marine-le-pen"
   },
   {
    "id": "lisnard",
@@ -4143,7 +4191,8 @@ window.QUIZ_DATA = {
      "src": "https://www.unenouvelleenergie.fr/notre-programme/sante/",
      "date": "2026-11"
     }
-   }
+   },
+   "slug": "david-lisnard"
   },
   {
    "id": "markovic",
@@ -4303,7 +4352,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "mira-markovic"
   },
   {
    "id": "mathieu",
@@ -4463,7 +4513,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "benoit-mathieu"
   },
   {
    "id": "melenchon",
@@ -4630,7 +4681,8 @@ window.QUIZ_DATA = {
      "src": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
      "date": "2026-11"
     }
-   }
+   },
+   "slug": "jean-luc-melenchon"
   },
   {
    "id": "mikolajczak",
@@ -4790,7 +4842,8 @@ window.QUIZ_DATA = {
      "src": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf",
      "date": "2026-11"
     }
-   }
+   },
+   "slug": "antoine-mikolajczak"
   },
   {
    "id": "mlekuz",
@@ -4950,7 +5003,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "manolo-mlekuz"
   },
   {
    "id": "mourguy",
@@ -5110,7 +5164,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "alain-mourguy"
   },
   {
    "id": "philippe",
@@ -5277,7 +5332,8 @@ window.QUIZ_DATA = {
      "src": "https://www.edouardphilippe.fr/programme/sante",
      "date": "2026-11"
     }
-   }
+   },
+   "slug": "edouard-philippe"
   },
   {
    "id": "philippot",
@@ -5444,7 +5500,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "florian-philippot"
   },
   {
    "id": "platret",
@@ -5611,7 +5668,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "gilles-platret"
   },
   {
    "id": "polony",
@@ -5778,7 +5836,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "natacha-polony"
   },
   {
    "id": "retailleau",
@@ -5945,7 +6004,8 @@ window.QUIZ_DATA = {
      "src": "https://www.senat.fr/leg/ppl21-419.html",
      "date": "2022-01"
     }
-   }
+   },
+   "slug": "bruno-retailleau"
   },
   {
    "id": "riner",
@@ -6112,7 +6172,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "teddy-riner"
   },
   {
    "id": "rohou",
@@ -6272,7 +6333,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "erwan-rohou"
   },
   {
    "id": "roussel",
@@ -6439,7 +6501,8 @@ window.QUIZ_DATA = {
      "src": "https://www.pcf.fr/objectif_2",
      "date": "2022"
     }
-   }
+   },
+   "slug": "fabien-roussel"
   },
   {
    "id": "tondelier",
@@ -6606,7 +6669,8 @@ window.QUIZ_DATA = {
      "src": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html",
      "date": "2026-11"
     }
-   }
+   },
+   "slug": "marine-tondelier"
   },
   {
    "id": "villepin",
@@ -6773,7 +6837,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "dominique-de-villepin"
   },
   {
    "id": "zemmour",
@@ -6940,7 +7005,8 @@ window.QUIZ_DATA = {
      "src": null,
      "date": null
     }
-   }
+   },
+   "slug": "eric-zemmour"
   }
  ]
 };

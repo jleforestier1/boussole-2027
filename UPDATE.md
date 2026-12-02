@@ -10,7 +10,7 @@ Ce fichier est le mode d'emploi de la routine qui met à jour Boussole 2027. Il 
 4. **Sources** : site officiel du candidat ou du parti, interview, compte rendu officiel, scrutin public, presse de référence. Les comparateurs (monvote2027, ElyséeScope, votons-2027, candidator…) servent à trouver des pistes, jamais de source.
 5. **Position la plus récente** : si un candidat change d'avis, on code la nouvelle position et on le dit dans la note.
 6. **Notes** : factuelles, neutres, sans adjectif évaluatif, 160 caractères maximum.
-7. **Questions et calcul** : la routine ne modifie jamais `data/questions.json` ni `docs/index.html`.
+7. **Questions, calcul et présentation** : la routine ne modifie jamais `data/questions.json`, `docs/index.html`, `docs/pages.css`, `build.py` ni `tools/pages.py`.
 
 ## Étapes d'une mise à jour
 
@@ -25,6 +25,6 @@ Ce fichier est le mode d'emploi de la routine qui met à jour Boussole 2027. Il 
    2. remplacer les sources secondaires (fiches de l'Institut Montaigne, sites d'information non référencés, reprises de dépêches) par une source primaire ou de presse de référence ;
    3. remplacer les sources antérieures à 2025 par des sources plus récentes quand elles existent.
    Limiter chaque passage à environ 60 recherches web au total ; ce qui n'est pas traité le sera au passage suivant.
-3. **Générer** : `python3 build.py` doit se terminer sans erreur.
+3. **Générer** : `python3 build.py` doit se terminer sans erreur. Il régénère `docs/data.js` et aussi les pages publiques `docs/candidats/`, `docs/sujets/`, `docs/sitemap.xml` : elles font partie du commit (`git add -A`).
 4. **Journal** : ajouter une entrée par changement significatif dans `data/journal.json`, au format `{"date": "AAAA-MM-JJ", "texte": "…"}`. Exemples : « Ajout de X (candidature annoncée le …) », « Retrait de Y », « Z : position mise à jour sur l'âge de la retraite (programme publié le …) », « 12 positions complétées pour W ». Pas d'entrée s'il n'y a rien de nouveau.
 5. **Publier** : un seul commit par mise à jour, message en français résumant les changements, puis push sur `main` (GitHub Pages republie automatiquement). Si rien n'a changé, ne rien committer.

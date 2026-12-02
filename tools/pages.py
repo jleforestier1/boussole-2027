@@ -1,0 +1,250 @@
+"""Pages publiques statiques (une par candidat, une par sujet) + sitemap, générées par build.py.
+
+Elles reprennent exactement les données du questionnaire (positions, notes, sources), lisibles sans
+JavaScript : moteurs de recherche, aperçus de liens sur les réseaux, lecteurs pressés.
+Neutralité : ordre alphabétique du nom de famille partout, mêmes rubriques pour tous les candidats,
+couleurs réservées aux thèmes, photos en noir et blanc.
+"""
+import html
+import json
+import re
+import shutil
+import unicodedata
+from datetime import date
+
+SITE = "https://jleforestier1.github.io/boussole-2027/"
+LABEL = {2: "Tout à fait d'accord", 1: "Plutôt d'accord", 0: "Position nuancée", -1: "Plutôt pas d'accord", -2: "Pas du tout d'accord"}
+ORDER = [2, 1, 0, -1, -2]
+STOP = {"le", "la", "les", "l", "de", "du", "des", "d", "a", "au", "aux", "en", "et", "ou", "un", "une", "devrait", "devraient",
+        "etre", "il", "faut", "sur", "pour", "par", "qui", "que", "son", "sa", "ses", "y", "dans", "ne", "pas"}
+FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
+         '<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700..800&display=swap" rel="stylesheet">')
+LOGO = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5.5 14.4 12 12 18.5 9.6 12Z" fill="currentColor"/></svg>')
+ICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231E1B33'/%3E"
+        "%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23F4F3F8' stroke-width='2'/%3E%3Cpath d='M16 9.5 18.4 16 16 22.5 13.6 16Z' fill='%23F4F3F8'/%3E%3C/svg%3E")
+
+e = lambda s: html.escape(str(s or ""), quote=True)
+
+
+def ascii_words(s: str) -> list[str]:
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", " ", s).split()
+
+
+def slug_name(nom: str) -> str:
+    return "-".join(ascii_words(nom))
+
+
+def slug_text(texte: str, maxw: int = 8) -> str:
+    return "-".join([w for w in ascii_words(texte) if w not in STOP][:maxw])
+
+
+def last_name_key(nom: str) -> str:
+    rest = nom.split(" ", 1)[1] if " " in nom else nom
+    rest = re.sub(r"^(de|du|d')\s*", "", rest)
+    return " ".join(ascii_words(rest))
+
+
+def short(s: str, n: int = 72) -> str:
+    if len(s) <= n:
+        return s
+    cut = s[:n].rsplit(" ", 1)[0].rstrip(" ,;:")
+    return cut + "…"
+
+
+def initials(nom: str) -> str:
+    words = [w for w in re.split(r"[\s-]+", re.sub(r"^(de|du|le|la)\s+", "", nom, flags=re.I)) if w[:1].isupper()]
+    return "".join(w[0] for w in words)[:2] or nom[:1]
+
+
+def avatar(c: dict, prefix: str, cls: str = "") -> str:
+    ph = c.get("photo")
+    if not ph:
+        return f'<span class="av {cls}" aria-hidden="true">{e(initials(c["nom"]))}</span>'
+    pos = ph.get("pos") if re.fullmatch(r"[\d.]+% [\d.]+%", ph.get("pos") or "") else "50% 28%"
+    z = min(3, max(1, float(ph.get("zoom") or 1)))
+    return (f'<span class="av {cls}" aria-hidden="true"><img src="{prefix}{e(ph["fichier"])}" alt="" loading="lazy" '
+            f'style="object-position:{pos};transform-origin:{pos};transform:scale({z:g})"></span>')
+
+
+def page(*, title: str, desc: str, path: str, prefix: str, body: str, crumbs: list[tuple[str, str | None]]) -> str:
+    url = SITE + path
+    nav = " <span aria-hidden=\"true\">›</span> ".join(f'<a href="{e(h)}">{e(t)}</a>' if h else f'<span>{e(t)}</span>' for t, h in crumbs)
+    return f"""<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(title)}</title>
+<meta name="description" content="{e(desc)}">
+<link rel="canonical" href="{e(url)}">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Boussole 2027">
+<meta property="og:title" content="{e(title)}">
+<meta property="og:description" content="{e(desc)}">
+<meta property="og:url" content="{e(url)}">
+<meta property="og:image" content="{SITE}og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{ICON}">
+{FONTS}
+<link rel="stylesheet" href="{prefix}pages.css">
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="brand" href="{prefix}"><span class="logo">{LOGO}</span>Boussole 2027</a><a class="btn sm" href="{prefix}">Faire le test</a></header>
+<nav class="crumbs" aria-label="Fil d'Ariane">{nav}</nav>
+<main>
+{body}
+</main>
+<footer>
+<p>Boussole 2027 est un outil indépendant et gratuit, sans affiliation politique. Chaque position est établie d'après une source publique (programme, déclaration, vote) ; sans source, elle est indiquée comme inconnue. <a href="{prefix}#v=methode">Méthode</a>.</p>
+</footer>
+</div>
+</body>
+</html>
+"""
+
+
+def cta(prefix: str, text: str, deep: str = "") -> str:
+    return (f'<aside class="cta"><div><b>Et vous, qu\'en pensez-vous ?</b><span>{text}</span></div>'
+            f'<div class="ctab"><a class="btn" href="{prefix}">Faire le test (5 min)</a>'
+            + (f'<a class="btn-ghost" href="{e(prefix + deep)}">Version interactive</a>' if deep else "") + '</div></aside>')
+
+
+def generate(data: dict, docs) -> list[str]:
+    """Écrit docs/candidats/*.html, docs/sujets/*.html, docs/sitemap.xml, docs/robots.txt. Renvoie les chemins publiés."""
+    themes = {t["id"]: t for t in data["themes"]}
+    qs = data["questions"]
+    cands = sorted(data["candidats"], key=lambda c: last_name_key(c["nom"]))
+    known = lambda c, qid: isinstance((c["positions"].get(qid) or {}).get("v"), int)
+
+    for d in ("candidats", "sujets"):
+        shutil.rmtree(docs / d, ignore_errors=True)
+        (docs / d).mkdir(parents=True)
+    paths = [""]
+
+    def pos_html(p: dict, prefix: str) -> str:
+        src = p.get("src") if re.match(r"^https?://", p.get("src") or "") else None
+        bits = [f'<b>{e(LABEL[p["v"]])}</b>']
+        if p.get("note"):
+            bits.append(f'. {e(p["note"])}')
+        if src:
+            bits.append(f' <a href="{e(src)}" rel="noopener nofollow" target="_blank">Source</a>')
+        if p.get("date"):
+            bits.append(f' ({e(p["date"])})')
+        return "".join(bits)
+
+    # ---------- Pages candidats ----------
+    for c in cands:
+        n = sum(known(c, q["id"]) for q in qs)
+        sections = []
+        for t in data["themes"]:
+            items = [q for q in qs if q["theme"] == t["id"] and known(c, q["id"])]
+            if not items:
+                continue
+            lis = "".join(
+                f'<li><p class="st">{e(q["texte"])}</p><p class="pv">{pos_html(c["positions"][q["id"]], "../")}</p>'
+                f'<p class="more"><a href="../sujets/{q["slug"]}.html">Ce qu\'en pensent les autres candidats</a></p></li>'
+                for q in items)
+            sections.append(f'<section class="theme" style="--c:var(--c-{t["id"]})"><h2>{e(t["nom"])}</h2><ul class="plist">{lis}</ul></section>')
+        unknown = [q for q in qs if not known(c, q["id"])]
+        prog = c.get("programme_url") if re.match(r"^https?://", c.get("programme_url") or "") else None
+        ph = c.get("photo")
+        others = "".join(f'<li><a href="{o["slug"]}.html">{e(o["nom"])}</a></li>' for o in cands if o is not c)
+        body = f"""<div class="hero">{avatar(c, "../", "xl")}<div><h1>{e(c["nom"])}</h1><p class="party">{e(c["parti"])}</p>
+<p class="facts"><span class="pill">{n} position{"s" if n > 1 else ""} sourcée{"s" if n > 1 else ""} sur {len(qs)}</span>{f'<a class="pill" href="{e(prog)}" rel="noopener nofollow" target="_blank">Programme et site officiel</a>' if prog else ""}</p></div></div>
+{f'<p class="statut">{e(c["statut"])}</p>' if c.get("statut") else ""}
+<p class="lead">Les positions de {e(c["nom"])} sur les {len(qs)} sujets du questionnaire Boussole 2027, chacune avec sa source.</p>
+{cta("../", f"Répondez aux mêmes affirmations et voyez votre accord avec {e(c['nom'])} et avec chaque autre candidat.", f"#c={c['id']}")}
+{"".join(sections) or '<p class="empty">Aucune position sourcée pour l’instant. Cette page sera complétée dès qu’une source sera publiée.</p>'}
+{f'<details class="unknown"><summary>{len(unknown)} sujet{"s" if len(unknown) > 1 else ""} sans position connue</summary><ul>' + "".join(f'<li><a href="../sujets/{q["slug"]}.html">{e(q["texte"])}</a></li>' for q in unknown) + '</ul></details>' if unknown and n else ""}
+{f'<p class="credit">Photo : {e(ph["auteur"])}, {e(ph["licence"])}, <a href="{e(ph["source"])}" rel="noopener nofollow" target="_blank">Wikimedia Commons</a>.</p>' if ph else ""}
+<section class="others"><h2>Les autres candidats</h2><ul class="links">{others}</ul></section>"""
+        desc = (f"Retraites, salaires, immigration, énergie, Europe… Les positions de {c['nom']} ({c['parti']}) pour la présidentielle 2027, "
+                f"sources à l'appui, et votre accord avec ce candidat en 5 minutes.")
+        path = f"candidats/{c['slug']}.html"
+        (docs / path).write_text(page(title=f"{c['nom']} : ses positions pour la présidentielle 2027", desc=desc, path=path, prefix="../",
+                                      body=body, crumbs=[("Boussole 2027", "../"), ("Candidats", "./"), (c["nom"], None)]), encoding="utf-8")
+        paths.append(path)
+
+    # ---------- Pages sujets ----------
+    for i, q in enumerate(qs):
+        t = themes[q["theme"]]
+        groups = []
+        for v in ORDER:
+            cs = [c for c in cands if known(c, q["id"]) and c["positions"][q["id"]]["v"] == v]
+            rows = "".join(
+                f'<li>{avatar(c, "../")}<div><a class="nm" href="../candidats/{c["slug"]}.html">{e(c["nom"])}</a> <span class="pt">{e(c["parti"])}</span>'
+                f'<p class="pv">{pos_html(c["positions"][q["id"]], "../").split("</b>", 1)[1].lstrip(". ") or ""}</p></div></li>' for c in cs)
+            groups.append(f'<section class="grp"><h2><span class="cnt">{len(cs)}</span>{e(LABEL[v])}</h2>'
+                          f'{f"<ul class=clist>{rows}</ul>" if cs else "<p class=none>Aucun candidat.</p>"}</section>')
+        unk = [c for c in cands if not known(c, q["id"])]
+        pour = sum(1 for c in cands if known(c, q["id"]) and c["positions"][q["id"]]["v"] > 0)
+        contre = sum(1 for c in cands if known(c, q["id"]) and c["positions"][q["id"]]["v"] < 0)
+        same_theme = [x for x in qs if x["theme"] == q["theme"] and x is not q]
+        body = f"""<p class="tag" style="--c:var(--c-{t['id']})">{e(t["nom"])}</p>
+<h1 class="q">{e(q["texte"])}</h1>
+<p class="lead">Ce qu'en pensent les {len(cands)} candidats déclarés à l'élection présidentielle de 2027 : {pour} plutôt ou tout à fait d'accord, {contre} plutôt pas ou pas du tout d'accord, {len(unk)} sans position connue.</p>
+{f'<p class="aide">{e(q["aide"])}</p>' if q.get("aide") else ""}
+{cta("../", "Répondez à cette affirmation et aux 24 autres : vous saurez de quels candidats vous êtes le plus proche.", f"#q={q['id']}")}
+{"".join(groups)}
+{f'<details class="unknown"><summary>Position inconnue pour {len(unk)} candidat{"s" if len(unk) > 1 else ""}</summary><p>' + ", ".join(f'<a href="../candidats/{c["slug"]}.html">{e(c["nom"])}</a>' for c in unk) + '</p></details>' if unk else ""}
+<section class="others"><h2>Autres sujets : {e(t["nom"])}</h2><ul class="links">{"".join(f'<li><a href="{x["slug"]}.html">{e(x["texte"])}</a></li>' for x in same_theme) or "<li><a href=./>Tous les sujets</a></li>"}</ul>
+<p><a href="./">Tous les sujets</a></p></section>"""
+        desc = f"{short(q['texte'], 110)} Pour : {pour}, contre : {contre}. La position de chaque candidat à la présidentielle 2027, avec sa source."
+        path = f"sujets/{q['slug']}.html"
+        (docs / path).write_text(page(title=f"{short(q['texte'], 70)} Ce qu'en pensent les candidats 2027", desc=desc, path=path, prefix="../",
+                                      body=body, crumbs=[("Boussole 2027", "../"), ("Sujets", "./"), (t["nom"], None)]), encoding="utf-8")
+        paths.append(path)
+
+    # ---------- Index ----------
+    cards = "".join(
+        f'<li><a class="card" href="{c["slug"]}.html">{avatar(c, "../", "lg")}<b>{e(c["nom"])}</b><span>{e(c["parti"])}</span>'
+        f'<small>{sum(known(c, q["id"]) for q in qs)} positions sourcées sur {len(qs)}</small></a></li>' for c in cands)
+    body = f"""<h1>Les candidats à la présidentielle 2027 et leurs positions</h1>
+<p class="lead">Les {len(cands)} personnes qui ont annoncé leur candidature, par ordre alphabétique. Ouvrez une fiche pour lire chacune de leurs positions et sa source.</p>
+{cta("../", "Comparez vos idées à celles de chaque candidat en 25 affirmations.", "#v=candidats")}
+<ul class="cards">{cards}</ul>"""
+    (docs / "candidats/index.html").write_text(page(title="Candidats à la présidentielle 2027 : leurs positions sourcées", path="candidats/", prefix="../",
+        desc=f"Les {len(cands)} candidats déclarés à la présidentielle 2027 et leurs positions sur 25 sujets, avec les sources.",
+        body=body, crumbs=[("Boussole 2027", "../"), ("Candidats", None)]), encoding="utf-8")
+    paths.append("candidats/")
+
+    secs = []
+    for t in data["themes"]:
+        lis = "".join(f'<li><a href="{q["slug"]}.html">{e(q["texte"])}</a></li>' for q in qs if q["theme"] == t["id"])
+        secs.append(f'<section class="theme" style="--c:var(--c-{t["id"]})"><h2>{e(t["nom"])}</h2><ul class="links col">{lis}</ul></section>')
+    body = f"""<h1>Qui est pour, qui est contre ? Les sujets de la présidentielle 2027</h1>
+<p class="lead">Pour chacun des {len(qs)} sujets du questionnaire, la position de chaque candidat, avec sa source.</p>
+{cta("../", "Donnez votre avis sur ces sujets et voyez de quels candidats vous êtes le plus proche.")}
+{"".join(secs)}"""
+    (docs / "sujets/index.html").write_text(page(title="Présidentielle 2027 : qui est pour, qui est contre, sujet par sujet", path="sujets/", prefix="../",
+        desc="Retraites, SMIC, immigration, nucléaire, Europe, institutions… La position de chaque candidat à la présidentielle 2027 sur 25 sujets.",
+        body=body, crumbs=[("Boussole 2027", "../"), ("Sujets", None)]), encoding="utf-8")
+    paths.append("sujets/")
+
+    today = date.today().isoformat()
+    (docs / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+        "".join(f"  <url><loc>{SITE}{p}</loc><lastmod>{today}</lastmod></url>\n" for p in paths) + "</urlset>\n", encoding="utf-8")
+    (docs / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}sitemap.xml\n", encoding="utf-8")
+    return paths
+
+
+def add_slugs(questions: list[dict], candidats: list[dict]) -> None:
+    seen = set()
+    for q in questions:
+        s = slug_text(q["texte"]) or q["id"]
+        if s in seen:
+            s = f"{s}-{q['id']}"
+        seen.add(s)
+        q["slug"] = s
+    seen = set()
+    for c in candidats:
+        s = slug_name(c["nom"]) or c["id"]
+        if s in seen:
+            s = f"{s}-{c['id']}"
+        seen.add(s)
+        c["slug"] = s
