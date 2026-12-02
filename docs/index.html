@@ -988,6 +988,19 @@ header.top.scrolled { background: color-mix(in srgb, var(--sheet) 86%, transpare
 .btbeat b { font-family: var(--display); font-size: 2.4rem; line-height: 1; }
 .btbeat small { font-size: .5em; }
 .btbeat-l { margin: 0 0 10px; font-weight: 700; max-width: none; }
+.btpool { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 14px; margin: 0 0 14px; }
+.btpanel { background: var(--sheet); border: var(--bw) solid var(--line); border-radius: 16px; box-shadow: var(--hard); padding: 14px 14px 16px; margin: 0 0 18px; animation: rise .25s cubic-bezier(.2,.8,.2,1) both; }
+.btpanel .small { margin: 0 0 12px; max-width: none; }
+.btchips { display: grid; grid-template-columns: repeat(auto-fill, minmax(11.5rem, 1fr)); gap: 8px; max-height: 22rem; overflow-y: auto; padding: 2px 6px 6px 2px; overscroll-behavior: contain; }
+.btchip { min-width: 0; display: flex; align-items: center; gap: 8px; text-align: left; background: var(--paper); color: var(--ink); border: 2px solid var(--line); border-radius: 12px; padding: 6px 10px 6px 6px; font: inherit; font-size: .92rem; font-weight: 700; box-shadow: 2px 2px 0 var(--line); opacity: .6; transition: transform .1s, box-shadow .1s, opacity .15s; }
+.btchip[aria-pressed="true"] { opacity: 1; background: #FFE27A; color: #1E1B33; }
+.btchip:active { transform: translate(2px, 2px); box-shadow: none; }
+.btchip span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.btcount { margin: 12px 0 0; font-weight: 700; max-width: none; }
+.btpanel .actions { margin-top: 12px; }
+.btn[disabled] { opacity: .45; cursor: not-allowed; transform: none; box-shadow: none; }
+.btswap { padding: 0 22px 18px; display: flex; justify-content: center; }
+@media (max-width: 520px) { .btchips { grid-template-columns: repeat(2, minmax(0, 1fr)); max-height: 18rem; } .btchip { font-size: .85rem; padding: 5px 8px 5px 5px; } .btchip span { white-space: normal; line-height: 1.15; overflow-wrap: anywhere; } }
 .btbeat-l b { background: #FFE27A; color: #1E1B33; border: 2px solid var(--line); border-radius: 999px; padding: 1px 10px; }
 .sumgrid > div { box-shadow: none; }
 .tryit { border-top: 10px solid var(--tc); }
@@ -1328,6 +1341,7 @@ footer p { max-width: none; }
     <a class="back" href="#" data-back>‹ Retour</a>
     <h1 id="t-battle">Le duel</h1>
     <p class="lead">Une affirmation, deux candidats : lequel est d'accord ? Chaque réponse est vérifiée dans ses sources.</p>
+    <div id="btPool"></div>
     <div id="btStage"></div>
   </section>
 
@@ -1382,6 +1396,7 @@ footer p { max-width: none; }
     <p>Si vous choisissez un candidat avant de répondre, les 10 affirmations sont tirées, selon la même règle que la version express, parmi celles où sa position est connue : sinon la comparaison serait vide. Vous ne voyez pas ses positions avant d'avoir répondu. Le calcul est le même que pour tous les autres candidats.</p>
     <h3>Le duel</h3>
     <p>Chaque manche est tirée au hasard : une affirmation, puis un candidat qui est d'accord et un candidat qui ne l'est pas, d'après leurs positions sourcées. Un candidat déjà apparu est moins souvent retiré, pour que tous aient leur chance. Après chaque réponse, les deux positions s'affichent avec leur source.</p>
+    <p>Vous pouvez choisir les candidats en jeu (tous par défaut, présentés par ordre alphabétique) et, avant de répondre, changer les deux candidats d'une manche : la nouvelle paire est tirée selon la même règle.</p>
     <p>Pour défier un ami, le lien envoyé contient vos manches et vos résultats : il rejoue exactement les mêmes, avec votre score à battre. Si une position a changé depuis, la manche concernée est retirée pour vous deux.</p>
     <h3>Le défi entre proches</h3>
     <p>Le lien de défi contient vos réponses et, si vous l'indiquez, votre prénom. La personne qui l'ouvre répond à 10 de vos affirmations (les plus départageantes, comme la version express) et devine votre avis sur chacune. Un pari exact rapporte 1 point, un pari à un cran près un demi-point : c'est le score de complicité. Le taux d'accord se calcule comme pour les candidats. Ces scores ne concernent que vous deux et ne sont envoyés nulle part.</p>
@@ -2906,15 +2921,52 @@ footer p { max-width: none; }
   // Les candidats déjà apparus sont moins souvent retirés, pour que tous aient leur chance.
   const BT_N = 10;
   let bt = null;
+  // Candidats en jeu : tous par défaut ; la personne peut en choisir certains (gardé dans ce navigateur).
+  const POOL_KEY = "avote-duel-candidats";
+  let btPool = (() => { try { const a = JSON.parse(localStorage.getItem(POOL_KEY)); const ids = Array.isArray(a) ? a.filter(id => CANDS.some(c => c.id === id)) : []; return ids.length >= 2 ? ids : null; } catch (e) { return null; } })();
+  const poolCands = () => btPool ? CANDS.filter(c => btPool.includes(c.id)) : CANDS;
+  const btPos = (c, q) => known(c, q.id) ? c.positions[q.id].v : 0;
+  const btQs = list => Q.filter(q => list.some(c => btPos(c, q) > 0) && list.some(c => btPos(c, q) < 0));
+  function btRound(q, list, seen, avoid = null) {
+    const pick = arr => { const m = Math.min(...arr.map(c => seen[c.id] || 0)); const c = shuffle(arr.filter(x => (seen[x.id] || 0) === m))[0]; seen[c.id] = m + 1; return c; };
+    let yesL = list.filter(c => btPos(c, q) > 0), noL = list.filter(c => btPos(c, q) < 0);
+    // « Changer les candidats » : on évite la paire affichée quand d'autres candidats sont disponibles.
+    if (avoid) { if (yesL.length > 1) yesL = yesL.filter(c => !avoid.includes(c.id)); if (noL.length > 1) noL = noL.filter(c => !avoid.includes(c.id)); }
+    const yes = pick(yesL), no = pick(noL);
+    return { q, pair: shuffle([yes, no]), yes: yes.id };
+  }
   function newBattle() {
-    const pos = (c, q) => known(c, q.id) ? c.positions[q.id].v : 0;
-    const qs = shuffle(Q.filter(q => CANDS.some(c => pos(c, q) > 0) && CANDS.some(c => pos(c, q) < 0))).slice(0, BT_N);
-    const seen = {};
-    const pick = list => { const m = Math.min(...list.map(c => seen[c.id] || 0)); const c = shuffle(list.filter(x => (seen[x.id] || 0) === m))[0]; seen[c.id] = m + 1; return c; };
-    bt = { i: 0, score: 0, streak: 0, done: false, answered: false, ch: null, rounds: qs.map(q => {
-      const yes = pick(CANDS.filter(c => pos(c, q) > 0)), no = pick(CANDS.filter(c => pos(c, q) < 0));
-      return { q, pair: shuffle([yes, no]), yes: yes.id };
-    }) };
+    const list = poolCands(), seen = {};
+    const qs = shuffle(btQs(list)).slice(0, BT_N);
+    bt = { i: 0, score: 0, streak: 0, done: false, answered: false, ch: null, seen, rounds: qs.map(q => btRound(q, list, seen)) };
+  }
+  let poolOpen = false, poolDraft = null;
+  function renderPool() {
+    const el = $("btPool");
+    if (bt && bt.ch) { el.innerHTML = ""; return; }
+    const n = btPool ? btPool.length : CANDS.length;
+    let html = `<div class="btpool"><span>Candidats en jeu : <b>${btPool ? `${n} sur ${CANDS.length}` : `les ${CANDS.length}`}</b></span><button class="btn sm ghost" id="btPoolBtn" aria-expanded="${poolOpen}" aria-controls="btPanel">${poolOpen ? "Fermer" : "Choisir les candidats"}</button></div>`;
+    if (poolOpen) {
+      const d = poolDraft, list = CANDS.filter(c => d.has(c.id)), nq = d.size >= 2 ? btQs(list).length : 0;
+      html += `<div class="btpanel" id="btPanel">
+        <p class="small">Touchez un candidat pour l'ajouter ou le retirer du jeu. Une manche oppose deux candidats en désaccord, d'après leurs positions sourcées.</p>
+        <div class="btchips">${BY_NAME.map(c => `<button class="btchip" data-id="${esc(c.id)}" aria-pressed="${d.has(c.id)}">${avatar(c, "cpa")}<span>${esc(c.nom)}</span></button>`).join("")}</div>
+        <p class="btcount" aria-live="polite">${d.size < 2 ? "Choisissez au moins deux candidats." : nq < 3 ? `${plural(d.size, "candidat")} : seulement ${plural(nq, "affirmation")} où ils s'opposent. Il en faut au moins 3, ajoutez des candidats.` : `${plural(d.size, "candidat")}, ${plural(nq, "affirmation")} où ils s'opposent : ${Math.min(BT_N, nq)} manches.`}</p>
+        <div class="actions"><button class="btn sm" id="btPoolGo"${d.size < 2 || nq < 3 ? " disabled" : ""}>Jouer avec ces candidats</button><button class="btn sm ghost" id="btPoolAll">Tous</button><button class="btn sm ghost" id="btPoolNone">Aucun</button></div>
+      </div>`;
+    }
+    el.innerHTML = html;
+    $("btPoolBtn").onclick = () => { poolOpen = !poolOpen; poolDraft = new Set(btPool || CANDS.map(c => c.id)); renderPool(); };
+    if (!poolOpen) return;
+    el.querySelectorAll(".btchip").forEach(b => b.onclick = () => { const id = b.dataset.id; poolDraft.has(id) ? poolDraft.delete(id) : poolDraft.add(id); renderPool(); const nb = el.querySelector(`.btchip[data-id="${id}"]`); if (nb) nb.focus({ preventScroll: true }); });
+    $("btPoolAll").onclick = () => { poolDraft = new Set(CANDS.map(c => c.id)); renderPool(); };
+    $("btPoolNone").onclick = () => { poolDraft = new Set(); renderPool(); };
+    $("btPoolGo").onclick = () => {
+      btPool = poolDraft.size === CANDS.length ? null : [...poolDraft];
+      try { btPool ? localStorage.setItem(POOL_KEY, JSON.stringify(btPool)) : localStorage.removeItem(POOL_KEY); } catch (e) {}
+      poolOpen = false; newBattle(); renderPool(); renderBattle("enter"); announce(["Manche 1", "C'est parti !"]);
+      $("btPool").scrollIntoView({ block: "start", behavior: reduced ? "auto" : "smooth" });
+    };
   }
   function btSide(c, q, revealed, cls) {
     const p = c.positions[q.id], src = safeUrl(p.src);
@@ -2963,7 +3015,7 @@ footer p { max-width: none; }
         : `Je te défie au duel « A voté ! » : une affirmation, deux candidats, à toi de trouver lequel est d'accord. J'ai eu ${s}/${N}. Fais mieux que moi sur les mêmes manches !`;
       $("btShare").onclick = () => shareUrl(duelUrl(), txt, ch && ch.n ? `Lien copié. Envoyez-le à ${ch.n}.` : "Lien du défi copié. Envoyez-le à un ami.");
       if ($("btShare2")) $("btShare2").onclick = () => shareUrl(duelUrl(), `Je te défie au duel « A voté ! » : une affirmation, deux candidats, à toi de trouver lequel est d'accord. J'ai eu ${s}/${N}. Fais mieux que moi sur les mêmes manches !`, "Lien du défi copié. Envoyez-le à un ami.");
-      $("btAgain").onclick = () => { newBattle(); renderBattle("enter"); announce(["Manche 1", "C'est parti !"]); };
+      $("btAgain").onclick = () => { newBattle(); renderPool(); renderBattle("enter"); announce(["Manche 1", "C'est parti !"]); };
       $("btQuiz").onclick = () => { goBack(); setTimeout(() => $("start").click(), 0); };
       announce([title], win || draw ? "good" : "bad");
       if (!reduced) { const nv = st.querySelector(".nv"); let k = 0; nv.textContent = "0"; const t = setInterval(() => { nv.textContent = ++k; if (k >= s) clearInterval(t); }, 90); if (!s) clearInterval(t); }
@@ -2986,7 +3038,8 @@ footer p { max-width: none; }
         <p class="btq">${esc(q.texte)}</p>
         <p class="btask">${rev ? (right ? `<b>Bien vu !</b>${bt.streak >= 2 ? ` Combo ×${bt.streak}.` : ""}` : `<b>Raté :</b> c'est ${esc(CANDS.find(c => c.id === r.yes).nom)} qui est d'accord.`) + ghost : "Lequel des deux est d'accord avec cette affirmation ?"}</p>
         <div class="btpair">${btSide(r.pair[0], q, rev, cls(r.pair[0]) + (rev && bt.last === r.pair[0].id ? " picked" : ""))}<span class="vs" aria-hidden="true">VS</span>${btSide(r.pair[1], q, rev, cls(r.pair[1]) + (rev && bt.last === r.pair[1].id ? " picked" : ""))}</div>
-        ${rev ? `<div class="btnext"><button class="btn" id="btNext">${bt.i < N - 1 ? "Manche suivante" : "Résultat du combat"}</button></div>` : ""}
+        ${rev ? `<div class="btnext"><button class="btn" id="btNext">${bt.i < N - 1 ? "Manche suivante" : "Résultat du combat"}</button></div>`
+          : !ch && canSwap(r) ? `<div class="btswap"><button class="linkbtn" id="btSwap">Changer les candidats</button></div>` : ""}
       </article>`;
     if (rev) setTimeout(() => {
       const you = 100 - wrong * step, cpu = 100 - bt.score * step;
@@ -2996,6 +3049,11 @@ footer p { max-width: none; }
       if (you <= 30) st.querySelector(".hp.you").classList.add("low");
       if (cpu <= 30) st.querySelector(".hp.cpu").classList.add("low");
     }, 60);
+    if ($("btSwap")) $("btSwap").onclick = () => {
+      bt.rounds[bt.i] = btRound(r.q, poolCands(), bt.seen, r.pair.map(c => c.id));
+      renderBattle("enter");
+      const s2 = $("btSwap"); if (s2) s2.focus({ preventScroll: true });
+    };
     st.querySelectorAll("[data-pick]").forEach(b => b.onclick = () => {
       if (bt.answered) return;
       bt.answered = true; bt.last = b.dataset.pick; r.res = bt.last === r.yes;
@@ -3012,7 +3070,11 @@ footer p { max-width: none; }
       window.scrollTo({ top: 0, behavior: reduced ? "auto" : "smooth" });
     };
   }
-  const openBattle = () => { newBattle(); renderBattle("enter"); show("v-battle"); aura(Array(3).fill(bt.rounds[0].q.theme)); announce(["Manche 1", "C'est parti !"]); };
+  const canSwap = r => { const list = poolCands(); return list.filter(c => btPos(c, r.q) > 0).length > 1 || list.filter(c => btPos(c, r.q) < 0).length > 1; };
+  const openBattle = () => {
+    newBattle();
+    if (bt.rounds.length < 3) { btPool = null; try { localStorage.removeItem(POOL_KEY); } catch (e) {} newBattle(); }
+    poolOpen = false; renderPool(); renderBattle("enter"); show("v-battle"); aura(Array(3).fill(bt.rounds[0].q.theme)); announce(["Manche 1", "C'est parti !"]); };
   // Défi au duel : le lien contient les manches (l'affirmation et les deux candidats, dans l'ordre affiché),
   // le résultat de chaque manche et le prénom facultatif. L'ami rejoue exactement les mêmes manches.
   // Si les données ont changé depuis (position modifiée, candidat retiré), la manche concernée est écartée.
@@ -3045,9 +3107,11 @@ footer p { max-width: none; }
       <ol class="dfsteps"><li>Une affirmation, deux candidats : touchez celui qui est d'accord avec elle.</li><li>La réponse s'affiche avec la position sourcée de chaque candidat, et ce ${esc(queN(n))} avait répondu.</li><li>Mêmes ${N} manches ${esc(queN(n))} : faites mieux que ${s} pour gagner.</li></ol>
       <div class="actions"><button class="btn" id="btGo">Accepter le duel</button><button class="btn ghost" id="btLater">Plus tard</button></div>
       <p class="small">Le défi est contenu dans le lien. Rien n'est envoyé sur un serveur.</p></div>`;
+    $("btPool").innerHTML = "";
     show("v-battle");
     $("btGo").onclick = () => {
       bt = { i: 0, score: 0, streak: 0, done: false, answered: false, rounds: dc.rounds.map(r => ({ ...r })), ch: { n: dc.n, bits: dc.bits, s } };
+      renderPool();
       renderBattle("enter"); aura(Array(3).fill(bt.rounds[0].q.theme)); announce(["Manche 1", "C'est parti !"]);
     };
     $("btLater").onclick = () => { resumeLabel(); show("v-intro"); };
