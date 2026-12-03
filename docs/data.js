@@ -4,6 +4,11 @@ window.QUIZ_DATA = {
  "journal": [
   {
    "date": "2026-12-03",
+   "texte": "David Lisnard : 1 position complétée (régularisation des sans-papiers), avec citation exacte et source.",
+   "h": "4c80dd3de65b09eb70dee9dea0efcb5e8009cf5415b2b2cc17a24c2a74aaaa31"
+  },
+  {
+   "date": "2026-12-03",
    "texte": "Version approfondie : 16 affirmations ajoutées (succession, assurance chômage, entreprises stratégiques, loyers, droit du sol, CEDH, récépissé, voitures thermiques 2035, pesticides, normes agricoles, service militaire, règles budgétaires européennes, VIe République, vote obligatoire, uniforme, écoles privées) ; 115 positions sourcées sur ces sujets pour 25 candidats.",
    "h": "f312397403aaee4e8fe8d835c0d1324f52c7fd65c61cba7abd7e0f3f40a23e8e"
   },
@@ -98,7 +103,7 @@ window.QUIZ_DATA = {
    "h": "95312576474d9ec290a9ec1ec83c690c2b19c100d970d9f22872f1d939b45e88"
   }
  ],
- "empreinte": "93f5cd29cc479408bd0e1d1efaaccdc2425a0a62218d4d3c3b3132c9e7f41fbe",
+ "empreinte": "2fb788b67d116a843d3656b4e01558a5a0681468610c191c03ac783750f5d74b",
  "themes": [
   {
    "id": "eco",
@@ -6599,10 +6604,11 @@ window.QUIZ_DATA = {
      "date": "2026-11"
     },
     "q11": {
-     "v": null,
-     "note": "Aucune position trouvée sur la régularisation ; le programme prévoit des quotas de main-d'œuvre qualifiée.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "Interrogé sur la régularisation de plusieurs centaines de milliers de sans-papiers (proposition Glucksmann), répond non ; veut limiter l'immigration.",
+     "src": "https://www.unenouvelleenergie.fr/securite-immigration-david-lisnard-revele-son-programme-presidentiel-au-figaro-magazine/",
+     "date": "2026-11",
+     "cite": "Non. Non, parce que c’est évidemment ce qui génère ce qu’on a vu à Ceuta, en Espagne."
     },
     "q12": {
      "v": 2,
