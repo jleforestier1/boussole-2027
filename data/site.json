@@ -1,4 +1,5 @@
 {
-  "don_url": "https://liberapay.com/avote2027/donate",
-  "don_note": "Lien de la page de dons (Liberapay). Vide : aucun appel aux dons n'est affiché sur le site."
+  "don_url": "https://ko-fi.com/avote2027",
+  "don_plateforme": "Ko-fi",
+  "don_note": "Lien de la page de dons et nom de la plateforme. Lien vide : aucun appel aux dons n'est affiché sur le site."
 }

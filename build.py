@@ -70,10 +70,13 @@ def load_fil(cids: set, themes: set, errors: list) -> list:
     return sorted(fil, key=lambda it: it.get("date") or "", reverse=True)
 
 
+def site_cfg() -> dict:
+    return json.loads(SITE_CFG.read_text(encoding="utf-8")) if SITE_CFG.exists() else {}
+
+
 def don_url() -> str:
     """Lien de dons (data/site.json). Vide tant que les dons ne sont pas ouverts."""
-    cfg = json.loads(SITE_CFG.read_text(encoding="utf-8")) if SITE_CFG.exists() else {}
-    u = cfg.get("don_url") or ""
+    u = site_cfg().get("don_url") or ""
     return u if re.fullmatch(r"https://[^\s\"'<>]+", u) else ""
 
 
@@ -149,6 +152,7 @@ def main() -> int:
         "fil": fil[:8],
         "retraits": retraits,
         "don": don_url(),
+        "don_plateforme": str(site_cfg().get("don_plateforme") or "")[:40],
     }
     OUT.write_text(
         "// Fichier généré par build.py — ne pas modifier à la main.\n"

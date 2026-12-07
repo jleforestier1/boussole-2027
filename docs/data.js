@@ -4,6 +4,11 @@ window.QUIZ_DATA = {
  "journal": [
   {
    "date": "2026-12-07",
+   "texte": "Dons : passage de Liberapay à Ko-fi, qui permet un don ponctuel sans abonnement. Mêmes engagements : pas de dons des partis ni des candidats, montants publiés chaque mois.",
+   "h": "63b5bede3f9c654de1b882f94a15ebe2bf0a290371064148f5d2b426ea3acc88"
+  },
+  {
+   "date": "2026-12-07",
    "texte": "Ouverture des dons via Liberapay (plateforme associative). Les partis, candidats et équipes de campagne ne doivent pas donner ; les montants reçus seront publiés ici chaque mois.",
    "h": "9f46b6d8ede37635c1e65cca64e6cde5510377e85b437bda8cc0ba5e13c1de80"
   },
@@ -11163,5 +11168,6 @@ window.QUIZ_DATA = {
    "src": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et"
   }
  ],
- "don": "https://liberapay.com/avote2027/donate"
+ "don": "https://ko-fi.com/avote2027",
+ "don_plateforme": "Ko-fi"
 };

@@ -1473,7 +1473,7 @@ footer p { max-width: none; }
 
     <div id="supportSec" hidden>
       <h2 id="t-support">Soutenir le projet</h2>
-      <p>Le site est gratuit, sans publicité ni traceur, et le restera. Les dons couvrent le nom de domaine, la recherche des positions et le fil de la campagne, mis à jour chaque jour. Ils passent par Liberapay, une plateforme associative à but non lucratif ; le site ne reçoit aucune donnée sur les donateurs.</p>
+      <p>Le site est gratuit, sans publicité ni traceur, et le restera. Les dons couvrent le nom de domaine, la recherche des positions et le fil de la campagne, mis à jour chaque jour. Ils passent par <span id="donPf">une plateforme de dons en ligne</span>, qui gère le paiement ; le site ne reçoit aucune donnée sur les donateurs. Un don ponctuel suffit, aucun abonnement n'est nécessaire.</p>
       <p>Pour préserver la neutralité, les partis, les candidats et leurs équipes de campagne ne doivent pas donner : tout don identifié comme venant d'eux sera rendu. Les montants reçus sont publiés dans le journal des modifications, chaque mois.</p>
       <p><a class="btn" id="donLink" href="#" target="_blank" rel="noopener noreferrer">Faire un don</a></p>
     </div>
@@ -2947,6 +2947,7 @@ footer p { max-width: none; }
   const DON_URL = D.don || "";
   if (safeUrl(DON_URL)) {
     $("supportSec").hidden = false; $("donLink").href = DON_URL;
+    if (D.don_plateforme) $("donPf").textContent = D.don_plateforme;
     document.querySelector(".flinks").insertAdjacentHTML("beforeend", `<a href="#" data-goto="t-support">Soutenir</a>`);
     $("donRes").hidden = false; $("donResLink").href = DON_URL;
   }
