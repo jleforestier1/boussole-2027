@@ -4,6 +4,11 @@ window.QUIZ_DATA = {
  "journal": [
   {
    "date": "2026-12-07",
+   "texte": "Ouverture des dons via Liberapay (plateforme associative). Les partis, candidats et équipes de campagne ne doivent pas donner ; les montants reçus seront publiés ici chaque mois.",
+   "h": "9f46b6d8ede37635c1e65cca64e6cde5510377e85b437bda8cc0ba5e13c1de80"
+  },
+  {
+   "date": "2026-12-07",
    "texte": "Retrait de Karim Bouamrane (3 décembre 2026, soutien à Raphaël Glucksmann) : il n'apparaît plus dans le questionnaire.",
    "h": "cb44fc6bfbc9ec60337bd9fbe11ca08c97387177c73234abf129e5e4bd6407f0"
   },
@@ -11158,5 +11163,5 @@ window.QUIZ_DATA = {
    "src": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et"
   }
  ],
- "don": ""
+ "don": "https://liberapay.com/avote2027/donate"
 };
