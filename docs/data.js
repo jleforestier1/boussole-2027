@@ -11306,5 +11306,5 @@ window.QUIZ_DATA = {
   "Bluesky": "https://bsky.app/profile/avote2027.bsky.social",
   "Mastodon": "https://mastodon.social/@avote2027"
  },
- "contact": ""
+ "contact": "contact@avote2027.fr"
 };
