@@ -130,6 +130,13 @@ header.top::before { display: none; }
 body { overflow-x: hidden; }
 
 /* Le fil de la campagne */
+.cfil { margin-top: 26px; }
+.cfil h2 { font-size: 1.15rem; margin: 0 0 10px; }
+.cfil ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.cfil li a { display: block; text-decoration: none; color: var(--ink); background: var(--sheet); border: 2px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+.cfil li a:hover b { text-decoration: underline; }
+.cfil .fd { color: var(--graphite); font-size: .85rem; margin-right: 6px; }
+.cfil b { display: block; margin-top: 4px; }
 .frss { margin: 6px 0 0; }
 .frss a { font-weight: 700; }
 .fday { margin-top: 30px; }

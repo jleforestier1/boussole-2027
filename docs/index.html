@@ -788,6 +788,20 @@ button.hcard:hover .hgo::after { transform: translateX(4px) rotate(45deg); }
 .board .bs { grid-column: 2 / -1; display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .88rem; color: var(--graphite); }
 .board .bs b { color: var(--ink); }
 .board .bk { font-family: var(--display); font-weight: 800; font-size: 1.35rem; grid-row: 1; grid-column: 3; }
+.cfil { margin: 18px 0 0; }
+.cfil h2 { font-size: 1.15rem; margin: 0 0 10px; }
+.cfil ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.cfil li a { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; text-decoration: none; color: var(--ink); background: var(--sheet); border: 2px solid var(--line); border-radius: 12px; padding: 10px 12px; box-shadow: 3px 3px 0 var(--line); }
+.cfil li a:hover b { text-decoration: underline; }
+.cfil .ft { background: var(--ink); color: var(--paper); border-radius: 999px; padding: 1px 9px; font-size: .74rem; font-weight: 800; }
+.cfil .fd { color: var(--graphite); font-size: .85rem; font-weight: 700; }
+.cfil b { flex-basis: 100%; font-size: .98rem; line-height: 1.3; }
+.cfil .small { margin: 8px 0 0; }
+.sinceb { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; background: #FFE27A; color: #1E1B33; }
+.sinceres { margin: 16px 0 0; background: var(--sheet); border: var(--bw) solid var(--line); border-radius: 16px; box-shadow: var(--hard); padding: 12px 16px; }
+.sinceres summary { cursor: pointer; font-weight: 800; }
+.sinceres ul { margin: 8px 0 0; padding-left: 1.2em; display: grid; gap: 6px; font-size: .95rem; }
+.sinceres .small { margin: 8px 0 0; }
 .filhome { margin-top: 24px; background: var(--sheet); border: var(--bw) solid var(--line); border-radius: 18px; box-shadow: var(--hard-lg); padding: 18px 20px 14px; }
 .fhh { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 14px; }
 .fhh h2 { margin: 0; font-size: clamp(1.3rem, 3vw, 1.6rem); }
@@ -1199,6 +1213,7 @@ footer p { max-width: none; }
 
   <!-- ACCUEIL -->
   <section class="view on" id="v-intro" aria-labelledby="t-intro">
+    <div class="banner sinceb" id="sinceBanner" hidden></div>
     <div class="banner" id="friendBanner" hidden><span id="friendBannerTxt"><b>Un proche vous a lancé un défi.</b> Devinez ses réponses, puis découvrez sur quels sujets vous êtes d'accord.</span> <button class="btn sm" id="friendBannerGo" hidden>Relever le défi</button></div>
     <div class="hero">
       <div>
@@ -1304,6 +1319,7 @@ footer p { max-width: none; }
     </div>
     <div id="friendRes"></div>
     <div class="verdict" id="verdict"></div>
+    <div id="sinceRes"></div>
     <section class="duel" id="duel" aria-labelledby="duelT">
       <div class="dc1"><h2 id="duelT">Qui vous connaît vraiment ?</h2><span>Défiez vos proches : ils doivent deviner vos réponses, puis donner leur avis. Vous saurez qui vous connaît le mieux, et sur quoi vous êtes d'accord.</span></div>
       <div class="dc2"><label class="nmin">Votre prénom <small>facultatif, affiché à la personne défiée</small><input class="myname" maxlength="20" autocomplete="given-name" spellcheck="false"></label>
@@ -1493,6 +1509,7 @@ footer p { max-width: none; }
       <li><b>Aucune collecte</b> : pas de compte, pas de cookie, pas de mesure d'audience, pas de publicité, aucune revente de données.</li>
       <li><b>Vos réponses</b> restent dans votre navigateur (stockage local), pour reprendre plus tard. « Recommencer à zéro » les efface ; vider les données du site dans votre navigateur aussi.</li>
       <li><b>Les liens de défi</b> contiennent vos réponses, encodées dans le lien, ainsi que le prénom que vous avez choisi d'indiquer et, pour une réponse à un défi, vos paris ; ceux du duel contiennent vos manches et vos résultats : ne les envoyez qu'aux personnes de votre choix. Votre prénom et le tableau de vos défis restent dans votre navigateur.</li>
+      <li><b>Ce qui a changé depuis votre dernier résultat</b> : le navigateur garde une copie des positions des candidats sur vos affirmations au moment de votre résultat, pour vous signaler les changements à votre retour. Elle ne quitte pas votre navigateur ; « Recommencer à zéro » l'efface.</li>
       <li><b>Aucun service tiers</b> : les polices de caractères et les photos sont hébergées sur le site ; votre navigateur ne contacte aucun autre serveur. L'hébergeur (GitHub) peut conserver des journaux techniques de connexion pour la sécurité de son service.</li>
       <li><b>Signaler une erreur</b> ouvre un ticket public sur GitHub : n'y mettez pas d'informations personnelles.</li>
     </ul>
@@ -1805,6 +1822,55 @@ footer p { max-width: none; }
   const saved = load();
   if (saved) state = saved;
   if (state.friend && !state.friend.a) state.friend = { a: state.friend, n: "" }; // ancien format : réponses seules
+  // Depuis votre dernier résultat : les positions des candidats, sur vos affirmations, sont comparées à celles
+  // qui ont servi à votre dernier résultat (gardées dans ce navigateur). Rien n'est envoyé.
+  const SNAP_KEY = "avote-instantane";
+  const since = (() => {
+    try {
+      const s = JSON.parse(localStorage.getItem(SNAP_KEY));
+      if (!s || !s.pos || s.e === D.empreinte) return null;
+      const ch = [];
+      Object.entries(s.pos).forEach(([cid, o]) => {
+        const c = D.candidats.find(x => x.id === cid);
+        if (!c) { const r = (D.retraits || []).find(x => x.id === cid); ch.push({ k: "gone", nom: r ? r.nom : (s.noms || {})[cid] || cid }); return; }
+        Q.forEach(q => {
+          if (!isNum(state.answers[q.id])) return;
+          const a = o[q.id], b = known(c, q.id) ? c.positions[q.id].v : undefined;
+          if (a !== b) ch.push({ k: a === undefined ? "new" : b === undefined ? "lost" : "chg", c, q, a, b });
+        });
+      });
+      D.candidats.forEach(c => { if (!(c.id in s.pos)) ch.push({ k: "added", nom: c.nom, c }); });
+      return ch.length ? { t: s.t, ch } : null;
+    } catch (e) { return null; }
+  })();
+  function saveSnapshot() {
+    const pos = {}, noms = {};
+    D.candidats.forEach(c => { const o = {}; Q.forEach(q => { if (isNum(state.answers[q.id]) && known(c, q.id)) o[q.id] = c.positions[q.id].v; }); pos[c.id] = o; noms[c.id] = c.nom; });
+    try { localStorage.setItem(SNAP_KEY, JSON.stringify({ t: D.maj, e: D.empreinte, pos, noms })); } catch (e) {}
+  }
+  const sinceDate = () => new Date(since.t + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long" });
+  function renderSinceBanner() {
+    const done = Q.filter(q => isNum(state.answers[q.id])).length >= MIN_ANSWERS;
+    $("sinceBanner").hidden = !(since && done);
+    if (!since || !done) return;
+    const n = since.ch.length;
+    $("sinceBanner").innerHTML = `<span><b>Du nouveau depuis votre résultat du ${esc(sinceDate())}.</b> ${n} changement${n > 1 ? "s" : ""} dans les positions des candidats sur vos affirmations : votre classement a été recalculé.</span> <button class="btn sm" id="sinceGo">Voir ce qui a changé</button>`;
+    $("sinceGo").onclick = () => { showResults(true); setTimeout(() => { const el = $("sinceRes"); if (el.firstChild) { el.querySelector("details").open = true; window.scrollTo(0, el.getBoundingClientRect().top + window.scrollY - 100); } }, 450); };
+  }
+  function renderSince() {
+    $("sinceRes").innerHTML = "";
+    if (!since) return;
+    const lab = v => esc(CAND_LABEL[v]);
+    const line = x => x.k === "gone" ? `<li><b>${esc(x.nom)}</b> a retiré sa candidature.</li>`
+      : x.k === "added" ? `<li><b>${esc(x.nom)}</b> a rejoint la liste des candidats.</li>`
+      : `<li><b>${esc(x.c.nom)}</b>, « ${esc(x.q.texte)} » : ${x.k === "new" ? `position désormais connue, <b>${lab(x.b)}</b>` : x.k === "lost" ? "position retirée, la source ne l'établissait pas" : `${lab(x.a)} → <b>${lab(x.b)}</b>`}.</li>`;
+    const order = { gone: 0, added: 1, chg: 2, new: 3, lost: 4 };
+    const ch = since.ch.slice().sort((a, b) => order[a.k] - order[b.k]);
+    const max = 25;
+    $("sinceRes").innerHTML = `<details class="sinceres"><summary>${ch.length} changement${ch.length > 1 ? "s" : ""} depuis votre résultat du ${esc(sinceDate())}</summary>
+      <p class="small">Positions ajoutées ou modifiées sur les affirmations auxquelles vous avez répondu, d'après les mises à jour quotidiennes. Chaque changement est sourcé dans la fiche du candidat et noté dans le journal.</p>
+      <ul>${ch.slice(0, max).map(line).join("")}</ul>${ch.length > max ? `<p class="small">Et ${ch.length - max} autre${ch.length - max > 1 ? "s" : ""}.</p>` : ""}</details>`;
+  }
   resumeLabel();
 
   $("start").onclick = () => { const f = state.friend; state = fresh(); state.friend = f; save(); renderThemes(); show("v-themes"); };
@@ -2041,6 +2107,7 @@ footer p { max-width: none; }
     $("resNotice").textContent = notes.join(" ");
 
     renderHeart(res);
+    renderSince(); saveSnapshot();
     renderRefine(nAnswered);
     renderBref(res);
     renderRanking(res, topIds);
@@ -2393,6 +2460,13 @@ footer p { max-width: none; }
       : "Page concernée :\nCe qui est inexact, et la source qui le montre :\n";
     return `${REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
   }
+  // Les dernières entrées du fil de la campagne pour ce candidat.
+  function candFil(id) {
+    const items = (D.filc || {})[id] || [];
+    if (!items.length) return "";
+    const LAB = { candidature: "Candidature", retrait: "Retrait", ralliement: "Ralliement", programme: "Programme", proposition: "Proposition", calendrier: "Calendrier" };
+    return `<section class="cfil"><h2>Dans le fil de la campagne</h2><ul>${items.map(it => `<li><a href="fil/#${esc(it.a)}"><span class="ft">${esc(LAB[it.type] || "")}</span><span class="fd">${esc(new Date(it.date + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long" }))}</span><b>${esc(it.titre)}</b></a></li>`).join("")}</ul><p class="small"><a href="fil/">Tout le fil de la campagne</a></p></section>`;
+  }
   function renderCand(id) {
     const c = CANDS.find(x => x.id === id);
     if (!c) return;
@@ -2428,6 +2502,7 @@ footer p { max-width: none; }
         <div class="facts"><span class="pill">${plural(n, "position")} sourcée${n > 1 ? "s" : ""} sur ${Q.length}</span>${prog ? `<a class="pill" href="${esc(prog)}" target="_blank" rel="noopener noreferrer">Programme et site officiel</a>` : ""}${c.slug ? `<button class="pill share" data-share="candidats/${esc(c.slug)}.html" data-text="Les positions de ${esc(c.nom)} pour 2027, sources à l'appui :">Partager la fiche</button>` : ""}</div></div>
         ${r && reliable(r) ? `<div class="gwrap">${gauge(r.score, "sm")}<span>d'accord avec vous</span></div>` : ""}</div>
       ${c.statut ? `<p class="cstatut">${esc(c.statut)}</p>` : ""}
+      ${candFil(c.id)}
       ${ph ? `<p class="credit">Photo : ${esc(ph.auteur)}, ${esc(ph.licence)}, ${safeUrl(ph.source) ? `<a href="${esc(ph.source)}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>` : "Wikimedia Commons"}.</p>` : ""}
       <div class="vsbar"><label for="vsSel">Face-à-face</label><select class="select" id="vsSel"><option value="">Comparer avec un autre candidat…</option>${opts}</select>${vs}</div>
       <div class="legend"><span>${avatar(c, "mk a")}${esc(c.nom)}</span>${b ? `<span>${avatar(b, "mk b")}${esc(b.nom)}</span>` : ""}${hasMe ? `<span>${youMk()}Vos réponses</span>` : ""}</div>
@@ -2604,7 +2679,7 @@ footer p { max-width: none; }
   };
 
   $("edit").onclick = () => { state.idx = 0; save(); renderQ(true); show("v-q"); };
-  $("restart").onclick = () => { wipe(); state = fresh(); resumeLabel(); $("friendBanner").hidden = true; show("v-intro"); };
+  $("restart").onclick = () => { wipe(); try { localStorage.removeItem(SNAP_KEY); } catch (e) {} state = fresh(); resumeLabel(); $("friendBanner").hidden = true; $("sinceBanner").hidden = true; show("v-intro"); };
 
   // ---------- Le défi entre proches ----------
   // Le lien contient les réponses de la personne qui lance le défi (r), son prénom facultatif (n) et, quand c'est
@@ -3255,6 +3330,7 @@ footer p { max-width: none; }
 
   // Liens directs : #c=<candidat> (fiche), #q=<affirmation> (qui pense quoi), #v=candidats|methode|express.
   const dc = params.get("c"), dq = params.get("q"), dv = params.get("v"), dDuel = duelDecode(params.get("b"), params.get("k"));
+  renderSinceBanner();
   if (incoming) openIncoming(incoming);
   else {
     pendingBanner();

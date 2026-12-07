@@ -70,6 +70,26 @@ def load_fil(cids: set, themes: set, errors: list) -> list:
     return sorted(fil, key=lambda it: it.get("date") or "", reverse=True)
 
 
+def fil_anchors(fil: list) -> list:
+    """Ancre de chaque entrée sur la page du fil : f-<date>-<rang dans la journée>."""
+    seen, out = {}, []
+    for it in fil:
+        k = seen[it["date"]] = seen.get(it["date"], -1) + 1
+        out.append(f"f-{it['date']}-{k}")
+    return out
+
+
+def fil_par_candidat(fil: list, n: int = 3) -> dict:
+    """Les dernières entrées du fil pour chaque candidat (fiche candidat)."""
+    out = {}
+    for it, a in zip(fil, fil_anchors(fil)):
+        for c in it.get("candidats", []):
+            lst = out.setdefault(c, [])
+            if len(lst) < n:
+                lst.append({"date": it["date"], "type": it["type"], "titre": it["titre"], "a": a})
+    return out
+
+
 def site_cfg() -> dict:
     return json.loads(SITE_CFG.read_text(encoding="utf-8")) if SITE_CFG.exists() else {}
 
@@ -150,6 +170,7 @@ def main() -> int:
         "questions": q["questions"],
         "candidats": candidats,
         "fil": fil[:8],
+        "filc": fil_par_candidat(fil),
         "retraits": retraits,
         "don": don_url(),
         "don_plateforme": str(site_cfg().get("don_plateforme") or "")[:40],

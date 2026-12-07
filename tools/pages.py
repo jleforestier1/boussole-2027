@@ -138,6 +138,15 @@ def host(url: str) -> str:
     return m.group(1) if m else ""
 
 
+def cand_fil(items: list) -> str:
+    """Dernières entrées du fil de la campagne pour un candidat."""
+    if not items:
+        return ""
+    lis = "".join(f'<li><a href="../fil/#{e(it["a"])}"><span class="ft">{FIL_LABEL[it["type"]]}</span> '
+                  f'<span class="fd">{e(date_fr(it["date"], jour=False))}</span> <b>{e(it["titre"])}</b></a></li>' for it in items)
+    return f'<section class="cfil"><h2>Dans le fil de la campagne</h2><ul>{lis}</ul><p><a href="../fil/">Tout le fil</a></p></section>'
+
+
 def retraits_html(retraits: list) -> str:
     if not retraits:
         return ""
@@ -249,6 +258,7 @@ def generate(data: dict, docs, fil: list = ()) -> list[str]:
 {f'<p class="statut">{e(c["statut"])}</p>' if c.get("statut") else ""}
 <p class="lead">Les positions de {e(c["nom"])} sur les {len(qs)} sujets du questionnaire « A voté ! », chacune avec sa source.</p>
 {cta("../", f"Répondez aux mêmes affirmations et voyez votre accord avec {e(c['nom'])} et avec chaque autre candidat.", f"#c={c['id']}")}
+{cand_fil(data.get("filc", {}).get(c["id"], []))}
 {"".join(sections) or '<p class="empty">Aucune position sourcée pour l’instant. Cette page sera complétée dès qu’une source sera publiée.</p>'}
 {f'<details class="unknown"><summary>{len(unknown)} sujet{"s" if len(unknown) > 1 else ""} sans position connue</summary><ul>' + "".join(f'<li><a href="../sujets/{q["slug"]}.html">{e(q["texte"])}</a></li>' for q in unknown) + '</ul></details>' if unknown and n else ""}
 {f'<p class="credit">Photo : {e(ph["auteur"])}, {e(ph["licence"])}, <a href="{e(ph["source"])}" rel="noopener nofollow" target="_blank">Wikimedia Commons</a>.</p>' if ph else ""}
