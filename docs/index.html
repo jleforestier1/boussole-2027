@@ -861,6 +861,7 @@ button.hcard:hover .hgo::after { transform: translateX(4px) rotate(45deg); }
 .gboard { margin: 18px 0 0; }
 .gboard li { grid-template-columns: auto minmax(0, 1fr) auto; }
 .gact { justify-content: center; margin-top: 18px; }
+.gnote { margin: 22px auto 0; max-width: 38rem; text-align: center; line-height: 1.45; }
 .dfintro .gact { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; }
 .dfvs figure:first-child .dfp { animation: inL .55s cubic-bezier(.2,.9,.3,1.25) both .05s; }
 .dfvs figure:last-child .dfp { animation: inR .55s cubic-bezier(.2,.9,.3,1.25) both .05s; }
@@ -3178,7 +3179,7 @@ footer p { max-width: none; }
         <button class="btn" id="gSend">${joined ? "Renvoyer dans le groupe" : "Partager le lien du groupe"}</button>
         <a class="btn ghost" href="./">Faire le test complet</a>
       </div>
-      <p class="small" style="text-align:center">${joined ? "Pour que tout le monde voie vos réponses, renvoyez le nouveau lien dans le groupe : il contient maintenant les vôtres." : "Chaque personne qui répond renvoie un lien complété : ouvrez le plus récent pour voir tout le monde."} Les réponses et les prénoms sont dans le lien ; rien n'est envoyé sur un serveur.</p>
+      <p class="small gnote">${joined ? "Pour que tout le monde voie vos réponses, renvoyez le nouveau lien dans le groupe : il contient maintenant les vôtres." : "Chaque personne qui répond renvoie un lien complété : ouvrez le plus récent pour voir tout le monde."} Les réponses et les prénoms sont dans le lien ; rien n'est envoyé sur un serveur.</p>
     </section>`;
     $("gSend").onclick = () => gShare(g, joined || !!I);
     countUp($("dfStage"));
