@@ -11140,23 +11140,22 @@ window.QUIZ_DATA = {
    "date": "2026-12-02",
    "type": "programme",
    "candidats": [
+    "attal"
+   ],
+   "titre": "Gabriel Attal présente ses 74 engagements dans un livret programmatique",
+   "cite": "prenne un temps d’avance",
+   "src": "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "programme",
+   "candidats": [
     "polony"
    ],
    "theme": "societe",
    "titre": "Natacha Polony publie son programme sur le handicap",
    "cite": "Je créerai un congé handicap rémunéré de 16 semaines.",
    "src": "https://www.npolony.fr/projet/handicap/programme-handicap.pdf"
-  },
-  {
-   "date": "2026-12-02",
-   "type": "proposition",
-   "candidats": [
-    "lisnard"
-   ],
-   "theme": "eco",
-   "titre": "David Lisnard propose de supprimer la contribution sociale de solidarité des sociétés (C3S)",
-   "cite": "La suppression de la contribution sociale de solidarité des sociétés (C3S)",
-   "src": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/"
   }
  ],
  "filc": {
@@ -11222,12 +11221,26 @@ window.QUIZ_DATA = {
     "a": "f-2026-12-03-1"
    }
   ],
+  "attal": [
+   {
+    "date": "2026-12-02",
+    "type": "programme",
+    "titre": "Gabriel Attal présente ses 74 engagements dans un livret programmatique",
+    "a": "f-2026-12-02-0"
+   },
+   {
+    "date": "2026-11-24",
+    "type": "proposition",
+    "titre": "Gabriel Attal propose de rendre obligatoire la vaccination contre les papillomavirus entre 11 et 14 ans",
+    "a": "f-2026-11-24-0"
+   }
+  ],
   "polony": [
    {
     "date": "2026-12-02",
     "type": "programme",
     "titre": "Natacha Polony publie son programme sur le handicap",
-    "a": "f-2026-12-02-0"
+    "a": "f-2026-12-02-1"
    }
   ],
   "lisnard": [
@@ -11235,7 +11248,7 @@ window.QUIZ_DATA = {
     "date": "2026-12-02",
     "type": "proposition",
     "titre": "David Lisnard propose de supprimer la contribution sociale de solidarité des sociétés (C3S)",
-    "a": "f-2026-12-02-1"
+    "a": "f-2026-12-02-2"
    }
   ],
   "roussel": [
@@ -11272,14 +11285,6 @@ window.QUIZ_DATA = {
     "type": "proposition",
     "titre": "Édouard Philippe propose de rendre obligatoire la vaccination contre les papillomavirus",
     "a": "f-2026-11-25-0"
-   }
-  ],
-  "attal": [
-   {
-    "date": "2026-11-24",
-    "type": "proposition",
-    "titre": "Gabriel Attal propose de rendre obligatoire la vaccination contre les papillomavirus entre 11 et 14 ans",
-    "a": "f-2026-11-24-0"
    }
   ],
   "becht": [
