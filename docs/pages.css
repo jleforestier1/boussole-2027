@@ -157,3 +157,11 @@ body { overflow-x: hidden; }
 /* Face-à-face */
 .fafh { display: flex; align-items: center; gap: 14px; margin-top: 10px; }
 .fafvs { font-family: var(--display); font-weight: 800; font-style: italic; font-size: 1.4rem; }
+
+/* Espace presse */
+.chiffres { list-style: none; padding: 0; margin: 22px 0 6px; display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 12px; }
+.chiffres li { background: var(--sheet); border: 2.5px solid var(--line); border-radius: 16px; box-shadow: 4px 4px 0 var(--line); padding: 14px 16px; display: flex; flex-direction: column; gap: 2px; }
+.chiffres b { font-family: var(--display); font-size: 2.2rem; line-height: 1; }
+.chiffres .k { font-weight: 800; }
+.chiffres span:last-child { color: var(--graphite); font-size: .9rem; }
+pre.code { white-space: pre-wrap; word-break: break-all; background: var(--sheet); border: 2px solid var(--line); border-radius: 12px; padding: 12px; font-size: .85rem; }

@@ -94,6 +94,12 @@ def site_cfg() -> dict:
     return json.loads(SITE_CFG.read_text(encoding="utf-8")) if SITE_CFG.exists() else {}
 
 
+def contact_presse() -> str:
+    """Adresse de contact presse (data/site.json), vide si aucune."""
+    c = site_cfg().get("contact_email") or ""
+    return c if re.fullmatch(r"[^@\s<>\"']+@[^@\s<>\"']+\.[a-z]{2,}", c) else ""
+
+
 def reseaux() -> dict:
     """Comptes où le fil est publié (data/site.json). Vide : rien d'affiché."""
     cfg, out = site_cfg(), {}
@@ -185,6 +191,7 @@ def main() -> int:
         "don": don_url(),
         "don_plateforme": str(site_cfg().get("don_plateforme") or "")[:40],
         "reseaux": reseaux(),
+        "contact": contact_presse(),
     }
     OUT.write_text(
         "// Fichier généré par build.py — ne pas modifier à la main.\n"

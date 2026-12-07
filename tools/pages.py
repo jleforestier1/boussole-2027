@@ -109,7 +109,7 @@ def page(*, title: str, desc: str, path: str, prefix: str, body: str, crumbs: li
 </main>
 <footer>
 <p>« A voté ! » est un outil indépendant et gratuit, sans affiliation politique. Chaque position est établie d'après une source publique (programme, déclaration, vote) ; sans source, elle est indiquée comme inconnue. <a href="{prefix}#v=methode">Méthode</a>.</p>
-<p class="flinks"><a href="{prefix}#v=mentions">Mentions légales</a><a href="{prefix}#v=confidentialite">Confidentialité</a><a href="https://github.com/jleforestier1/boussole-2027/issues/new" rel="noopener" target="_blank">Signaler une erreur</a>{f'<a href="{e(DON)}" rel="noopener" target="_blank">Soutenir</a>' if DON else ""}{"".join(f'<a href="{e(u)}" rel="me noopener" target="_blank">{e(n)}</a>' for n, u in RESEAUX.items())}</p>
+<p class="flinks"><a href="{prefix}#v=mentions">Mentions légales</a><a href="{prefix}#v=confidentialite">Confidentialité</a><a href="https://github.com/jleforestier1/boussole-2027/issues/new" rel="noopener" target="_blank">Signaler une erreur</a><a href="{prefix}presse/">Presse</a>{f'<a href="{e(DON)}" rel="noopener" target="_blank">Soutenir</a>' if DON else ""}{"".join(f'<a href="{e(u)}" rel="me noopener" target="_blank">{e(n)}</a>' for n, u in RESEAUX.items())}</p>
 </footer>
 </div>
 </body>
@@ -204,6 +204,61 @@ def face_a_face(cands: list, qs: list, docs, known) -> tuple[list[str], dict]:
         desc="Les candidats à la présidentielle 2027 comparés deux à deux : leurs points d'accord et de désaccord, sources à l'appui.",
         body=body, crumbs=[("A voté !", "../"), ("Face-à-face", None)]), encoding="utf-8")
     return paths + ["face-a-face/"], par_cand
+
+
+def presse_page(data: dict, fil: list, docs, contact: str) -> list[str]:
+    """Espace presse : présentation, chiffres clés calculés à chaque mise à jour, visuels, contact."""
+    (docs / "presse").mkdir(parents=True, exist_ok=True)
+    cands, qs = data["candidats"], data["questions"]
+    pos = [p for c in cands for p in c["positions"].values() if isinstance(p.get("v"), int)]
+    nbase = sum(1 for q in qs if not q.get("avance"))
+    chiffres = [
+        (len(cands), "candidats déclarés", "tous ceux qui ont annoncé leur candidature, selon la même règle"),
+        (len(qs), "affirmations", f"{nbase} dans le questionnaire, {len(qs) - nbase} de plus dans la version approfondie"),
+        (len(pos), "positions sourcées", f"dont {sum(1 for p in pos if p.get('cite'))} avec la citation exacte du candidat ou de son programme"),
+        (len(fil), "faits au fil de la campagne", "depuis le 23 novembre 2026, sans sondages ni commentaires"),
+        (2, "mises à jour par jour", "nouvelles positions, candidatures et retraits, fil de la campagne"),
+    ]
+    tuiles = "".join(f'<li><b>{n}</b><span class="k">{e(lab)}</span><span>{e(d)}</span></li>' for n, lab, d in chiffres)
+    contact_html = (f'<a href="mailto:{e(contact)}">{e(contact)}</a>' if contact else
+                    '<a href="https://github.com/jleforestier1/boussole-2027/issues/new" rel="noopener" target="_blank">formulaire public du projet</a>')
+    visuels = "".join(f'<li><a href="../{f}" download>{e(t)}</a> <span class="small">({e(d)})</span></li>' for f, t, d in [
+        ("icon-512.png", "Logo", "PNG 512 × 512"), ("og.png", "Visuel du site", "PNG 1200 × 630"),
+        ("og-defi.png", "Visuel du défi entre proches", "PNG 1200 × 630"), ("og-duel.png", "Visuel du duel", "PNG 1200 × 630")])
+    embed = '<iframe src="https://avote2027.fr/" title="A voté ! Quel candidat partage vos idées ?" width="100%" height="760" style="border:0;border-radius:16px" loading="lazy"></iframe>'
+    body = f"""<h1>Espace presse</h1>
+<p class="lead"><b>A voté !</b> est un comparateur gratuit, indépendant et sans publicité pour l'élection présidentielle de 2027. En 25 affirmations (5 minutes), ou 10 en version express, chacun découvre de quels candidats il est le plus proche, avec pour chaque position la source et, le plus souvent, la citation exacte.</p>
+<ul class="chiffres">{tuiles}</ul>
+<p class="small">Chiffres mis à jour automatiquement le {e(date_fr(data["maj"]))}.</p>
+<h2>Ce qui le distingue</h2>
+<ul>
+<li><b>Tout est sourcé</b> : programme officiel, déclaration ou vote, avec la citation. Sans source vérifiable, la position reste « inconnue », jamais déduite de l'étiquette politique.</li>
+<li><b>Strictement neutre</b> : les mêmes règles pour tous les candidats, publiées dans la <a href="../#v=methode">méthode</a> ; ordre alphabétique, photos en noir et blanc, couleurs réservées aux thèmes, réponses présentées de façon symétrique.</li>
+<li><b>Vivant</b> : mis à jour deux fois par jour, avec un <a href="../fil/">fil de la campagne</a> quotidien et un journal public de chaque modification, chaîné et vérifiable.</li>
+<li><b>Ludique</b> : un duel « qui est d'accord avec quoi ? » avec un niveau difficile qui oppose des candidats proches, et un défi entre amis où l'on devine les réponses des autres.</li>
+<li><b>Respectueux</b> : pas de compte, pas de cookie, pas de traceur ; les réponses restent dans le navigateur.</li>
+<li><b>Transparent</b> : le code et toutes les données sont publics sur <a href="https://github.com/jleforestier1/boussole-2027" rel="noopener" target="_blank">GitHub</a>.</li>
+</ul>
+<h2>Pour explorer</h2>
+<ul>
+<li><a href="../">Le questionnaire</a>, en version express, classique ou approfondie</li>
+<li><a href="../candidats/">Les fiches des candidats</a> et <a href="../sujets/">les sujets</a> : qui est pour, qui est contre</li>
+<li><a href="../face-a-face/">Les face-à-face</a> : deux candidats comparés, là où ils s'opposent et là où ils se rejoignent</li>
+<li><a href="../fil/">Le fil de la campagne</a> (aussi en <a href="../fil.xml">RSS</a>)</li>
+</ul>
+<h2>Intégrer le questionnaire</h2>
+<p>Rédactions, associations, enseignants : le questionnaire peut être intégré gratuitement, tel quel, dans une page.</p>
+<pre class="code">{e(embed)}</pre>
+<h2>Visuels à télécharger</h2>
+<ul>{visuels}</ul>
+<h2>Qui est derrière ?</h2>
+<p>Un particulier, bénévole, sans lien avec un parti, un candidat ou une organisation. Le site ne reçoit d'argent d'aucun parti ni candidat ; il est financé par des dons ponctuels de lecteurs, dont les montants sont publiés chaque mois. Les <a href="../#v=mentions">mentions légales</a> précisent le statut de l'éditeur.</p>
+<h2>Contact</h2>
+<p>Pour toute demande de la presse : {contact_html}.</p>"""
+    (docs / "presse/index.html").write_text(page(title="Espace presse – A voté !, le comparateur sourcé de la présidentielle 2027", path="presse/", prefix="../",
+        desc="A voté ! : comparateur gratuit, neutre et sourcé pour la présidentielle 2027. Chiffres clés, méthode, visuels et contact presse.",
+        body=body, crumbs=[("A voté !", "../"), ("Espace presse", None)]), encoding="utf-8")
+    return ["presse/"]
 
 
 def retraits_html(retraits: list) -> str:
@@ -404,6 +459,7 @@ def generate(data: dict, docs, fil: list = ()) -> list[str]:
             body=body, crumbs=[("A voté !", "../"), ("Candidats", "./"), (r["nom"], None)]), encoding="utf-8")
 
     paths += fil_page(list(fil), cands, themes, docs, data.get("retraits", []))
+    paths += presse_page(data, list(fil), docs, data.get("contact") or "")
 
     today = date.today().isoformat()
     (docs / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
