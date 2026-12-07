@@ -11303,6 +11303,7 @@ window.QUIZ_DATA = {
  "don": "https://ko-fi.com/avote2027",
  "don_plateforme": "Ko-fi",
  "reseaux": {
-  "Bluesky": "https://bsky.app/profile/avote2027.bsky.social"
+  "Bluesky": "https://bsky.app/profile/avote2027.bsky.social",
+  "Mastodon": "https://mastodon.social/@avote2027"
  }
 };
