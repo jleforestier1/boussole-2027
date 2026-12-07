@@ -3026,6 +3026,8 @@ footer p { max-width: none; }
     document.querySelector(".flinks").insertAdjacentHTML("beforeend", `<a href="#" data-goto="t-support">Soutenir</a>`);
     $("donRes").hidden = false; $("donResLink").href = DON_URL;
   }
+  // Comptes où le fil de la campagne est publié chaque jour.
+  Object.entries(D.reseaux || {}).forEach(([n, u]) => { if (safeUrl(u)) document.querySelector(".flinks").insertAdjacentHTML("beforeend", `<a href="${esc(u)}" target="_blank" rel="me noopener noreferrer">${esc(n)}</a>`); });
   (async () => {
     const J = D.journal || [];
     try {

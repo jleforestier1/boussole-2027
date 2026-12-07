@@ -11301,5 +11301,6 @@ window.QUIZ_DATA = {
   }
  ],
  "don": "https://ko-fi.com/avote2027",
- "don_plateforme": "Ko-fi"
+ "don_plateforme": "Ko-fi",
+ "reseaux": {}
 };

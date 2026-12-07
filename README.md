@@ -17,6 +17,8 @@ docs/            ← le site publié (statique, aucune dépendance)
   pages.css      ← style des pages publiques
 data/
   fil.json      ← le fil de la campagne : faits datés et sourcés, ajoutés chaque jour par la routine (règles dans UPDATE.md)
+  fil-publie.json ← entrées du fil déjà publiées sur Bluesky et Mastodon (tenu par .github/workflows/social.yml)
+  site.json     ← lien de dons, comptes Bluesky et Mastodon
   questions.json ← les 41 affirmations (25 + 16 de la version approfondie, marquées "avance"), thèmes et textes d'aide
   photos.json    ← crédits (auteur, licence, source) et cadrage de chaque photo
   journal.json   ← journal public des mises à jour

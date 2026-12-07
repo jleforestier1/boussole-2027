@@ -1,5 +1,7 @@
 {
   "don_url": "https://ko-fi.com/avote2027",
   "don_plateforme": "Ko-fi",
-  "don_note": "Lien de la page de dons et nom de la plateforme. Lien vide : aucun appel aux dons n'est affiché sur le site."
+  "don_note": "Lien de la page de dons et nom de la plateforme ; adresses des comptes Bluesky et Mastodon. Une adresse vide n'affiche rien sur le site.",
+  "bluesky_url": "",
+  "mastodon_url": ""
 }

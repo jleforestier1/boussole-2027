@@ -62,3 +62,6 @@ Règles de neutralité du fil :
 3. Une proposition déjà au fil n'y revient pas, sauf si elle change.
 4. Si une proposition du fil correspond à une affirmation du questionnaire et passe le test d'énoncé explicite, mettre aussi à jour la position du candidat (avec la même source et la même citation).
 5. Dans le doute sur un fait ou sur la neutralité d'une formulation : ne pas l'ajouter.
+
+### Publication sur les réseaux
+Les nouvelles entrées du fil (moins de 3 jours) sont publiées automatiquement sur Bluesky et Mastodon par la tâche GitHub `.github/workflows/social.yml` (`tools/social.py`), après chaque mise à jour de `data/fil.json`. Le message reprend l'entrée telle quelle : titre, citation, source, lien vers le fil. Une entrée du fil est donc publique dès son ajout : appliquer les règles du fil avec d'autant plus de soin. Ne jamais modifier `data/fil-publie.json` (tenu par la tâche GitHub).

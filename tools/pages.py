@@ -67,6 +67,7 @@ def avatar(c: dict, prefix: str, cls: str = "") -> str:
 
 
 DON = ""  # lien de dons, fixé par generate() depuis data/site.json
+RESEAUX: dict = {}  # comptes où le fil est publié
 
 
 def page(*, title: str, desc: str, path: str, prefix: str, body: str, crumbs: list[tuple[str, str | None]]) -> str:
@@ -108,7 +109,7 @@ def page(*, title: str, desc: str, path: str, prefix: str, body: str, crumbs: li
 </main>
 <footer>
 <p>« A voté ! » est un outil indépendant et gratuit, sans affiliation politique. Chaque position est établie d'après une source publique (programme, déclaration, vote) ; sans source, elle est indiquée comme inconnue. <a href="{prefix}#v=methode">Méthode</a>.</p>
-<p class="flinks"><a href="{prefix}#v=mentions">Mentions légales</a><a href="{prefix}#v=confidentialite">Confidentialité</a><a href="https://github.com/jleforestier1/boussole-2027/issues/new" rel="noopener" target="_blank">Signaler une erreur</a>{f'<a href="{e(DON)}" rel="noopener" target="_blank">Soutenir</a>' if DON else ""}</p>
+<p class="flinks"><a href="{prefix}#v=mentions">Mentions légales</a><a href="{prefix}#v=confidentialite">Confidentialité</a><a href="https://github.com/jleforestier1/boussole-2027/issues/new" rel="noopener" target="_blank">Signaler une erreur</a>{f'<a href="{e(DON)}" rel="noopener" target="_blank">Soutenir</a>' if DON else ""}{"".join(f'<a href="{e(u)}" rel="me noopener" target="_blank">{e(n)}</a>' for n, u in RESEAUX.items())}</p>
 </footer>
 </div>
 </body>
@@ -181,7 +182,7 @@ def fil_page(fil: list, cands: list, themes: dict, docs, retraits: list = ()) ->
         html_days.append(f'<section class="fday"><h2>{e(date_fr(d).capitalize())}</h2><ol class="flist">{"".join(lis)}</ol></section>')
     body = f"""<h1>Le fil de la campagne</h1>
 <p class="lead">Chaque jour, les faits de la présidentielle 2027 : candidatures, programmes, propositions, avec les mots des candidats et la source. Pas de sondages, pas de commentaires.</p>
-<p class="frss"><a href="../fil.xml">Suivre le fil (RSS)</a>{f' · <a href="{e(DON)}" rel="noopener" target="_blank">Soutenir ce suivi quotidien</a>' if DON else ""}</p>
+<p class="frss">Suivre le fil : <a href="../fil.xml">RSS</a>{"".join(f', <a href="{e(u)}" rel="me noopener" target="_blank">{e(n)}</a>' for n, u in RESEAUX.items())}{f' · <a href="{e(DON)}" rel="noopener" target="_blank">Soutenir ce suivi quotidien</a>' if DON else ""}</p>
 <details class="unknown"><summary>Ce qui entre dans le fil, et ce qui n'y entre pas</summary><ul>
 <li>Entrent : déclarations et retraits de candidature, ralliements, publications de programme, propositions nouvelles annoncées par un candidat, dates et décisions officielles.</li>
 <li>N'entrent pas : sondages, petites phrases et attaques entre candidats, commentaires et analyses.</li>
@@ -211,8 +212,9 @@ def fil_page(fil: list, cands: list, themes: dict, docs, retraits: list = ()) ->
 
 def generate(data: dict, docs, fil: list = ()) -> list[str]:
     """Écrit docs/candidats/*.html, docs/sujets/*.html, docs/fil/, docs/sitemap.xml, docs/robots.txt. Renvoie les chemins publiés."""
-    global DON
+    global DON, RESEAUX
     DON = data.get("don") or ""
+    RESEAUX = data.get("reseaux") or {}
     themes = {t["id"]: t for t in data["themes"]}
     qs = data["questions"]
     cands = sorted(data["candidats"], key=lambda c: last_name_key(c["nom"]))

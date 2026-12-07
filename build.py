@@ -94,6 +94,16 @@ def site_cfg() -> dict:
     return json.loads(SITE_CFG.read_text(encoding="utf-8")) if SITE_CFG.exists() else {}
 
 
+def reseaux() -> dict:
+    """Comptes où le fil est publié (data/site.json). Vide : rien d'affiché."""
+    cfg, out = site_cfg(), {}
+    for nom, k in (("Bluesky", "bluesky_url"), ("Mastodon", "mastodon_url")):
+        u = cfg.get(k) or ""
+        if re.fullmatch(r"https://[^\s\"'<>]+", u):
+            out[nom] = u
+    return out
+
+
 def don_url() -> str:
     """Lien de dons (data/site.json). Vide tant que les dons ne sont pas ouverts."""
     u = site_cfg().get("don_url") or ""
@@ -174,6 +184,7 @@ def main() -> int:
         "retraits": retraits,
         "don": don_url(),
         "don_plateforme": str(site_cfg().get("don_plateforme") or "")[:40],
+        "reseaux": reseaux(),
     }
     OUT.write_text(
         "// Fichier généré par build.py — ne pas modifier à la main.\n"
