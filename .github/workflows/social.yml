@@ -1,0 +1,42 @@
+# Publie les nouvelles entrées du fil de la campagne sur Bluesky et Mastodon (tools/social.py).
+# Déclenché à chaque mise à jour de data/fil.json sur main, et deux fois par jour en secours.
+# Identifiants : secrets du dépôt (Settings > Secrets and variables > Actions). Sans secrets, rien n'est publié.
+name: Fil vers les réseaux
+
+on:
+  push:
+    branches: [main]
+    paths: [data/fil.json]
+  schedule:
+    - cron: "35 7,19 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fil-reseaux
+  cancel-in-progress: false
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publier les nouvelles entrées
+        run: python3 tools/social.py
+        env:
+          BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+          MASTODON_INSTANCE: ${{ secrets.MASTODON_INSTANCE }}
+          MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
+      - name: Noter les entrées publiées
+        run: |
+          if ! git diff --quiet data/fil-publie.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898341+github-actions[bot]@users.noreply.github.com"
+            git add data/fil-publie.json
+            git commit -m "Fil : entrées publiées sur les réseaux"
+            git pull --rebase
+            git push
+          fi
