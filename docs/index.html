@@ -295,6 +295,7 @@ p { margin: 0 0 14px; max-width: 38rem; }
 .cand.top .bar i { background: var(--ink); }
 .cflags { grid-column: 3 / -1; font-size: .84rem; color: var(--graphite); display: flex; gap: 4px 14px; flex-wrap: wrap; }
 .cflags .warn { font-weight: 700; }
+.nw { white-space: nowrap; }
 .chev { display: inline-block; transition: transform .2s; color: var(--mute); margin-left: 4px; }
 .crow[aria-expanded="true"] .chev { transform: rotate(90deg); }
 @media (max-width: 480px) { .crow { grid-template-columns: 1.3rem 38px 1fr auto; } .crow .avatar { width: 38px; height: 38px; font-size: .85rem; } }
@@ -807,7 +808,7 @@ button.hcard:hover .hgo::after { transform: translateX(4px) rotate(45deg); }
 .filhome { margin-top: 24px; background: var(--sheet); border: var(--bw) solid var(--line); border-radius: 18px; box-shadow: var(--hard-lg); padding: 18px 20px 14px; }
 .fhh { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 14px; }
 .fhh h2 { margin: 0; font-size: clamp(1.3rem, 3vw, 1.6rem); }
-.filhome .small { margin: 4px 0 10px; }
+.filhome .small { margin: 14px 0 12px; }
 .fhl { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 10px; }
 .fhl a { display: flex; flex-direction: column; gap: 6px; height: 100%; text-decoration: none; color: var(--ink); border: 2px solid var(--line); border-radius: 14px; padding: 10px 12px; background: var(--paper); transition: transform .1s, box-shadow .1s; }
 .fhl a:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px 0 var(--line); }
@@ -886,8 +887,8 @@ button.hcard:hover .hgo::after { transform: translateX(4px) rotate(45deg); }
 .dfask { margin: 20px 0 12px; font-weight: 700; font-size: 1.08rem; display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; justify-content: space-between; }
 .dfask b { font-family: var(--display); font-size: 1.25rem; }
 .dfask .linkbtn { font-weight: 400; }
-.chips { display: flex; gap: 4px; flex-wrap: wrap; justify-content: center; min-height: 0; }
-.chips:empty { display: none; }
+.opt .chips { display: flex; gap: 4px; flex-wrap: wrap; justify-content: center; min-height: 0; }
+.opt .chips:empty { display: none; }
 .chipv { font-size: .72rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; border: 2px solid var(--line); background: var(--sheet); color: var(--ink); line-height: 1.25; max-width: 8rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .chipv.them { background: #1E1B33; color: #fff; border-color: #1E1B33; }
 .chipv.bet { border-style: dashed; }
@@ -946,7 +947,7 @@ button.hcard:hover .hgo::after { transform: translateX(4px) rotate(45deg); }
 .dcand { margin: 14px 0 0; }
 .dact { display: flex; flex-wrap: wrap; gap: 10px 12px; align-items: flex-end; margin-top: 18px; padding-top: 16px; border-top: 2px dashed var(--rule); }
 .dact .linkbtn { margin-left: auto; }
-button.pill { border: 0; font: inherit; font-size: .86rem; font-weight: 700; color: var(--ink); cursor: pointer; }
+button.pill { border: 2px solid var(--line); font: inherit; font-size: .86rem; font-weight: 700; color: var(--ink); cursor: pointer; }
 button.pill:hover { box-shadow: var(--shadow-lg); }
 .qqshare { margin: 12px 0 0; }
 
@@ -2358,7 +2359,7 @@ footer p { max-width: none; }
         <button class="crow" aria-expanded="false" data-i="${i}">
           <span class="rank">${reliable(r) ? i + 1 : "–"}</span>
           ${avatar(r.c)}
-          <span class="cname">${esc(r.c.nom)}<span class="chev" aria-hidden="true">›</span><small>${esc(r.c.parti)}</small></span>
+          <span class="cname">${esc(r.c.nom.replace(/\s+\S+$/, ""))}${/\s/.test(r.c.nom) ? " " : ""}<span class="nw">${esc(r.c.nom.match(/\S+$/)[0])}<span class="chev" aria-hidden="true">›</span></span><small>${esc(r.c.parti)}</small></span>
           <span class="cpct">${pct(r.score)} %</span>
           <span class="bar" aria-hidden="true"><i style="width:${prev[r.c.id] || 0}"></i></span>
           <span class="cflags">
@@ -2533,12 +2534,12 @@ footer p { max-width: none; }
     const unknownQs = Q.filter(q => !known(c, q.id));
     $("candBody").innerHTML = `
       <div class="chero">${avatar(c, "xxl")}<div><h1 id="t-cand">${esc(c.nom)}</h1><p class="party">${esc(c.parti)}</p>
-        <div class="facts"><span class="pill">${plural(n, "position")} sourcée${n > 1 ? "s" : ""} sur ${Q.length}</span>${prog ? `<a class="pill" href="${esc(prog)}" target="_blank" rel="noopener noreferrer">Programme et site officiel</a>` : ""}${c.slug ? `<button class="pill share" data-share="candidats/${esc(c.slug)}.html" data-text="Les positions de ${esc(c.nom)} pour 2027, sources à l'appui :">Partager la fiche</button>` : ""}</div></div>
+        <div class="facts"><span class="pill">${plural(n, "position")} sourcée${n > 1 ? "s" : ""} sur ${Q.length}</span>${prog ? `<a class="pill" href="${esc(prog)}" target="_blank" rel="noopener noreferrer">Programme et site officiel</a>` : ""}${c.slug ? `<button class="pill" data-share="candidats/${esc(c.slug)}.html" data-text="Les positions de ${esc(c.nom)} pour 2027, sources à l'appui :">Partager la fiche</button>` : ""}</div></div>
         ${r && reliable(r) ? `<div class="gwrap">${gauge(r.score, "sm")}<span>d'accord avec vous</span></div>` : ""}</div>
       ${c.statut ? `<p class="cstatut">${esc(c.statut)}</p>` : ""}
       ${candFil(c.id)}
       ${ph ? `<p class="credit">Photo : ${esc(ph.auteur)}, ${esc(ph.licence)}, ${safeUrl(ph.source) ? `<a href="${esc(ph.source)}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>` : "Wikimedia Commons"}.</p>` : ""}
-      <div class="vsbar"><label for="vsSel">Face-à-face</label><select class="select" id="vsSel"><option value="">Comparer avec un autre candidat…</option>${opts}</select>${vs}</div>
+      <div class="vsbar"><label for="vsSel">Face-à-face</label><select class="select" id="vsSel"><option value="">Choisir un candidat…</option>${opts}</select>${vs}</div>
       <div class="legend"><span>${avatar(c, "mk a")}${esc(c.nom)}</span>${b ? `<span>${avatar(b, "mk b")}${esc(b.nom)}</span>` : ""}${hasMe ? `<span>${youMk()}Vos réponses</span>` : ""}</div>
       ${sections || `<p class="empty">Aucune position sourcée pour l'instant. La fiche sera complétée dès qu'une source sera trouvée.</p>`}
       ${unknownQs.length && n ? `<details class="unknown"><summary>${plural(unknownQs.length, "affirmation")} sans position connue de ${esc(c.nom)}</summary><ul>${unknownQs.map(q => `<li>${esc(q.texte)}</li>`).join("")}</ul></details>` : ""}`;
@@ -2576,7 +2577,7 @@ footer p { max-width: none; }
         return `<li class="${u === s.v ? "me" : ""}"><span class="rl"><span class="dotbox"><span class="dot${s.ring ? " ring" : ""}" style="width:${s.size}px;height:${s.size}px"></span></span><span class="rt">${s.v === 0 ? "Neutre ou nuancé" : esc(s.label)}${u === s.v ? `<span class="you">Vous</span>` : ""}</span></span>
           <span class="chips">${cs.length ? cs.map(chip).join("") : `<span class="none">Aucun candidat</span>`}</span></li>`;
       }).join("")}</ul>
-      <div class="qqfoot">${unk.length ? `<details><summary>Position inconnue pour ${plural(unk.length, "candidat")}</summary><span class="chips">${unk.map(chip).join("")}</span></details>` : "Position connue pour tous les candidats affichés."}${q.slug ? `<p class="qqshare"><button class="pill share" data-share="sujets/${esc(q.slug)}.html" data-text="Qui est pour, qui est contre ? Les candidats de 2027 sur ce sujet :">Partager ce sujet</button></p>` : ""}</div>`;
+      <div class="qqfoot">${unk.length ? `<details><summary>Position inconnue pour ${plural(unk.length, "candidat")}</summary><span class="chips">${unk.map(chip).join("")}</span></details>` : "Position connue pour tous les candidats affichés."}${q.slug ? `<p class="qqshare"><button class="pill" data-share="sujets/${esc(q.slug)}.html" data-text="Qui est pour, qui est contre ? Les candidats de 2027 sur ce sujet :">Partager ce sujet</button></p>` : ""}</div>`;
     $("qqFilter").querySelectorAll(".chip").forEach(ch => ch.setAttribute("aria-pressed", ch.dataset.f === qqFilter));
   }
   $("qqPrev").onclick = () => { renderQQ(qqIdx - 1); keepQi(); };
