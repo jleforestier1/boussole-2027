@@ -231,6 +231,9 @@ def presse_page(data: dict, fil: list, docs, contact: str) -> list[str]:
 <p class="lead"><b>A voté !</b> est un comparateur gratuit, indépendant et sans publicité pour l'élection présidentielle de 2027. En 25 affirmations (5 minutes), ou 10 en version express, chacun découvre de quels candidats il est le plus proche. Chaque position des candidats renvoie à sa source : programme, déclaration ou vote.</p>
 <ul class="chiffres">{tuiles}</ul>
 <p class="small">Chiffres mis à jour automatiquement le {e(date_fr(data["maj"]))}.</p>
+<h2>Le défi entre proches : « Confrontez vos amis. Si vous l'osez. »</h2>
+<p><a href="../defi/"><img src="../og-defi.png" alt="Visuel du défi : « Tu crois connaître mes idées ? », toi contre moi, complicité et accord" width="1200" height="630" loading="lazy" style="width:100%;height:auto;border-radius:16px;border:2.5px solid var(--line)"></a></p>
+<p>On dit qu'il ne faut jamais parler politique à table. Le défi propose l'inverse : chacun répond à 10 affirmations, puis envoie le lien à ses proches ou dans un groupe. Les autres doivent deviner ses réponses. Résultat : un score de complicité, un taux d'accord, un classement de « qui vous connaît le mieux »… et le sujet qui fâche. Le défi compare des idées, pas des camps, et rien n'est envoyé sur un serveur : les réponses voyagent dans le lien. Adresse directe : <a href="../defi/">avote2027.fr/defi/</a>.</p>
 <h2>Ce qui le distingue</h2>
 <ul>
 <li><b>Tout est sourcé</b> : programme officiel, déclaration ou vote, et, pour les positions les plus récentes, la citation exacte. Sans source vérifiable, la position reste « inconnue », jamais déduite de l'étiquette politique.</li>

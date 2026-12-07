@@ -829,6 +829,10 @@ button.hcard:hover .hgo::after { transform: translateX(4px) rotate(45deg); }
 .dfmini .dfp { width: 54px; height: 54px; font-size: 1.7rem; border-color: #1E1B33; box-shadow: 3px 3px 0 #1E1B33; background: #fff; color: #1E1B33; }
 .dfmini .dfp.them { background: #1E1B33; color: #FFE27A; }
 .dfmini .dfx { font-size: 1.5rem; -webkit-text-stroke: 1.5px #1E1B33; text-shadow: 2px 2px 0 #1E1B33; color: #fff; animation: none; }
+.dfband.want { animation: dfwant 1.1s ease 2; }
+@keyframes dfwant { 50% { transform: translate(-3px, -3px) rotate(-.6deg); box-shadow: 11px 11px 0 var(--line); } }
+.dfb-t > .dfseason { color: #FFE27A; }
+.dfseason { align-self: flex-start; margin-bottom: 4px; padding: 2px 12px; background: #1E1B33; color: #FFE27A; border-radius: 999px; font-size: .82rem; font-weight: 800; transform: rotate(-2deg); }
 .dfb-t { flex: 1 1 20rem; display: flex; flex-direction: column; gap: 4px; }
 .dfb-t b { font-family: var(--display); font-size: clamp(1.3rem, 3vw, 1.65rem); letter-spacing: -0.02em; line-height: 1.1; }
 .dfb-t > span { font-size: .97rem; color: #3A3750; }
@@ -1270,7 +1274,7 @@ footer p { max-width: none; }
     </div>
     <button class="dfband" id="toDefi">
       <span class="dfmini" aria-hidden="true"><span class="dfp">?</span><span class="dfx">VS</span><span class="dfp them">!</span></span>
-      <span class="dfb-t"><b>Oserez-vous confronter vos idées avec vos amis ?</b><span>Répondez à 10 affirmations, puis défiez-les : ils devinent vos réponses. Score de complicité, taux d'accord et sujet qui fâche à la clé.</span></span>
+      <span class="dfb-t"><span class="dfseason" id="dfSeason" hidden>Spécial repas de fêtes</span><b>Confrontez vos amis. Si vous l'osez.</b><span>Répondez à 10 affirmations, envoyez le lien à vos proches ou dans le groupe de la famille : chacun devine vos réponses. Classement de qui vous connaît le mieux, taux d'accord… et le sujet qui fâche.</span></span>
       <span class="hgo">Lancer un défi <span class="bt">2 min</span></span>
     </button>
     <section class="filhome" id="filHome" hidden aria-labelledby="filT">
@@ -1337,7 +1341,7 @@ footer p { max-width: none; }
     <div class="verdict" id="verdict"></div>
     <div id="sinceRes"></div>
     <section class="duel" id="duel" aria-labelledby="duelT">
-      <div class="dc1"><h2 id="duelT">Oserez-vous confronter vos idées avec vos amis ?</h2><span>Défiez-les : ils doivent deviner vos réponses, puis donner leur avis. Vous saurez qui vous connaît le mieux, et sur quoi vous n'êtes pas d'accord.</span></div>
+      <div class="dc1"><h2 id="duelT">Confrontez vos amis. Si vous l'osez.</h2><span>Envoyez le lien à un proche ou dans un groupe : chacun devine vos réponses, puis donne son avis. Vous saurez qui vous connaît le mieux, et sur quoi vous n'êtes pas d'accord.</span></div>
       <div class="dc2"><label class="nmin">Votre prénom <small>facultatif, affiché à la personne défiée</small><input class="myname" maxlength="20" autocomplete="given-name" spellcheck="false"></label>
       <button class="btn" id="duelBtn">Envoyer le défi</button></div>
       <div class="board" id="board"></div>
@@ -2751,8 +2755,8 @@ footer p { max-width: none; }
     if (g) p.set("g", encode(g));
     return base() + "defi/#" + p.toString();
   }
-  const defiText = () => `Je te défie sur « A voté ! » : devine mes réponses sur ${Math.min(DF_N, nMine())} grands sujets de la présidentielle 2027. Tu me connais vraiment ? Et sommes-nous d'accord ?`;
-  const sendDefi = () => shareUrl(defiUrl(), defiText(), "Lien du défi copié. Collez-le dans un message à vos proches.");
+  const defiText = () => `Tu crois connaître mes idées politiques ? Je te défie sur « A voté ! » : devine mes réponses sur ${Math.min(DF_N, nMine())} grands sujets de la présidentielle 2027. On verra si on est d'accord… ou pas.`;
+  const sendDefi = () => shareUrl(defiUrl(), defiText(), "Lien du défi copié. Collez-le dans un message ou dans un groupe : chaque proche qui vous renvoie son score entre dans votre classement.");
   $("duelBtn").onclick = sendDefi;
   $("copyLink").onclick = sendDefi;
   function bindNames(root) {
@@ -2801,6 +2805,10 @@ footer p { max-width: none; }
     $("friendBannerGo").hidden = !ok;
   }
   $("friendBannerGo").onclick = () => { const f = state.friend; if (f && f.a) startDefi({ a: f.a, n: f.n, g: f.g }); };
+  { // Du 1er décembre au 6 janvier : le défi se présente comme celui des repas de fêtes.
+    const d = new Date(), m = d.getMonth(), j = d.getDate();
+    if (m === 11 || (m === 0 && j <= 6)) $("dfSeason").hidden = false;
+  }
   $("toDefi").onclick = () => {
     if (myDone()) { state.wantDefi = true; showResults(true); return; }
     const f = state.friend; state = fresh(true); state.friend = f; state.wantDefi = true; save(); renderQ(); show("v-q");
@@ -3243,7 +3251,7 @@ footer p { max-width: none; }
       st.innerHTML = hud(100 - wrong * step, 100 - s * step, "Fin") + `<div class="btend ${win ? "win" : draw ? "draw" : "lose"}"><p class="btt">${title}</p><p class="btscore"><span class="nv" data-to="${s}">${s}</span><small> / ${N}</small></p><p>${msg}</p>
         ${scoreTable(bt.rounds)}
         ${share}
-        <div class="btideas"><p><b>Oserez-vous confronter vos idées avec vos amis ?</b> Le duel teste ce que vous savez des candidats. Le défi, lui, teste ce que vos amis savent de vous : ils devinent vos réponses, et le sujet qui fâche s'affiche.</p><button class="btn sm" id="btIdeas">Défier mes amis sur mes idées</button></div>
+        <div class="btideas"><p><b>Et si vous confrontiez vos amis ?</b> Le duel teste ce que vous savez des candidats. Le défi, lui, teste ce que vos amis savent de vous : ils devinent vos réponses, et le sujet qui fâche s'affiche.</p><button class="btn sm" id="btIdeas">Défier mes amis sur mes idées</button></div>
         <div class="actions"><button class="btn ghost" id="btAgain">${ch ? "Nouveau duel" : "Revanche"}</button>${btLevel === "facile" && !ch ? `<button class="btn ghost" id="btHard">Niveau difficile <span aria-hidden="true">⚠</span></button>` : ""}<button class="btn ghost" id="btQuiz">Faire le questionnaire</button></div></div>`;
       bindNames(st);
       const txt = ch
@@ -3430,6 +3438,12 @@ footer p { max-width: none; }
     else if (dv === "express") $("express").click();
     else if (dv === "approfondi") $("deep").click();
     else if (dv === "duel") openBattle();
+    else if (dv === "defi") setTimeout(() => {
+      // Lien direct vers le défi entre proches (avote2027.fr/defi/) : on montre l'invitation, sans lancer le questionnaire d'office.
+      const b = $("toDefi"); b.scrollIntoView({ block: "center", behavior: "auto" });
+      b.classList.remove("want"); void b.offsetWidth; b.classList.add("want");
+      if (!coarse) try { b.focus({ preventScroll: true }); } catch (e) {}
+    }, 60);
   }
 })();
 </script>
