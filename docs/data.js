@@ -1,6 +1,6 @@
 // Fichier généré par build.py — ne pas modifier à la main.
 window.QUIZ_DATA = {
- "maj": "2026-12-03",
+ "maj": "2026-12-07",
  "journal": [
   {
    "date": "2026-12-03",
@@ -11318,6 +11318,94 @@ window.QUIZ_DATA = {
     }
    },
    "slug": "eric-zemmour"
+  }
+ ],
+ "fil": [
+  {
+   "date": "2026-12-07",
+   "type": "proposition",
+   "candidats": [
+    "melenchon"
+   ],
+   "theme": "societe",
+   "titre": "Jean-Luc Mélenchon propose de créer un conseil de déontologie de la presse permettant un recours",
+   "cite": "Il faut qu'il y ait un vrai conseil de déontologie, qui permette un recours.",
+   "src": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html"
+  },
+  {
+   "date": "2026-12-06",
+   "type": "proposition",
+   "candidats": [
+    "glucksmann"
+   ],
+   "theme": "instit",
+   "titre": "Raphaël Glucksmann propose une motion de censure constructive et la suppression du 49.3",
+   "cite": "Nous pourrons alors supprimer le 49.3 sans le moindre risque d'instabilité",
+   "src": "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l"
+  },
+  {
+   "date": "2026-12-06",
+   "type": "proposition",
+   "candidats": [
+    "lepen"
+   ],
+   "theme": "monde",
+   "titre": "Marine Le Pen propose une alliance entre la France, l'Italie et l'Espagne pour réformer l'Union européenne",
+   "cite": "œuvreront de concert pour donner à l'Union européenne une nouvelle direction, une nouvelle impulsion",
+   "src": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-veut-realiser-une-grande-reforme-politique-de-l-union-europeenne-et-appelle-depuis-rome-a-une-alliance-entre-la-france-l-italie-et-espagne_8317323.html"
+  },
+  {
+   "date": "2026-12-03",
+   "type": "retrait",
+   "candidats": [
+    "bouamrane"
+   ],
+   "titre": "Karim Bouamrane retire sa candidature",
+   "src": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et"
+  },
+  {
+   "date": "2026-12-03",
+   "type": "ralliement",
+   "candidats": [
+    "bouamrane",
+    "glucksmann"
+   ],
+   "titre": "Karim Bouamrane apporte son soutien à Raphaël Glucksmann",
+   "cite": "Aujourd'hui, force est de constater que le meilleur candidat pour incarner la social-démocratie, c'est [lui]",
+   "src": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et"
+  },
+  {
+   "date": "2026-12-03",
+   "type": "proposition",
+   "candidats": [
+    "lepen"
+   ],
+   "theme": "monde",
+   "titre": "Marine Le Pen propose de dénoncer la reconnaissance de l'État de Palestine par la France",
+   "cite": "Oui, je dénoncerai la reconnaissance tout en expliquant que je serai la première fervente à défendre l'existence de deux Etats, et donc la reconnaissance de la Palestine, lorsque cet Etat ne sera plus un Etat terroriste à la main du Hamas",
+   "src": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "programme",
+   "candidats": [
+    "polony"
+   ],
+   "theme": "societe",
+   "titre": "Natacha Polony publie son programme sur le handicap",
+   "cite": "Je créerai un congé handicap rémunéré de 16 semaines.",
+   "src": "https://www.npolony.fr/projet/handicap/programme-handicap.pdf"
+  },
+  {
+   "date": "2026-12-02",
+   "type": "proposition",
+   "candidats": [
+    "lisnard"
+   ],
+   "theme": "eco",
+   "titre": "David Lisnard propose de supprimer la contribution sociale de solidarité des sociétés (C3S)",
+   "cite": "La suppression de la contribution sociale de solidarité des sociétés (C3S)",
+   "src": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/"
   }
  ]
 };

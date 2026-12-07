@@ -16,6 +16,7 @@ docs/            ← le site publié (statique, aucune dépendance)
   sitemap.xml    ← plan du site pour les moteurs de recherche (généré)
   pages.css      ← style des pages publiques
 data/
+  fil.json      ← le fil de la campagne : faits datés et sourcés, ajoutés chaque jour par la routine (règles dans UPDATE.md)
   questions.json ← les 41 affirmations (25 + 16 de la version approfondie, marquées "avance"), thèmes et textes d'aide
   photos.json    ← crédits (auteur, licence, source) et cadrage de chaque photo
   journal.json   ← journal public des mises à jour

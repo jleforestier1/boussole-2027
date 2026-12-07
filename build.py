@@ -6,6 +6,7 @@ Vérifie au passage que chaque fiche candidat est complète et cohérente.
 """
 import hashlib
 import json
+import re
 import pathlib
 import sys
 from datetime import date
@@ -32,6 +33,40 @@ def photo_of(cid: str, ph: dict | None, errors: list) -> dict | None:
         if not ph.get(k):
             errors.append(f"photos.json: {cid} crédit incomplet ({k})")
     return {k: ph.get(k) for k in ("fichier", "auteur", "licence", "source", "pos", "zoom")}
+
+
+FIL = ROOT / "data" / "fil.json"
+FIL_TYPES = {"candidature", "retrait", "ralliement", "programme", "proposition", "calendrier"}
+FIL_BANNED = ("monvote2027", "elyseescope", "votons-2027", "candidator", "presidentielle-france", "boussole2027", "poligraph",
+              "ifrap.org", "wikipedia", "wikiwand", "quivoter", "isoloir", "presi2027", "pourqui2027")
+
+
+def load_fil(cids: set, themes: set, errors: list) -> list:
+    """Le fil de la campagne : faits datés et sourcés (règles dans UPDATE.md)."""
+    if not FIL.exists():
+        return []
+    fil = json.loads(FIL.read_text(encoding="utf-8"))
+    for i, it in enumerate(fil):
+        where = f"fil.json[{i}]"
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", it.get("date") or ""):
+            errors.append(f"{where}: date invalide")
+        if it.get("type") not in FIL_TYPES:
+            errors.append(f"{where}: type invalide {it.get('type')!r}")
+        cs = it.get("candidats")
+        if not isinstance(cs, list) or any(c not in cids for c in cs):
+            errors.append(f"{where}: candidat inconnu {cs!r}")
+        if it.get("theme") and it["theme"] not in themes:
+            errors.append(f"{where}: thème inconnu")
+        if not it.get("titre") or len(it["titre"]) > 140:
+            errors.append(f"{where}: titre absent ou > 140 caractères")
+        if it.get("cite") and len(it["cite"]) > 300:
+            errors.append(f"{where}: citation > 300 caractères")
+        if it.get("type") in ("proposition", "programme") and not it.get("cite"):
+            errors.append(f"{where}: citation obligatoire pour ce type")
+        src = it.get("src") or ""
+        if not src.startswith("https://") or any(b in src.lower() for b in FIL_BANNED):
+            errors.append(f"{where}: source absente ou interdite")
+    return sorted(fil, key=lambda it: it.get("date") or "", reverse=True)
 
 
 def main() -> int:
@@ -77,6 +112,10 @@ def main() -> int:
         return 1
 
     pages.add_slugs(q["questions"], candidats)
+    fil = load_fil({c["id"] for c in candidats}, {t["id"] for t in q["themes"]}, errors)
+    if errors:
+        print("\nErreurs :", *errors, sep="\n  ")
+        return 1
     journal = json.loads(JOURNAL.read_text(encoding="utf-8")) if JOURNAL.exists() else []
     # Journal chaîné : chaque entrée porte l'empreinte SHA-256 de la précédente et de son propre texte.
     # Le navigateur recalcule la chaîne (page Méthode) ; l'historique public du dépôt Git en garde toutes les versions.
@@ -96,13 +135,14 @@ def main() -> int:
         "themes": q["themes"],
         "questions": q["questions"],
         "candidats": candidats,
+        "fil": fil[:8],
     }
     OUT.write_text(
         "// Fichier généré par build.py — ne pas modifier à la main.\n"
         "window.QUIZ_DATA = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n",
         encoding="utf-8",
     )
-    published = pages.generate(data, ROOT / "docs")
+    published = pages.generate(data, ROOT / "docs", fil)
     print(f"\n{len(candidats)} candidats -> {OUT.relative_to(ROOT)} ; {len(published)} pages publiques + sitemap.xml")
     return 0
 

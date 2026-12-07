@@ -119,8 +119,74 @@ def cta(prefix: str, text: str, deep: str = "") -> str:
             + (f'<a class="btn-ghost" href="{e(prefix + deep)}">Version interactive</a>' if deep else "") + '</div></aside>')
 
 
-def generate(data: dict, docs) -> list[str]:
-    """Écrit docs/candidats/*.html, docs/sujets/*.html, docs/sitemap.xml, docs/robots.txt. Renvoie les chemins publiés."""
+MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
+JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
+FIL_LABEL = {"candidature": "Candidature", "retrait": "Retrait", "ralliement": "Ralliement", "programme": "Programme",
+             "proposition": "Proposition", "calendrier": "Calendrier"}
+
+
+def date_fr(iso: str, jour: bool = True) -> str:
+    d = date.fromisoformat(iso)
+    return (f"{JOURS[d.weekday()]} " if jour else "") + f"{d.day}{'er' if d.day == 1 else ''} {MOIS[d.month - 1]} {d.year}"
+
+
+def host(url: str) -> str:
+    m = re.match(r"https?://(?:www\.)?([^/]+)", url or "")
+    return m.group(1) if m else ""
+
+
+def fil_page(fil: list, cands: list, themes: dict, docs) -> list[str]:
+    """Le fil de la campagne : page publique et flux RSS. Faits datés et sourcés, aucun avis (règles : UPDATE.md)."""
+    byid = {c["id"]: c for c in cands}
+    (docs / "fil").mkdir(parents=True, exist_ok=True)
+    days, html_days = {}, []
+    for it in fil:
+        days.setdefault(it["date"], []).append(it)
+    for d, items in days.items():
+        lis = []
+        for k, it in enumerate(items):
+            who = [byid[c] for c in it.get("candidats", []) if c in byid]
+            t = themes.get(it.get("theme"))
+            lis.append(
+                f'<li class="fi" id="f-{d}-{k}"><p class="fm"><span class="ft">{FIL_LABEL[it["type"]]}</span>'
+                + (f'<span class="tag" style="--c:var(--c-{t["id"]})">{e(t["nom"])}</span>' if t else "") + "</p>"
+                + f'<p class="fh">{e(it["titre"])}</p>'
+                + (f'<p class="fw">' + "".join(f'<a class="who" href="../candidats/{c["slug"]}.html">{avatar(c, "../")}<span>{e(c["nom"])}</span></a>' for c in who) + "</p>" if who else "")
+                + (f'<q class="cite">{e(it["cite"])}</q>' if it.get("cite") else "")
+                + f'<p class="fs"><a href="{e(it["src"])}" rel="noopener nofollow" target="_blank">Source : {e(host(it["src"]))}</a></p></li>')
+        html_days.append(f'<section class="fday"><h2>{e(date_fr(d).capitalize())}</h2><ol class="flist">{"".join(lis)}</ol></section>')
+    body = f"""<h1>Le fil de la campagne</h1>
+<p class="lead">Chaque jour, les faits de la présidentielle 2027 : candidatures, programmes, propositions, avec les mots des candidats et la source. Pas de sondages, pas de commentaires.</p>
+<p class="frss"><a href="../fil.xml">Suivre le fil (RSS)</a></p>
+<details class="unknown"><summary>Ce qui entre dans le fil, et ce qui n'y entre pas</summary><ul>
+<li>Entrent : déclarations et retraits de candidature, ralliements, publications de programme, propositions nouvelles annoncées par un candidat, dates et décisions officielles.</li>
+<li>N'entrent pas : sondages, petites phrases et attaques entre candidats, commentaires et analyses.</li>
+<li>Chaque fait est daté et renvoie à sa source ; une proposition est citée avec les mots du candidat ou de son programme.</li>
+<li>Au plus deux faits par candidat et par jour, et les nouveautés de tous les candidats sont recherchées, pas seulement celles des plus médiatisés.</li>
+</ul></details>
+{cta("../", "Comparez vos idées aux positions de chaque candidat, sources à l'appui.")}
+{"".join(html_days) or '<p class="empty">Le fil commence bientôt.</p>'}"""
+    (docs / "fil/index.html").write_text(page(title="Le fil de la campagne présidentielle 2027 : les faits, jour après jour", path="fil/", prefix="../",
+        desc="Candidatures, programmes, propositions des candidats à la présidentielle 2027, jour après jour, avec les sources. Sans sondages ni commentaires.",
+        body=body, crumbs=[("A voté !", "../"), ("Le fil de la campagne", None)]), encoding="utf-8")
+    # Flux RSS
+    from email.utils import format_datetime
+    from datetime import datetime, timezone
+    items = "".join(
+        f"<item><title>{e(it['titre'])}</title><link>{SITE}fil/#f-{it['date']}-{days[it['date']].index(it)}</link>"
+        f"<guid isPermaLink=\"false\">{e(it['date'] + '|' + it['titre'])}</guid>"
+        f"<pubDate>{format_datetime(datetime.fromisoformat(it['date']).replace(hour=8, tzinfo=timezone.utc))}</pubDate>"
+        f"<description>{e((('« ' + it['cite'] + ' » ') if it.get('cite') else '') + 'Source : ' + it['src'])}</description></item>"
+        for it in fil[:50])
+    (docs / "fil.xml").write_text(f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>A voté ! Le fil de la campagne</title><link>{SITE}fil/</link>
+<description>Les faits de la présidentielle 2027, jour après jour, avec les sources.</description><language>fr</language>{items}</channel></rss>
+""", encoding="utf-8")
+    return ["fil/"]
+
+
+def generate(data: dict, docs, fil: list = ()) -> list[str]:
+    """Écrit docs/candidats/*.html, docs/sujets/*.html, docs/fil/, docs/sitemap.xml, docs/robots.txt. Renvoie les chemins publiés."""
     themes = {t["id"]: t for t in data["themes"]}
     qs = data["questions"]
     cands = sorted(data["candidats"], key=lambda c: last_name_key(c["nom"]))
@@ -196,7 +262,7 @@ def generate(data: dict, docs) -> list[str]:
 <h1 class="q">{e(q["texte"])}</h1>
 <p class="lead">Ce qu'en pensent les {len(cands)} candidats déclarés à l'élection présidentielle de 2027 : {pour} plutôt ou tout à fait d'accord, {contre} plutôt pas ou pas du tout d'accord, {len(unk)} sans position connue.</p>
 {f'<p class="aide">{e(q["aide"])}</p>' if q.get("aide") else ""}
-{cta("../", "Répondez à cette affirmation et aux 24 autres : vous saurez de quels candidats vous êtes le plus proche.", f"#q={q['id']}")}
+{cta("../", "Répondez à cette affirmation et aux autres : vous saurez de quels candidats vous êtes le plus proche.", f"#q={q['id']}")}
 {"".join(groups)}
 {f'<details class="unknown"><summary>Position inconnue pour {len(unk)} candidat{"s" if len(unk) > 1 else ""}</summary><p>' + ", ".join(f'<a href="../candidats/{c["slug"]}.html">{e(c["nom"])}</a>' for c in unk) + '</p></details>' if unk else ""}
 <section class="others"><h2>Autres sujets : {e(t["nom"])}</h2><ul class="links">{"".join(f'<li><a href="{x["slug"]}.html">{e(x["texte"])}</a></li>' for x in same_theme) or "<li><a href=./>Tous les sujets</a></li>"}</ul>
@@ -232,6 +298,8 @@ def generate(data: dict, docs) -> list[str]:
         desc=f"Retraites, SMIC, immigration, nucléaire, Europe, institutions… La position de chaque candidat à la présidentielle 2027 sur {len(qs)} sujets.",
         body=body, crumbs=[("A voté !", "../"), ("Sujets", None)]), encoding="utf-8")
     paths.append("sujets/")
+
+    paths += fil_page(list(fil), cands, themes, docs)
 
     today = date.today().isoformat()
     (docs / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +

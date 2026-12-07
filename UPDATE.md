@@ -32,3 +32,32 @@ Ce fichier est le mode d'emploi de la routine qui met à jour « A voté ! ». I
 3. **Générer** : `python3 build.py` doit se terminer sans erreur. Il régénère `docs/data.js` et aussi les pages publiques `docs/candidats/`, `docs/sujets/`, `docs/sitemap.xml` : elles font partie du commit (`git add -A`).
 4. **Journal** : ajouter une entrée par changement significatif dans `data/journal.json`, au format `{"date": "AAAA-MM-JJ", "texte": "…"}`. Exemples : « Ajout de X (candidature annoncée le …) », « Retrait de Y », « Z : position mise à jour sur l'âge de la retraite (programme publié le …) », « 12 positions complétées pour W ». Pas d'entrée s'il n'y a rien de nouveau.
 5. **Publier** : un seul commit par mise à jour, message en français résumant les changements, puis push sur `main` (GitHub Pages republie automatiquement). Si rien n'a changé, ne rien committer.
+
+## Le fil de la campagne (`data/fil.json`)
+
+Chaque matin, ajouter les faits nouveaux de la campagne depuis le dernier passage. Le fil rapporte **des faits, jamais des avis**.
+
+Format d'une entrée (le fichier est trié du plus récent au plus ancien) :
+```json
+{"date": "2026-12-05", "type": "proposition", "candidats": ["id"], "theme": "eco", "titre": "…", "cite": "…", "src": "https://…"}
+```
+- `date` : jour du fait (AAAA-MM-JJ), pas le jour de la mise à jour.
+- `type`, une seule valeur parmi :
+  - `candidature` : déclaration de candidature, ou décision officielle qui ouvre ou ferme la possibilité de se présenter (Conseil constitutionnel, justice), rapportée sans commentaire ;
+  - `retrait` : retrait d'une candidature ;
+  - `ralliement` : un candidat déclaré soutient désormais un autre candidat ;
+  - `programme` : publication d'un programme ou d'un chapitre de programme ;
+  - `proposition` : nouvelle mesure annoncée par un candidat, avec ses propres mots ;
+  - `calendrier` : date ou décision institutionnelle (dépôt des parrainages, liste officielle, dates du scrutin).
+- `candidats` : identifiants des fiches concernées (liste vide pour `calendrier`).
+- `theme` : facultatif, un des six thèmes du questionnaire.
+- `titre` : 140 caractères maximum, une phrase factuelle au présent, sans adjectif évaluatif, construite sur le modèle « <Nom> propose de… », « <Nom> publie son programme sur… », « <Nom> annonce sa candidature », « <Nom> retire sa candidature », « <Nom> apporte son soutien à <Nom> ».
+- `cite` : obligatoire pour `proposition` et `programme`, facultatif sinon. Extrait exact (300 caractères maximum) des mots du candidat ou de son programme, présent mot pour mot sur la page source.
+- `src` : la page qui contient le fait (site officiel du candidat ou du parti, institution, presse de référence). Jamais les comparateurs ni Wikipédia.
+
+Règles de neutralité du fil :
+1. **Exclus** : sondages et intentions de vote, petites phrases et attaques entre candidats, commentaires, analyses, affaires sans décision officielle sur la candidature, audiences et chiffres de meeting.
+2. **Équilibre** : au plus 2 entrées par candidat et par jour. Chercher les nouveautés de **tous** les candidats (sites officiels de ceux qui ont un `programme_url`, puis presse), pas seulement des plus médiatisés.
+3. Une proposition déjà au fil n'y revient pas, sauf si elle change.
+4. Si une proposition du fil correspond à une affirmation du questionnaire et passe le test d'énoncé explicite, mettre aussi à jour la position du candidat (avec la même source et la même citation).
+5. Dans le doute sur un fait ou sur la neutralité d'une formulation : ne pas l'ajouter.

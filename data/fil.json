@@ -1,0 +1,187 @@
+[
+ {
+  "date": "2026-12-07",
+  "type": "proposition",
+  "candidats": [
+   "melenchon"
+  ],
+  "theme": "societe",
+  "titre": "Jean-Luc Mélenchon propose de créer un conseil de déontologie de la presse permettant un recours",
+  "cite": "Il faut qu'il y ait un vrai conseil de déontologie, qui permette un recours.",
+  "src": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "proposition",
+  "candidats": [
+   "glucksmann"
+  ],
+  "theme": "instit",
+  "titre": "Raphaël Glucksmann propose une motion de censure constructive et la suppression du 49.3",
+  "cite": "Nous pourrons alors supprimer le 49.3 sans le moindre risque d'instabilité",
+  "src": "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "proposition",
+  "candidats": [
+   "lepen"
+  ],
+  "theme": "monde",
+  "titre": "Marine Le Pen propose une alliance entre la France, l'Italie et l'Espagne pour réformer l'Union européenne",
+  "cite": "œuvreront de concert pour donner à l'Union européenne une nouvelle direction, une nouvelle impulsion",
+  "src": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-veut-realiser-une-grande-reforme-politique-de-l-union-europeenne-et-appelle-depuis-rome-a-une-alliance-entre-la-france-l-italie-et-espagne_8317323.html"
+ },
+ {
+  "date": "2026-12-03",
+  "type": "retrait",
+  "candidats": [
+   "bouamrane"
+  ],
+  "titre": "Karim Bouamrane retire sa candidature",
+  "src": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et"
+ },
+ {
+  "date": "2026-12-03",
+  "type": "ralliement",
+  "candidats": [
+   "bouamrane",
+   "glucksmann"
+  ],
+  "titre": "Karim Bouamrane apporte son soutien à Raphaël Glucksmann",
+  "cite": "Aujourd'hui, force est de constater que le meilleur candidat pour incarner la social-démocratie, c'est [lui]",
+  "src": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et"
+ },
+ {
+  "date": "2026-12-03",
+  "type": "proposition",
+  "candidats": [
+   "lepen"
+  ],
+  "theme": "monde",
+  "titre": "Marine Le Pen propose de dénoncer la reconnaissance de l'État de Palestine par la France",
+  "cite": "Oui, je dénoncerai la reconnaissance tout en expliquant que je serai la première fervente à défendre l'existence de deux Etats, et donc la reconnaissance de la Palestine, lorsque cet Etat ne sera plus un Etat terroriste à la main du Hamas",
+  "src": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html"
+ },
+ {
+  "date": "2026-12-02",
+  "type": "programme",
+  "candidats": [
+   "polony"
+  ],
+  "theme": "societe",
+  "titre": "Natacha Polony publie son programme sur le handicap",
+  "cite": "Je créerai un congé handicap rémunéré de 16 semaines.",
+  "src": "https://www.npolony.fr/projet/handicap/programme-handicap.pdf"
+ },
+ {
+  "date": "2026-12-02",
+  "type": "proposition",
+  "candidats": [
+   "lisnard"
+  ],
+  "theme": "eco",
+  "titre": "David Lisnard propose de supprimer la contribution sociale de solidarité des sociétés (C3S)",
+  "cite": "La suppression de la contribution sociale de solidarité des sociétés (C3S)",
+  "src": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/"
+ },
+ {
+  "date": "2026-12-01",
+  "type": "proposition",
+  "candidats": [
+   "roussel"
+  ],
+  "theme": "eco",
+  "titre": "Fabien Roussel propose un ministère du Tourisme de plein exercice",
+  "cite": "Il propose un ministère du Tourisme de plein exercice, un budget d'Atout France renforcé, plus de moyens pour les offices de tourisme et une baisse des factures d'énergie pour les petites entreprises du secteur.",
+  "src": "https://www.fabienroussel2027.fr/posts"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "ralliement",
+  "candidats": [
+   "tondelier",
+   "melenchon"
+  ],
+  "titre": "Marine Tondelier annonce un accord avec LFI pour soutenir Jean-Luc Mélenchon, soumis au vote des adhérents écologistes",
+  "cite": "Nous sommes tombés d'accord sur une coalition gouvernementale, programmatique, législative",
+  "src": "https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html"
+ },
+ {
+  "date": "2026-11-29",
+  "type": "proposition",
+  "candidats": [
+   "roussel"
+  ],
+  "theme": "eco",
+  "titre": "Fabien Roussel propose que l'État régule les marges de la grande distribution",
+  "cite": "L'inflation alimentaire n'est pas inévitable. L'État doit intervenir pour réguler les marges, notamment de la grande distribution",
+  "src": "https://www.fabienroussel2027.fr/posts"
+ },
+ {
+  "date": "2026-11-26",
+  "type": "programme",
+  "candidats": [
+   "philippe"
+  ],
+  "theme": "societe",
+  "titre": "Édouard Philippe publie ses propositions sur la santé",
+  "cite": "Consacrer au moins une semaine par an de chaque médecin aux déserts médicaux",
+  "src": "https://www.edouardphilippe.fr/actualites/parlons-sante-chez-vous-avec-edouard-philippe"
+ },
+ {
+  "date": "2026-11-25",
+  "type": "proposition",
+  "candidats": [
+   "philippe"
+  ],
+  "theme": "societe",
+  "titre": "Édouard Philippe propose de rendre obligatoire la vaccination contre les papillomavirus",
+  "cite": "Je rendrai obligatoire le vaccin contre le cancer du col de l’utérus, et nous éradiquerons ce cancer",
+  "src": "https://www.edouardphilippe.fr/actualites/edouard-philippe-sengage-a-eradiquer-le-cancer-du-col-de-luterus"
+ },
+ {
+  "date": "2026-11-25",
+  "type": "programme",
+  "candidats": [
+   "melenchon"
+  ],
+  "theme": "societe",
+  "titre": "Jean-Luc Mélenchon publie son plan pour les droits des femmes",
+  "cite": "Garantir la prise en charge à 100 % par la Sécurité sociale d’un parcours de soins spécialisé en psychotraumatisme pour toutes les victimes de violences sexuelles",
+  "src": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-construire-une-societe-feministe-et-emancipatrice/"
+ },
+ {
+  "date": "2026-11-25",
+  "type": "programme",
+  "candidats": [
+   "melenchon"
+  ],
+  "theme": "eco_logie",
+  "titre": "Jean-Luc Mélenchon publie son plan pour la mer",
+  "cite": "en interdisant l’accès des 12 milles côtiers français aux navires-usines de pêche",
+  "src": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-redonner-a-la-mer-le-gout-du-futur/"
+ },
+ {
+  "date": "2026-11-24",
+  "type": "proposition",
+  "candidats": [
+   "attal"
+  ],
+  "theme": "societe",
+  "titre": "Gabriel Attal propose de rendre obligatoire la vaccination contre les papillomavirus entre 11 et 14 ans",
+  "cite": "Gabriel Attal propose de rendre obligatoire la vaccination contre les papillomavirus entre 11 et 14 ans, pour les filles comme pour les garçons.",
+  "src": "https://attalpresident.fr/actualites/lutte-contre-le-cancer-gabriel-attal-veut-faire-de-la-france-un-pays-qui-protege-autant-quil-soigne"
+ },
+ {
+  "date": "2026-11-23",
+  "type": "proposition",
+  "candidats": [
+   "becht"
+  ],
+  "theme": "eco_logie",
+  "titre": "Olivier Becht propose de produire en France des carburants de synthèse",
+  "cite": "La réponse durable tient en deux idées : électrifier tous les secteurs où c’est possible, et produire nos propres carburants de synthèse pour le reste.",
+  "src": "https://becht2027.fr/actualites/flambee-des-prix-de-lenergie-la-france-doit-faire-le-choix-des-carburants-de-synthese/"
+ }
+]

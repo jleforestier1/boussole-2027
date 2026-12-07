@@ -788,6 +788,18 @@ button.hcard:hover .hgo::after { transform: translateX(4px) rotate(45deg); }
 .board .bs { grid-column: 2 / -1; display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: .88rem; color: var(--graphite); }
 .board .bs b { color: var(--ink); }
 .board .bk { font-family: var(--display); font-weight: 800; font-size: 1.35rem; grid-row: 1; grid-column: 3; }
+.filhome { margin-top: 24px; background: var(--sheet); border: var(--bw) solid var(--line); border-radius: 18px; box-shadow: var(--hard-lg); padding: 18px 20px 14px; }
+.fhh { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 14px; }
+.fhh h2 { margin: 0; font-size: clamp(1.3rem, 3vw, 1.6rem); }
+.filhome .small { margin: 4px 0 10px; }
+.fhl { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 10px; }
+.fhl a { display: flex; flex-direction: column; gap: 6px; height: 100%; text-decoration: none; color: var(--ink); border: 2px solid var(--line); border-radius: 14px; padding: 10px 12px; background: var(--paper); transition: transform .1s, box-shadow .1s; }
+.fhl a:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px 0 var(--line); }
+.fhl .fm { display: flex; align-items: center; gap: 8px; font-size: .8rem; color: var(--graphite); font-weight: 700; }
+.fhl .ft { background: var(--ink); color: var(--paper); border-radius: 999px; padding: 1px 9px; font-size: .74rem; font-weight: 800; }
+.fhl b { font-size: .98rem; line-height: 1.3; }
+.fhl .fw { display: flex; align-items: center; gap: 4px; margin-top: auto; }
+.fhl .avatar { width: 26px; height: 26px; font-size: .62rem; }
 .dfband { width: 100%; margin-top: 24px; text-align: left; display: flex; align-items: center; gap: 14px 26px; flex-wrap: wrap; padding: 18px 24px; border: var(--bw) solid var(--line); border-radius: 18px; background: #FFE27A; color: #1E1B33; box-shadow: var(--hard-lg); transition: transform .1s ease, box-shadow .1s ease; animation: rise .5s cubic-bezier(.2,.8,.2,1) both .3s; }
 .dfband:hover { transform: translate(-2px, -2px); box-shadow: 9px 9px 0 var(--line); }
 .dfband:active { transform: translate(3px, 3px); box-shadow: 2px 2px 0 var(--line); }
@@ -935,6 +947,7 @@ header.top.scrolled { background: color-mix(in srgb, var(--sheet) 86%, transpare
 @keyframes bang { 30% { transform: translateY(-6px) rotate(12deg) scale(1.25); } 60% { transform: rotate(-8deg); } }
 .byear { font-family: var(--font); font-weight: 800; font-size: .68rem; letter-spacing: .03em; color: var(--paper); background: var(--ink); border-radius: 999px; padding: 3px 7px; align-self: center; transform: translateY(-1px); }
 .nav { gap: 3px; margin-left: auto; }
+a.nl { text-decoration: none; }
 .nl { display: inline-flex; align-items: center; gap: 7px; border: 0; background: transparent; padding: 9px 13px; border-radius: 999px; font-weight: 700; font-size: .92rem; color: var(--graphite); transition: background .2s ease, color .2s ease, transform .15s ease; }
 .nl .ico { width: 18px; height: 18px; transition: transform .3s cubic-bezier(.3,1.6,.5,1); }
 .nl:hover { background: color-mix(in srgb, var(--ink) 7%, transparent); color: var(--ink); }
@@ -1171,6 +1184,7 @@ footer p { max-width: none; }
     </a>
     <nav class="nav" aria-label="Menu">
       <button class="nl" id="toCands" aria-label="Les candidats"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.6"/><path d="M17 14.5c2.4 0 4 1.5 4.6 4"/></svg><span>Candidats</span></button>
+      <a class="nl" href="fil/" aria-label="Le fil de la campagne"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h11a3 3 0 0 1 3 3v11H8a3 3 0 0 1-3-3z"/><path d="M9 9h6M9 12.5h6M9 16h3"/></svg><span>Le fil</span></a>
       <button class="nl" id="toBattleNav" aria-label="Le duel"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 17.5 3 6V3h3l11.5 11.5M13 19l6-6M16 16l4 4M19 21l2-2"/><path d="M9.5 17.5 21 6V3h-3L6.5 14.5M11 19l-6-6M8 16l-4 4M5 21l-2-2"/></svg><span>Le duel</span></button>
       <button class="nl" id="toMethod" aria-label="Méthode et sources"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5A2.5 2.5 0 0 1 4 20.5zM9 8h7M9 11.5h5"/></svg><span>Méthode</span></button>
       <button class="nl theme-t" id="themeBtn" aria-label="Passer en thème sombre"><svg class="ico sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg><svg class="ico moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg></button>
@@ -1225,6 +1239,11 @@ footer p { max-width: none; }
       <span class="dfb-t"><b>Qui vous connaît vraiment ?</b><span>Répondez à 10 affirmations, puis défiez vos proches de deviner vos réponses. Score de complicité, taux d'accord et sujet qui fâche à la clé.</span></span>
       <span class="hgo">Lancer un défi <span class="bt">2 min</span></span>
     </button>
+    <section class="filhome" id="filHome" hidden aria-labelledby="filT">
+      <div class="fhh"><h2 id="filT">Le fil de la campagne</h2><a class="btn sm ghost" href="fil/">Tout le fil</a></div>
+      <p class="small">Les faits du jour, avec les mots des candidats et la source. Pas de sondages, pas de commentaires.</p>
+      <ol class="fhl" id="filList"></ol>
+    </section>
     <button class="faces" id="facesBtn"><span class="stack" id="faceStack" aria-hidden="true"></span><span class="ft"><b id="facesTitle">Tous les candidats déclarés</b><span>Leurs positions sur chaque sujet, avec la source, et un face-à-face entre deux d'entre eux.</span></span></button>
     <ul class="promises">
       <li style="--c:var(--c-monde)"><span class="pi"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M7 7l-3 7a3 3 0 0 0 6 0zM17 7l-3 7a3 3 0 0 0 6 0z"/></svg></span><b>Indépendant</b><span>Aucun lien avec un parti ou un candidat. Tous sont traités selon les mêmes règles, publiées dans la méthode.</span></li>
@@ -1448,7 +1467,7 @@ footer p { max-width: none; }
 
     <div id="supportSec" hidden>
       <h2 id="t-support">Soutenir le projet</h2>
-      <p>Le site est gratuit, sans publicité ni traceur, et le restera. Les dons couvrent le nom de domaine et le temps passé à sourcer les positions. Pour préserver la neutralité, aucun don n'est accepté de la part d'un parti, d'un candidat ou d'une équipe de campagne, et les montants reçus seront publiés ici.</p>
+      <p>Le site est gratuit, sans publicité ni traceur, et le restera. Les dons couvrent le nom de domaine, la recherche des positions et le fil de la campagne, mis à jour chaque jour. Pour préserver la neutralité, aucun don n'est accepté de la part d'un parti, d'un candidat ou d'une équipe de campagne, et les montants reçus seront publiés ici.</p>
       <p><a class="btn" id="donLink" href="#" target="_blank" rel="noopener noreferrer">Faire un don</a></p>
     </div>
 
@@ -1760,6 +1779,21 @@ footer p { max-width: none; }
   };
   $("paletteNote").innerHTML = D.themes.map(t => `<span style="--c:${tColor(t.id)}"><i></i>${esc(t.nom)}</span>`).join("");
   $("faceStack").innerHTML = CANDS.slice(0, 9).map(c => avatar(c)).join("");
+  // Le fil de la campagne : les derniers faits (page complète : fil/).
+  (() => {
+    const fil = Array.isArray(D.fil) ? D.fil : [];
+    if (!fil.length) return;
+    const LAB = { candidature: "Candidature", retrait: "Retrait", ralliement: "Ralliement", programme: "Programme", proposition: "Proposition", calendrier: "Calendrier" };
+    const MO = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."];
+    const seen = {};
+    $("filList").innerHTML = fil.slice(0, 3).map(it => {
+      const k = seen[it.date] = (seen[it.date] ?? -1) + 1;
+      const [y, m, d] = it.date.split("-").map(Number);
+      const who = (it.candidats || []).map(id => D.candidats.find(c => c.id === id)).filter(Boolean);
+      return `<li><a href="fil/#f-${esc(it.date)}-${k}"><span class="fm"><span class="ft">${esc(LAB[it.type] || "")}</span>${d} ${MO[m - 1]}</span><b>${esc(it.titre)}</b>${who.length ? `<span class="fw">${who.map(c => avatar(c)).join("")}</span>` : ""}</a></li>`;
+    }).join("");
+    $("filHome").hidden = false;
+  })();
   $("facesTitle").textContent = `Les ${CANDS.length} candidats déclarés`;
   const saved = load();
   if (saved) state = saved;
