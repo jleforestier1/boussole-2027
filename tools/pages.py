@@ -227,12 +227,12 @@ def presse_page(data: dict, fil: list, docs, contact: str) -> list[str]:
         ("og-defi.png", "Visuel du défi entre proches", "PNG 1200 × 630"), ("og-duel.png", "Visuel du duel", "PNG 1200 × 630")])
     embed = '<iframe src="https://avote2027.fr/" title="A voté ! Quel candidat partage vos idées ?" width="100%" height="760" style="border:0;border-radius:16px" loading="lazy"></iframe>'
     body = f"""<h1>Espace presse</h1>
-<p class="lead"><b>A voté !</b> est un comparateur gratuit, indépendant et sans publicité pour l'élection présidentielle de 2027. En 25 affirmations (5 minutes), ou 10 en version express, chacun découvre de quels candidats il est le plus proche, avec pour chaque position la source et, le plus souvent, la citation exacte.</p>
+<p class="lead"><b>A voté !</b> est un comparateur gratuit, indépendant et sans publicité pour l'élection présidentielle de 2027. En 25 affirmations (5 minutes), ou 10 en version express, chacun découvre de quels candidats il est le plus proche. Chaque position des candidats renvoie à sa source : programme, déclaration ou vote.</p>
 <ul class="chiffres">{tuiles}</ul>
 <p class="small">Chiffres mis à jour automatiquement le {e(date_fr(data["maj"]))}.</p>
 <h2>Ce qui le distingue</h2>
 <ul>
-<li><b>Tout est sourcé</b> : programme officiel, déclaration ou vote, avec la citation. Sans source vérifiable, la position reste « inconnue », jamais déduite de l'étiquette politique.</li>
+<li><b>Tout est sourcé</b> : programme officiel, déclaration ou vote, et, pour les positions les plus récentes, la citation exacte. Sans source vérifiable, la position reste « inconnue », jamais déduite de l'étiquette politique.</li>
 <li><b>Strictement neutre</b> : les mêmes règles pour tous les candidats, publiées dans la <a href="../#v=methode">méthode</a> ; ordre alphabétique, photos en noir et blanc, couleurs réservées aux thèmes, réponses présentées de façon symétrique.</li>
 <li><b>Vivant</b> : mis à jour deux fois par jour, avec un <a href="../fil/">fil de la campagne</a> quotidien et un journal public de chaque modification, chaîné et vérifiable.</li>
 <li><b>Ludique</b> : un duel « qui est d'accord avec quoi ? » avec un niveau difficile qui oppose des candidats proches, et un défi entre amis où l'on devine les réponses des autres.</li>
