@@ -196,13 +196,10 @@ p { margin: 0 0 14px; max-width: 38rem; }
 .opt[aria-pressed="true"] .dot.ring, .opt.picked .dot.ring, .qqrows > li.me .dot.ring { background: var(--ink); }
 .opt .k { font-size: .72rem; color: var(--mute); font-weight: 400; }
 @media (max-width: 620px) {
-  .scale { grid-template-columns: repeat(2, 1fr); }
-  .opt { flex-direction: row; min-height: 0; padding: 13px 14px; text-align: left; font-size: .98rem; gap: 10px; }
-  .opt[data-v="0"] { grid-column: 1 / -1; justify-content: center; }
-  .opt[data-v="2"] { order: 1; } .opt[data-v="-2"] { order: 2; }
-  .opt[data-v="1"] { order: 3; } .opt[data-v="-1"] { order: 4; }
-  .opt[data-v="0"] { order: 5; }
-  .opt .dotbox { width: 20px; display: grid; place-items: center; }
+  /* Une réponse par ligne, de « Tout à fait d'accord » à « Pas du tout d'accord » : les repères sont tous alignés. */
+  .scale { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .opt { flex-direction: row; justify-content: flex-start; min-height: 0; padding: 12px 16px; text-align: left; font-size: .98rem; gap: 12px; }
+  .opt .dotbox { width: 20px; flex: none; display: grid; place-items: center; }
   .opt .k { display: none; }
 }
 .qnav { display: flex; justify-content: space-between; align-items: center; margin-top: 18px; gap: 12px; }
@@ -896,15 +893,15 @@ button.hcard:hover .hgo::after { transform: translateX(4px) rotate(45deg); }
 #dfScale .opt[disabled] { cursor: default; }
 #dfScale { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 @media (max-width: 620px) {
-  #dfScale { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 14px; }
-  #dfScale .opt { position: relative; }
-  #dfScale .chips { position: absolute; top: -12px; right: 8px; flex-wrap: nowrap; }
+  #dfScale { grid-template-columns: minmax(0, 1fr); }
+  #dfScale .opt { flex-wrap: wrap; row-gap: 6px; }
+  #dfScale .chips { flex-basis: 100%; padding-left: 32px; justify-content: flex-start; flex-wrap: wrap; }
 }
 #dfScale .opt.truth { background: #FFE27A; color: #1E1B33; transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--line); }
 #dfScale .opt.truth .dot.ring { box-shadow: inset 0 0 0 2.5px #1E1B33; background: #1E1B33; }
 #dfScale .opt.bet { border-style: dashed; }
 #dfScale.rv .opt:not(.truth):not(.bet) { opacity: .55; }
-#dfScale.gscale.rv .opt:not(.empty) { opacity: 1; }
+#dfScale.gscale.rv .opt:not(.gnone) { opacity: 1; }
 .dfout { display: flex; align-items: center; justify-content: space-between; gap: 12px 16px; flex-wrap: wrap; margin-top: 18px; }
 .dfout > div { flex: 1 1 16rem; }
 .dfout p { margin: 6px 0 0; color: var(--graphite); font-size: .96rem; }
@@ -3113,7 +3110,7 @@ footer p { max-width: none; }
         <div class="band"><span class="tn">${tIcon(q.theme)}<span>${esc(THEMES[q.theme].nom)}</span></span><span class="count">${i + 1} / ${g.ids.length}</span></div>
         <div class="body"><p class="statement">${esc(q.texte)}</p>
           <div class="dfask" aria-live="polite"><span><b>${rv ? "Le groupe" : "Votre avis ?"}</b></span></div>
-          <div class="scale gscale${rv ? " rv" : ""}" id="dfScale">${SCALE.map((s, k) => `<button class="opt${rv ? (mine === s.v ? " truth" : at(s.v).length ? "" : " empty") : ""}" data-v="${s.v}" aria-pressed="${mine === s.v}"${rv ? " disabled" : ""}>
+          <div class="scale gscale${rv ? " rv" : ""}" id="dfScale">${SCALE.map((s, k) => `<button class="opt${rv ? (mine === s.v ? " truth" : at(s.v).length ? "" : " gnone") : ""}" data-v="${s.v}" aria-pressed="${mine === s.v}"${rv ? " disabled" : ""}>
             <span class="dotbox"><span class="dot${s.ring ? " ring" : ""}" style="width:${s.size}px;height:${s.size}px"></span></span><span>${s.label}</span><span class="chips">${chips(s.v)}</span>${rv ? "" : `<span class="k" aria-hidden="true">${k + 1}</span>`}</button>`).join("")}</div>
           ${rv ? "" : `<button class="skipbtn dfskip" id="gSkip">Sans avis</button>`}
           <div aria-live="polite">${out}</div>
