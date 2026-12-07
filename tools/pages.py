@@ -148,6 +148,64 @@ def cand_fil(items: list) -> str:
     return f'<section class="cfil"><h2>Dans le fil de la campagne</h2><ul>{lis}</ul><p><a href="../fil/">Tout le fil</a></p></section>'
 
 
+def face_a_face(cands: list, qs: list, docs, known) -> tuple[list[str], dict]:
+    """Pages « X ou Y : leurs positions comparées » pour chaque paire de candidats dont au moins la moitié
+    des positions sont connues (règle mécanique, la même pour tous). Renvoie les chemins et, par candidat, ses pages."""
+    shutil.rmtree(docs / "face-a-face", ignore_errors=True)
+    (docs / "face-a-face").mkdir(parents=True)
+    elig = [c for c in cands if sum(known(c, q["id"]) for q in qs) * 2 >= len(qs)]
+    paths, par_cand, rows_idx = [], {}, []
+    lab = lambda c, q: LABEL[c["positions"][q["id"]]["v"]]
+
+    def src(c, q):
+        u = c["positions"][q["id"]].get("src")
+        return f' <a href="{e(u)}" rel="noopener nofollow" target="_blank">source</a>' if u and re.match(r"^https?://", u) else ""
+
+    for i, a in enumerate(elig):
+        for b in elig[i + 1:]:
+            both = [q for q in qs if known(a, q["id"]) and known(b, q["id"])]
+            if len(both) < 8:
+                continue
+            d = lambda q: abs(a["positions"][q["id"]]["v"] - b["positions"][q["id"]]["v"])
+            acc = round(100 * sum(1 - d(q) / 4 for q in both) / len(both))
+            same, opp = sum(d(q) == 0 for q in both), sum(d(q) >= 3 for q in both)
+            slug = f"{a['slug']}-ou-{b['slug']}"
+            path = f"face-a-face/{slug}.html"
+
+            def li(q):
+                return (f'<li><p class="st"><a href="../sujets/{q["slug"]}.html">{e(q["texte"])}</a></p>'
+                        f'<p class="pv"><b>{e(a["nom"])}</b> : {e(lab(a, q))}.{src(a, q)}<br><b>{e(b["nom"])}</b> : {e(lab(b, q))}.{src(b, q)}</p></li>')
+            far = sorted([q for q in both if d(q) >= 2], key=lambda q: -d(q))
+            near = [q for q in both if d(q) <= 1]
+            seul = [q for q in qs if known(a, q["id"]) != known(b, q["id"])]
+            body = f"""<div class="fafh">{avatar(a, "../", "lg")}<span class="fafvs">ou</span>{avatar(b, "../", "lg")}</div>
+<h1>{e(a["nom"])} ou {e(b["nom"])} : leurs positions comparées</h1>
+<p class="lead">Sur les {len(both)} affirmations où leurs deux positions sont connues, {e(a["nom"])} ({e(a["parti"])}) et {e(b["nom"])} ({e(b["parti"])}) sont d'accord à <b>{acc} %</b> : même position sur {same}, positions opposées sur {opp}. L'accord est calculé comme pour vous : 100 % pour des positions identiques, 25 points de moins par cran d'écart.</p>
+{cta("../", f"Répondez aux mêmes affirmations : êtes-vous plus proche de {e(a['nom'])} ou de {e(b['nom'])} ?", f"#c={a['id']}")}
+<section class="theme"><h2>Là où ils s'opposent ({len(far)})</h2>{f'<ul class="plist">{"".join(li(q) for q in far)}</ul>' if far else '<p class="empty">Aucune affirmation avec plus d’un cran d’écart.</p>'}</section>
+<section class="theme"><h2>Là où ils sont proches ({len(near)})</h2>{f'<ul class="plist">{"".join(li(q) for q in near)}</ul>' if near else '<p class="empty">Aucune.</p>'}</section>
+{f'<details class="unknown"><summary>{len(seul)} affirmation{"s" if len(seul) > 1 else ""} où la position d’un seul des deux est connue</summary><ul>' + "".join(f'<li><a href="../sujets/{q["slug"]}.html">{e(q["texte"])}</a></li>' for q in seul) + '</ul></details>' if seul else ""}
+<p><a href="../candidats/{a["slug"]}.html">Toutes les positions de {e(a["nom"])}</a> · <a href="../candidats/{b["slug"]}.html">Toutes les positions de {e(b["nom"])}</a> · <a href="./">Tous les face-à-face</a></p>"""
+            (docs / path).write_text(page(title=f"{a['nom']} ou {b['nom']} : leurs positions comparées (présidentielle 2027)", path=path, prefix="../",
+                desc=f"{a['nom']} et {b['nom']} sont d'accord à {acc} % sur {len(both)} sujets de la présidentielle 2027. Là où ils s'opposent, là où ils sont proches, avec les sources.",
+                body=body, crumbs=[("A voté !", "../"), ("Face-à-face", "./"), (f"{a['nom']} ou {b['nom']}", None)]), encoding="utf-8")
+            paths.append(path)
+            for x, y in ((a, b), (b, a)):
+                par_cand.setdefault(x["id"], []).append((y, slug))
+            rows_idx.append((a, b, slug, acc))
+    secs = "".join(
+        f'<section class="theme"><h2>{e(c["nom"])}</h2><ul class="links">' + "".join(f'<li><a href="{s_}.html">{e(c["nom"])} ou {e(o["nom"])}</a></li>' for o, s_ in par_cand.get(c["id"], [])) + "</ul></section>"
+        for c in elig if par_cand.get(c["id"]))
+    body = f"""<h1>Face-à-face : les candidats à la présidentielle 2027 comparés deux à deux</h1>
+<p class="lead">Pour chaque paire de candidats dont au moins la moitié des positions sont connues, les sujets où ils s'opposent et ceux où ils se rejoignent, avec les sources. Cette règle est la même pour tous ; la liste s'allonge à mesure que les positions sont complétées.</p>
+{cta("../", "Et vous, de quels candidats êtes-vous le plus proche ?")}
+{secs}"""
+    (docs / "face-a-face/index.html").write_text(page(title="Face-à-face des candidats à la présidentielle 2027", path="face-a-face/", prefix="../",
+        desc="Les candidats à la présidentielle 2027 comparés deux à deux : leurs points d'accord et de désaccord, sources à l'appui.",
+        body=body, crumbs=[("A voté !", "../"), ("Face-à-face", None)]), encoding="utf-8")
+    return paths + ["face-a-face/"], par_cand
+
+
 def retraits_html(retraits: list) -> str:
     if not retraits:
         return ""
@@ -238,6 +296,9 @@ def generate(data: dict, docs, fil: list = ()) -> list[str]:
             bits.append(f'<q class="cite">{e(p["cite"])}</q>')
         return "".join(bits)
 
+    faf_paths, faf = face_a_face(cands, qs, docs, known)
+    paths += faf_paths
+
     # ---------- Pages candidats ----------
     for c in cands:
         n = sum(known(c, q["id"]) for q in qs)
@@ -264,6 +325,7 @@ def generate(data: dict, docs, fil: list = ()) -> list[str]:
 {"".join(sections) or '<p class="empty">Aucune position sourcée pour l’instant. Cette page sera complétée dès qu’une source sera publiée.</p>'}
 {f'<details class="unknown"><summary>{len(unknown)} sujet{"s" if len(unknown) > 1 else ""} sans position connue</summary><ul>' + "".join(f'<li><a href="../sujets/{q["slug"]}.html">{e(q["texte"])}</a></li>' for q in unknown) + '</ul></details>' if unknown and n else ""}
 {f'<p class="credit">Photo : {e(ph["auteur"])}, {e(ph["licence"])}, <a href="{e(ph["source"])}" rel="noopener nofollow" target="_blank">Wikimedia Commons</a>.</p>' if ph else ""}
+{f'<section class="others"><h2>Face-à-face</h2><ul class="links">' + "".join(f'<li><a href="../face-a-face/{s_}.html">{e(c["nom"])} ou {e(o["nom"])}</a></li>' for o, s_ in faf.get(c["id"], [])) + '</ul></section>' if faf.get(c["id"]) else ""}
 <section class="others"><h2>Les autres candidats</h2><ul class="links">{others}</ul></section>"""
         desc = (f"Retraites, salaires, immigration, énergie, Europe… Les positions de {c['nom']} ({c['parti']}) pour la présidentielle 2027, "
                 f"sources à l'appui, et votre accord avec ce candidat en 5 minutes.")
