@@ -853,6 +853,18 @@ button.hcard:hover .hgo::after { transform: translateX(4px) rotate(45deg); }
 .dfvs figcaption { font-weight: 800; max-width: 9rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .dfp { width: 88px; height: 88px; border-radius: 50%; border: 3px solid var(--line); box-shadow: var(--hard); display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 2.5rem; background: var(--paper); color: var(--ink); }
 .dfp.them { background: #FFE27A; color: #1E1B33; }
+/* Défi de groupe */
+.gav { display: flex; justify-content: center; margin: 14px 0 10px; padding-left: 14px; }
+.gav .dfp { width: 58px; height: 58px; font-size: 1.5rem; margin-left: -14px; box-shadow: 3px 3px 0 var(--line); }
+.gav .dfp:nth-child(3n+2) { background: #FFE27A; color: #1E1B33; }
+.gav .dfp:nth-child(3n) { background: var(--ink); color: var(--paper); }
+.gav .dfp.more { font-size: 1.05rem; }
+.gres .gtitle { text-align: center; margin: 4px auto 6px; font-size: clamp(2rem, 6.5vw, 3rem); }
+.gres .dnums > div .t { font-size: .92rem; }
+.gboard { margin: 18px 0 0; }
+.gboard li { grid-template-columns: auto minmax(0, 1fr) auto; }
+.gact { justify-content: center; margin-top: 18px; }
+.dfintro .gact { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; }
 .dfvs figure:first-child .dfp { animation: inL .55s cubic-bezier(.2,.9,.3,1.25) both .05s; }
 .dfvs figure:last-child .dfp { animation: inR .55s cubic-bezier(.2,.9,.3,1.25) both .05s; }
 .dfx { font-family: var(--display); font-style: italic; font-weight: 800; font-size: 2.6rem; line-height: 1; color: #FFE27A; -webkit-text-stroke: 2px var(--ink); paint-order: stroke fill; text-shadow: 3px 3px 0 var(--ink); transform: rotate(-8deg); animation: vsSlam .55s cubic-bezier(.2,.9,.3,1.4) both .4s; }
@@ -892,6 +904,7 @@ button.hcard:hover .hgo::after { transform: translateX(4px) rotate(45deg); }
 #dfScale .opt.truth .dot.ring { box-shadow: inset 0 0 0 2.5px #1E1B33; background: #1E1B33; }
 #dfScale .opt.bet { border-style: dashed; }
 #dfScale.rv .opt:not(.truth):not(.bet) { opacity: .55; }
+#dfScale.gscale.rv .opt:not(.empty) { opacity: 1; }
 .dfout { display: flex; align-items: center; justify-content: space-between; gap: 12px 16px; flex-wrap: wrap; margin-top: 18px; }
 .dfout > div { flex: 1 1 16rem; }
 .dfout p { margin: 6px 0 0; color: var(--graphite); font-size: .96rem; }
@@ -1342,8 +1355,8 @@ footer p { max-width: none; }
     <div id="sinceRes"></div>
     <section class="duel" id="duel" aria-labelledby="duelT">
       <div class="dc1"><h2 id="duelT">Confrontez vos amis. Si vous l'osez.</h2><span>Envoyez le lien à un proche ou dans un groupe : chacun devine vos réponses, puis donne son avis. Vous saurez qui vous connaît le mieux, et sur quoi vous n'êtes pas d'accord.</span></div>
-      <div class="dc2"><label class="nmin">Votre prénom <small>facultatif, affiché à la personne défiée</small><input class="myname" maxlength="20" autocomplete="given-name" spellcheck="false"></label>
-      <button class="btn" id="duelBtn">Envoyer le défi</button></div>
+      <div class="dc2"><label class="nmin">Votre prénom <small>affiché aux personnes défiées ; facultatif à deux, nécessaire pour un groupe</small><input class="myname" maxlength="20" autocomplete="given-name" spellcheck="false"></label>
+      <button class="btn" id="duelBtn">Envoyer le défi</button><button class="btn ghost" id="grpBtn">Défier tout un groupe</button></div>
       <div class="board" id="board"></div>
     </section>
     <div id="heartRes"></div>
@@ -1486,6 +1499,8 @@ footer p { max-width: none; }
     <p>Pour défier un ami, le lien envoyé contient vos manches et vos résultats : il rejoue exactement les mêmes, avec votre score à battre. Si une position a changé depuis, la manche concernée est retirée pour vous deux.</p>
     <h3>Le défi entre proches</h3>
     <p>Le lien de défi contient vos réponses et, si vous l'indiquez, votre prénom. La personne qui l'ouvre répond à 10 de vos affirmations (les plus départageantes, comme la version express) et devine votre avis sur chacune. Un pari exact rapporte 1 point, un pari à un cran près un demi-point : c'est le score de complicité. Le taux d'accord se calcule comme pour les candidats. Ces scores ne concernent que vous deux et ne sont envoyés nulle part.</p>
+    <h3>Le défi de groupe</h3>
+    <p>Le lien de groupe contient, pour chaque membre, son prénom (ou pseudo) et ses réponses aux mêmes 10 affirmations. Chacun répond, puis voit son accord avec chaque membre (calculé comme pour les candidats), le duo le plus soudé, le duo le plus opposé, le sujet qui divise le plus le groupe (écart moyen des réponses le plus grand) et celui qui le rassemble le plus. Aucun candidat n'y apparaît. En répondant, chacun obtient un nouveau lien qui contient aussi ses réponses, à renvoyer dans le groupe ; votre navigateur fusionne les liens reçus d'un même groupe.</p>
     <h3>Quand un candidat « se détache »</h3>
     <p>Un candidat est présenté seul s'il dépasse 60 %, devance le suivant d'au moins 8 points, et si ses positions sont connues sur au moins 60 % de vos réponses. Sinon, les candidats à moins de 8 points du premier sont présentés ensemble : en dessous de cet écart, la différence ne veut pas dire grand-chose.</p>
 
@@ -1529,7 +1544,7 @@ footer p { max-width: none; }
     <ul class="legal">
       <li><b>Aucune collecte</b> : pas de compte, pas de cookie, pas de mesure d'audience, pas de publicité, aucune revente de données.</li>
       <li><b>Vos réponses</b> restent dans votre navigateur (stockage local), pour reprendre plus tard. « Recommencer à zéro » les efface ; vider les données du site dans votre navigateur aussi.</li>
-      <li><b>Les liens de défi</b> contiennent vos réponses, encodées dans le lien, ainsi que le prénom que vous avez choisi d'indiquer et, pour une réponse à un défi, vos paris ; ceux du duel contiennent vos manches et vos résultats : ne les envoyez qu'aux personnes de votre choix. Votre prénom et le tableau de vos défis restent dans votre navigateur.</li>
+      <li><b>Les liens de défi</b> contiennent vos réponses, encodées dans le lien, ainsi que le prénom que vous avez choisi d'indiquer et, pour une réponse à un défi, vos paris ; ceux du duel contiennent vos manches et vos résultats ; ceux d'un défi de groupe contiennent les prénoms et les réponses de chaque membre, visibles par toute personne qui reçoit le lien : ne les envoyez qu'aux personnes de votre choix. Votre prénom et le tableau de vos défis restent dans votre navigateur.</li>
       <li><b>Ce qui a changé depuis votre dernier résultat</b> : le navigateur garde une copie des positions des candidats sur vos affirmations au moment de votre résultat, pour vous signaler les changements à votre retour. Elle ne quitte pas votre navigateur ; « Recommencer à zéro » l'efface.</li>
       <li><b>Aucun service tiers</b> : les polices de caractères et les photos sont hébergées sur le site ; votre navigateur ne contacte aucun autre serveur. L'hébergeur (GitHub) peut conserver des journaux techniques de connexion pour la sécurité de son service.</li>
       <li><b>Signaler une erreur</b> ouvre un ticket public sur GitHub : n'y mettez pas d'informations personnelles.</li>
@@ -1717,7 +1732,7 @@ footer p { max-width: none; }
   const params = new URLSearchParams(location.hash.slice(1));
   const incoming = (() => { const a = decode(params.get("r")); return a ? { a, n: cleanName(params.get("n")), g: decode(params.get("g")) } : null; })();
   if (location.hash) history.replaceState({ v: "v-intro", d: 0 }, "", location.pathname + location.search);
-  window.addEventListener("hashchange", () => { if (/[#&](r|c|q|v|b)=/.test(location.hash)) location.reload(); });
+  window.addEventListener("hashchange", () => { if (/[#&](r|c|q|v|b|gp)=/.test(location.hash)) location.reload(); });
 
   // ---------- Accueil ----------
   // L'urne transparente : une enveloppe descend en se balançant, passe la fente, rejoint la pile ;
@@ -2985,6 +3000,193 @@ footer p { max-width: none; }
     countUp($("friendRes"));
   }
 
+  // ---------- Le défi de groupe ----------
+  // Un lien partagé dans un groupe (famille, amis) : chacun répond aux mêmes affirmations, et tout le monde voit
+  // qui pense comme qui. Aucun candidat, aucun serveur : les réponses de chaque membre (avec son prénom) sont dans le lien.
+  // Lien : /groupe/#gp=<identifiant>&gq=<numéros des affirmations>&gm=<prénom~réponses>.<prénom~réponses>…
+  const GRP_KEY = "avote-groupes", GRP_MAX = 20;
+  const gEnc = (ids, a) => ids.map(id => isNum(a[id]) ? ENC[a[id]] : "x").join("");
+  const gDec = (ids, s) => { const o = {}; ids.forEach((id, i) => { if (s[i] in DEC) o[id] = DEC[s[i]]; }); return o; };
+  function gParse(p) {
+    const gp = p.get("gp");
+    if (!gp || !/^[a-z0-9]{4,12}$/.test(gp)) return null;
+    const ids = [...new Set((p.get("gq") || "").split(".").map(n => "q" + n))].filter(id => QBY[id]).slice(0, 12);
+    if (ids.length < 3) return null;
+    const m = {};
+    (p.get("gm") || "").split(".").slice(0, GRP_MAX).forEach(s => {
+      const [n, a] = s.split("~"), nm = cleanName(n);
+      if (nm && a && a.length === ids.length && /^[a-ex]+$/.test(a)) m[nm] = a;
+    });
+    return { gp, ids, m, t: Date.now() };
+  }
+  function gLoadAll() { try { const o = JSON.parse(localStorage.getItem(GRP_KEY)); return o && typeof o === "object" ? o : {}; } catch (e) { return {}; } }
+  function gSave(g) {
+    const all = gLoadAll(); all[g.gp] = { ids: g.ids, m: g.m, t: Date.now() };
+    const keep = Object.entries(all).sort((x, y) => y[1].t - x[1].t).slice(0, 10);
+    try { localStorage.setItem(GRP_KEY, JSON.stringify(Object.fromEntries(keep))); } catch (e) {}
+  }
+  // Fusionne avec ce que ce navigateur connaît déjà du groupe : les liens envoyés en parallèle se complètent.
+  function gMerge(g) {
+    const old = gLoadAll()[g.gp];
+    if (old && old.ids && old.ids.join() === g.ids.join()) g.m = { ...old.m, ...g.m };
+    return g;
+  }
+  const gUrl = g => {
+    const p = new URLSearchParams();
+    p.set("gp", g.gp); p.set("gq", g.ids.map(id => id.slice(1)).join("."));
+    p.set("gm", Object.entries(g.m).slice(-GRP_MAX).map(([n, a]) => n + "~" + a).join("."));
+    return base() + "groupe/#" + p.toString();
+  };
+  const gMembers = g => Object.entries(g.m).map(([n, s]) => ({ n, a: gDec(g.ids, s) }));
+  const gShare = (g, joined) => {
+    const k = Object.keys(g.m).length, N = g.ids.length;
+    shareUrl(gUrl(g), joined
+      ? `J'ai relevé le défi du groupe sur « A voté ! ». On est ${k} à avoir répondu : à qui le tour ? Découvre qui pense comme qui dans le groupe :`
+      : `Défi de groupe sur « A voté ! » : qui pense comme qui ? Réponds à ${N} affirmations sur la présidentielle 2027 et découvre avec qui tu es le plus d'accord dans le groupe… et qui te contredit le plus.`,
+      "Lien du groupe copié. Collez-le dans la conversation du groupe.");
+  };
+  // Lancer un défi de groupe depuis la page de résultats.
+  $("grpBtn").onclick = () => {
+    const me = myName();
+    if (!me) {
+      const i = $("duel").querySelector(".myname");
+      toast("Indiquez d'abord votre prénom (ou un pseudo) : le groupe saura qui a répondu quoi.");
+      if (i) try { i.focus(); } catch (e) {}
+      return;
+    }
+    const ids = chIds(state.answers);
+    if (!ids) return;
+    const g = { gp: Math.random().toString(36).slice(2, 10).padEnd(8, "0"), ids, m: { [me]: gEnc(ids, state.answers) } };
+    gSave(g); gShare(g, false);
+  };
+
+  const gAvatars = g => `<div class="gav" aria-hidden="true">${Object.keys(g.m).slice(0, 8).map(n => `<span class="dfp">${esc(initials(n))}</span>`).join("")}${Object.keys(g.m).length > 8 ? `<span class="dfp more">+${Object.keys(g.m).length - 8}</span>` : ""}</div>`;
+  function openGroup(g0) {
+    const g = gMerge(g0); gSave(g);
+    const me = myName();
+    if (me && g.m[me]) { renderGroupBoard(g); show("v-defi"); return; }
+    renderGroupIntro(g); show("v-defi");
+  }
+  function renderGroupIntro(g) {
+    const names = Object.keys(g.m), first = names[0];
+    $("dfStage").innerHTML = `<div class="dfintro">${gAvatars(g)}
+      <h1 id="t-defi">${first ? `Le défi du groupe ${esc(deN(cap(first)))}` : "Le défi du groupe"}</h1>
+      <p class="lead">${names.length > 1 ? `${names.length} personnes ont déjà répondu` : `${esc(first || "Quelqu'un")} a déjà répondu`}. À votre tour : donnez votre avis sur ${g.ids.length} affirmations de la présidentielle 2027, puis découvrez qui, dans le groupe, pense comme vous… et qui vous contredit.</p>
+      <div class="dact gact"><label class="nmin">Votre prénom <small>ou un pseudo, visible par le groupe</small><input class="myname" maxlength="20" autocomplete="given-name" spellcheck="false"></label>
+      <button class="btn" id="gGo">Répondre <span class="bt">2 min</span></button></div>
+      <p class="small">Vos réponses s'ajouteront au lien du groupe, avec votre prénom : toute personne qui reçoit ce lien pourra les voir. Rien n'est envoyé sur un serveur.</p></div>`;
+    bindNames($("dfStage"));
+    $("gGo").onclick = () => {
+      const me = myName();
+      if (!me) { toast("Indiquez un prénom ou un pseudo pour que le groupe vous reconnaisse."); try { $("dfStage").querySelector(".myname").focus(); } catch (e) {} return; }
+      if (g.m[me]) { toast(`« ${me} » a déjà répondu dans ce groupe : choisissez un autre prénom ou pseudo.`); return; }
+      gg = { g, i: 0, mine: {}, rv: false };
+      renderGroupQ("enter");
+    };
+  }
+  // Le jeu : votre avis, puis où se placent les autres membres du groupe.
+  let gg = null;
+  function renderGroupQ(fx = "") {
+    const { g, i, rv } = gg, qid = g.ids[i], q = QBY[qid], mine = gg.mine[qid], mem = gMembers(g);
+    const at = v => mem.filter(m => m.a[qid] === v);
+    const chips = v => {
+      const who = rv ? at(v) : [];
+      return (rv && mine === v ? `<span class="chipv">Vous</span>` : "") + who.slice(0, 4).map(m => `<span class="chipv them">${esc(shortN(m.n))}</span>`).join("")
+        + (who.length > 4 ? `<span class="chipv them">+${who.length - 4}</span>` : "");
+    };
+    let out = "";
+    if (rv) {
+      const same = isNum(mine) ? at(mine).map(m => m.n) : [];
+      const answered = mem.filter(m => isNum(m.a[qid])).length;
+      const msg = !isNum(mine) ? "Vous n'avez pas donné d'avis."
+        : !answered ? "Personne d'autre n'a donné d'avis ici."
+        : same.length === answered ? (answered > 1 ? "Tout le groupe est du même avis que vous !" : `${cap(same[0])} est du même avis que vous.`)
+        : same.length ? `Du même avis que vous : ${same.map(cap).join(", ")}.`
+        : "Personne dans le groupe n'a répondu comme vous.";
+      out = `<div class="dfout"><div><span class="dfst${same.length || !isNum(mine) ? "" : " miss"}">${same.length ? "Vous n'êtes pas seul !" : isNum(mine) ? "Seul contre tous ?" : "Sans avis"}</span><p>${esc(msg)}</p></div>
+        <button class="btn" id="gNext">${i < g.ids.length - 1 ? "Affirmation suivante" : "Voir le groupe"}</button></div>`;
+    }
+    const bar = g.ids.map((id, k) => `<i class="${k < i || (k === i && rv) ? "hit" : k === i ? "cur" : ""}"></i>`).join("");
+    $("dfStage").innerHTML = `<div class="dfhud"><h1 id="t-defi">Le défi du groupe</h1><span class="dfsc">${Object.keys(g.m).length} membre${Object.keys(g.m).length > 1 ? "s" : ""}</span></div>
+      <div class="dfbar" aria-hidden="true">${bar}</div>
+      <article class="card${fx === "enter" && !reduced ? " enter" : ""}" id="gCard" style="--tc:${tColor(q.theme)}">
+        <div class="band"><span class="tn">${tIcon(q.theme)}<span>${esc(THEMES[q.theme].nom)}</span></span><span class="count">${i + 1} / ${g.ids.length}</span></div>
+        <div class="body"><p class="statement">${esc(q.texte)}</p>
+          <div class="dfask" aria-live="polite"><span><b>${rv ? "Le groupe" : "Votre avis ?"}</b></span></div>
+          <div class="scale gscale${rv ? " rv" : ""}" id="dfScale">${SCALE.map((s, k) => `<button class="opt${rv ? (mine === s.v ? " truth" : at(s.v).length ? "" : " empty") : ""}" data-v="${s.v}" aria-pressed="${mine === s.v}"${rv ? " disabled" : ""}>
+            <span class="dotbox"><span class="dot${s.ring ? " ring" : ""}" style="width:${s.size}px;height:${s.size}px"></span></span><span>${s.label}</span><span class="chips">${chips(s.v)}</span>${rv ? "" : `<span class="k" aria-hidden="true">${k + 1}</span>`}</button>`).join("")}</div>
+          ${rv ? "" : `<button class="skipbtn dfskip" id="gSkip">Sans avis</button>`}
+          <div aria-live="polite">${out}</div>
+        </div></article>`;
+    $("dfScale").querySelectorAll(".opt").forEach(b => b.onclick = () => gPick(Number(b.dataset.v)));
+    if ($("gSkip")) $("gSkip").onclick = () => gPick(SKIP);
+    if ($("gNext")) {
+      $("gNext").onclick = gNextQ;
+      try { $("gNext").focus({ preventScroll: true }); } catch (e) {}
+      const r = $("gNext").getBoundingClientRect();
+      if (r.bottom > innerHeight - 8) $("gNext").scrollIntoView({ block: "end", behavior: reduced ? "auto" : "smooth" });
+    }
+  }
+  function gPick(v) {
+    if (!gg || gg.rv) return;
+    gg.mine[gg.g.ids[gg.i]] = v; gg.rv = true; renderGroupQ();
+  }
+  function gNextQ() {
+    if (!gg) return;
+    if (gg.i < gg.g.ids.length - 1) {
+      gg.i++; gg.rv = false; renderGroupQ("enter");
+      const r = $("dfStage").getBoundingClientRect();
+      if (r.top < 0) window.scrollTo({ top: window.scrollY + r.top - 100, behavior: reduced ? "auto" : "smooth" });
+      return;
+    }
+    const { g, mine } = gg, me = myName();
+    g.m[me] = gEnc(g.ids, mine); gSave(g); gg = null;
+    renderGroupBoard(g, true);
+    announce(["Bienvenue dans le groupe !"], "good");
+  }
+  document.addEventListener("keydown", e => {
+    if (!gg || !$("v-defi").classList.contains("on") || e.metaKey || e.ctrlKey || e.altKey || e.target.closest("input, textarea")) return;
+    if (e.key >= "1" && e.key <= "5" && !gg.rv) gPick(SCALE[Number(e.key) - 1].v);
+    else if (e.key === "0" && !gg.rv) gPick(SKIP);
+  });
+
+  // Le tableau du groupe : vos alliés et contradicteurs, les duos, le sujet qui divise et celui qui rassemble.
+  function renderGroupBoard(g, joined = false) {
+    const me = myName(), mem = gMembers(g), I = mem.find(m => m.n === me), others = mem.filter(m => m !== I);
+    const ranked = I ? others.map(m => ({ m, ac: accordOf(I.a, m.a) })).filter(x => x.ac && x.ac.qs.length >= 3).sort((x, y) => y.ac.s - x.ac.s) : [];
+    const pairs = [];
+    mem.forEach((a, i) => mem.slice(i + 1).forEach(b => { const ac = accordOf(a.a, b.a); if (ac && ac.qs.length >= 3) pairs.push({ a, b, s: ac.s }); }));
+    pairs.sort((x, y) => y.s - x.s);
+    // Les duos parlent des autres quand c'est possible : votre allié et votre contradicteur sont déjà affichés.
+    const po = pairs.filter(x => x.a !== I && x.b !== I), duos = po.length >= 2 ? po : pairs;
+    const duo = x => `${x.a === I ? "Vous" : cap(x.a.n)} et ${x.b === I ? "vous" : cap(x.b.n)}`;
+    // Dispersion de chaque affirmation dans le groupe (écart moyen à la moyenne), sur au moins 2 avis.
+    const spread = g.ids.map(id => { const vs = mem.map(m => m.a[id]).filter(isNum); if (vs.length < 2) return null; const mu = vs.reduce((t, v) => t + v, 0) / vs.length; return { q: QBY[id], d: vs.reduce((t, v) => t + Math.abs(v - mu), 0) / vs.length, vs }; }).filter(Boolean);
+    const div = spread.slice().sort((x, y) => y.d - x.d)[0], uni = spread.slice().sort((x, y) => x.d - y.d)[0];
+    const pos = q => [...(I ? [I] : []), ...others].filter(m => isNum(m.a[q.id])).map(m => `${m === I ? "Vous" : cap(m.n)} : ${USER_LABEL[m.a[q.id]]}`).join(" · ");
+    const n = mem.length;
+    const top = ranked[0], bot = ranked.length > 1 ? ranked[ranked.length - 1] : null;
+    $("dfStage").innerHTML = `<section class="dres gres" aria-labelledby="gT">${gAvatars(g)}
+      <h1 class="gtitle" id="gT">Qui pense comme qui ?</h1>
+      <p class="lead" style="text-align:center;margin:0 auto 16px">${n} membre${n > 1 ? "s" : ""} dans le groupe${n < 2 ? ". Envoyez le lien pour que les autres répondent !" : "."}</p>
+      ${top ? `<div class="dnums">${numBox("hl", "Votre allié", top.ac.s, `${cap(top.m.n)} est d'accord avec vous à ${pct(top.ac.s)} %`)}${bot ? numBox("", "Votre contradicteur", bot.ac.s, `${cap(bot.m.n)} : d'accord à ${pct(bot.ac.s)} % seulement`) : ""}</div>` : ""}
+      ${ranked.length ? `<div class="board gboard"><h3>Votre accord avec chacun</h3><ol>${ranked.map(x => `<li><span class="bn">${esc(cap(x.m.n))}</span><span class="bk">${pct(x.ac.s)} %</span><span class="bs"><span>${esc(accTier(x.ac.s))}</span></span></li>`).join("")}</ol></div>` : ""}
+      <div class="dtopics">
+        ${duos.length >= 2 ? `<div class="dt"><b>Le duo le plus soudé</b><p>${esc(duo(duos[0]))}</p><small>D'accord à ${pct(duos[0].s)} %</small></div>
+        <div class="dt far"><b>Le duo le plus opposé</b><p>${esc(duo(duos[duos.length - 1]))}</p><small>D'accord à ${pct(duos[duos.length - 1].s)} %</small></div>` : ""}
+        ${div && n > 1 ? `<div class="dt far"><b>Le sujet qui divise le groupe</b><p>${esc(div.q.texte)}</p><small>${esc(pos(div.q))}</small></div>` : ""}
+        ${uni && n > 1 && uni !== div ? `<div class="dt"><b>Le sujet qui rassemble</b><p>${esc(uni.q.texte)}</p><small>${esc(pos(uni.q))}</small></div>` : ""}
+      </div>
+      <div class="dact gact">
+        <button class="btn" id="gSend">${joined ? "Renvoyer dans le groupe" : "Partager le lien du groupe"}</button>
+        <a class="btn ghost" href="./">Faire le test complet</a>
+      </div>
+      <p class="small" style="text-align:center">${joined ? "Pour que tout le monde voie vos réponses, renvoyez le nouveau lien dans le groupe : il contient maintenant les vôtres." : "Chaque personne qui répond renvoie un lien complété : ouvrez le plus récent pour voir tout le monde."} Les réponses et les prénoms sont dans le lien ; rien n'est envoyé sur un serveur.</p>
+    </section>`;
+    $("gSend").onclick = () => gShare(g, joined || !!I);
+    countUp($("dfStage"));
+  }
+
   // Image du défi : aucun candidat, seulement les deux scores et le sujet qui fâche.
   async function defiImage(f, ac, mg, tg, far) {
     try { await Promise.all(['800 80px "Bricolage Grotesque"', '400 30px "Atkinson Hyperlegible Next"', '700 30px "Atkinson Hyperlegible Next"'].map(t => document.fonts.load(t))); } catch (e) {}
@@ -3422,7 +3624,9 @@ footer p { max-width: none; }
   // Liens directs : #c=<candidat> (fiche), #q=<affirmation> (qui pense quoi), #v=candidats|methode|express.
   const dc = params.get("c"), dq = params.get("q"), dv = params.get("v"), dDuel = duelDecode(params.get("b"), params.get("k"));
   renderSinceBanner();
-  if (incoming) openIncoming(incoming);
+  const grpIn = gParse(params);
+  if (grpIn) openGroup(grpIn);
+  else if (incoming) openIncoming(incoming);
   else {
     pendingBanner();
     if (dDuel) {

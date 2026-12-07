@@ -9,6 +9,10 @@ CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 "$CHROME" --headless=new --disable-gpu --hide-scrollbars --force-device-scale-factor=1 \
   --window-size=1200,630 --virtual-time-budget=8000 \
   --screenshot="$PWD/docs/og-defi.png" "file://$PWD/tools/og-defi.html"
+# Aperçu des liens de défi de groupe (docs/groupe/)
+"$CHROME" --headless=new --disable-gpu --hide-scrollbars --force-device-scale-factor=1 \
+  --window-size=1200,630 --virtual-time-budget=8000 \
+  --screenshot="$PWD/docs/og-groupe.png" "file://$PWD/tools/og-groupe.html"
 # Aperçu des liens de duel (docs/duel/)
 "$CHROME" --headless=new --disable-gpu --hide-scrollbars --force-device-scale-factor=1 \
   --window-size=1200,630 --virtual-time-budget=8000 \
