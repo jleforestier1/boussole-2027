@@ -1,0 +1,95 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//A vote 2027//Calendrier presidentielle//FR
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Présidentielle 2027
+X-WR-TIMEZONE:Europe/Paris
+BEGIN:VEVENT
+UID:decret-2027@avote2027.fr
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Publication du décret de convocation des électeurs (date limite)
+DESCRIPTION:Au plus tard dix semaines avant le premier tour. Sa publicatio
+ n ouvre la collecte des parrainages. Source : https://www.touteleurope.eu
+ /vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-ins
+ cription-candidats-vote/
+URL:https://avote2027.fr/calendrier/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:inscription-2027@avote2027.fr
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Dernier jour pour s'inscrire sur les listes électorales
+DESCRIPTION:Même date en ligne et en mairie. Certaines situations particu
+ lières permettent de s'inscrire jusqu'au dixième jour avant le scrutin.
+  Source : https://www.touteleurope.eu/vie-politique-des-etats-membres/pre
+ sidentielle-2027-calendrier-dates-inscription-candidats-vote/
+URL:https://avote2027.fr/calendrier/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:parrainages-2027@avote2027.fr
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Date limite de dépôt des parrainages
+DESCRIPTION:Avant 18 h. Chaque candidat doit avoir réuni au moins 500 sig
+ natures d'élus\, transmises au Conseil constitutionnel. Source : https:/
+ /www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-
+ calendrier-dates-inscription-candidats-vote/
+URL:https://avote2027.fr/calendrier/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:liste-2027@avote2027.fr
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Publication de la liste officielle des candidats (date prévue)
+DESCRIPTION:Par le Conseil constitutionnel\, au Journal officiel. Au plus 
+ tard le vendredi 26 mars. Source : https://www.touteleurope.eu/vie-politi
+ que-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-ca
+ ndidats-vote/
+URL:https://avote2027.fr/calendrier/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:campagne-2027@avote2027.fr
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Ouverture de la campagne officielle du premier tour
+DESCRIPTION:Elle s'achève le vendredi 16 avril à minuit. Source : https:
+ //www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027
+ -calendrier-dates-inscription-candidats-vote/
+URL:https://avote2027.fr/calendrier/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour1-2027@avote2027.fr
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:Premier tour
+DESCRIPTION:Le samedi 17 avril dans plusieurs territoires d'outre-mer. Sou
+ rce : https://www.touteleurope.eu/vie-politique-des-etats-membres/preside
+ ntielle-2027-calendrier-dates-inscription-candidats-vote/
+URL:https://avote2027.fr/calendrier/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tour2-2027@avote2027.fr
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Second tour
+DESCRIPTION:Le samedi 1er mai dans plusieurs territoires d'outre-mer. Sour
+ ce : https://www.touteleurope.eu/vie-politique-des-etats-membres/presiden
+ tielle-2027-calendrier-dates-inscription-candidats-vote/
+URL:https://avote2027.fr/calendrier/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

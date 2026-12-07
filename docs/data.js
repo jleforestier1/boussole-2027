@@ -11311,5 +11311,73 @@ window.QUIZ_DATA = {
   "Bluesky": "https://bsky.app/profile/avote2027.bsky.social",
   "Mastodon": "https://mastodon.social/@avote2027"
  },
- "contact": "contact@avote2027.fr"
+ "contact": "contact@avote2027.fr",
+ "calendrier": {
+  "tours": [
+   "2027-04-18",
+   "2027-05-02"
+  ],
+  "etapes": [
+   {
+    "id": "decret",
+    "date": "2027-02-07",
+    "statut": "limite",
+    "titre": "Publication du décret de convocation des électeurs",
+    "detail": "Au plus tard dix semaines avant le premier tour. Sa publication ouvre la collecte des parrainages.",
+    "src": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/"
+   },
+   {
+    "id": "inscription",
+    "date": "2027-03-12",
+    "titre": "Dernier jour pour s'inscrire sur les listes électorales",
+    "detail": "Même date en ligne et en mairie. Certaines situations particulières permettent de s'inscrire jusqu'au dixième jour avant le scrutin.",
+    "src": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/",
+    "action": {
+     "texte": "Vérifier mon inscription",
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/services-en-ligne-et-formulaires/ISE"
+    },
+    "action2": {
+     "texte": "M'inscrire en ligne",
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/R16396"
+    }
+   },
+   {
+    "id": "parrainages",
+    "date": "2027-03-12",
+    "heure": "18 h",
+    "titre": "Date limite de dépôt des parrainages",
+    "detail": "Chaque candidat doit avoir réuni au moins 500 signatures d'élus, transmises au Conseil constitutionnel.",
+    "src": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/"
+   },
+   {
+    "id": "liste",
+    "date": "2027-03-16",
+    "statut": "prevu",
+    "titre": "Publication de la liste officielle des candidats",
+    "detail": "Par le Conseil constitutionnel, au Journal officiel. Au plus tard le vendredi 26 mars.",
+    "src": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/"
+   },
+   {
+    "id": "campagne",
+    "date": "2027-04-05",
+    "titre": "Ouverture de la campagne officielle du premier tour",
+    "detail": "Elle s'achève le vendredi 16 avril à minuit.",
+    "src": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/"
+   },
+   {
+    "id": "tour1",
+    "date": "2027-04-18",
+    "titre": "Premier tour",
+    "detail": "Le samedi 17 avril dans plusieurs territoires d'outre-mer.",
+    "src": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/"
+   },
+   {
+    "id": "tour2",
+    "date": "2027-05-02",
+    "titre": "Second tour",
+    "detail": "Le samedi 1er mai dans plusieurs territoires d'outre-mer.",
+    "src": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/"
+   }
+  ]
+ }
 };

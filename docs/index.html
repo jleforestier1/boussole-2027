@@ -561,6 +561,11 @@ h1[tabindex="-1"]:focus { outline: none; }
   .urn { width: 170px; height: 198px; order: -1; margin: -6px 0 12px; }
   .urn::before { filter: blur(28px); }
 }
+.cdown { display: flex; width: fit-content; max-width: 100%; align-items: center; gap: 12px; margin: 12px 0 0; padding: 8px 16px 8px 8px; background: var(--sheet); border: 2px solid var(--line); border-radius: 16px; box-shadow: 3px 3px 0 var(--line); color: var(--ink); text-decoration: none; font-size: .92rem; line-height: 1.3; }
+.cdown:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--line); }
+.cdown b { flex: none; display: grid; place-items: center; min-width: 3.4rem; padding: 4px 8px; background: #FFE27A; color: #1E1B33; border: 2px solid var(--line); border-radius: 10px; font-family: var(--display); font-size: 1.5rem; line-height: 1; font-variant-numeric: tabular-nums; }
+.cdown span { min-width: 0; }
+.cdown small { display: block; color: var(--graphite); font-size: .85rem; }
 .fresh { display: inline-flex; align-items: center; gap: 10px; margin: 22px 0 0; font-size: .9rem; color: var(--graphite); background: color-mix(in srgb, var(--sheet) 70%, transparent); padding: 6px 14px 6px 10px; border-radius: 999px; max-width: none; }
 .pulse { width: 9px; height: 9px; border-radius: 50%; background: var(--ink); position: relative; flex: none; }
 .pulse::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--ink); animation: ping 2.2s cubic-bezier(0,0,.2,1) infinite; }
@@ -1236,6 +1241,7 @@ footer p { max-width: none; }
           <button class="btn ghost" id="resume" hidden>Reprendre où j'en étais</button>
         </div>
         <p class="fresh"><span class="pulse" aria-hidden="true"></span><span id="freshTxt"></span></p>
+        <a class="cdown" id="cdHome" href="calendrier/" hidden></a>
       </div>
       <div class="urn" id="urn" aria-hidden="true"></div>
     </div>
@@ -1529,7 +1535,7 @@ footer p { max-width: none; }
 
   <footer>
     <p>Outil indépendant et gratuit, sans affiliation politique. Les positions des candidats évoluent pendant la campagne : lisez aussi leurs programmes.</p>
-    <p class="flinks"><a href="#" data-goto="t-method">Méthode</a><a href="#" data-goto="t-error">Signaler une erreur</a><a href="#" data-goto="t-legal">Mentions légales</a><a href="#" data-goto="t-privacy">Confidentialité</a><a href="presse/">Presse</a></p>
+    <p class="flinks"><a href="#" data-goto="t-method">Méthode</a><a href="#" data-goto="t-error">Signaler une erreur</a><a href="#" data-goto="t-legal">Mentions légales</a><a href="#" data-goto="t-privacy">Confidentialité</a><a href="calendrier/">Calendrier</a><a href="presse/">Presse</a></p>
     <p>Toutes les positions sourcées : <a href="candidats/">par candidat</a>, <a href="sujets/">par sujet</a>, <a href="face-a-face/">en face-à-face</a>, et <a href="fil/">le fil de la campagne</a>.</p>
   </footer>
 </div>
@@ -3028,6 +3034,30 @@ footer p { max-width: none; }
   const fmtDate = d => new Date(d).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
   $("majDate").textContent = fmtDate(D.maj);
   $("freshTxt").textContent = `Données mises à jour le ${fmtDate(D.maj)}`;
+  (function renderCountdown() {
+    // Compte à rebours vers le premier tour et prochaine étape utile (data/calendrier.json).
+    const cal = D.calendrier, el = $("cdHome");
+    if (!cal || !cal.tours || !cal.tours.length || !el) return;
+    const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    const today = iso(new Date()), t1 = cal.tours[0];
+    const jours = Math.round((new Date(t1 + "T12:00:00") - new Date(today + "T12:00:00")) / 864e5);
+    if (jours < 0) return;
+    const futur = (cal.etapes || []).filter(x => x.date >= today && x.id !== "tour1");
+    const insc = futur.find(x => x.id === "inscription");
+    const next = futur.find(x => x.statut !== "limite") || futur[0];
+    const court = d => new Date(d + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long" });
+    const b = document.createElement("b"), sp = document.createElement("span"), sm = document.createElement("small");
+    b.textContent = jours === 0 ? "J" : jours;
+    sp.textContent = jours === 0 ? "Premier tour aujourd'hui" : `jour${jours > 1 ? "s" : ""} avant le premier tour, le ${court(t1)}`;
+    if (jours > 0 && (insc || next)) {
+      sm.textContent = insc ? `Inscription sur les listes électorales : jusqu'au ${court(insc.date)}`
+        : `Prochaine étape : ${next.titre.charAt(0).toLowerCase() + next.titre.slice(1)}, le ${court(next.date)}`;
+      sp.appendChild(sm);
+    }
+    el.replaceChildren(b, sp);
+    el.setAttribute("aria-label", `${jours} ${sp.firstChild.textContent}. ${sm.textContent ? sm.textContent + "." : ""} Voir le calendrier de l'élection.`);
+    el.hidden = false;
+  })();
   $("fp").textContent = (D.empreinte || "").slice(0, 16);
   // Dons : section affichée seulement quand un lien est renseigné (plateforme choisie par l'éditeur).
   const DON_URL = D.don || "";

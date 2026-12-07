@@ -90,6 +90,29 @@ def fil_par_candidat(fil: list, n: int = 3) -> dict:
     return out
 
 
+CALENDRIER = ROOT / "data" / "calendrier.json"
+
+
+def load_calendrier(errors: list) -> dict:
+    """Grandes étapes officielles du scrutin (data/calendrier.json), vérifiées et triées par date."""
+    if not CALENDRIER.exists():
+        return {}
+    cal = json.loads(CALENDRIER.read_text(encoding="utf-8"))
+    etapes = []
+    for i, x in enumerate(cal.get("etapes", [])):
+        ok = (re.fullmatch(r"\d{4}-\d{2}-\d{2}", x.get("date") or "") and x.get("titre") and x.get("id")
+              and re.fullmatch(r"https://[^\s\"'<>]+", x.get("src") or "") and x.get("statut", "") in ("", "limite", "prevu"))
+        for k in ("action", "action2"):
+            if x.get(k) and not (x[k].get("texte") and re.fullmatch(r"https://[^\s\"'<>]+", x[k].get("url") or "")):
+                ok = False
+        if not ok:
+            errors.append(f"calendrier.json: étape {i} incomplète ou invalide")
+            continue
+        etapes.append({k: x[k] for k in ("id", "date", "heure", "statut", "titre", "detail", "src", "action", "action2") if x.get(k)})
+    tours = [t for t in cal.get("tours", []) if re.fullmatch(r"\d{4}-\d{2}-\d{2}", t)]
+    return {"tours": tours, "etapes": sorted(etapes, key=lambda x: x["date"])}
+
+
 def site_cfg() -> dict:
     return json.loads(SITE_CFG.read_text(encoding="utf-8")) if SITE_CFG.exists() else {}
 
@@ -192,6 +215,7 @@ def main() -> int:
         "don_plateforme": str(site_cfg().get("don_plateforme") or "")[:40],
         "reseaux": reseaux(),
         "contact": contact_presse(),
+        "calendrier": load_calendrier(errors),
     }
     OUT.write_text(
         "// Fichier généré par build.py — ne pas modifier à la main.\n"

@@ -65,3 +65,9 @@ Règles de neutralité du fil :
 
 ### Publication sur les réseaux
 Les nouvelles entrées du fil (moins de 3 jours) sont publiées automatiquement sur Bluesky et Mastodon par la tâche GitHub `.github/workflows/social.yml` (`tools/social.py`), après chaque mise à jour de `data/fil.json`. Le message reprend l'entrée telle quelle : titre, citation, source, lien vers le fil. Une entrée du fil est donc publique dès son ajout : appliquer les règles du fil avec d'autant plus de soin. Ne jamais modifier `data/fil-publie.json` (tenu par la tâche GitHub).
+
+## Le calendrier du scrutin (`data/calendrier.json`)
+Grandes étapes officielles (page `/calendrier/`, fichier agenda et compte à rebours de l'accueil). À chaque passage, vérifier si l'une d'elles est devenue officielle ou a changé :
+- **Décret de convocation des électeurs** : dès sa publication au Journal officiel, remplacer la date de l'étape `decret` par la date réelle de publication, retirer `"statut": "limite"`, mettre la source Légifrance, et ajouter une entrée `calendrier` au fil.
+- **Liste officielle des candidats** (Conseil constitutionnel) : dès sa publication, mettre la date réelle, retirer `"statut": "prevu"`, source officielle, entrée `calendrier` au fil.
+- Ne jamais ajouter d'étape sans source officielle ou de presse nationale ; jamais de date de sondage, de débat télévisé ou de meeting.

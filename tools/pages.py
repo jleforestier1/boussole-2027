@@ -109,7 +109,7 @@ def page(*, title: str, desc: str, path: str, prefix: str, body: str, crumbs: li
 </main>
 <footer>
 <p>« A voté ! » est un outil indépendant et gratuit, sans affiliation politique. Chaque position est établie d'après une source publique (programme, déclaration, vote) ; sans source, elle est indiquée comme inconnue. <a href="{prefix}#v=methode">Méthode</a>.</p>
-<p class="flinks"><a href="{prefix}#v=mentions">Mentions légales</a><a href="{prefix}#v=confidentialite">Confidentialité</a><a href="https://github.com/jleforestier1/boussole-2027/issues/new" rel="noopener" target="_blank">Signaler une erreur</a><a href="{prefix}presse/">Presse</a>{f'<a href="{e(DON)}" rel="noopener" target="_blank">Soutenir</a>' if DON else ""}{"".join(f'<a href="{e(u)}" rel="me noopener" target="_blank">{e(n)}</a>' for n, u in RESEAUX.items())}</p>
+<p class="flinks"><a href="{prefix}#v=mentions">Mentions légales</a><a href="{prefix}#v=confidentialite">Confidentialité</a><a href="https://github.com/jleforestier1/boussole-2027/issues/new" rel="noopener" target="_blank">Signaler une erreur</a><a href="{prefix}calendrier/">Calendrier</a><a href="{prefix}presse/">Presse</a>{f'<a href="{e(DON)}" rel="noopener" target="_blank">Soutenir</a>' if DON else ""}{"".join(f'<a href="{e(u)}" rel="me noopener" target="_blank">{e(n)}</a>' for n, u in RESEAUX.items())}</p>
 </footer>
 </div>
 </body>
@@ -124,6 +124,7 @@ def cta(prefix: str, text: str, deep: str = "") -> str:
 
 
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
+MOIS_COURT = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
 JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
 FIL_LABEL = {"candidature": "Candidature", "retrait": "Retrait", "ralliement": "Ralliement", "programme": "Programme",
              "proposition": "Proposition", "calendrier": "Calendrier"}
@@ -259,6 +260,74 @@ def presse_page(data: dict, fil: list, docs, contact: str) -> list[str]:
         desc="A voté ! : comparateur gratuit, neutre et sourcé pour la présidentielle 2027. Chiffres clés, méthode, visuels et contact presse.",
         body=body, crumbs=[("A voté !", "../"), ("Espace presse", None)]), encoding="utf-8")
     return ["presse/"]
+
+
+def ics(cal: dict) -> str:
+    """Fichier agenda (iCalendar) des grandes étapes, en journées entières."""
+    def esc(t: str) -> str:
+        return t.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
+    out = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//A vote 2027//Calendrier presidentielle//FR", "CALSCALE:GREGORIAN",
+           "X-WR-CALNAME:Présidentielle 2027", "X-WR-TIMEZONE:Europe/Paris"]
+    for x in cal["etapes"]:
+        d = date.fromisoformat(x["date"])
+        titre = x["titre"] + (" (date limite)" if x.get("statut") == "limite" else " (date prévue)" if x.get("statut") == "prevu" else "")
+        desc = " ".join(t for t in (x.get("heure") and f"Avant {x['heure']}.", x.get("detail"), f"Source : {x['src']}") if t)
+        out += ["BEGIN:VEVENT", f"UID:{x['id']}-2027@avote2027.fr", "DTSTAMP:20261207T000000Z",
+                f"DTSTART;VALUE=DATE:{d:%Y%m%d}", f"DTEND;VALUE=DATE:{date.fromordinal(d.toordinal() + 1):%Y%m%d}",
+                f"SUMMARY:{esc(titre)}", f"DESCRIPTION:{esc(desc)}", f"URL:{SITE}calendrier/", "TRANSP:TRANSPARENT", "END:VEVENT"]
+    out.append("END:VCALENDAR")
+    lines = []
+    for l in out:  # repli des lignes longues (RFC 5545 : 75 octets)
+        b = l.encode()
+        while len(b) > 74:
+            cut = 74
+            while (b[cut] & 0xC0) == 0x80:
+                cut -= 1
+            lines.append(b[:cut].decode()); b = b" " + b[cut:]
+        lines.append(b.decode())
+    return "\r\n".join(lines) + "\r\n"
+
+
+def calendrier_page(cal: dict, docs) -> list[str]:
+    """Calendrier officiel du scrutin : compte à rebours, étapes datées et sourcées, fichier agenda."""
+    if not cal.get("etapes"):
+        return []
+    (docs / "calendrier").mkdir(parents=True, exist_ok=True)
+    (docs / "calendrier/presidentielle-2027.ics").write_text(ics(cal), encoding="utf-8", newline="")
+    today = date.today().isoformat()
+    t1 = cal["tours"][0] if cal.get("tours") else cal["etapes"][-1]["date"]
+    nxt = next((x["id"] for x in cal["etapes"] if x["date"] >= today), "")
+    def li(x: dict) -> str:
+        d = date.fromisoformat(x["date"])
+        etat = "passe" if x["date"] < today else "next" if x["id"] == nxt else ""
+        st = {"limite": "au plus tard", "prevu": "date prévue"}.get(x.get("statut", ""), "")
+        quand = f'{JOURS[d.weekday()].capitalize()} {date_fr(x["date"], jour=False)}' + (f' à {x["heure"]}' if x.get("heure") else "")
+        acts = "".join(f'<a class="btn sm" href="{e(x[k]["url"])}" rel="noopener" target="_blank">{e(x[k]["texte"])}</a>'
+                       for k in ("action", "action2") if x.get(k))
+        parts = [f'<span class="cal-n">Prochaine étape</span>',
+                 f'<p class="cal-w">{e(quand)}' + (f' <span class="cal-s">{st}</span>' if st else "") + '</p>',
+                 f'<h2>{e(x["titre"])}</h2>']
+        if x.get("detail"):
+            parts.append(f'<p>{e(x["detail"])}</p>')
+        if acts:
+            parts.append(f'<p class="cal-a">{acts}</p>')
+        parts.append(f'<p class="fs"><a href="{e(x["src"])}" rel="noopener nofollow" target="_blank">Source : {e(host(x["src"]))}</a></p>')
+        return (f'<li class="cal-e {etat}" data-d="{x["date"]}" id="{e(x["id"])}">'
+                f'<time datetime="{x["date"]}"><span class="cd">{d.day}</span><span class="cm">{MOIS_COURT[d.month - 1]}</span></time>'
+                f'<div class="cal-c">{"".join(parts)}</div></li>')
+
+    jours = (date.fromisoformat(t1) - date.today()).days
+    body = f"""<h1>Le calendrier de la présidentielle 2027</h1>
+<div class="cal-j" data-t1="{t1}"><b id="calJ">{max(jours, 0)}</b><span>jours avant le premier tour, le {e(date_fr(t1))}</span></div>
+<p class="lead">Les grandes étapes officielles du scrutin, de la convocation des électeurs au second tour. Chaque date renvoie à sa source.</p>
+<p class="cal-dl"><a class="btn" href="presidentielle-2027.ics" download>Ajouter ces dates à mon agenda</a></p>
+<ol class="cal">{"".join(li(x) for x in cal["etapes"])}</ol>
+{cta("../", "En attendant le premier tour, comparez vos idées à celles des candidats.")}
+<script>(function(){{var t=new Date().toISOString().slice(0,10),n=null;document.querySelectorAll(".cal-e").forEach(function(l){{var d=l.getAttribute("data-d");l.classList.remove("next");l.classList.toggle("passe",d<t);if(!n&&d>=t){{n=l;l.classList.add("next")}}}});var j=document.querySelector(".cal-j"),k=Math.round((new Date(j.getAttribute("data-t1")+"T12:00:00")-new Date(t+"T12:00:00"))/864e5);document.getElementById("calJ").textContent=Math.max(k,0)}})();</script>"""
+    (docs / "calendrier/index.html").write_text(page(title="Présidentielle 2027 : le calendrier officiel (dates des tours, inscription, parrainages)", path="calendrier/", prefix="../",
+        desc="Premier tour le 18 avril 2027, second tour le 2 mai : toutes les dates clés de la présidentielle, avec leurs sources, et un fichier pour votre agenda.",
+        body=body, crumbs=[("A voté !", "../"), ("Calendrier", None)]), encoding="utf-8")
+    return ["calendrier/"]
 
 
 def retraits_html(retraits: list) -> str:
@@ -460,6 +529,7 @@ def generate(data: dict, docs, fil: list = ()) -> list[str]:
 
     paths += fil_page(list(fil), cands, themes, docs, data.get("retraits", []))
     paths += presse_page(data, list(fil), docs, data.get("contact") or "")
+    paths += calendrier_page(data.get("calendrier") or {}, docs)
 
     today = date.today().isoformat()
     (docs / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +

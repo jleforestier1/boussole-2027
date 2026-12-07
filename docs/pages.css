@@ -165,3 +165,29 @@ body { overflow-x: hidden; }
 .chiffres .k { font-weight: 800; }
 .chiffres span:last-child { color: var(--graphite); font-size: .9rem; }
 pre.code { white-space: pre-wrap; word-break: break-all; background: var(--sheet); border: 2px solid var(--line); border-radius: 12px; padding: 12px; font-size: .85rem; }
+
+/* Calendrier du scrutin */
+.cal-j { display: inline-flex; align-items: center; gap: 14px; margin: 4px 0 14px; padding: 12px 20px 12px 16px; background: #FFE27A; color: #1E1B33; border: 2.5px solid var(--line); border-radius: 18px; box-shadow: 4px 4px 0 var(--line); transform: rotate(-1.2deg); }
+.cal-j b { font-family: var(--display); font-size: 3.2rem; line-height: .9; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+.cal-j span { font-weight: 700; line-height: 1.25; max-width: 15rem; }
+.cal-dl { margin: 14px 0 26px; }
+.cal { list-style: none; padding: 0; margin: 0; position: relative; }
+.cal::before { content: ""; position: absolute; left: 31px; top: 12px; bottom: 12px; width: 3px; background: var(--rule); border-radius: 2px; }
+.cal-e { position: relative; display: grid; grid-template-columns: 66px minmax(0, 1fr); gap: 16px; margin: 0 0 16px; }
+.cal-e time { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 66px; background: var(--sheet); border: 2.5px solid var(--line); border-radius: 14px; box-shadow: 3px 3px 0 var(--line); }
+.cal-e .cd { font-family: var(--display); font-weight: 800; font-size: 1.6rem; line-height: 1; }
+.cal-e .cm { font-size: .8rem; font-weight: 700; color: var(--graphite); }
+.cal-c { background: var(--sheet); border: 2.5px solid var(--line); border-radius: 16px; box-shadow: 4px 4px 0 var(--line); padding: 12px 16px 14px; }
+.cal-c h2 { margin: 2px 0 4px; font-size: 1.15rem; }
+.cal-c p { margin: 4px 0 0; }
+.cal-w { color: var(--graphite); font-size: .92rem; font-weight: 700; }
+.cal-s { display: inline-block; margin-left: 4px; padding: 0 8px; border: 1.5px solid currentColor; border-radius: 999px; font-size: .8rem; font-weight: 700; }
+.cal-a { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px !important; }
+.cal-n { display: none; }
+.cal-e.next .cal-n { display: inline-block; margin-bottom: 4px; padding: 1px 10px; background: var(--ink); color: var(--paper); border-radius: 999px; font-size: .8rem; font-weight: 800; }
+.cal-e.next time { background: #FFE27A; color: #1E1B33; }
+.cal-e.next time .cm { color: #1E1B33; }
+.cal-e.next .cal-c { box-shadow: 6px 6px 0 var(--line); }
+.cal-e.passe { opacity: .55; }
+.cal-e.passe .cal-c, .cal-e.passe time { box-shadow: none; }
+@media (max-width: 480px) { .cal-e { grid-template-columns: 54px minmax(0, 1fr); gap: 12px; } .cal-e time { height: 56px; } .cal::before { left: 25px; } .cal-j b { font-size: 2.6rem; } }
