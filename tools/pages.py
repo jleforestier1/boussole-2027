@@ -66,6 +66,9 @@ def avatar(c: dict, prefix: str, cls: str = "") -> str:
             f'style="object-position:{pos};transform-origin:{pos};transform:scale({z:g})"></span>')
 
 
+DON = ""  # lien de dons, fixé par generate() depuis data/site.json
+
+
 def page(*, title: str, desc: str, path: str, prefix: str, body: str, crumbs: list[tuple[str, str | None]]) -> str:
     url = SITE + path
     ld = json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -105,7 +108,7 @@ def page(*, title: str, desc: str, path: str, prefix: str, body: str, crumbs: li
 </main>
 <footer>
 <p>« A voté ! » est un outil indépendant et gratuit, sans affiliation politique. Chaque position est établie d'après une source publique (programme, déclaration, vote) ; sans source, elle est indiquée comme inconnue. <a href="{prefix}#v=methode">Méthode</a>.</p>
-<p class="flinks"><a href="{prefix}#v=mentions">Mentions légales</a><a href="{prefix}#v=confidentialite">Confidentialité</a><a href="https://github.com/jleforestier1/boussole-2027/issues/new" rel="noopener" target="_blank">Signaler une erreur</a></p>
+<p class="flinks"><a href="{prefix}#v=mentions">Mentions légales</a><a href="{prefix}#v=confidentialite">Confidentialité</a><a href="https://github.com/jleforestier1/boussole-2027/issues/new" rel="noopener" target="_blank">Signaler une erreur</a>{f'<a href="{e(DON)}" rel="noopener" target="_blank">Soutenir</a>' if DON else ""}</p>
 </footer>
 </div>
 </body>
@@ -135,9 +138,19 @@ def host(url: str) -> str:
     return m.group(1) if m else ""
 
 
-def fil_page(fil: list, cands: list, themes: dict, docs) -> list[str]:
+def retraits_html(retraits: list) -> str:
+    if not retraits:
+        return ""
+    lis = "".join(f'<li><b>{e(r["nom"])}</b> ({e(r["parti"])}) : {e(r["exclu"])}'
+                  + (f' <a href="{e(r["src"])}" rel="noopener nofollow" target="_blank">Source</a>' if r.get("src") else "") + "</li>"
+                  for r in sorted(retraits, key=lambda r: last_name_key(r["nom"])))
+    return f'<section class="others"><h2>Ont retiré leur candidature</h2><ul>{lis}</ul></section>'
+
+
+def fil_page(fil: list, cands: list, themes: dict, docs, retraits: list = ()) -> list[str]:
     """Le fil de la campagne : page publique et flux RSS. Faits datés et sourcés, aucun avis (règles : UPDATE.md)."""
     byid = {c["id"]: c for c in cands}
+    gone = {r["id"]: r for r in retraits}
     (docs / "fil").mkdir(parents=True, exist_ok=True)
     days, html_days = {}, []
     for it in fil:
@@ -146,18 +159,20 @@ def fil_page(fil: list, cands: list, themes: dict, docs) -> list[str]:
         lis = []
         for k, it in enumerate(items):
             who = [byid[c] for c in it.get("candidats", []) if c in byid]
+            left = [gone[c] for c in it.get("candidats", []) if c in gone]
             t = themes.get(it.get("theme"))
             lis.append(
                 f'<li class="fi" id="f-{d}-{k}"><p class="fm"><span class="ft">{FIL_LABEL[it["type"]]}</span>'
                 + (f'<span class="tag" style="--c:var(--c-{t["id"]})">{e(t["nom"])}</span>' if t else "") + "</p>"
                 + f'<p class="fh">{e(it["titre"])}</p>'
-                + (f'<p class="fw">' + "".join(f'<a class="who" href="../candidats/{c["slug"]}.html">{avatar(c, "../")}<span>{e(c["nom"])}</span></a>' for c in who) + "</p>" if who else "")
+                + (f'<p class="fw">' + "".join(f'<span class="who"><span class="av" aria-hidden="true">{e(initials(r["nom"]))}</span><span>{e(r["nom"])}</span></span>' for r in left)
+                   + "".join(f'<a class="who" href="../candidats/{c["slug"]}.html">{avatar(c, "../")}<span>{e(c["nom"])}</span></a>' for c in who) + "</p>" if who or left else "")
                 + (f'<q class="cite">{e(it["cite"])}</q>' if it.get("cite") else "")
                 + f'<p class="fs"><a href="{e(it["src"])}" rel="noopener nofollow" target="_blank">Source : {e(host(it["src"]))}</a></p></li>')
         html_days.append(f'<section class="fday"><h2>{e(date_fr(d).capitalize())}</h2><ol class="flist">{"".join(lis)}</ol></section>')
     body = f"""<h1>Le fil de la campagne</h1>
 <p class="lead">Chaque jour, les faits de la présidentielle 2027 : candidatures, programmes, propositions, avec les mots des candidats et la source. Pas de sondages, pas de commentaires.</p>
-<p class="frss"><a href="../fil.xml">Suivre le fil (RSS)</a></p>
+<p class="frss"><a href="../fil.xml">Suivre le fil (RSS)</a>{f' · <a href="{e(DON)}" rel="noopener" target="_blank">Soutenir ce suivi quotidien</a>' if DON else ""}</p>
 <details class="unknown"><summary>Ce qui entre dans le fil, et ce qui n'y entre pas</summary><ul>
 <li>Entrent : déclarations et retraits de candidature, ralliements, publications de programme, propositions nouvelles annoncées par un candidat, dates et décisions officielles.</li>
 <li>N'entrent pas : sondages, petites phrases et attaques entre candidats, commentaires et analyses.</li>
@@ -187,6 +202,8 @@ def fil_page(fil: list, cands: list, themes: dict, docs) -> list[str]:
 
 def generate(data: dict, docs, fil: list = ()) -> list[str]:
     """Écrit docs/candidats/*.html, docs/sujets/*.html, docs/fil/, docs/sitemap.xml, docs/robots.txt. Renvoie les chemins publiés."""
+    global DON
+    DON = data.get("don") or ""
     themes = {t["id"]: t for t in data["themes"]}
     qs = data["questions"]
     cands = sorted(data["candidats"], key=lambda c: last_name_key(c["nom"]))
@@ -280,7 +297,8 @@ def generate(data: dict, docs, fil: list = ()) -> list[str]:
     body = f"""<h1>Les candidats à la présidentielle 2027 et leurs positions</h1>
 <p class="lead">Les {len(cands)} personnes qui ont annoncé leur candidature, par ordre alphabétique. Ouvrez une fiche pour lire chacune de leurs positions et sa source.</p>
 {cta("../", "Comparez vos idées à celles de chaque candidat en 25 affirmations.", "#v=candidats")}
-<ul class="cards">{cards}</ul>"""
+<ul class="cards">{cards}</ul>
+{retraits_html(data.get("retraits", []))}"""
     (docs / "candidats/index.html").write_text(page(title="Candidats à la présidentielle 2027 : leurs positions sourcées", path="candidats/", prefix="../",
         desc=f"Les {len(cands)} candidats déclarés à la présidentielle 2027 et leurs positions sur {len(qs)} sujets, avec les sources.",
         body=body, crumbs=[("A voté !", "../"), ("Candidats", None)]), encoding="utf-8")
@@ -299,7 +317,19 @@ def generate(data: dict, docs, fil: list = ()) -> list[str]:
         body=body, crumbs=[("A voté !", "../"), ("Sujets", None)]), encoding="utf-8")
     paths.append("sujets/")
 
-    paths += fil_page(list(fil), cands, themes, docs)
+    # Candidats retirés : leur ancienne adresse reste valable et indique le retrait.
+    for r in data.get("retraits", []):
+        path = f"candidats/{slug_name(r['nom'])}.html"
+        body = f"""<h1>{e(r["nom"])}</h1><p class="party">{e(r["parti"])}</p>
+<p class="statut">{e(r["exclu"])}{f' (<a href="{e(r["src"])}" rel="noopener nofollow" target="_blank">source</a>)' if r.get("src") else ""}.</p>
+<p class="lead">Conformément à la règle d'inclusion du site, {e(r["nom"])} n'apparaît plus dans le questionnaire ni dans les comparaisons.</p>
+{cta("../", "Comparez vos idées à celles des candidats encore en lice.", "#v=candidats")}
+<p><a href="./">Tous les candidats</a></p>"""
+        (docs / path).write_text(page(title=f"{r['nom']} : candidature retirée (présidentielle 2027)", path=path, prefix="../",
+            desc=f"{r['nom']} ({r['parti']}) a retiré sa candidature à l'élection présidentielle de 2027.",
+            body=body, crumbs=[("A voté !", "../"), ("Candidats", "./"), (r["nom"], None)]), encoding="utf-8")
+
+    paths += fil_page(list(fil), cands, themes, docs, data.get("retraits", []))
 
     today = date.today().isoformat()
     (docs / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +

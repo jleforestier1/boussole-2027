@@ -36,6 +36,7 @@ def photo_of(cid: str, ph: dict | None, errors: list) -> dict | None:
 
 
 FIL = ROOT / "data" / "fil.json"
+SITE_CFG = ROOT / "data" / "site.json"
 FIL_TYPES = {"candidature", "retrait", "ralliement", "programme", "proposition", "calendrier"}
 FIL_BANNED = ("monvote2027", "elyseescope", "votons-2027", "candidator", "presidentielle-france", "boussole2027", "poligraph",
               "ifrap.org", "wikipedia", "wikiwand", "quivoter", "isoloir", "presi2027", "pourqui2027")
@@ -69,16 +70,26 @@ def load_fil(cids: set, themes: set, errors: list) -> list:
     return sorted(fil, key=lambda it: it.get("date") or "", reverse=True)
 
 
+def don_url() -> str:
+    """Lien de dons (data/site.json). Vide tant que les dons ne sont pas ouverts."""
+    cfg = json.loads(SITE_CFG.read_text(encoding="utf-8")) if SITE_CFG.exists() else {}
+    u = cfg.get("don_url") or ""
+    return u if re.fullmatch(r"https://[^\s\"'<>]+", u) else ""
+
+
 def main() -> int:
     q = json.loads(QUESTIONS.read_text(encoding="utf-8"))
     qids = [x["id"] for x in q["questions"]]
-    candidats, errors = [], []
+    candidats, errors, retraits = [], [], []
     photos = json.loads(PHOTOS.read_text(encoding="utf-8")) if PHOTOS.exists() else {}
 
     for path in sorted(RESEARCH.glob("*.json")):
         c = json.loads(path.read_text(encoding="utf-8"))
         if c.get("exclu"):
             print(f"  - {path.name} ignoré (exclu : {c['exclu']})")
+            src = c.get("exclu_src")
+            retraits.append({"id": c["id"], "nom": c["nom"], "parti": c["parti"], "exclu": c["exclu"],
+                             "src": src if isinstance(src, str) and src.startswith("https://") else None})
             continue
         pos = c.get("positions", {})
         for qid in qids:
@@ -112,7 +123,7 @@ def main() -> int:
         return 1
 
     pages.add_slugs(q["questions"], candidats)
-    fil = load_fil({c["id"] for c in candidats}, {t["id"] for t in q["themes"]}, errors)
+    fil = load_fil({c["id"] for c in candidats} | {r["id"] for r in retraits}, {t["id"] for t in q["themes"]}, errors)
     if errors:
         print("\nErreurs :", *errors, sep="\n  ")
         return 1
@@ -136,6 +147,8 @@ def main() -> int:
         "questions": q["questions"],
         "candidats": candidats,
         "fil": fil[:8],
+        "retraits": retraits,
+        "don": don_url(),
     }
     OUT.write_text(
         "// Fichier généré par build.py — ne pas modifier à la main.\n"

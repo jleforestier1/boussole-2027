@@ -3,6 +3,11 @@ window.QUIZ_DATA = {
  "maj": "2026-12-07",
  "journal": [
   {
+   "date": "2026-12-07",
+   "texte": "Retrait de Karim Bouamrane (3 décembre 2026, soutien à Raphaël Glucksmann) : il n'apparaît plus dans le questionnaire.",
+   "h": "cb44fc6bfbc9ec60337bd9fbe11ca08c97387177c73234abf129e5e4bd6407f0"
+  },
+  {
    "date": "2026-12-03",
    "texte": "David Lisnard : 1 position complétée (régularisation des sans-papiers), avec citation exacte et source.",
    "h": "4c80dd3de65b09eb70dee9dea0efcb5e8009cf5415b2b2cc17a24c2a74aaaa31"
@@ -103,7 +108,7 @@ window.QUIZ_DATA = {
    "h": "95312576474d9ec290a9ec1ec83c690c2b19c100d970d9f22872f1d939b45e88"
   }
  ],
- "empreinte": "2fb788b67d116a843d3656b4e01558a5a0681468610c191c03ac783750f5d74b",
+ "empreinte": "327af22ceb60221a94d070f47dc908c04388225a7d73a5365422f23102237026",
  "themes": [
   {
    "id": "eco",
@@ -2565,270 +2570,6 @@ window.QUIZ_DATA = {
     }
    },
    "slug": "sebastien-bonnal"
-  },
-  {
-   "id": "bouamrane",
-   "nom": "Karim Bouamrane",
-   "parti": "Parti socialiste",
-   "programme_url": "https://www.karimbouamrane2027.org/manifeste.html",
-   "statut": null,
-   "photo": {
-    "fichier": "img/bouamrane.jpg",
-    "auteur": "Oumma",
-    "licence": "CC BY 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Karim_Bouamrane_en_2026_(cropped).jpg",
-    "pos": "50% 26%",
-    "zoom": 1.25
-   },
-   "positions": {
-    "q1": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
-    },
-    "q2": {
-     "v": 1,
-     "note": "Juge insuffisante une hausse de 25 €/mois du SMIC ; 150 € de hausse seraient « un minimum », en partie via une baisse de CSG (Sud Radio).",
-     "src": "https://www.sudradio.fr/linvite-politique/karim-bouamrane-il-faut-arreter-de-regarder-melenchon-comme-le-superman-de-la-gauche",
-     "date": "2026-11"
-    },
-    "q3": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
-    },
-    "q4": {
-     "v": null,
-     "note": "Manifeste : simplifier l'action publique, réduire les « doublons administratifs » ; pas d'objectif de baisse de la dépense ni d'effectifs.",
-     "src": null,
-     "date": null
-    },
-    "q5": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
-    },
-    "q6": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
-    },
-    "q7": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
-    },
-    "q8": {
-     "v": null,
-     "note": "Manifeste : accueillir ceux qui ont le droit de rester, reconduire les personnes en séjour irrégulier ; pas d'objectif de volume.",
-     "src": null,
-     "date": null
-    },
-    "q9": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
-    },
-    "q10": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
-    },
-    "q11": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
-    },
-    "q12": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
-    },
-    "q13": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
-    },
-    "q14": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
-    },
-    "q15": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
-    },
-    "q16": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
-    },
-    "q17": {
-     "v": null,
-     "note": "Manifeste : « une Europe qui nous protège » ; aucune position explicite sur de nouvelles compétences européennes.",
-     "src": null,
-     "date": null
-    },
-    "q18": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
-    },
-    "q19": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
-    },
-    "q20": {
-     "v": 1,
-     "note": "Manifeste : « J'augmenterai l'effort de défense », sans montant ni rythme précisés.",
-     "src": "https://www.karimbouamrane2027.org/manifeste.html",
-     "date": "2026"
-    },
-    "q21": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
-    },
-    "q22": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
-    },
-    "q23": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
-    },
-    "q24": {
-     "v": null,
-     "note": "Manifeste : défend une laïcité « sans compromis et sans instrumentalisation » ; rien sur le port du voile.",
-     "src": null,
-     "date": null
-    },
-    "q25": {
-     "v": null,
-     "note": "Manifeste : lutte contre les déserts médicaux, sans mesure précise ni obligation d'installation.",
-     "src": null,
-     "date": null
-    },
-    "q26": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
-    },
-    "q27": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
-    },
-    "q28": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
-    },
-    "q29": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
-    },
-    "q30": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
-    },
-    "q31": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
-    },
-    "q32": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
-    },
-    "q33": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
-    },
-    "q34": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
-    },
-    "q35": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
-    },
-    "q36": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
-    },
-    "q37": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
-    },
-    "q38": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
-    },
-    "q39": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
-    },
-    "q40": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
-    },
-    "q41": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
-    }
-   },
-   "slug": "karim-bouamrane"
   },
   {
    "id": "branco",
@@ -11407,5 +11148,15 @@ window.QUIZ_DATA = {
    "cite": "La suppression de la contribution sociale de solidarité des sociétés (C3S)",
    "src": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/"
   }
- ]
+ ],
+ "retraits": [
+  {
+   "id": "bouamrane",
+   "nom": "Karim Bouamrane",
+   "parti": "Parti socialiste",
+   "exclu": "Retrait le 03/12/2026 : soutien à Raphaël Glucksmann",
+   "src": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et"
+  }
+ ],
+ "don": ""
 };

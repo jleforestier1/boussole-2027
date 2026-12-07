@@ -800,6 +800,9 @@ button.hcard:hover .hgo::after { transform: translateX(4px) rotate(45deg); }
 .fhl b { font-size: .98rem; line-height: 1.3; }
 .fhl .fw { display: flex; align-items: center; gap: 4px; margin-top: auto; }
 .fhl .avatar { width: 26px; height: 26px; font-size: .62rem; }
+.donres { margin: 28px 0 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 18px; background: var(--paper); border: var(--bw) dashed var(--line); border-radius: 16px; padding: 14px 18px; }
+.donres p { margin: 0; flex: 1 1 22rem; }
+.donres .btn { text-decoration: none; }
 .dfband { width: 100%; margin-top: 24px; text-align: left; display: flex; align-items: center; gap: 14px 26px; flex-wrap: wrap; padding: 18px 24px; border: var(--bw) solid var(--line); border-radius: 18px; background: #FFE27A; color: #1E1B33; box-shadow: var(--hard-lg); transition: transform .1s ease, box-shadow .1s ease; animation: rise .5s cubic-bezier(.2,.8,.2,1) both .3s; }
 .dfband:hover { transform: translate(-2px, -2px); box-shadow: 9px 9px 0 var(--line); }
 .dfband:active { transform: translate(3px, 3px); box-shadow: 2px 2px 0 var(--line); }
@@ -1330,6 +1333,8 @@ footer p { max-width: none; }
       <ul class="themes-res" id="themeRes"></ul>
     </div>
 
+    <aside class="donres" id="donRes" hidden><p><b>Ce site vous a été utile ?</b> Il est gratuit, sans publicité ni traceur, et il suit la campagne chaque jour. Un don, même petit, aide à le maintenir.</p><a class="btn sm" id="donResLink" href="#" target="_blank" rel="noopener noreferrer">Soutenir le projet</a></aside>
+
     <h2>Partager</h2>
     <p class="small">Le lien de partage est un défi : la personne qui l'ouvre devine vos réponses, puis voit sur quels sujets vous êtes d'accord. Vos réponses sont contenues dans le lien lui-même, rien n'est stocké ailleurs.</p>
     <div class="share">
@@ -1353,6 +1358,7 @@ footer p { max-width: none; }
     </div>
     <ul class="cgrid" id="cGrid"></ul>
     <p class="small" style="margin-top:18px">Par ordre alphabétique du nom de famille. Photos : image de l'article Wikipédia de chaque candidat, sous licence libre ; à défaut, ses initiales.</p>
+    <p class="small" id="retraitsNote" hidden></p>
   </section>
 
   <!-- FICHE CANDIDAT -->
@@ -1467,7 +1473,8 @@ footer p { max-width: none; }
 
     <div id="supportSec" hidden>
       <h2 id="t-support">Soutenir le projet</h2>
-      <p>Le site est gratuit, sans publicité ni traceur, et le restera. Les dons couvrent le nom de domaine, la recherche des positions et le fil de la campagne, mis à jour chaque jour. Pour préserver la neutralité, aucun don n'est accepté de la part d'un parti, d'un candidat ou d'une équipe de campagne, et les montants reçus seront publiés ici.</p>
+      <p>Le site est gratuit, sans publicité ni traceur, et le restera. Les dons couvrent le nom de domaine, la recherche des positions et le fil de la campagne, mis à jour chaque jour. Ils passent par Liberapay, une plateforme associative à but non lucratif ; le site ne reçoit aucune donnée sur les donateurs.</p>
+      <p>Pour préserver la neutralité, les partis, les candidats et leurs équipes de campagne ne doivent pas donner : tout don identifié comme venant d'eux sera rendu. Les montants reçus sont publiés dans le journal des modifications, chaque mois.</p>
       <p><a class="btn" id="donLink" href="#" target="_blank" rel="noopener noreferrer">Faire un don</a></p>
     </div>
 
@@ -2360,6 +2367,9 @@ footer p { max-width: none; }
           <span class="meter">${plural(n, "position")} sourcée${n > 1 ? "s" : ""} sur ${Q.length}<i style="--w:${Math.round(n / Q.length * 100)}%"></i></span></button></li>`;
       }).join("") : `<li class="empty">Aucun candidat ne correspond à « ${esc($("cSearch").value)} ».</li>`;
     };
+    const rt = Array.isArray(D.retraits) ? D.retraits : [];
+    $("retraitsNote").hidden = !rt.length;
+    $("retraitsNote").innerHTML = rt.length ? `<b>Ont retiré leur candidature :</b> ${rt.map(r => `${esc(r.nom)} (${esc(r.parti)}), ${esc(r.exclu.charAt(0).toLowerCase() + r.exclu.slice(1))}${safeUrl(r.src) ? ` (<a href="${esc(r.src)}" target="_blank" rel="noopener noreferrer">source</a>)` : ""}`).join(" ; ")}.` : "";
     $("cSearch").oninput = () => draw(false);
     draw(true);
   }
@@ -2934,10 +2944,11 @@ footer p { max-width: none; }
   $("freshTxt").textContent = `Données mises à jour le ${fmtDate(D.maj)}`;
   $("fp").textContent = (D.empreinte || "").slice(0, 16);
   // Dons : section affichée seulement quand un lien est renseigné (plateforme choisie par l'éditeur).
-  const DON_URL = "";
+  const DON_URL = D.don || "";
   if (safeUrl(DON_URL)) {
     $("supportSec").hidden = false; $("donLink").href = DON_URL;
     document.querySelector(".flinks").insertAdjacentHTML("beforeend", `<a href="#" data-goto="t-support">Soutenir</a>`);
+    $("donRes").hidden = false; $("donResLink").href = DON_URL;
   }
   (async () => {
     const J = D.journal || [];
@@ -3251,6 +3262,7 @@ footer p { max-width: none; }
     else if (dq && QBY[dq]) { const i = qqOrder().indexOf(dq); renderQQ(i); show("v-qq", { qi: i }); }
     else if (dv === "candidats") openCands();
     else if (dv === "methode") show("v-method");
+    else if (dv === "soutenir" && !$("supportSec").hidden) { show("v-method"); setTimeout(() => $("t-support").scrollIntoView({ block: "start" }), 30); }
     else if (dv === "mentions" || dv === "confidentialite") { show("v-method"); setTimeout(() => $(dv === "mentions" ? "t-legal" : "t-privacy").scrollIntoView({ block: "start" }), 30); }
     else if (dv === "express") $("express").click();
     else if (dv === "approfondi") $("deep").click();
