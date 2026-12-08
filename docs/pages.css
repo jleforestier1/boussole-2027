@@ -196,3 +196,6 @@ pre.code { white-space: pre-wrap; word-break: break-all; background: var(--sheet
 .btn { border-color: var(--ink); }
 .btn-ghost:hover { border-color: var(--ink); }
 h1 { font-weight: 800; }
+.btxt { display: flex; flex-direction: column; line-height: 1; gap: 3px; }
+.bsub { font-family: var(--font); font-weight: 600; font-size: .7rem; letter-spacing: .01em; color: var(--graphite); }
+@media (max-width: 430px) { .bsub { display: none; } }

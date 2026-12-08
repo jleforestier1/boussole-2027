@@ -1336,6 +1336,41 @@ dialog.intro[open] { animation: rise .35s cubic-bezier(.2,.8,.2,1) both; }
   .introb .actions .btn { flex: 1 1 100%; }
 }
 @media (prefers-reduced-motion: reduce) { dialog.intro[open] { animation: none; } }
+
+/* ======================================================================
+   En-tête et haut de l'accueil
+   ====================================================================== */
+.btxt { display: flex; flex-direction: column; line-height: 1; gap: 3px; }
+.bsub { font-family: var(--font); font-weight: 600; font-size: .7rem; letter-spacing: .01em; color: var(--graphite); }
+.brand { gap: 11px; }
+header.top { padding-top: 8px; padding-bottom: 8px; }
+@media (max-width: 430px) { .bsub { display: none; } }
+
+.hero { align-items: center; }
+.hcopy .lead { margin-bottom: 0; }
+.hgo-row { margin-top: 26px; gap: 10px 14px; }
+.btn.big { padding: 17px 30px; font-size: 1.12rem; }
+.halt { margin: 14px 0 0; font-size: .95rem; color: var(--graphite); }
+.halt .linkbtn { font-size: inherit; color: var(--ink); font-weight: 700; padding: 0; }
+.hfacts { list-style: none; padding: 0; margin: 28px 0 0; display: flex; flex-wrap: wrap; gap: 14px 0; max-width: 38rem; }
+.hfacts li { display: flex; align-items: baseline; gap: 7px; padding: 0 16px; border-left: 1px solid var(--line); font-size: .9rem; color: var(--graphite); line-height: 1.25; }
+.hfacts li:first-child { padding-left: 0; border-left: 0; }
+.hfacts b { font-family: var(--display); font-weight: 800; font-size: 1.45rem; color: var(--ink); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.hfacts span { white-space: nowrap; }
+.fresh { margin-top: 18px; background: none; padding: 0; font-size: .85rem; border: 0 !important; }
+.hside { display: flex; flex-direction: column; align-items: center; }
+.hside .cdown { margin: 4px 0 0; }
+@media (max-width: 640px) {
+  .hside { display: contents; }
+  .hero .urn { order: -1; width: 150px; height: 175px; margin: -22px 0 6px; }
+  #v-intro { padding-top: 22px; }
+  .hside .cdown { order: 2; margin-top: 18px; }
+  .hgo-row .btn { flex: 1 1 100%; }
+  .hfacts { margin-top: 22px; }
+  .hfacts li { padding: 0 12px; }
+  .hfacts li:nth-child(3) { padding-left: 0; border-left: 0; }
+  .hfacts b { font-size: 1.25rem; }
+}
 </style>
 </head>
 <body>
@@ -1345,7 +1380,7 @@ dialog.intro[open] { animation: rise .35s cubic-bezier(.2,.8,.2,1) both; }
   <header class="top">
     <a class="brand" href="#" id="home" aria-label="A voté ! Accueil">
       <span class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect class="le" x="8.5" y="1.6" width="7" height="6.5" rx="1"/><rect x="3.5" y="9" width="17" height="3.2" rx="1.2" fill="currentColor"/><rect x="5.2" y="12.2" width="13.6" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
-      <span class="bname" aria-hidden="true">A voté<span class="bang">&nbsp;!</span></span><span class="byear" aria-hidden="true">2027</span>
+      <span class="btxt" aria-hidden="true"><span class="bname">A voté<span class="bang">&nbsp;!</span></span><span class="bsub">Présidentielle 2027</span></span>
     </a>
     <nav class="nav" aria-label="Menu">
       <button class="nl" id="toCands" aria-label="Les candidats"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.6"/><path d="M17 14.5c2.4 0 4 1.5 4.6 4"/></svg><span>Candidats</span></button>
@@ -1364,19 +1399,25 @@ dialog.intro[open] { animation: rise .35s cubic-bezier(.2,.8,.2,1) both; }
     <div class="banner sinceb" id="sinceBanner" hidden></div>
     <div class="banner" id="friendBanner" hidden><span id="friendBannerTxt"><b>Un proche vous a lancé un défi.</b> Devinez ses réponses, puis découvrez sur quels sujets vous êtes d'accord.</span> <button class="btn sm" id="friendBannerGo" hidden>Relever le défi</button></div>
     <div class="hero">
-      <div>
+      <div class="hcopy">
         <h1 id="t-intro">Quel candidat partage le plus vos idées&nbsp;?</h1>
         <p class="lead">Dites si vous êtes d'accord ou non avec 25 affirmations, puis découvrez de quels candidats vous êtes le plus proche, sources à l'appui.</p>
-        <div class="actions">
-          <button class="btn" id="start">Commencer <span class="bt">5 min</span></button>
-          <button class="btn ghost" id="express">Version express <span class="bt">2 min</span></button>
-          <button class="btn ghost" id="deep">Version approfondie <span class="bt">10 min</span></button>
+        <div class="actions hgo-row">
+          <button class="btn big" id="start">Commencer le test <span class="bt">5 min</span></button>
           <button class="btn ghost" id="resume" hidden>Reprendre où j'en étais</button>
         </div>
+        <p class="halt">Aussi en <button class="linkbtn" id="express">version express <span class="nw">(2 min)</span></button> ou <button class="linkbtn" id="deep">approfondie <span class="nw">(10 min)</span></button>.</p>
+        <ul class="hfacts" aria-label="En bref">
+          <li><b id="hfCands">40</b><span>candidats</span></li>
+          <li><b id="hfPos">600</b><span>positions sourcées</span></li>
+          <li><b>0</b><span>compte ni cookie</span></li>
+        </ul>
         <p class="fresh"><span class="pulse" aria-hidden="true"></span><span id="freshTxt"></span></p>
+      </div>
+      <div class="hside">
+        <div class="urn" id="urn" aria-hidden="true"></div>
         <a class="cdown" id="cdHome" href="calendrier/" hidden></a>
       </div>
-      <div class="urn" id="urn" aria-hidden="true"></div>
     </div>
     <div class="homegrid">
     <section class="tryit" id="tryit" aria-labelledby="tryQ">
@@ -3338,6 +3379,8 @@ dialog.intro[open] { animation: rise .35s cubic-bezier(.2,.8,.2,1) both; }
   const fmtDate = d => new Date(d).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
   $("majDate").textContent = fmtDate(D.maj);
   $("freshTxt").textContent = `Données mises à jour le ${fmtDate(D.maj)}`;
+  $("hfCands").textContent = CANDS.length;
+  $("hfPos").textContent = CANDS.reduce((n, c) => n + Object.values(c.positions).filter(p => p && p.v !== null && p.v !== undefined).length, 0).toLocaleString("fr-FR");
   (function renderCountdown() {
     // Compte à rebours vers le premier tour et prochaine étape utile (data/calendrier.json).
     const cal = D.calendrier, el = $("cdHome");

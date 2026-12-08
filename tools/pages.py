@@ -111,7 +111,7 @@ def page(*, title: str, desc: str, path: str, prefix: str, body: str, crumbs: li
 {compteur()}</head>
 <body>
 <div class="wrap">
-<div class="topbar"><header class="top"><a class="brand" href="{prefix}"><span class="logo">{LOGO}</span>A voté !</a><a class="btn sm" href="{prefix}">Faire le test</a></header></div>
+<div class="topbar"><header class="top"><a class="brand" href="{prefix}" aria-label="A voté ! Accueil"><span class="logo">{LOGO}</span><span class="btxt" aria-hidden="true"><span>A voté !</span><span class="bsub">Présidentielle 2027</span></span></a><a class="btn sm" href="{prefix}">Faire le test</a></header></div>
 <nav class="crumbs" aria-label="Fil d'Ariane">{nav}</nav>
 <main>
 {body}
