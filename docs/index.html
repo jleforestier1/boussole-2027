@@ -1311,6 +1311,31 @@ h1 { font-weight: 800; letter-spacing: -0.03em; }
 :root[data-theme="dark"] .urn::after { background: radial-gradient(closest-side, rgba(0,0,0,.45), transparent); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .urn::after { background: radial-gradient(closest-side, rgba(0,0,0,.45), transparent); } }
 .urn::before { opacity: .3; }
+
+/* Écran d'accueil (première visite) : animation Blender de la carte tamponnée, puis le principe du site en trois étapes. */
+dialog.intro { border: 1px solid var(--line); border-radius: 20px; padding: 0; width: min(34rem, calc(100vw - 24px)); max-height: calc(100dvh - 24px); overflow: auto;
+  background: var(--sheet); color: var(--ink); box-shadow: var(--hard-lg); }
+dialog.intro::backdrop { background: rgba(12,19,48,.45); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); }
+dialog.intro[open] { animation: rise .35s cubic-bezier(.2,.8,.2,1) both; }
+.introv { position: relative; aspect-ratio: 16 / 10; background: var(--paper); border-bottom: 1px solid var(--rule); }
+.introv::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 5px; background: var(--tri); z-index: 1; }
+.introv video, .introv img { width: 100%; height: 100%; display: block; object-fit: contain; }
+.introb { padding: 18px 22px 20px; }
+.introb h2 { margin: 0 0 4px; font-size: 1.55rem; }
+.introb .lead { font-size: 1.02rem; margin: 0 0 12px; }
+.introl { margin: 0 0 10px; padding-left: 1.4em; display: grid; gap: 6px; }
+.introl li { padding-left: 2px; }
+.introl li::marker { font-family: var(--display); font-weight: 700; color: var(--rouge); }
+.introb .small { margin: 0; }
+.introb .actions { margin-top: 16px; }
+.introx { position: absolute; top: 12px; right: 12px; z-index: 2; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--line); background: var(--sheet); color: var(--ink); font-size: 1.3rem; line-height: 1; display: grid; place-items: center; padding: 0; }
+.introx:hover { border-color: var(--ink); }
+@media (max-width: 520px) {
+  .introb { padding: 14px 16px 16px; }
+  .introb h2 { font-size: 1.35rem; }
+  .introb .actions .btn { flex: 1 1 100%; }
+}
+@media (prefers-reduced-motion: reduce) { dialog.intro[open] { animation: none; } }
 </style>
 </head>
 <body>
@@ -1652,6 +1677,21 @@ h1 { font-weight: 800; letter-spacing: -0.03em; }
 <div class="toast" id="toast" role="status"></div>
 
 <script src="data.js"></script>
+<dialog class="intro" id="introDlg" aria-labelledby="introT">
+  <button class="introx" id="introX" aria-label="Fermer">×</button>
+  <div class="introv" id="introV"></div>
+  <div class="introb">
+    <h2 id="introT">Bienvenue sur A voté&nbsp;!</h2>
+    <p class="lead">Le comparateur gratuit et neutre de la présidentielle 2027.</p>
+    <ol class="introl">
+      <li><b>Répondez</b> à 25 affirmations, en 5 minutes.</li>
+      <li><b>Découvrez</b> de quels candidats vous êtes le plus proche.</li>
+      <li><b>Vérifiez</b> : chaque position renvoie à sa source.</li>
+    </ol>
+    <p class="small">Sans compte ni cookie : vos réponses restent sur votre appareil.</p>
+    <div class="actions"><button class="btn" id="introGo">Commencer le test <span class="bt">5 min</span></button><button class="btn ghost" id="introClose">Découvrir le site</button></div>
+  </div>
+</dialog>
 <script>
 (() => {
   "use strict";
@@ -3742,6 +3782,32 @@ h1 { font-weight: 800; letter-spacing: -0.03em; }
       if (!coarse) try { b.focus({ preventScroll: true }); } catch (e) {}
     }, 60);
   }
+
+  // Écran d'accueil : une seule fois, à la première visite, quand on arrive sur l'accueil sans lien particulier
+  // (pas de défi, de duel, de fiche…) et sans réponses déjà données.
+  (() => {
+    let seen = true;
+    try { seen = !!localStorage.getItem("avote-intro"); } catch (e) {}
+    if (seen || Object.keys(state.answers || {}).length || location.hash.length > 1 || !$("v-intro").classList.contains("on")) return;
+    try { localStorage.setItem("avote-intro", "1"); } catch (e) {}
+    const dlg = $("introDlg"), box = $("introV"), ua = navigator.userAgent;
+    if (!dlg.showModal) return;
+    const webkit = (/AppleWebKit/.test(ua) && !/Chrome|Chromium|Edg|OPR|Android/.test(ua)) || /CriOS|FxiOS|EdgiOS/.test(ua);
+    box.innerHTML = reduced ? '<img src="intro.png" alt="" width="640" height="400">'
+      : `<video muted playsinline disablepictureinpicture preload="auto" poster="intro.png" src="${webkit ? "intro.mp4" : "intro.webm"}" width="640" height="400"></video>`;
+    const close = () => dlg.close();
+    $("introX").onclick = close;
+    $("introClose").onclick = close;
+    $("introGo").onclick = () => { dlg.close(); $("start").click(); };
+    dlg.addEventListener("click", e => { if (e.target === dlg) close(); });
+    setTimeout(() => {
+      if (!$("v-intro").classList.contains("on")) return;
+      dlg.showModal();
+      const v = box.querySelector("video");
+      if (v) { try { v.currentTime = 0; const p = v.play(); if (p) p.catch(() => {}); } catch (e) {} }
+      try { $("introGo").focus(); } catch (e) {}
+    }, 450);
+  })();
 })();
 </script>
 </body>
