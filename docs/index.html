@@ -673,6 +673,7 @@ h1[tabindex="-1"]:focus { outline: none; }
 
 /* Accueil : candidat de cœur et duel */
 .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; max-width: 40rem; }
+.duo > .heart { grid-column: 1 / -1; }
 @media (max-width: 620px) { .duo { grid-template-columns: 1fr; } }
 .hcard { text-align: left; background: color-mix(in srgb, var(--c) 9%, var(--sheet)); border: 0; border-radius: 22px; box-shadow: var(--shadow); padding: 18px; display: flex; flex-direction: column; gap: 6px; animation: rise .5s cubic-bezier(.2,.8,.2,1) both .25s; }
 button.hcard { transition: transform .15s ease; }
@@ -1406,6 +1407,57 @@ dialog.intro { border: 1px solid var(--line); border-radius: 20px; padding: 0; w
   .t2c { padding: 14px 8px; }
   .t2c b { font-size: 1.05rem; }
 }
+/* En classe : lisible au fond de la salle ; aucune couleur pour « d'accord » ou « pas d'accord ». */
+#v-classe { max-width: 76rem; }
+.clh { font-size: 1.15rem; margin: 26px 0 10px; }
+.clbar { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin: 6px 0 14px; }
+.clbar .count { font-weight: 700; color: var(--graphite); font-variant-numeric: tabular-nums; }
+.clbar .tn { display: inline-flex; gap: 8px; align-items: center; font-weight: 700; }
+.clbar .tn .ico { color: var(--tc); }
+.cltools { margin-left: auto; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.clst { font-family: var(--display); font-weight: 700; font-size: clamp(1.8rem, 4.6vw, 3.8rem); line-height: 1.1; letter-spacing: -0.025em; margin: 8px 0 26px; max-width: none; }
+.cltally { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.clt { background: var(--sheet); border: var(--bw) solid var(--line); border-radius: 18px; padding: 18px 8px; display: flex; flex-direction: column; align-items: center; gap: 6px; cursor: pointer; user-select: none; -webkit-user-select: none; }
+.clt b { font-family: var(--display); font-size: clamp(2.2rem, 6vw, 4rem); line-height: 1; font-variant-numeric: tabular-nums; }
+.clt span { font-weight: 700; }
+.cln { margin-top: 10px; }
+.clrows { background: var(--sheet); border-radius: 18px; border: var(--bw) solid var(--line); overflow: hidden; --tc: var(--chip); }
+.clrows > li:first-child { border-top: 0; }
+.clrows .rl { font-size: 1.05rem; }
+.clrows .pchip { font-size: 1rem; padding: 4px 14px 4px 4px; }
+.clrows .pchip .avatar { width: 34px; height: 34px; }
+@media (min-width: 900px) { .clrows > li { grid-template-columns: 13rem 1fr; } }
+.clsrc { margin-top: 16px; }
+.clsrc summary, .dbguests summary, .dbfil summary { cursor: pointer; font-weight: 700; }
+.clsrc .plist { --c: var(--ink); margin-top: 10px; }
+.clsum { padding-left: 1.2rem; display: grid; gap: 10px; }
+.clsum li span { display: block; }
+body.clfs header.top, body.clfs footer, body.clfs #v-classe .back, body.clfs #aura { display: none !important; }
+body.clfs #v-classe { max-width: none; padding: 3vh 4vw; }
+body.clfs .clst { font-size: clamp(2.2rem, 5.2vw, 4.6rem); }
+/* Pendant un débat */
+#v-debat { max-width: 62rem; }
+.dbpick { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; }
+.dbpick .pchip { cursor: pointer; border: 2px solid transparent; }
+.dbpick .pchip[aria-pressed="true"] { border-color: var(--ink); background: var(--sheet); }
+.dbguests { margin: 4px 0 14px; }
+.dbtools { position: sticky; top: 84px; z-index: 5; background: var(--paper); padding: 10px 0; display: grid; gap: 8px; }
+.dbmeta { display: flex; justify-content: space-between; gap: 10px; align-items: center; }
+.dbtools .search { width: 100%; }
+.dbtools .filter { display: flex; flex-wrap: nowrap; overflow-x: auto; gap: 6px; padding-bottom: 2px; }
+.dbtools .filter .chip { flex: none; }
+.dbfil { margin: 6px 0 12px; }
+.dbfil ul { padding-left: 1.1rem; display: grid; gap: 6px; margin: 8px 0 0; }
+.dbq { background: var(--sheet); border: var(--bw) solid var(--line); border-top: 5px solid var(--c); border-radius: 16px; padding: 14px 18px 6px; margin: 0 0 14px; }
+.dbt { display: flex; gap: 10px; align-items: flex-start; font-weight: 700; font-size: 1.08rem; margin: 0 0 6px; max-width: none; }
+.dbt .ti { color: var(--c); flex: none; display: grid; padding-top: 2px; }
+.dbl { list-style: none; margin: 0; padding: 0; }
+.dbl > li { display: flex; gap: 10px; align-items: flex-start; padding: 10px 0; border-top: 1px solid var(--rule); }
+.dbl > li:first-child { border-top: 0; }
+.dbl .avatar { width: 34px; height: 34px; flex: none; font-size: .7rem; }
+.dbl .pv { margin: 0; }
+.dbl .cite { margin-top: 6px; }
+@media (max-width: 520px) { .dbtools { top: 76px; padding: 6px 0; } .dbq { padding: 12px 14px 4px; } .cltally { gap: 8px; } .clt { padding: 12px 4px; } }
 .sdopts { display: grid; gap: 10px; margin: 16px 0 8px; }
 .sdnote { margin-top: 4px; }
 dialog.intro::backdrop { background: rgba(12,19,48,.45); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); }
@@ -1600,6 +1652,18 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
         <div class="hrow"><select class="select" id="heartSel" aria-label="Choisir votre candidat"><option value="">Choisir un candidat…</option></select><button class="btn sm" id="heartGo">Vérifier <span class="bt">2 min</span></button></div>
         <p class="small hwarn" id="heartWarn" aria-live="polite"></p>
       </section>
+      <button class="hcard" id="toDebat" style="--c:var(--c-monde)">
+        <span class="pi" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span>
+        <h2>Un débat à la télé&nbsp;?</h2>
+        <p>Choisissez les invités : leurs positions sur chaque sujet abordé, avec la citation et la source, en un geste.</p>
+        <span class="hgo">Suivre le débat</span>
+      </button>
+      <button class="hcard" id="toClasse" style="--c:var(--c-instit)">
+        <span class="pi" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4z"/><path d="M7 9v5c0 1.7 2.2 3 5 3s5-1.3 5-3V9M21 7v6"/></svg></span>
+        <h2>En classe</h2>
+        <p>Pour les enseignants : projetez une affirmation, la classe vote à main levée, puis découvrez les positions des candidats.</p>
+        <span class="hgo">Ouvrir le mode classe</span>
+      </button>
 
     </div>
     </div>
@@ -1798,6 +1862,16 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     <div id="t2Stage"><h1 id="t-t2" class="sr">Second tour</h1></div>
   </section>
 
+  <section class="view" id="v-classe" aria-labelledby="t-classe">
+    <a class="back" href="#" data-back>‹ Retour</a>
+    <div id="clStage"><h1 id="t-classe" class="sr">En classe</h1></div>
+  </section>
+
+  <section class="view" id="v-debat" aria-labelledby="t-debat">
+    <a class="back" href="#" data-back>‹ Retour</a>
+    <div id="dbStage"><h1 id="t-debat" class="sr">Pendant un débat</h1></div>
+  </section>
+
   <section class="view method" id="v-method" aria-labelledby="t-method">
     <h1 id="t-method">Méthode et sources</h1>
     <p class="lead">Tout ce qui détermine votre résultat est expliqué ici, pour que chacun puisse le vérifier.</p>
@@ -1907,7 +1981,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
 
   <footer>
     <p>Outil indépendant et gratuit, sans affiliation politique. Les positions des candidats évoluent pendant la campagne : lisez aussi leurs programmes.</p>
-    <p class="flinks"><a href="#" data-goto="t-method">Méthode</a><a href="#" data-goto="t-error">Signaler une erreur</a><a href="#" data-goto="t-legal">Mentions légales</a><a href="#" data-goto="t-privacy">Confidentialité</a><a href="calendrier/">Calendrier</a><a href="presse/">Presse</a></p>
+    <p class="flinks"><a href="#" data-goto="t-method">Méthode</a><a href="enseignants/">Enseignants</a><a href="#" data-goto="t-error">Signaler une erreur</a><a href="#" data-goto="t-legal">Mentions légales</a><a href="#" data-goto="t-privacy">Confidentialité</a><a href="calendrier/">Calendrier</a><a href="presse/">Presse</a></p>
     <p>Toutes les positions sourcées : <a href="candidats/">par candidat</a>, <a href="sujets/">par sujet</a>, <a href="face-a-face/">en face-à-face</a>, et <a href="fil/">le fil de la campagne</a>.</p>
   </footer>
 </div>
@@ -1959,7 +2033,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
   };
   compter(location.pathname);
   // Écrans de l'application comptés comme des événements (aucune information sur les réponses ni sur les candidats consultés).
-  const VUES = { "v-themes": "questionnaire", "v-res": "resultat", "v-battle": "duel", "v-defi": "defi", "v-cands": "candidats", "v-myst": "mystere", "v-t2": "second-tour", "v-cand": "fiche-candidat", "v-qq": "qui-pense-quoi", "v-method": "methode" };
+  const VUES = { "v-themes": "questionnaire", "v-res": "resultat", "v-battle": "duel", "v-defi": "defi", "v-cands": "candidats", "v-myst": "mystere", "v-classe": "classe", "v-debat": "debat", "v-t2": "second-tour", "v-cand": "fiche-candidat", "v-qq": "qui-pense-quoi", "v-method": "methode" };
   const vuesComptees = new Set();
   if (AUD) {
     document.getElementById("privCollecte").innerHTML = "<b>Aucune donnée personnelle</b> : pas de compte, pas de cookie, pas de publicité, aucune revente de données. Une mesure d'audience anonyme (GoatCounter, sans cookie ni identifiant) compte les visites : elle reçoit l'adresse de la page sans ce qui suit le « # », son titre, le site d'où vous venez, la taille de l'écran et les écrans ouverts (questionnaire, résultat, duel…), jamais vos réponses. Elle ne compte rien si votre navigateur demande à ne pas être suivi.";
@@ -2066,7 +2140,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
   // Hors questions : bleu, bleu ciel, rouge. Pendant les questions : la couleur du thème.
   const TRI = { bleu: "var(--bleu)", ciel: "#8FB0FF", rouge: "var(--rouge)" };
   const AURA = { "v-defi": ["rouge", "ciel", "bleu"], "v-intro": ["bleu", "ciel", "rouge"], "v-themes": ["bleu", "ciel", "rouge"], "v-res": ["bleu", "ciel", "rouge"],
-    "v-cands": ["ciel", "bleu", "rouge"], "v-cand": ["bleu", "ciel", "rouge"], "v-qq": ["ciel", "bleu", "rouge"], "v-method": ["bleu", "ciel", "rouge"], "v-myst": ["ciel", "rouge", "bleu"], "v-t2": ["bleu", "ciel", "rouge"] };
+    "v-cands": ["ciel", "bleu", "rouge"], "v-cand": ["bleu", "ciel", "rouge"], "v-qq": ["ciel", "bleu", "rouge"], "v-method": ["bleu", "ciel", "rouge"], "v-myst": ["ciel", "rouge", "bleu"], "v-t2": ["bleu", "ciel", "rouge"], "v-classe": ["ciel", "bleu", "rouge"], "v-debat": ["bleu", "ciel", "rouge"] };
   const aura = ids => ids.forEach((t, i) => $("aura").style.setProperty(`--a${i + 1}`, TRI[t] || tColor(t)));
   function show(id, extra = {}, fromHistory = false) {
     if (VUES[id] && !vuesComptees.has(id)) { vuesComptees.add(id); compter("vue/" + VUES[id], VUES[id], true); }
@@ -2116,6 +2190,8 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     else if (s.v === "v-qq") renderQQ(s.qi || 0);
     else if (s.v === "v-battle") { if (!bt) newBattle(); renderBattle(); }
     else if (s.v === "v-myst") renderMyst();
+    else if (s.v === "v-classe") renderClasse();
+    else if (s.v === "v-debat") renderDebat();
     else if (s.v === "v-t2") { if (!T2_ON) s = { v: "v-intro" }; else renderT2(); }
     show(s.v, {}, true);
   }
@@ -4274,6 +4350,150 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
       $("mystHomeTxt").textContent = m.won ? `Trouvé aujourd'hui en ${m.g.length} essai${m.g.length > 1 ? "s" : ""}. Revenez demain pour le prochain.` : "Raté aujourd'hui. Revenez demain pour le prochain.";
   }
   $("toMyst").onclick = openMyst;
+  // ---------- En classe (mode projection) ----------
+  // Pour les enseignants : une affirmation en grand, vote à main levée (décompte facultatif, gardé seulement à l'écran), puis la position
+  // de chaque candidat, sources à l'appui. Rien n'est enregistré ni envoyé.
+  let cl = null, clTheme = "";
+  const clCands = q => BY_NAME.filter(c => known(c, q.id));
+  function clRows(q) {
+    let k = 0;
+    return `<ul class="qqrows clrows">${SCALE.map(s => {
+      const cs = clCands(q).filter(c => c.positions[q.id].v === s.v);
+      return `<li><span class="rl"><span class="dotbox"><span class="dot ring" style="width:${s.size}px;height:${s.size}px"></span></span><span class="rt">${s.v === 0 ? "Position nuancée" : esc(s.label)}</span></span>
+        <span class="chips">${cs.length ? cs.map(c => `<span class="pchip" style="--k:${Math.min(k++, 30)}">${avatar(c)}${esc(c.nom)}</span>`).join("") : `<span class="none">Aucun candidat</span>`}</span></li>`;
+    }).join("")}</ul>`;
+  }
+  function renderClasse() {
+    const st = $("clStage");
+    if (!cl) {
+      const base = Q.filter(q => !q.avance);
+      st.innerHTML = `<h1 id="t-classe">En classe</h1>
+        <p class="lead">Un outil de projection pour débattre des programmes. Chaque affirmation s'affiche en grand, la classe vote à main levée, puis on découvre la position de chaque candidat, sources à l'appui. Rien n'est enregistré.</p>
+        <h2 class="clh">Les affirmations</h2>
+        <div class="filter" role="group" aria-label="Thème des affirmations"><button class="chip" data-th="" aria-pressed="${!clTheme}">Tous les thèmes (${base.length})</button>${D.themes.map(t => { const n = base.filter(q => q.theme === t.id).length; return n ? `<button class="chip" data-th="${esc(t.id)}" aria-pressed="${clTheme === t.id}">${esc(t.nom)} (${n})</button>` : ""; }).join("")}</div>
+        <div class="actions"><button class="btn big" id="clGo">Commencer la séance</button><a class="btn ghost" href="enseignants/">Guide pour l'enseignant</a></div>
+        <p class="small">Au clavier : flèche droite pour avancer, Entrée pour révéler les candidats, F pour le plein écran, L pour la version facile à lire.</p>`;
+      st.querySelectorAll("[data-th]").forEach(b => b.onclick = () => { clTheme = b.dataset.th; renderClasse(); });
+      $("clGo").onclick = () => { cl = { qs: shuffle(base.filter(q => !clTheme || q.theme === clTheme)), i: 0, phase: "vote", tally: {} }; renderClasse(); window.scrollTo(0, 0); };
+      return;
+    }
+    if (cl.i >= cl.qs.length) {
+      const voted = cl.qs.filter(q => cl.tally[q.id] && (cl.tally[q.id].acc || cl.tally[q.id].pas));
+      const split = t => { const a = t.acc || 0, p = t.pas || 0; return a + p ? 1 - Math.abs(a - p) / (a + p) : 0; };
+      const ranked = voted.slice().sort((a, b) => split(cl.tally[b.id]) - split(cl.tally[a.id]));
+      st.innerHTML = `<h1 id="t-classe">Fin de la séance</h1>
+        <p class="lead">${cl.qs.length} affirmation${cl.qs.length > 1 ? "s" : ""} débattue${cl.qs.length > 1 ? "s" : ""}.</p>
+        ${ranked.length ? `<h2 class="clh">Les sujets qui ont le plus partagé la classe</h2><ol class="clsum">${ranked.map(q => { const t = cl.tally[q.id]; return `<li><b>${esc(q.texte)}</b><span class="small">D'accord : ${t.acc || 0} ; sans avis : ${t.neu || 0} ; pas d'accord : ${t.pas || 0}</span></li>`; }).join("")}</ol>` : ""}
+        <div class="actions"><button class="btn" id="clAgain">Nouvelle séance</button><a class="btn ghost" href="enseignants/">Guide pour l'enseignant</a></div>`;
+      $("clAgain").onclick = () => { cl = null; renderClasse(); };
+      return;
+    }
+    const q = cl.qs[cl.i], t = cl.tally[q.id] || (cl.tally[q.id] = {});
+    const unk = BY_NAME.length - clCands(q).length;
+    $("v-classe").style.setProperty("--tc", tColor(q.theme));
+    st.innerHTML = `<div class="clbar"><span class="count">${cl.i + 1} / ${cl.qs.length}</span><span class="tn">${tIcon(q.theme)}${esc(THEMES[q.theme].nom)}</span>
+        <span class="cltools">${q.facile ? `<button class="ctx-btn" id="clEasy" aria-pressed="${easyOn}">Facile à lire</button>` : ""}${document.fullscreenEnabled ? `<button class="ctx-btn" id="clFs">${document.fullscreenElement ? "Quitter le plein écran" : "Plein écran"}</button>` : ""}<button class="linkbtn" id="clQuit">Terminer</button></span></div>
+      <h1 class="clst" id="t-classe">${esc(easyText(q))}</h1>
+      ${cl.phase === "vote" ? `
+        <div class="cltally" role="group" aria-label="Décompte des mains levées">${[["acc", "D'accord"], ["neu", "Sans avis"], ["pas", "Pas d'accord"]].map(([k, l]) => `<button class="clt" data-k="${k}"><b>${t[k] || 0}</b><span>${l}</span></button>`).join("")}</div>
+        <p class="small cln">Facultatif : touchez une case pour compter les mains levées (clic droit ou appui long pour enlever). Le décompte reste à l'écran.</p>
+        <div class="actions"><button class="btn big" id="clReveal">Révéler les candidats</button>${cl.i ? `<button class="linkbtn" id="clPrev">Précédente</button>` : ""}</div>`
+      : `${clRows(q)}
+        ${unk ? `<p class="small">${unk} candidat${unk > 1 ? "s" : ""} sans position connue sur ce sujet.</p>` : ""}
+        <details class="clsrc"><summary>Les sources et les citations</summary><ul class="plist">${clCands(q).map(c => `<li>${posLine(c, q, true)}</li>`).join("")}</ul></details>
+        <div class="actions"><button class="btn big" id="clNext">${cl.i + 1 < cl.qs.length ? "Affirmation suivante" : "Terminer la séance"}</button><button class="linkbtn" id="clBack">Revenir au vote</button></div>`}`;
+    st.querySelectorAll(".clt").forEach(b => {
+      const k = b.dataset.k, upd = d => { t[k] = Math.max(0, (t[k] || 0) + d); b.querySelector("b").textContent = t[k]; };
+      b.onclick = () => upd(1);
+      b.oncontextmenu = e => { e.preventDefault(); upd(-1); };
+    });
+    const go = f => { f(); renderClasse(); window.scrollTo(0, 0); };
+    if ($("clReveal")) $("clReveal").onclick = () => go(() => { cl.phase = "reveal"; });
+    if ($("clPrev")) $("clPrev").onclick = () => go(() => { cl.i--; cl.phase = "reveal"; });
+    if ($("clNext")) $("clNext").onclick = () => go(() => { cl.i++; cl.phase = "vote"; });
+    if ($("clBack")) $("clBack").onclick = () => go(() => { cl.phase = "vote"; });
+    $("clQuit").onclick = () => go(() => { cl.i = cl.qs.length; });
+    if ($("clEasy")) $("clEasy").onclick = () => { easyOn = !easyOn; try { localStorage.setItem(EASY_KEY, easyOn ? "1" : "0"); } catch (e) {} renderClasse(); };
+    if ($("clFs")) $("clFs").onclick = clFull;
+  }
+  function clFull() {
+    try { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen(); } catch (e) {}
+  }
+  document.addEventListener("fullscreenchange", () => {
+    document.body.classList.toggle("clfs", !!document.fullscreenElement && $("v-classe").classList.contains("on"));
+    if ($("v-classe").classList.contains("on") && cl) renderClasse();
+  });
+  document.addEventListener("keydown", e => {
+    const tg = e.target && e.target.closest ? e.target : document.body;
+    if (!$("v-classe").classList.contains("on") || !cl || cl.i >= cl.qs.length || e.metaKey || e.ctrlKey || e.altKey || tg.closest("input, select, textarea, summary")) return;
+    const k = e.key.toLowerCase();
+    // Entrée et espace activent déjà le bouton qui a le focus : on ne les détourne que hors bouton.
+    if ((k === "enter" || k === " ") && tg.closest("button, a")) return;
+    if (k === "arrowright" || k === "enter" || k === " ") { e.preventDefault(); ($("clReveal") || $("clNext")).click(); }
+    else if (k === "arrowleft") { e.preventDefault(); if (cl.phase === "reveal") $("clBack").click(); else if ($("clPrev")) $("clPrev").click(); }
+    else if (k === "f") clFull();
+    else if (k === "l" && $("clEasy")) $("clEasy").click();
+  });
+  const openClasse = () => { renderClasse(); show("v-classe"); };
+
+  // ---------- Pendant un débat ----------
+  // Compagnon des débats et des émissions politiques : on choisit les invités, puis on retrouve en un geste, sujet par sujet,
+  // ce que disent leurs programmes et leurs votes, avec la citation et la source. Même présentation pour chacun, ordre alphabétique.
+  let dbIds = [], dbTheme = "", dbQuery = "";
+  const DB_MAX = 6;
+  const fold = s => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  function renderDebat() {
+    const st = $("dbStage");
+    const guests = BY_NAME.filter(c => dbIds.includes(c.id));
+    const picker = `<div class="dbpick" role="group" aria-label="Choisir les invités">${BY_NAME.map(c => `<button class="pchip dbc" data-id="${esc(c.id)}" aria-pressed="${dbIds.includes(c.id)}">${avatar(c)}${esc(c.nom)}</button>`).join("")}</div>`;
+    if (!guests.length) {
+      st.innerHTML = `<h1 id="t-debat">Pendant un débat</h1>
+        <p class="lead">Un débat, une émission politique, une interview ? Choisissez les invités, puis retrouvez en un geste ce que disent leurs programmes et leurs votes sur chaque sujet abordé, avec la citation et la source.</p>
+        <h2 class="clh">Qui est sur le plateau&nbsp;?</h2>
+        <p class="small">Jusqu'à ${DB_MAX} candidats.</p>${picker}`;
+    } else {
+      const qs = Q.filter(q => (!dbTheme || q.theme === dbTheme) && (!dbQuery || fold(`${q.texte} ${q.facile || ""} ${q.aide || ""} ${THEMES[q.theme].nom}`).includes(fold(dbQuery))));
+      const fil = guests.map(c => ((D.filc || {})[c.id] || []).slice(0, 2).map(x => ({ c, x }))).flat().sort((a, b) => String(b.x.date || "").localeCompare(String(a.x.date || ""))).slice(0, 6);
+      st.innerHTML = `<h1 id="t-debat">${guests.map(c => esc(c.nom)).join(", ").replace(/, ([^,]*)$/, " et $1")}</h1>
+        <details class="dbguests"><summary>Changer les invités</summary>${picker}</details>
+        <div class="dbtools"><input class="search" id="dbQ" type="search" placeholder="Sujet abordé : retraite, nucléaire, Ukraine…" value="${esc(dbQuery)}" aria-label="Chercher un sujet">
+        <div class="filter" role="group" aria-label="Thème"><button class="chip" data-th="" aria-pressed="${!dbTheme}">Tous</button>${D.themes.map(t => `<button class="chip" data-th="${esc(t.id)}" aria-pressed="${dbTheme === t.id}">${esc(t.nom)}</button>`).join("")}</div>
+</div>
+        ${fil.length ? `<details class="dbfil"><summary>Leurs dernières déclarations dans le fil de la campagne</summary><ul>${fil.map(({ c, x }) => `<li><b>${esc(c.nom)}</b> (${esc(fmtDate(x.date))}) : <a href="fil/#${esc(x.a || "")}">${esc(x.titre || "")}</a></li>`).join("")}</ul></details>` : ""}
+        <p class="small dbmeta"><span id="dbCount">${qs.length} sujet${qs.length > 1 ? "s" : ""}</span><button class="linkbtn" id="dbLink">Copier le lien de cette page</button></p>
+        ${qs.length ? qs.map(q => `<article class="dbq" style="--c:${tColor(q.theme)}"><p class="dbt"><span class="ti">${tIcon(q.theme)}</span>${esc(q.texte)}</p>
+          <ul class="dbl">${guests.map(c => `<li>${avatar(c)}<div>${posLine(c, q, true)}</div></li>`).join("")}</ul></article>`).join("") : `<p class="empty">Aucun sujet ne correspond. Essayez un autre mot, ou « Tous ».</p>`}
+        <p class="small">Positions établies d'après les programmes, déclarations et votes publics, avec leur source. Une position inconnue signifie qu'aucune source n'a été trouvée.</p>`;
+      const q$ = $("dbQ");
+      q$.oninput = () => { dbQuery = q$.value; clearTimeout(q$._t); q$._t = setTimeout(() => { const pos = q$.selectionStart; renderDebat(); const n = $("dbQ"); n.focus(); try { n.setSelectionRange(pos, pos); } catch (e) {} }, 180); };
+      st.querySelectorAll("[data-th]").forEach(b => b.onclick = () => { dbTheme = b.dataset.th; renderDebat(); });
+      $("dbLink").onclick = () => shareUrl(`${base()}#v=debat&c=${dbIds.join(",")}`, "Pendant le débat : leurs positions, sources à l'appui", "Lien copié.");
+    }
+    st.querySelectorAll(".dbc").forEach(b => b.onclick = () => {
+      const id = b.dataset.id, i = dbIds.indexOf(id);
+      if (i >= 0) dbIds.splice(i, 1);
+      else if (dbIds.length >= DB_MAX) { toast(`${DB_MAX} invités au plus.`); return; }
+      else dbIds.push(id);
+      const open = !!st.querySelector(".dbguests[open]");
+      renderDebat();
+      if (open && st.querySelector(".dbguests")) st.querySelector(".dbguests").open = true;
+    });
+  }
+  const openDebat = ids => { if (ids) dbIds = ids.filter(id => CANDS.some(c => c.id === id)).slice(0, DB_MAX); renderDebat(); show("v-debat"); };
+
+  // Lien d'une affirmation du jour (widget) : lance la version express avec cette première réponse, sans écraser un test en cours.
+  function startWithAnswer(qa) {
+    const m = /^(q\d{1,2})\.(-?[0-2])$/.exec(qa || ""), q = m && QBY[m[1]];
+    if (!q || Object.keys(state.answers).length) return false;
+    const f = state.friend; state = fresh(true); state.friend = f;
+    state.order = [q.id, ...state.order.filter(id => id !== q.id)].slice(0, Math.max(10, state.order.length));
+    state.answers[q.id] = Number(m[2]); state.idx = 1; save();
+    renderQ(true); show("v-q");
+    return true;
+  }
+
+  $("toClasse").onclick = openClasse;
+  $("toDebat").onclick = () => openDebat();
   // ---------- Second tour ----------
   // Activé par data/site.json (les deux finalistes officiels, avec la source des résultats). Ordre alphabétique, même traitement pour les deux.
   // Aperçu avant activation : uniquement en local (#v=second-tour&t2=id1,id2), jamais sur le site public.
@@ -4438,10 +4658,12 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     else if (dv === "methode") show("v-method");
     else if (dv === "soutenir" && !$("supportSec").hidden) { show("v-method"); setTimeout(() => $("t-support").scrollIntoView({ block: "start" }), 30); }
     else if (dv === "mentions" || dv === "confidentialite") { show("v-method"); setTimeout(() => $(dv === "mentions" ? "t-legal" : "t-privacy").scrollIntoView({ block: "start" }), 30); }
-    else if (dv === "express") $("express").click();
+    else if (dv === "express" && !(params.get("qa") && startWithAnswer(params.get("qa")))) $("express").click();
     else if (dv === "approfondi") $("deep").click();
     else if (dv === "duel") openBattle();
     else if (dv === "mystere") openMyst();
+    else if (dv === "classe") openClasse();
+    else if (dv === "debat") openDebat((params.get("c") || "").split(",").filter(Boolean));
     else if (dv === "second-tour" && T2_ON) openT2();
     else if (dv === "defi") setTimeout(() => {
       // Lien direct vers le défi entre proches (avote2027.fr/defi/) : on montre l'invitation, sans lancer le questionnaire d'office.

@@ -120,7 +120,7 @@ def page(*, title: str, desc: str, path: str, prefix: str, body: str, crumbs: li
 </main>
 <footer>
 <p>« A voté ! » est un outil indépendant et gratuit, sans affiliation politique. Chaque position est établie d'après une source publique (programme, déclaration, vote) ; sans source, elle est indiquée comme inconnue. <a href="{prefix}#v=methode">Méthode</a>.</p>
-<p class="flinks"><a href="{prefix}#v=mentions">Mentions légales</a><a href="{prefix}#v=confidentialite">Confidentialité</a>{f'<a href="mailto:{e(CONTACT)}?subject=' + quote("Erreur à signaler") + '">Signaler une erreur</a>' if CONTACT else '<a href="https://github.com/jleforestier1/boussole-2027/issues/new" rel="noopener" target="_blank">Signaler une erreur</a>'}<a href="{prefix}calendrier/">Calendrier</a><a href="{prefix}presse/">Presse</a>{f'<a href="{e(DON)}" rel="noopener" target="_blank">Soutenir</a>' if DON else ""}{"".join(f'<a href="{e(u)}" rel="me noopener" target="_blank">{e(n)}</a>' for n, u in RESEAUX.items())}</p>
+<p class="flinks"><a href="{prefix}#v=mentions">Mentions légales</a><a href="{prefix}#v=confidentialite">Confidentialité</a>{f'<a href="mailto:{e(CONTACT)}?subject=' + quote("Erreur à signaler") + '">Signaler une erreur</a>' if CONTACT else '<a href="https://github.com/jleforestier1/boussole-2027/issues/new" rel="noopener" target="_blank">Signaler une erreur</a>'}<a href="{prefix}calendrier/">Calendrier</a><a href="{prefix}enseignants/">Enseignants</a><a href="{prefix}presse/">Presse</a>{f'<a href="{e(DON)}" rel="noopener" target="_blank">Soutenir</a>' if DON else ""}{"".join(f'<a href="{e(u)}" rel="me noopener" target="_blank">{e(n)}</a>' for n, u in RESEAUX.items())}</p>
 </footer>
 </div>
 </body>
@@ -238,6 +238,7 @@ def presse_page(data: dict, fil: list, docs, contact: str) -> list[str]:
         ("icon-512.png", "Logo", "PNG 512 × 512"), ("og.png", "Visuel du site", "PNG 1200 × 630"),
         ("og-defi.png", "Visuel du défi entre proches", "PNG 1200 × 630"), ("og-duel.png", "Visuel du duel", "PNG 1200 × 630")])
     embed = '<iframe src="https://avote2027.fr/" title="A voté ! Quel candidat partage vos idées ?" width="100%" height="760" style="border:0;border-radius:16px" loading="lazy"></iframe>'
+    widget_embed = '<iframe src="https://avote2027.fr/widget/" title="L\'affirmation du jour – A voté !" width="100%" height="380" style="border:0;max-width:640px" loading="lazy"></iframe>'
     body = f"""<h1>Espace presse</h1>
 <p class="lead"><b>A voté !</b> est un comparateur gratuit, indépendant et sans publicité pour l'élection présidentielle de 2027. En 25 affirmations (5 minutes), ou 10 en version express, chacun découvre de quels candidats il est le plus proche. Chaque position des candidats renvoie à sa source : programme, déclaration ou vote.</p>
 <ul class="chiffres">{tuiles}</ul>
@@ -265,6 +266,11 @@ def presse_page(data: dict, fil: list, docs, contact: str) -> list[str]:
 <h2>Intégrer le questionnaire</h2>
 <p>Rédactions, associations, enseignants : le questionnaire peut être intégré gratuitement, tel quel, dans une page.</p>
 <pre class="code">{e(embed)}</pre>
+<h2>Intégrer l'affirmation du jour</h2>
+<p>Un petit encart qui change chaque jour : une affirmation du questionnaire, à laquelle on répond d'un geste avant de poursuivre le test sur le site. Sans cookie ni mesure d'audience. <a href="../widget/">Voir l'encart</a>.</p>
+<pre class="code">{e(widget_embed)}</pre>
+<h2>Enseignants</h2>
+<p>Un <a href="../enseignants/">mode classe</a> pour projeter les affirmations, faire voter la classe à main levée et découvrir les positions des candidats, avec le déroulé d'une séance.</p>
 <h2>Visuels à télécharger</h2>
 <ul>{visuels}</ul>
 <h2>Qui est derrière ?</h2>
@@ -275,6 +281,90 @@ def presse_page(data: dict, fil: list, docs, contact: str) -> list[str]:
         desc="A voté ! : comparateur gratuit, neutre et sourcé pour la présidentielle 2027. Chiffres clés, méthode, visuels et contact presse.",
         body=body, crumbs=[("A voté !", "../"), ("Espace presse", None)]), encoding="utf-8")
     return ["presse/"]
+
+
+def enseignants_page(data: dict, docs) -> list[str]:
+    """Page pour les enseignants : le mode classe et le déroulé d'une séance (EMC). Aucune donnée collectée."""
+    (docs / "enseignants").mkdir(parents=True, exist_ok=True)
+    cal = data.get("calendrier") or {}
+    insc = next((x for x in cal.get("etapes", []) if x.get("id") == "inscription"), None)
+    insc_txt = f" (jusqu'au {date_fr(insc['date'])})" if insc else ""
+    n = len([q for q in data["questions"] if not q.get("avance")])
+    body = f"""<h1>Enseignants : débattre de la présidentielle en classe</h1>
+<p class="lead">Un outil gratuit, neutre et sans compte pour parler des programmes avec vos élèves : on vote sur des idées, puis on découvre qui les défend, sources à l'appui. Aucune donnée n'est collectée.</p>
+<p><a class="btn" href="../#v=classe">Ouvrir le mode classe</a></p>
+<h2>Le mode classe</h2>
+<ul>
+<li>Une affirmation s'affiche en grand, au vidéoprojecteur ou sur le tableau numérique ({n} affirmations, ou un seul thème).</li>
+<li>La classe vote à main levée : d'accord, sans avis, pas d'accord. Vous pouvez compter les mains à l'écran ; ce décompte n'est ni enregistré ni envoyé.</li>
+<li>Un clic révèle la position de chaque candidat déclaré, avec la citation et le lien vers la source.</li>
+<li>À la fin, l'écran récapitule les sujets qui ont le plus partagé la classe.</li>
+<li>Chaque affirmation existe en version « Facile à lire », utile pour les élèves allophones ou dyslexiques.</li>
+<li>Au clavier : flèche droite pour avancer, Entrée pour révéler, F pour le plein écran, L pour la version facile à lire.</li>
+</ul>
+<h2>Une séance de 55 minutes</h2>
+<ol>
+<li><b>5 minutes : la règle du jeu.</b> On vote sur des idées, pas sur des personnes. Les noms des candidats n'apparaissent qu'après le vote.</li>
+<li><b>20 minutes : quatre ou cinq affirmations.</b> Vote à main levée, puis un élève défend le « d'accord » et un autre le « pas d'accord », avant de révéler les positions.</li>
+<li><b>15 minutes : vérifier une source.</b> Par groupes, les élèves ouvrent la source d'une position (« Les sources et les citations ») et répondent : la citation figure-t-elle sur la page ? Est-ce un programme, une déclaration ou un vote ? De quand date-t-elle ?</li>
+<li><b>10 minutes : débat.</b> Sur les sujets qui ont le plus partagé la classe, affichés à la fin de la séance.</li>
+<li><b>5 minutes : pour aller plus loin.</b> Le questionnaire complet à faire chez soi, et, pour les élèves majeurs, l'inscription sur les listes électorales{insc_txt}.</li>
+</ol>
+<h2>Objectifs</h2>
+<ul>
+<li>Distinguer un fait (une position sourcée) d'une opinion (la sienne).</li>
+<li>Vérifier une source : qui parle, quand, dans quel cadre.</li>
+<li>Comprendre le pluralisme : sur chaque sujet, des candidats différents défendent des positions différentes.</li>
+<li>Connaître le déroulement de l'élection : <a href="../calendrier/">le calendrier</a>.</li>
+</ul>
+<h2>Neutralité</h2>
+<p>Tous les candidats déclarés sont présentés selon les mêmes règles, par ordre alphabétique, sans couleur de parti. Une position n'est indiquée que si une source publique l'établit ; sinon, elle est « inconnue ». Les règles complètes sont dans la <a href="../#v=methode">méthode</a>, et chaque position peut être signalée si elle paraît inexacte.</p>
+<h2>Sans compte, sans collecte</h2>
+<p>Pas d'inscription, pas de cookie, pas de publicité. Les votes de la classe restent à l'écran et disparaissent quand on ferme la page. Après une première visite, le site fonctionne aussi sans connexion.</p>"""
+    (docs / "enseignants" / "index.html").write_text(page(
+        title="Enseignants : débattre de la présidentielle 2027 en classe – A voté !", path="enseignants/", prefix="../",
+        desc="Un mode classe gratuit et neutre : projeter des affirmations, faire voter la classe à main levée, découvrir les positions sourcées des candidats. Déroulé d'une séance d'EMC.",
+        body=body, crumbs=[("A voté !", "../"), ("Enseignants", None)]), encoding="utf-8")
+    return ["enseignants/"]
+
+
+def widget_page(data: dict, docs) -> None:
+    """Encart à intégrer (iframe) : l'affirmation du jour, la même pour tous ce jour-là. Aucun cookie, aucune mesure d'audience,
+    aucune ressource extérieure. Répondre ouvre le test sur le site avec cette première réponse."""
+    (docs / "widget").mkdir(parents=True, exist_ok=True)
+    themes = {t["id"]: t["nom"] for t in data["themes"]}
+    qs = [{"id": q["id"], "t": q["texte"], "th": themes.get(q["theme"], "")} for q in data["questions"] if not q.get("avance")]
+    js = json.dumps(qs, ensure_ascii=False).replace("</", "<\\/")
+    html_ = f"""<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L'affirmation du jour – A voté !</title><meta name="robots" content="noindex">
+<style>
+:root{{--ink:#13204A;--gr:#475079;--line:#C5CDE0;--paper:#F3F5FA}}
+*{{box-sizing:border-box}}body{{margin:0;font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:transparent}}
+.w{{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;max-width:640px}}
+.tri{{height:6px;background:linear-gradient(90deg,#1D3C9E 0 33.3%,#fff 33.3% 66.6%,#D3262E 66.6%)}}
+.in{{padding:16px 18px 14px}}.k{{display:flex;justify-content:space-between;gap:10px;color:var(--gr);font-size:.85rem;font-weight:700}}
+h1{{font-size:1.25rem;line-height:1.25;margin:10px 0 14px}}
+.o{{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}}
+.o a{{display:flex;align-items:center;justify-content:center;text-align:center;min-height:52px;padding:6px 4px;border:1px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none;font-weight:700;font-size:.82rem;line-height:1.15}}
+.o a:hover,.o a:focus-visible{{border-color:var(--ink);outline:none;background:var(--paper)}}
+.f{{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-top:12px;font-size:.8rem;color:var(--gr)}}.f a{{color:var(--ink);font-weight:700}}
+@media (max-width:460px){{.o{{grid-template-columns:1fr}}.o a{{min-height:40px;justify-content:flex-start;padding:8px 12px}}}}
+</style></head><body>
+<div class="w"><div class="tri"></div><div class="in">
+<p class="k" style="margin:0"><span>L'affirmation du jour</span><span id="th"></span></p>
+<h1 id="q"></h1>
+<div class="o" id="o" role="group" aria-label="Votre avis"></div>
+<p class="f"><span>Répondez, puis comparez-vous aux candidats. Gratuit, neutre, sans compte.</span><a href="{SITE}" target="_blank" rel="noopener">A voté !</a></p>
+</div></div>
+<script>
+(function(){{var Q={js};var d=Math.floor(Date.now()/864e5);var q=Q[((d%Q.length)+Q.length)%Q.length];
+document.getElementById("q").textContent=q.t;document.getElementById("th").textContent=q.th;
+var L=[[2,"Tout à fait d'accord"],[1,"Plutôt d'accord"],[0,"Neutre"],[-1,"Plutôt pas d'accord"],[-2,"Pas du tout d'accord"]];
+document.getElementById("o").innerHTML=L.map(function(x){{return '<a target="_blank" rel="noopener" href="{SITE}#v=express&qa='+q.id+'.'+x[0]+'">'+x[1]+'</a>'}}).join("");}})();
+</script></body></html>
+"""
+    (docs / "widget" / "index.html").write_text(html_, encoding="utf-8")
 
 
 def ics(cal: dict) -> str:
@@ -547,6 +637,8 @@ def generate(data: dict, docs, fil: list = ()) -> list[str]:
     paths += fil_page(list(fil), cands, themes, docs, data.get("retraits", []))
     paths += presse_page(data, list(fil), docs, data.get("contact") or "")
     paths += calendrier_page(data.get("calendrier") or {}, docs)
+    paths += enseignants_page(data, docs)
+    widget_page(data, docs)
 
     # Page d'erreur (adresse inexistante) : liens absolus, car GitHub Pages la sert à n'importe quelle profondeur. Hors sitemap.
     nb = len(cands)
