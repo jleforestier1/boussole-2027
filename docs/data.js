@@ -4,6 +4,11 @@ window.QUIZ_DATA = {
  "journal": [
   {
    "date": "2026-12-08",
+   "texte": "Trois positions revérifiées sur des sources plus récentes ou plus précises : Fabien Roussel sur le soutien militaire à l'Ukraine (de « plutôt pas d'accord » à « plutôt d'accord », d'après sa déclaration du 17 novembre 2026), Marine Le Pen sur l'impôt sur les grandes fortunes (de « neutre » à « plutôt d'accord », impôt sur la fortune financière) et sur le budget de la défense (inchangée, désormais appuyée sur son vote de l'actualisation de la programmation militaire, juillet 2026).",
+   "h": "41493cc58cd472f445578284ff641bd01ee75735dc0ae60ddad2ff2cb63e9de2"
+  },
+  {
+   "date": "2026-12-08",
    "texte": "174 citations exactes ajoutées aux positions des principaux candidats, chacune vérifiée mot pour mot sur sa source : Marine Tondelier (18), David Lisnard (17), Bruno Retailleau (16), Marine Le Pen (13), Jean-Luc Mélenchon (15), Éric Zemmour (14), Édouard Philippe (14), Nicolas Dupont-Aignan (13), Raphaël Glucksmann (13), Fabien Roussel (11), Nathalie Arthaud (9), Gabriel Attal (9), Xavier Bertrand (6), Dominique de Villepin (6). 361 positions sur 601 portent désormais la citation du candidat ou de son programme.",
    "h": "c9b7cad8b4c714444ec64d7b3bdcfb4732d3e32e26c4bf10acf6a3660156a787"
   },
@@ -133,7 +138,7 @@ window.QUIZ_DATA = {
    "h": "95312576474d9ec290a9ec1ec83c690c2b19c100d970d9f22872f1d939b45e88"
   }
  ],
- "empreinte": "c2c681fa6b9c199debf9ce0840ea7b1228bae5786fd7559198512ffe4e8c057d",
+ "empreinte": "396eccc07198e52d0e4b53bb2425f7498f31c218be91477190a598820004bf83",
  "themes": [
   {
    "id": "eco",
@@ -6121,10 +6126,11 @@ window.QUIZ_DATA = {
      "cite": "La candidate du Rassemblement national (RN) avait estimé début novembre que la France était \"dans une situation trop fragile pour imposer (...) de manière autoritaire, une augmentation du SMIC de 10%\", comme le demande la CGT, ce qui reviendrait à \"entrer dans l'URSS\"."
     },
     "q3": {
-     "v": 0,
-     "note": "Propose un impôt sur la fortune financière remplaçant l'IFI ; le groupe RN a voté contre la taxe Zucman en octobre 2025.",
+     "v": 1,
+     "note": "Propose un impôt sur la fortune financière (IFF), au barème de l'IFI et de l'ancien ISF, qui taxerait le patrimoine financier des plus riches à la place de l'immobilier ; le groupe RN a voté contre la taxe Zucman en octobre 2025.",
      "src": "https://www.publicsenat.fr/actualites/economie/limpot-sur-la-fortune-financiere-propose-par-le-rn-une-mesure-pour-faire-plaisir-aux-proprietaires",
-     "date": "2025-09"
+     "date": "2025-09",
+     "cite": "Déjà formulée par Marine Le Pen en 2022, l'idée d'un impôt sur la fortune qui taxerait avant tout les actifs financiers, est ramenée sur la table par le RN."
     },
     "q4": {
      "v": 1,
@@ -6232,9 +6238,10 @@ window.QUIZ_DATA = {
     },
     "q20": {
      "v": 1,
-     "note": "Qualifie la hausse du budget de la défense de l'une des « rares politiques » à mettre à l'actif d'Emmanuel Macron.",
-     "src": "https://lcp.fr/index%2ephp/actualites/vote-sur-la-defense-nationale-a-l-assemblee-ce-qu-il-faut-retenir-du-debat-en-6-points",
-     "date": "2025-12"
+     "note": "A voté pour l'actualisation de la loi de programmation militaire 2024-2030, qui ajoute 36 milliards d'euros aux crédits des armées d'ici 2030 (texte définitif, 1er juillet 2026, scrutin n° 7905) ; critique en revanche la « fédéralisation » de la défense européenne.",
+     "src": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7905",
+     "date": "2026-07",
+     "cite": "sur l'ensemble du projet de loi actualisant la programmation militaire pour les années 2024 à 2030 et portant diverses dispositions intéressant la défense (texte de la commission mixte paritaire)"
     },
     "q21": {
      "v": 2,
@@ -10293,10 +10300,11 @@ window.QUIZ_DATA = {
      "cite": "Il propose donc que la France sorte de l'OTAN, dont elle avait de nouveau rejoint le commandement militaire en 2009."
     },
     "q19": {
-     "v": -1,
-     "note": "A voté contre l'accord de sécurité franco-ukrainien (12/03/2024) ; en 2026, appelle à un accord rapide et refuse l'envoi de militaires.",
-     "src": "https://www.assemblee-nationale.fr/dyn/16/scrutins/3461",
-     "date": "2024-03"
+     "v": 1,
+     "note": "Sur LCI (17 nov. 2026) : soutient l'Ukraine « y compris avec des armes », mais refuse l'engagement militaire direct de la France, l'envoi de soldats et les armes de frappe en profondeur sur le sol russe. Avait voté contre l'accord de sécurité franco-ukrainien en mars 2024.",
+     "src": "https://www.lefigaro.fr/politique/un-cran-de-plus-dans-l-escalade-militaire-fabien-roussel-s-insurge-contre-la-presence-de-militaires-francais-en-ukraine-20261117",
+     "date": "2026-11",
+     "cite": "Dans ce cadre, nous soutenons l’Ukraine y compris avec des armes pour organiser la résistance."
     },
     "q20": {
      "v": -2,
