@@ -3,6 +3,11 @@ window.QUIZ_DATA = {
  "maj": "2026-12-08",
  "journal": [
   {
+   "date": "2026-12-08",
+   "texte": "Juan Branco : 1 position complétée (service militaire), avec citation exacte et source.",
+   "h": "69a2535bcb93b3de25a9e5350bdc39fad5ffadbd6b1a3e4e346128ae3bf0ad1e"
+  },
+  {
    "date": "2026-12-07",
    "texte": "Dons : passage de Liberapay à Ko-fi, qui permet un don ponctuel sans abonnement. Mêmes engagements : pas de dons des partis ni des candidats, montants publiés chaque mois.",
    "h": "63b5bede3f9c654de1b882f94a15ebe2bf0a290371064148f5d2b426ea3acc88"
@@ -118,7 +123,7 @@ window.QUIZ_DATA = {
    "h": "95312576474d9ec290a9ec1ec83c690c2b19c100d970d9f22872f1d939b45e88"
   }
  ],
- "empreinte": "327af22ceb60221a94d070f47dc908c04388225a7d73a5365422f23102237026",
+ "empreinte": "b46ecffc98eb3d147f6fc4a07b45854582bd31cc24c68e6657132b76bffcecf9",
  "themes": [
   {
    "id": "eco",
@@ -2811,10 +2816,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q36": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Le programme prévoit un référendum sur un service militaire obligatoire pour tous, avec options civile et militaire.",
+     "src": "https://ruches.org/le-projet",
+     "date": "2026-12",
+     "cite": "Référendum proposant un service militaire obligatoire pour tous, avec options civile et militaire"
     },
     "q37": {
      "v": null,
