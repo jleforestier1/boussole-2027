@@ -546,6 +546,20 @@ def generate(data: dict, docs, fil: list = ()) -> list[str]:
     paths += presse_page(data, list(fil), docs, data.get("contact") or "")
     paths += calendrier_page(data.get("calendrier") or {}, docs)
 
+    # Page d'erreur (adresse inexistante) : liens absolus, car GitHub Pages la sert à n'importe quelle profondeur. Hors sitemap.
+    nb = len(cands)
+    body404 = f"""<h1>Cette page n'existe pas</h1>
+<p class="lead">L'adresse est peut-être incomplète, ou la page a été déplacée. Tout le reste est là :</p>
+<ul>
+<li><a href="/">Faire le test</a> : 25 affirmations, 5 minutes, pour voir de quels candidats vous êtes le plus proche.</li>
+<li><a href="/candidats/">Les {nb} candidats</a> et leurs positions sourcées.</li>
+<li><a href="/fil/">Le fil de la campagne</a>, mis à jour matin et soir.</li>
+<li><a href="/calendrier/">Le calendrier</a> de l'élection.</li>
+</ul>"""
+    html404 = page(title="Page introuvable – A voté !", path="404.html", prefix="/", desc="Cette page n'existe pas.",
+                   body=body404, crumbs=[("A voté !", "/"), ("Page introuvable", None)])
+    (docs / "404.html").write_text(html404.replace('<link rel="canonical"', '<meta name="robots" content="noindex">\n<link rel="canonical"', 1), encoding="utf-8")
+
     today = date.today().isoformat()
     (docs / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
         "".join(f"  <url><loc>{SITE}{p}</loc><lastmod>{today}</lastmod></url>\n" for p in paths) + "</urlset>\n", encoding="utf-8")
