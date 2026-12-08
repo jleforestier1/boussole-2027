@@ -248,7 +248,7 @@ def presse_page(data: dict, fil: list, docs, contact: str) -> list[str]:
 <ul>
 <li><b>Tout est sourcé</b> : programme officiel, déclaration ou vote, et, pour les positions les plus récentes, la citation exacte. Sans source vérifiable, la position reste « inconnue », jamais déduite de l'étiquette politique.</li>
 <li><b>Strictement neutre</b> : les mêmes règles pour tous les candidats, publiées dans la <a href="../#v=methode">méthode</a> ; ordre alphabétique, photos en noir et blanc, couleurs réservées aux thèmes, réponses présentées de façon symétrique.</li>
-<li><b>Vivant</b> : mis à jour deux fois par jour, avec un <a href="../fil/">fil de la campagne</a> quotidien et un journal public de chaque modification, chaîné et vérifiable.</li>
+<li><b>Vivant</b> : un <a href="../fil/">fil de la campagne</a> mis à jour matin et soir, relié au questionnaire. Chaque proposition sourcée met à jour la position du candidat, et le résultat de chacun signale ce qui a changé depuis sa dernière visite. Un journal public, chaîné et vérifiable, garde la trace de chaque modification.</li>
 <li><b>Ludique</b> : un duel « qui est d'accord avec quoi ? » avec un niveau difficile qui oppose des candidats proches, et un défi entre amis où l'on devine les réponses des autres.</li>
 <li><b>Respectueux</b> : pas de compte, pas de cookie, pas de traceur ; les réponses restent dans le navigateur.</li>
 <li><b>Transparent</b> : le code et toutes les données sont publics sur <a href="https://github.com/jleforestier1/boussole-2027" rel="noopener" target="_blank">GitHub</a>.</li>

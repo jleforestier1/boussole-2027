@@ -14,6 +14,10 @@ avec le décompte des positions connues des candidats et le lien vers la page du
 fois par jour, à partir de HEURE_QUOTIDIEN (UTC) ; la date du dernier envoi est notée dans
 data/social-quotidien.json.
 
+La semaine de la campagne : chaque dimanche soir (passage de 19 h 35 UTC), un message résume les faits du fil
+des 7 derniers jours par type (programmes, propositions, candidatures, ralliements, retraits, calendrier), sans nom
+de candidat, avec le lien vers le fil. Une seule fois par semaine (date notée dans data/social-quotidien.json).
+
 Identifiants (secrets GitHub, jamais dans le dépôt) :
   BLUESKY_HANDLE, BLUESKY_APP_PASSWORD      → compte Bluesky (mot de passe d'application)
   MASTODON_INSTANCE, MASTODON_TOKEN          → ex. https://mastodon.social et un jeton « write:statuses »
@@ -21,6 +25,7 @@ Sans identifiants pour un réseau, ce réseau est ignoré.
 
 Usage : python3 tools/social.py            # publie
         python3 tools/social.py --essai    # affiche les messages sans rien publier ni modifier
+        python3 tools/social.py --essai --hebdo   # idem, en forçant le résumé de la semaine
 """
 import json
 import os
@@ -108,6 +113,33 @@ def quotidien(jour: date) -> dict | None:
             "masto": f"{corps}\n{lien}\n#{TAG}"}
 
 
+TYPES_HEBDO = [("programme", "programme publié", "programmes publiés"), ("proposition", "proposition", "propositions"),
+               ("candidature", "candidature", "candidatures"), ("ralliement", "ralliement", "ralliements"),
+               ("retrait", "retrait", "retraits"), ("calendrier", "date officielle", "dates officielles")]
+MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
+
+
+def hebdo(jour: date, fil: list) -> dict | None:
+    """Résumé des 7 derniers jours du fil (jour inclus) : décompte par type, sans nom de candidat."""
+    debut = jour - timedelta(days=6)
+    sem = [it for it in fil if debut.isoformat() <= it["date"] <= jour.isoformat()]
+    if not sem:
+        return None
+    n = {t: sum(1 for it in sem if it["type"] == t) for t, _, _ in TYPES_HEBDO}
+    parts = [f"{n[t]} {un if n[t] == 1 else plusieurs}" for t, un, plusieurs in TYPES_HEBDO if n[t]]
+    detail = ", ".join(parts[:-1]) + (" et " if len(parts) > 1 else "") + parts[-1]
+    qui = len({c for it in sem for c in it.get("candidats", [])})
+    per = f"du {debut.day}{' ' + MOIS[debut.month - 1] if debut.month != jour.month else ''} au {jour.day} {MOIS[jour.month - 1]}"
+    corps = (f"La semaine de la campagne, {per} : {len(sem)} fait{'s' if len(sem) > 1 else ''} au fil"
+             + (f", {qui} candidat{'s' if qui > 1 else ''} concerné{'s' if qui > 1 else ''}" if qui else "") + f".\n{detail[0].upper() + detail[1:]}.\n"
+             "Les mots des candidats et les sources, sans sondages ni commentaires.")
+    lien = f"{SITE}fil/"
+    fin = f"\n#{TAG}"
+    return {"cle": f"hebdo|{jour.isoformat()}", "lien": lien, "titre": "La semaine de la campagne – A voté !",
+            "desc": "Tous les faits de la présidentielle 2027, jour après jour, avec les sources.",
+            "bsky": couper(corps, 300 - len(fin)) + fin, "masto": f"{corps}\n{lien}{fin}"}
+
+
 def http(url: str, data: dict | bytes | None = None, headers: dict | None = None, ctype: str = "application/json") -> dict:
     body = data if isinstance(data, (bytes, type(None))) else json.dumps(data).encode()
     req = urllib.request.Request(url, data=body, headers={"Content-Type": ctype, "User-Agent": "avote2027-fil", **(headers or {})})
@@ -171,10 +203,13 @@ def main() -> int:
     etat = json.loads(QUOTIDIEN.read_text(encoding="utf-8")) if QUOTIDIEN.exists() else {}
     jour = now.date()
     q = quotidien(jour) if (etat.get("dernier") != jour.isoformat() and now.hour >= HEURE_QUOTIDIEN) or essai else None
-    if not nouveaux and not anciens and not q:
+    h = hebdo(jour, fil) if (jour.weekday() == 6 and now.hour >= 17 and etat.get("hebdo") != jour.isoformat()) or "--hebdo" in sys.argv else None
+    if not nouveaux and not anciens and not q and not h:
         print("Rien de nouveau à publier.")
         return 0
     if essai:
+        if h:
+            print("— La semaine de la campagne, Bluesky —\n" + h["bsky"] + f"\n[carte : {h['lien']}]  ({len(h['bsky'])} car.)\n— Mastodon —\n" + h["masto"] + "\n")
         if q:
             print("— Affirmation du jour, Bluesky —\n" + q["bsky"] + f"\n[carte : {q['lien']}]  ({len(q['bsky'])} car.)\n— Mastodon —\n" + q["masto"] + "\n")
         for it in nouveaux:
@@ -210,7 +245,20 @@ def main() -> int:
             except Exception as e:  # noqa: BLE001
                 print(f"{nom} : échec de l'affirmation du jour ({e})")
         if ok:
-            QUOTIDIEN.write_text(json.dumps({"dernier": jour.isoformat()}, ensure_ascii=False) + "\n", encoding="utf-8")
+            etat["dernier"] = jour.isoformat()
+            QUOTIDIEN.write_text(json.dumps(etat, ensure_ascii=False) + "\n", encoding="utf-8")
+    if h:
+        ok = False
+        for nom, r in reseaux:
+            try:
+                r.poster(h["bsky"], h["lien"], h["titre"], h["desc"]) if nom == "Bluesky" else r.poster(h["masto"], h["cle"])
+                print(f"{nom} : semaine de la campagne publiée")
+                ok = True
+            except Exception as e:  # noqa: BLE001
+                print(f"{nom} : échec de la semaine de la campagne ({e})")
+        if ok:
+            etat["hebdo"] = jour.isoformat()
+            QUOTIDIEN.write_text(json.dumps(etat, ensure_ascii=False) + "\n", encoding="utf-8")
     return 0
 
 

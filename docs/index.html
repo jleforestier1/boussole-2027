@@ -1399,6 +1399,9 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
 @media (prefers-reduced-motion: reduce) { #heroDefi.want { animation: none; } }
 .urn.duelanim::after { display: none; }
 .urn.duelanim { cursor: pointer; }
+.fhstat { margin: -4px 0 12px; font-size: .92rem; color: var(--graphite); }
+.fhstat b { font-family: var(--display); color: var(--ink); font-size: 1.05rem; }
+.filhome { margin-top: 24px; }
 </style>
 </head>
 <body>
@@ -1467,6 +1470,12 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
 
     </div>
     </div>
+    <section class="filhome" id="filHome" hidden aria-labelledby="filT">
+      <div class="fhh"><h2 id="filT">Le fil de la campagne</h2><a class="btn sm ghost" href="fil/">Tout le fil</a></div>
+      <p class="small">Les faits du jour, avec les mots des candidats et la source. Pas de sondages, pas de commentaires. Chaque proposition sourcée met à jour la position du candidat, et votre résultat vous signale ce qui a changé.</p>
+      <p class="fhstat" id="filStat" hidden></p>
+      <ol class="fhl" id="filList"></ol>
+    </section>
     <div class="playrow">
     <button class="dfband" id="toDefi">
       <span class="dfmini" aria-hidden="true"><span class="dfp">?</span><span class="dfx">VS</span><span class="dfp them">!</span></span>
@@ -1480,11 +1489,6 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
         <span class="hgo">Jouer</span>
       </button>
     </div>
-    <section class="filhome" id="filHome" hidden aria-labelledby="filT">
-      <div class="fhh"><h2 id="filT">Le fil de la campagne</h2><a class="btn sm ghost" href="fil/">Tout le fil</a></div>
-      <p class="small">Les faits du jour, avec les mots des candidats et la source. Pas de sondages, pas de commentaires.</p>
-      <ol class="fhl" id="filList"></ol>
-    </section>
     <button class="faces" id="facesBtn"><span class="stack" id="faceStack" aria-hidden="true"></span><span class="ft"><b id="facesTitle">Tous les candidats déclarés</b><span>Leurs positions sur chaque sujet, avec la source, et un face-à-face entre deux d'entre eux.</span></span></button>
     <ul class="promises">
       <li style="--c:var(--c-monde)"><span class="pi"><svg class="ico" viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M7 7l-3 7a3 3 0 0 0 6 0zM17 7l-3 7a3 3 0 0 0 6 0z"/></svg></span><b>Indépendant</b><span>Aucun lien avec un parti ou un candidat. Tous sont traités selon les mêmes règles, publiées dans la méthode.</span></li>
@@ -2022,6 +2026,13 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
       return `<li><a href="fil/#f-${esc(it.date)}-${k}"><span class="fm"><span class="ft">${esc(LAB[it.type] || "")}</span>${d} ${MO[m - 1]}</span><b>${esc(it.titre)}</b>${who.length ? `<span class="fw">${who.map(c => avatar(c)).join("")}</span>` : ""}</a></li>`;
     }).join("");
     $("filHome").hidden = false;
+    // Activité des 7 derniers jours : nombre de faits et de candidats concernés.
+    const lim = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
+    const sem = fil.filter(it => it.date >= lim), qui = new Set(sem.flatMap(it => it.candidats || []));
+    if (sem.length) {
+      $("filStat").innerHTML = `<b>${sem.length}</b> fait${sem.length > 1 ? "s" : ""} ces 7 derniers jours${qui.size ? `, <b>${qui.size}</b> candidat${qui.size > 1 ? "s" : ""} concerné${qui.size > 1 ? "s" : ""}` : ""}. Mis à jour matin et soir.`;
+      $("filStat").hidden = false;
+    }
   })();
   $("facesTitle").textContent = `Les ${CANDS.length} candidats déclarés`;
   const saved = load();
