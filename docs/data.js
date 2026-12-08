@@ -1,6 +1,6 @@
 // Fichier généré par build.py — ne pas modifier à la main.
 window.QUIZ_DATA = {
- "maj": "2026-12-08",
+ "maj": "2026-12-09",
  "journal": [
   {
    "date": "2026-12-08",

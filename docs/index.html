@@ -1407,35 +1407,58 @@ dialog.intro { border: 1px solid var(--line); border-radius: 20px; padding: 0; w
   .t2c { padding: 14px 8px; }
   .t2c b { font-size: 1.05rem; }
 }
-/* En classe : lisible au fond de la salle ; aucune couleur pour « d'accord » ou « pas d'accord ». */
-#v-classe { max-width: 76rem; }
-.clh { font-size: 1.15rem; margin: 26px 0 10px; }
-.clbar { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin: 6px 0 14px; }
+/* Le grand quiz (mode classe) : lisible au fond de la salle ; aucune couleur pour une réponse « politique » (bonne réponse : coche et contour). */
+#v-classe { max-width: 76rem; position: relative; }
+.clh { font-size: 1.15rem; margin: 22px 0 10px; }
+.cgset { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 32px; }
+.cgnames { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+.cgnames .search { width: 100%; }
+.cgchk { display: flex; gap: 8px; align-items: center; margin-top: 12px; font-weight: 700; }
+.cgboard { display: flex; flex-wrap: wrap; gap: 10px; margin: 4px 0 16px; }
+.cgboard span { display: inline-flex; align-items: center; gap: 10px; background: var(--sheet); border: var(--bw) solid var(--line); border-radius: 999px; padding: 6px 8px 6px 16px; font-size: 1.05rem; }
+.cgboard i { font-style: normal; font-family: var(--display); font-weight: 700; background: var(--ink); color: var(--paper); border-radius: 999px; min-width: 2.2rem; text-align: center; padding: 2px 10px; font-variant-numeric: tabular-nums; }
+.clbar { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin: 6px 0 10px; }
 .clbar .count { font-weight: 700; color: var(--graphite); font-variant-numeric: tabular-nums; }
-.clbar .tn { display: inline-flex; gap: 8px; align-items: center; font-weight: 700; }
-.clbar .tn .ico { color: var(--tc); }
+.cground { font-family: var(--display); font-weight: 700; font-size: 1.15rem; }
 .cltools { margin-left: auto; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
-.clst { font-family: var(--display); font-weight: 700; font-size: clamp(1.8rem, 4.6vw, 3.8rem); line-height: 1.1; letter-spacing: -0.025em; margin: 8px 0 26px; max-width: none; }
-.cltally { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-.clt { background: var(--sheet); border: var(--bw) solid var(--line); border-radius: 18px; padding: 18px 8px; display: flex; flex-direction: column; align-items: center; gap: 6px; cursor: pointer; user-select: none; -webkit-user-select: none; }
-.clt b { font-family: var(--display); font-size: clamp(2.2rem, 6vw, 4rem); line-height: 1; font-variant-numeric: tabular-nums; }
-.clt span { font-weight: 700; }
-.cln { margin-top: 10px; }
-.clrows { background: var(--sheet); border-radius: 18px; border: var(--bw) solid var(--line); overflow: hidden; --tc: var(--chip); }
-.clrows > li:first-child { border-top: 0; }
-.clrows .rl { font-size: 1.05rem; }
-.clrows .pchip { font-size: 1rem; padding: 4px 14px 4px 4px; }
-.clrows .pchip .avatar { width: 34px; height: 34px; }
-@media (min-width: 900px) { .clrows > li { grid-template-columns: 13rem 1fr; } }
-.clsrc { margin-top: 16px; }
-.clsrc summary, .dbguests summary, .dbfil summary { cursor: pointer; font-weight: 700; }
-.clsrc .plist { --c: var(--ink); margin-top: 10px; }
-.clsum { padding-left: 1.2rem; display: grid; gap: 10px; }
-.clsum li span { display: block; }
+.cghint { margin: 0 0 6px; }
+.clst { font-family: var(--display); font-weight: 700; font-size: clamp(1.7rem, 4.2vw, 3.4rem); line-height: 1.12; letter-spacing: -0.025em; margin: 8px 0 22px; max-width: none; }
+.cgquote { font-size: clamp(1.4rem, 3.3vw, 2.6rem); font-style: italic; }
+.cgctx { display: flex; gap: 8px; align-items: center; color: var(--graphite); font-weight: 700; margin: 0; max-width: none; }
+.cgctx .ico { color: var(--tc); flex: none; }
+.cgwho { display: flex; align-items: center; gap: 16px; margin: 6px 0 4px; }
+.cgwho b { display: block; font-family: var(--display); font-size: clamp(1.4rem, 3vw, 2.2rem); }
+.cgwho span { color: var(--graphite); }
+.cgtime { height: 8px; border-radius: 999px; background: var(--chip); overflow: hidden; margin: 0 0 16px; }
+.cgtime i { display: block; height: 100%; width: 100%; background: var(--ink); transition: width .1s linear; }
+.cgtime.end { outline: 2px solid var(--ink); }
+.cgopts { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.cgopts li { display: flex; align-items: center; gap: 14px; background: var(--sheet); border: 2px solid var(--line); border-radius: 18px; padding: 14px 16px; font-size: clamp(1.05rem, 2.2vw, 1.6rem); font-weight: 700; min-height: 4.2rem; }
+.cgopts .cgl { flex: none; width: 2.4rem; height: 2.4rem; border-radius: 12px; display: grid; place-items: center; background: var(--ink); color: var(--paper); font-family: var(--display); }
+.cgopts .cgo { display: flex; align-items: center; gap: 12px; flex: 1; min-width: 0; }
+.cgopts .cgo .avatar { width: 46px; height: 46px; flex: none; }
+.cgopts.shown li.no { opacity: .38; }
+.cgopts.shown li.ok { border-color: var(--ink); border-width: 4px; box-shadow: var(--hard); }
+.cgok { font-size: 1.6rem; font-weight: 800; }
+.cgres { margin: 18px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+.cgq { margin: 0; font-weight: 700; }
+.cgteams { display: flex; flex-wrap: wrap; gap: 8px; }
+.cgteams .chip { font-size: 1rem; padding: 8px 16px; }
+.cgmemo { margin: 18px 0 0; background: var(--sheet); border: var(--bw) solid var(--line); border-left: 6px solid var(--tc, var(--ink)); border-radius: 16px; padding: 14px 18px; }
+.cgmemo h2 { font-size: 1.1rem; margin: 0 0 6px; }
+.cgmemo p { margin: 6px 0; max-width: none; font-size: 1.05rem; }
+.cgmemo .small { font-size: .9rem; }
+.cgpod { list-style: none; padding: 0; margin: 16px 0; display: grid; gap: 10px; max-width: 34rem; }
+.cgpod li { display: flex; justify-content: space-between; align-items: center; background: var(--sheet); border: 2px solid var(--line); border-radius: 16px; padding: 14px 18px; font-size: 1.2rem; }
+.cgpod li.win { border-color: var(--ink); border-width: 4px; box-shadow: var(--hard); }
+.cglearn { display: grid; gap: 8px; padding-left: 1.3rem; }
+#v-classe .confetti { position: fixed; inset: 0; pointer-events: none; }
 body.clfs header.top, body.clfs footer, body.clfs #v-classe .back, body.clfs #aura { display: none !important; }
 body.clfs #v-classe { max-width: none; padding: 3vh 4vw; }
-body.clfs .clst { font-size: clamp(2.2rem, 5.2vw, 4.6rem); }
+@media (max-width: 720px) { .cgset { grid-template-columns: 1fr; } .cgopts { grid-template-columns: 1fr; } .cgwho .avatar.xl { width: 72px; height: 72px; } }
+@media print { header.top, footer, #aura, #v-classe .back, #v-classe .actions, #v-classe .confetti { display: none !important; } #v-classe { max-width: none; } }
 /* Pendant un débat */
+.dbguests summary, .dbfil summary { cursor: pointer; font-weight: 700; }
 #v-debat { max-width: 62rem; }
 .dbpick { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; }
 .dbpick .pchip { cursor: pointer; border: 2px solid transparent; }
@@ -1660,9 +1683,9 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
       </button>
       <button class="hcard" id="toClasse" style="--c:var(--c-instit)">
         <span class="pi" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4z"/><path d="M7 9v5c0 1.7 2.2 3 5 3s5-1.3 5-3V9M21 7v6"/></svg></span>
-        <h2>En classe</h2>
-        <p>Pour les enseignants : projetez une affirmation, la classe vote à main levée, puis découvrez les positions des candidats.</p>
-        <span class="hgo">Ouvrir le mode classe</span>
+        <h2>Le grand quiz, en classe</h2>
+        <p>Pour les enseignants : un jeu par équipes au vidéoprojecteur. Les règles de l'élection, « Qui a dit ça ? », « Pour ou contre ? », et ce qu'il faut retenir, source à l'appui.</p>
+        <span class="hgo">Lancer une partie</span>
       </button>
 
     </div>
@@ -4350,89 +4373,193 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
       $("mystHomeTxt").textContent = m.won ? `Trouvé aujourd'hui en ${m.g.length} essai${m.g.length > 1 ? "s" : ""}. Revenez demain pour le prochain.` : "Raté aujourd'hui. Revenez demain pour le prochain.";
   }
   $("toMyst").onclick = openMyst;
-  // ---------- En classe (mode projection) ----------
-  // Pour les enseignants : une affirmation en grand, vote à main levée (décompte facultatif, gardé seulement à l'écran), puis la position
-  // de chaque candidat, sources à l'appui. Rien n'est enregistré ni envoyé.
-  let cl = null, clTheme = "";
-  const clCands = q => BY_NAME.filter(c => known(c, q.id));
-  function clRows(q) {
-    let k = 0;
-    return `<ul class="qqrows clrows">${SCALE.map(s => {
-      const cs = clCands(q).filter(c => c.positions[q.id].v === s.v);
-      return `<li><span class="rl"><span class="dotbox"><span class="dot ring" style="width:${s.size}px;height:${s.size}px"></span></span><span class="rt">${s.v === 0 ? "Position nuancée" : esc(s.label)}</span></span>
-        <span class="chips">${cs.length ? cs.map(c => `<span class="pchip" style="--k:${Math.min(k++, 30)}">${avatar(c)}${esc(c.nom)}</span>`).join("") : `<span class="none">Aucun candidat</span>`}</span></li>`;
-    }).join("")}</ul>`;
+  // ---------- En classe : le grand quiz de la présidentielle ----------
+  // Jeu par équipes pour la classe (vidéoprojecteur). Trois manches : les règles de l'élection, « Qui a dit ça ? », « Pour ou contre ? ».
+  // Chaque réponse est suivie d'un « À retenir » sourcé. Les scores restent à l'écran : rien n'est enregistré ni envoyé.
+  // Neutralité : candidats tirés au hasard, chacun au plus une fois par manche ; leurres choisis parmi ceux qui pensent autrement.
+  const CAL_INSC = ((D.calendrier && D.calendrier.etapes) || []).find(x => x.id === "inscription");
+  const SRC_CONST = "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur";
+  const SRC_CAL = "calendrier/";
+  const REGLES = [
+    { q: "Pour combien de temps le président de la République est-il élu ?", o: ["4 ans", "5 ans", "6 ans", "7 ans"], a: 1,
+      r: "5 ans : c'est le quinquennat, appliqué depuis l'élection de 2002. Le mandat durait 7 ans auparavant.", s: SRC_CONST, sl: "Constitution, article 6" },
+    { q: "Combien de mandats de suite un président peut-il faire au maximum ?", o: ["Un seul", "Deux", "Trois", "Autant qu'il veut"], a: 1,
+      r: "Deux mandats consécutifs au plus, depuis la révision de la Constitution de 2008.", s: SRC_CONST, sl: "Constitution, article 6" },
+    { q: "Pour être élu dès le premier tour, un candidat doit obtenir…", o: ["Le plus de voix", "Plus d'un tiers des voix", "Plus de la moitié des suffrages exprimés", "500 parrainages"], a: 2,
+      r: "La majorité absolue des suffrages exprimés : plus de la moitié des voix, sans compter les votes blancs et nuls. Cela n'est jamais arrivé sous la Ve République.", s: SRC_CONST, sl: "Constitution, article 7" },
+    { q: "Combien de candidats participent au second tour ?", o: ["Deux", "Trois", "Quatre", "Tous ceux qui dépassent 10 %"], a: 0,
+      r: "Seuls les deux candidats arrivés en tête au premier tour peuvent se présenter au second, après d'éventuels retraits.", s: SRC_CONST, sl: "Constitution, article 7" },
+    { q: "Combien de temps sépare les deux tours ?", o: ["Trois jours", "Une semaine", "Deux semaines", "Un mois"], a: 2,
+      r: "Le second tour a lieu le quatorzième jour après le premier, donc deux semaines plus tard, un dimanche.", s: SRC_CONST, sl: "Constitution, article 7" },
+    { q: "Qui proclame officiellement les résultats de l'élection ?", o: ["Le ministère de l'Intérieur", "Le Conseil constitutionnel", "Le Premier ministre", "L'Assemblée nationale"], a: 1,
+      r: "Le soir du vote, le ministère de l'Intérieur publie des résultats provisoires. Le Conseil constitutionnel examine les réclamations et proclame les résultats officiels.", s: SRC_CONST, sl: "Constitution, article 58" },
+    { q: "Combien de signatures d'élus (les « parrainages ») faut-il pour être candidat ?", o: ["50", "100", "500", "10 000"], a: 2,
+      r: "Au moins 500 signatures d'élus (maires, parlementaires, conseillers départementaux ou régionaux…), transmises au Conseil constitutionnel.", s: SRC_CAL, sl: "Calendrier de l'élection" },
+    { q: "À partir de quel âge peut-on voter ?", o: ["16 ans", "18 ans", "21 ans", "25 ans"], a: 1,
+      r: "Il faut avoir au moins 18 ans la veille du jour de l'élection, être de nationalité française et jouir de ses droits civils et politiques.", s: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1367", sl: "service-public.gouv.fr" },
+    { q: "Vous avez fait votre recensement citoyen à 16 ans. À 18 ans, pour être inscrit sur les listes électorales…", o: ["Vous êtes inscrit automatiquement", "Vous devez aller en mairie", "Vous devez écrire au préfet", "Vous devez attendre deux ans"], a: 0,
+      r: "L'inscription est automatique à 18 ans si le recensement citoyen a été fait à partir de 16 ans. Il vaut quand même mieux vérifier son inscription en ligne.", s: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1961", sl: "service-public.gouv.fr" },
+    { q: "Qui peut voter à l'élection présidentielle ?", o: ["Toute personne vivant en France depuis 5 ans", "Les Français majeurs inscrits sur les listes électorales", "Tous les citoyens européens vivant en France", "Les personnes qui paient des impôts"], a: 1,
+      r: "Il faut être français, majeur et inscrit sur les listes électorales. Les citoyens européens qui vivent en France votent aux élections municipales et européennes, mais pas à la présidentielle.", s: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1367", sl: "service-public.gouv.fr" },
+  ];
+  if (CAL_INSC) REGLES.push({ q: "Jusqu'à quand peut-on s'inscrire sur les listes électorales pour voter en avril 2027 ?", o: ["Jusqu'au jour du vote", `Jusqu'au ${fmtDate(CAL_INSC.date)}`, "Jusqu'au 31 décembre 2026", "Il est trop tard"], a: 1,
+    r: `Jusqu'au ${fmtDate(CAL_INSC.date)}, en ligne ou en mairie. Après cette date, on ne pourra pas voter à la présidentielle.`, s: SRC_CAL, sl: "Calendrier de l'élection" });
+
+  // Une citation n'est jouable que si elle ne trahit pas son auteur (nom, parti) et n'est pas un simple titre de scrutin.
+  const lastNameOf = nom => nom.replace(/^(de|du|le|la)\s+/i, "").split(/\s+/).slice(-1)[0];
+  const giveaway = CANDS.flatMap(c => [lastNameOf(c.nom), c.nom.split(/\s+/)[0], ...String(c.parti || "").split(/[\s()«»,'’-]+/).filter(w => w.length > 3)])
+    .concat(["candidat", "candidate", "Rassemblement", "insoumis", "insoumise", "communiste", "socialiste", "écologiste", "Reconquête", "Renaissance", "Républicains", "Horizons", "macroniste", "lepéniste", "mélenchoniste", "RN", "LFI", "PCF", "PS", "LR"]);
+  const leaks = txt => giveaway.some(w => w && new RegExp(`(^|[^\\p{L}])${w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}([^\\p{L}]|$)`, "iu").test(txt));
+  const playable = (c, q) => {
+    const p = c.positions[q.id];
+    return p && isNum(p.v) && p.cite && p.cite.length >= 40 && p.cite.length <= 240 && !/scrutins\//.test(p.src || "") && !leaks(p.cite);
+  };
+  // Candidats jouables : au moins 12 positions sourcées (même règle mécanique que le candidat mystère), pour qu'on puisse raisonner.
+  const CG_POOL = () => CANDS.filter(c => Q.filter(q => known(c, q.id)).length >= MYST_MIN);
+  let cg = null;
+  const cgSetup = { teams: 2, len: 3, timer: true, names: ["Équipe A", "Équipe B", "Équipe C", "Équipe D"] };
+  function cgBuild() {
+    const n = cgSetup.len, rounds = [];
+    shuffle(REGLES.slice()).slice(0, n).forEach(x => rounds.push({ k: "regle", ...x }));
+    // « Qui a dit ça ? » : un candidat par question, jamais deux fois.
+    const used = new Set();
+    const pool = CG_POOL();
+    for (const c of shuffle(pool)) {
+      if (rounds.filter(r => r.k === "qui").length >= n) break;
+      const qs = shuffle(Q.filter(q => playable(c, q)));
+      if (!qs.length) continue;
+      const q = qs[0], v = c.positions[q.id].v;
+      let others = pool.filter(o => o !== c && known(o, q.id) && Math.abs(o.positions[q.id].v - v) >= 2);
+      if (others.length < 3) others = others.concat(pool.filter(o => o !== c && !others.includes(o) && known(o, q.id)));
+      if (others.length < 3) others = others.concat(pool.filter(o => o !== c && !others.includes(o)));
+      const opts = shuffle([c, ...shuffle(others).slice(0, 3)]);
+      used.add(c.id);
+      rounds.push({ k: "qui", c, q, opts, a: opts.indexOf(c) });
+    }
+    // « Pour ou contre ? » : d'autres candidats, positions nettes (jamais « nuancée »).
+    for (const c of shuffle(pool.filter(x => !used.has(x.id)))) {
+      if (rounds.filter(r => r.k === "pour").length >= n) break;
+      const qs = shuffle(Q.filter(q => known(c, q.id) && c.positions[q.id].v !== 0 && c.positions[q.id].cite));
+      if (!qs.length) continue;
+      const q = qs[0];
+      rounds.push({ k: "pour", c, q, a: c.positions[q.id].v > 0 ? 0 : 1 });
+    }
+    return { rounds, i: 0, shown: false, score: Array(cgSetup.teams).fill(0), got: {}, t0: 0 };
   }
+  const ROUND_LAB = { regle: "Les règles de l'élection", qui: "Qui a dit ça ?", pour: "Pour ou contre ?" };
+  let cgTimer = 0;
   function renderClasse() {
     const st = $("clStage");
-    if (!cl) {
-      const base = Q.filter(q => !q.avance);
-      st.innerHTML = `<h1 id="t-classe">En classe</h1>
-        <p class="lead">Un outil de projection pour débattre des programmes. Chaque affirmation s'affiche en grand, la classe vote à main levée, puis on découvre la position de chaque candidat, sources à l'appui. Rien n'est enregistré.</p>
-        <h2 class="clh">Les affirmations</h2>
-        <div class="filter" role="group" aria-label="Thème des affirmations"><button class="chip" data-th="" aria-pressed="${!clTheme}">Tous les thèmes (${base.length})</button>${D.themes.map(t => { const n = base.filter(q => q.theme === t.id).length; return n ? `<button class="chip" data-th="${esc(t.id)}" aria-pressed="${clTheme === t.id}">${esc(t.nom)} (${n})</button>` : ""; }).join("")}</div>
-        <div class="actions"><button class="btn big" id="clGo">Commencer la séance</button><a class="btn ghost" href="enseignants/">Guide pour l'enseignant</a></div>
-        <p class="small">Au clavier : flèche droite pour avancer, Entrée pour révéler les candidats, F pour le plein écran, L pour la version facile à lire.</p>`;
-      st.querySelectorAll("[data-th]").forEach(b => b.onclick = () => { clTheme = b.dataset.th; renderClasse(); });
-      $("clGo").onclick = () => { cl = { qs: shuffle(base.filter(q => !clTheme || q.theme === clTheme)), i: 0, phase: "vote", tally: {} }; renderClasse(); window.scrollTo(0, 0); };
+    clearInterval(cgTimer);
+    if (!cg) {
+      st.innerHTML = `<h1 id="t-classe">Le grand quiz de la présidentielle</h1>
+        <p class="lead">Un jeu par équipes pour la classe, au vidéoprojecteur. Trois manches : les règles de l'élection, « Qui a dit ça ? » avec de vraies citations, et « Pour ou contre ? ». Après chaque question, la réponse et ce qu'il faut retenir, source à l'appui.</p>
+        <div class="cgset">
+          <div><h2 class="clh">Les équipes</h2>
+            <div class="filter" role="group" aria-label="Nombre d'équipes">${[2, 3, 4].map(n => `<button class="chip" data-teams="${n}" aria-pressed="${cgSetup.teams === n}">${n} équipes</button>`).join("")}</div>
+            <div class="cgnames">${cgSetup.names.slice(0, cgSetup.teams).map((nm, i) => `<input class="search" data-name="${i}" value="${esc(nm)}" maxlength="24" aria-label="Nom de l'équipe ${i + 1}">`).join("")}</div></div>
+          <div><h2 class="clh">La durée</h2>
+            <div class="filter" role="group" aria-label="Durée">${[[3, "Courte : 9 questions"], [5, "Longue : 15 questions"]].map(([n, l]) => `<button class="chip" data-len="${n}" aria-pressed="${cgSetup.len === n}">${l}</button>`).join("")}</div>
+            <label class="cgchk"><input type="checkbox" id="cgTimer"${cgSetup.timer ? " checked" : ""}> Compte à rebours de 20 secondes</label></div>
+        </div>
+        <div class="actions"><button class="btn big" id="cgGo">Lancer la partie</button><a class="btn ghost" href="enseignants/">Guide pour l'enseignant</a></div>
+        <p class="small">Chaque équipe note sa réponse (ardoise, papier, doigts levés : A, B, C ou D). Vous révélez la réponse, puis vous touchez les équipes qui ont trouvé. Au clavier : flèche droite pour avancer, F pour le plein écran.</p>`;
+      st.querySelectorAll("[data-teams]").forEach(b => b.onclick = () => { cgSetup.teams = Number(b.dataset.teams); renderClasse(); });
+      st.querySelectorAll("[data-len]").forEach(b => b.onclick = () => { cgSetup.len = Number(b.dataset.len); renderClasse(); });
+      st.querySelectorAll("[data-name]").forEach(inp => inp.oninput = () => { cgSetup.names[Number(inp.dataset.name)] = inp.value.trim() || `Équipe ${"ABCD"[Number(inp.dataset.name)]}`; });
+      $("cgTimer").onchange = e => { cgSetup.timer = e.target.checked; };
+      $("cgGo").onclick = () => { cg = cgBuild(); renderClasse(); window.scrollTo(0, 0); };
       return;
     }
-    if (cl.i >= cl.qs.length) {
-      const voted = cl.qs.filter(q => cl.tally[q.id] && (cl.tally[q.id].acc || cl.tally[q.id].pas));
-      const split = t => { const a = t.acc || 0, p = t.pas || 0; return a + p ? 1 - Math.abs(a - p) / (a + p) : 0; };
-      const ranked = voted.slice().sort((a, b) => split(cl.tally[b.id]) - split(cl.tally[a.id]));
-      st.innerHTML = `<h1 id="t-classe">Fin de la séance</h1>
-        <p class="lead">${cl.qs.length} affirmation${cl.qs.length > 1 ? "s" : ""} débattue${cl.qs.length > 1 ? "s" : ""}.</p>
-        ${ranked.length ? `<h2 class="clh">Les sujets qui ont le plus partagé la classe</h2><ol class="clsum">${ranked.map(q => { const t = cl.tally[q.id]; return `<li><b>${esc(q.texte)}</b><span class="small">D'accord : ${t.acc || 0} ; sans avis : ${t.neu || 0} ; pas d'accord : ${t.pas || 0}</span></li>`; }).join("")}</ol>` : ""}
-        <div class="actions"><button class="btn" id="clAgain">Nouvelle séance</button><a class="btn ghost" href="enseignants/">Guide pour l'enseignant</a></div>`;
-      $("clAgain").onclick = () => { cl = null; renderClasse(); };
+    const names = cgSetup.names.slice(0, cgSetup.teams);
+    const board = `<div class="cgboard" aria-label="Scores">${names.map((nm, i) => `<span><b>${esc(nm)}</b><i>${cg.score[i]}</i></span>`).join("")}</div>`;
+    if (cg.i >= cg.rounds.length) {
+      const order = names.map((nm, i) => ({ nm, s: cg.score[i] })).sort((a, b) => b.s - a.s);
+      const top = order[0].s, winners = order.filter(x => x.s === top);
+      st.innerHTML = `<h1 id="t-classe">${winners.length > 1 ? "Égalité !" : `Victoire de ${esc(winners[0].nm)} !`}</h1>
+        <ol class="cgpod">${order.map(x => `<li${x.s === top ? ' class="win"' : ""}><b>${esc(x.nm)}</b><span>${x.s} point${x.s > 1 ? "s" : ""}</span></li>`).join("")}</ol>
+        <h2 class="clh">Ce que la classe a appris</h2>
+        <ol class="cglearn">${cg.rounds.map(r => `<li>${cgLearn(r)}</li>`).join("")}</ol>
+        <div class="actions"><button class="btn" id="cgAgain">Nouvelle partie</button><button class="btn ghost" id="cgPrint">Imprimer le récapitulatif</button></div>`;
+      $("cgAgain").onclick = () => { cg = null; renderClasse(); };
+      $("cgPrint").onclick = () => window.print();
+      if (!reduced) { st.insertAdjacentHTML("beforeend", `<div class="confetti" aria-hidden="true">${Array.from({ length: 40 }, (_, i) => `<i style="--c:${["var(--bleu)", "#fff", "var(--rouge)"][i % 3]};--x:${Math.round(Math.random() * 100)}%;--d:${1100 + Math.round(Math.random() * 900)}ms;--r:${Math.round(Math.random() * 360)}deg"></i>`).join("")}</div>`); }
       return;
     }
-    const q = cl.qs[cl.i], t = cl.tally[q.id] || (cl.tally[q.id] = {});
-    const unk = BY_NAME.length - clCands(q).length;
-    $("v-classe").style.setProperty("--tc", tColor(q.theme));
-    st.innerHTML = `<div class="clbar"><span class="count">${cl.i + 1} / ${cl.qs.length}</span><span class="tn">${tIcon(q.theme)}${esc(THEMES[q.theme].nom)}</span>
-        <span class="cltools">${q.facile ? `<button class="ctx-btn" id="clEasy" aria-pressed="${easyOn}">Facile à lire</button>` : ""}${document.fullscreenEnabled ? `<button class="ctx-btn" id="clFs">${document.fullscreenElement ? "Quitter le plein écran" : "Plein écran"}</button>` : ""}<button class="linkbtn" id="clQuit">Terminer</button></span></div>
-      <h1 class="clst" id="t-classe">${esc(easyText(q))}</h1>
-      ${cl.phase === "vote" ? `
-        <div class="cltally" role="group" aria-label="Décompte des mains levées">${[["acc", "D'accord"], ["neu", "Sans avis"], ["pas", "Pas d'accord"]].map(([k, l]) => `<button class="clt" data-k="${k}"><b>${t[k] || 0}</b><span>${l}</span></button>`).join("")}</div>
-        <p class="small cln">Facultatif : touchez une case pour compter les mains levées (clic droit ou appui long pour enlever). Le décompte reste à l'écran.</p>
-        <div class="actions"><button class="btn big" id="clReveal">Révéler les candidats</button>${cl.i ? `<button class="linkbtn" id="clPrev">Précédente</button>` : ""}</div>`
-      : `${clRows(q)}
-        ${unk ? `<p class="small">${unk} candidat${unk > 1 ? "s" : ""} sans position connue sur ce sujet.</p>` : ""}
-        <details class="clsrc"><summary>Les sources et les citations</summary><ul class="plist">${clCands(q).map(c => `<li>${posLine(c, q, true)}</li>`).join("")}</ul></details>
-        <div class="actions"><button class="btn big" id="clNext">${cl.i + 1 < cl.qs.length ? "Affirmation suivante" : "Terminer la séance"}</button><button class="linkbtn" id="clBack">Revenir au vote</button></div>`}`;
-    st.querySelectorAll(".clt").forEach(b => {
-      const k = b.dataset.k, upd = d => { t[k] = Math.max(0, (t[k] || 0) + d); b.querySelector("b").textContent = t[k]; };
-      b.onclick = () => upd(1);
-      b.oncontextmenu = e => { e.preventDefault(); upd(-1); };
+    const r = cg.rounds[cg.i], shown = cg.shown;
+    const first = cg.i === 0 || cg.rounds[cg.i - 1].k !== r.k;
+    const nOfKind = cg.rounds.filter(x => x.k === r.k).length, idxOfKind = cg.rounds.slice(0, cg.i + 1).filter(x => x.k === r.k).length;
+    $("v-classe").style.setProperty("--tc", r.q && r.q.theme ? tColor(r.q.theme) : "var(--bleu)");
+    let prompt = "", opts = [];
+    if (r.k === "regle") { prompt = `<h1 class="clst" id="t-classe">${esc(r.q)}</h1>`; opts = r.o.map(esc); }
+    else if (r.k === "qui") {
+      prompt = `<p class="cgctx">${tIcon(r.q.theme)} À propos de : ${esc(r.q.texte)}</p><h1 class="clst cgquote" id="t-classe">« ${esc(r.c.positions[r.q.id].cite)} »</h1>`;
+      opts = r.opts.map(c => `${avatar(c)}<span>${esc(c.nom)}</span>`);
+    } else {
+      prompt = `<div class="cgwho">${avatar(r.c, "xl")}<div><b>${esc(r.c.nom)}</b><span>${esc(r.c.parti)}</span></div></div><h1 class="clst" id="t-classe">${esc(easyText(r.q))}</h1>`;
+      opts = ["D'accord", "Pas d'accord"];
+    }
+    st.innerHTML = `${board}
+      <div class="clbar"><span class="cground">${esc(ROUND_LAB[r.k])}</span><span class="count">${idxOfKind} / ${nOfKind}</span>
+        <span class="cltools">${document.fullscreenEnabled ? `<button class="ctx-btn" id="clFs">${document.fullscreenElement ? "Quitter le plein écran" : "Plein écran"}</button>` : ""}<button class="linkbtn" id="clQuit">Terminer</button></span></div>
+      ${first && r.k === "pour" && !shown ? `<p class="small cghint">Le candidat est-il d'accord ou pas d'accord avec cette affirmation ?</p>` : ""}
+      ${prompt}
+      ${cgSetup.timer && !shown ? `<div class="cgtime" aria-hidden="true"><i id="cgBar"></i></div>` : ""}
+      <ol class="cgopts${opts.length === 2 ? " two" : ""}${shown ? " shown" : ""}">${opts.map((o, i) => `<li class="${shown ? (i === r.a ? "ok" : "no") : ""}"><span class="cgl">${"ABCD"[i]}</span><span class="cgo">${o}</span>${shown && i === r.a ? `<span class="cgok" aria-label="Bonne réponse">✓</span>` : ""}</li>`).join("")}</ol>
+      ${shown ? `<div class="cgres"><p class="cgq">Quelles équipes ont trouvé&nbsp;?</p><div class="cgteams">${names.map((nm, i) => `<button class="chip" data-team="${i}" aria-pressed="${!!(cg.got[cg.i] || [])[i]}">${esc(nm)}</button>`).join("")}</div></div>
+        <aside class="cgmemo"><h2>À retenir</h2>${cgMemo(r)}</aside>
+        <div class="actions"><button class="btn big" id="cgNext">${cg.i + 1 < cg.rounds.length ? "Question suivante" : "Voir le podium"}</button></div>`
+      : `<div class="actions"><button class="btn big" id="cgShow">Révéler la réponse</button></div>`}`;
+    if (cgSetup.timer && !shown) {
+      const bar = $("cgBar"), t0 = Date.now(), dur = 20000;
+      cgTimer = setInterval(() => { const k = Math.min(1, (Date.now() - t0) / dur); if (bar) bar.style.width = `${(1 - k) * 100}%`; if (k >= 1) { clearInterval(cgTimer); bar && bar.parentElement.classList.add("end"); } }, 100);
+    }
+    if ($("cgShow")) $("cgShow").onclick = () => { cg.shown = true; renderClasse(); };
+    if ($("cgNext")) $("cgNext").onclick = () => { cg.i++; cg.shown = false; renderClasse(); window.scrollTo(0, 0); };
+    st.querySelectorAll("[data-team]").forEach(b => b.onclick = () => {
+      const t = Number(b.dataset.team), got = cg.got[cg.i] || (cg.got[cg.i] = []);
+      got[t] = !got[t]; cg.score[t] += got[t] ? 1 : -1;
+      b.setAttribute("aria-pressed", got[t]);
+      st.querySelectorAll(".cgboard i")[t].textContent = cg.score[t];
     });
-    const go = f => { f(); renderClasse(); window.scrollTo(0, 0); };
-    if ($("clReveal")) $("clReveal").onclick = () => go(() => { cl.phase = "reveal"; });
-    if ($("clPrev")) $("clPrev").onclick = () => go(() => { cl.i--; cl.phase = "reveal"; });
-    if ($("clNext")) $("clNext").onclick = () => go(() => { cl.i++; cl.phase = "vote"; });
-    if ($("clBack")) $("clBack").onclick = () => go(() => { cl.phase = "vote"; });
-    $("clQuit").onclick = () => go(() => { cl.i = cl.qs.length; });
-    if ($("clEasy")) $("clEasy").onclick = () => { easyOn = !easyOn; try { localStorage.setItem(EASY_KEY, easyOn ? "1" : "0"); } catch (e) {} renderClasse(); };
+    $("clQuit").onclick = () => { cg.i = cg.rounds.length; renderClasse(); window.scrollTo(0, 0); };
     if ($("clFs")) $("clFs").onclick = clFull;
   }
+  // « À retenir » : la réponse, le contexte du sujet et la source.
+  function cgMemo(r) {
+    if (r.k === "regle") return `<p>${esc(r.r)}</p><p class="small">Source : ${/^https?:/.test(r.s) ? `<a href="${esc(r.s)}" target="_blank" rel="noopener noreferrer">${esc(r.sl)}</a>` : `<a href="${esc(r.s)}">${esc(r.sl)}</a>`}.</p>`;
+    const p = r.c.positions[r.q.id], src = safeUrl(p.src);
+    return `<p><b>${esc(r.c.nom)}</b> (${esc(r.c.parti)}) : <b>${esc(CAND_LABEL[p.v].toLowerCase())}</b> avec l'affirmation « ${esc(r.q.texte)} »</p>
+      ${r.k === "pour" && p.cite ? `<q class="cite">${esc(p.cite)}</q>` : ""}
+      ${r.q.aide ? `<p class="small"><b>Le sujet en bref</b> : ${esc(r.q.aide)}</p>` : ""}
+      <p class="small">${src ? `<a href="${esc(src)}" target="_blank" rel="noopener noreferrer">Source</a>` : "Source"}${p.date ? ` (${esc(p.date)})` : ""}. Les autres candidats sur ce sujet : <button class="linkbtn" data-qq="${esc(r.q.id)}">qui pense quoi&nbsp;?</button></p>`;
+  }
+  function cgLearn(r) {
+    if (r.k === "regle") return esc(r.r);
+    const p = r.c.positions[r.q.id];
+    return `${esc(r.c.nom)} : ${esc(CAND_LABEL[p.v].toLowerCase())} avec « ${esc(r.q.texte)} »`;
+  }
+  document.addEventListener("click", e => {
+    const b = e.target.closest("[data-qq]");
+    if (!b) return;
+    const i = qqOrder().indexOf(b.dataset.qq); renderQQ(i); show("v-qq", { qi: i });
+  });
   function clFull() {
     try { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen(); } catch (e) {}
   }
   document.addEventListener("fullscreenchange", () => {
     document.body.classList.toggle("clfs", !!document.fullscreenElement && $("v-classe").classList.contains("on"));
-    if ($("v-classe").classList.contains("on") && cl) renderClasse();
+    if ($("v-classe").classList.contains("on") && cg && !cg.shown) {} else if ($("v-classe").classList.contains("on")) renderClasse();
+    const b = $("clFs"); if (b) b.textContent = document.fullscreenElement ? "Quitter le plein écran" : "Plein écran";
   });
   document.addEventListener("keydown", e => {
     const tg = e.target && e.target.closest ? e.target : document.body;
-    if (!$("v-classe").classList.contains("on") || !cl || cl.i >= cl.qs.length || e.metaKey || e.ctrlKey || e.altKey || tg.closest("input, select, textarea, summary")) return;
+    if (!$("v-classe").classList.contains("on") || !cg || cg.i >= cg.rounds.length || e.metaKey || e.ctrlKey || e.altKey || tg.closest("input, select, textarea, summary")) return;
     const k = e.key.toLowerCase();
-    // Entrée et espace activent déjà le bouton qui a le focus : on ne les détourne que hors bouton.
     if ((k === "enter" || k === " ") && tg.closest("button, a")) return;
-    if (k === "arrowright" || k === "enter" || k === " ") { e.preventDefault(); ($("clReveal") || $("clNext")).click(); }
-    else if (k === "arrowleft") { e.preventDefault(); if (cl.phase === "reveal") $("clBack").click(); else if ($("clPrev")) $("clPrev").click(); }
+    if (k === "arrowright" || k === "enter" || k === " ") { e.preventDefault(); ($("cgShow") || $("cgNext")).click(); }
     else if (k === "f") clFull();
-    else if (k === "l" && $("clEasy")) $("clEasy").click();
+    else if (/^[1-4]$/.test(k) && cg.shown) { const b = document.querySelector(`[data-team="${Number(k) - 1}"]`); if (b) b.click(); }
   });
   const openClasse = () => { renderClasse(); show("v-classe"); };
 

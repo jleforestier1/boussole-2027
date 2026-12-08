@@ -270,7 +270,7 @@ def presse_page(data: dict, fil: list, docs, contact: str) -> list[str]:
 <p>Un petit encart qui change chaque jour : une affirmation du questionnaire, à laquelle on répond d'un geste avant de poursuivre le test sur le site. Sans cookie ni mesure d'audience. <a href="../widget/">Voir l'encart</a>.</p>
 <pre class="code">{e(widget_embed)}</pre>
 <h2>Enseignants</h2>
-<p>Un <a href="../enseignants/">mode classe</a> pour projeter les affirmations, faire voter la classe à main levée et découvrir les positions des candidats, avec le déroulé d'une séance.</p>
+<p>Un <a href="../enseignants/">grand quiz par équipes</a> pour la classe, au vidéoprojecteur : les règles de l'élection, « Qui a dit ça ? », « Pour ou contre ? », avec ce qu'il faut retenir et les sources, et le déroulé d'une séance.</p>
 <h2>Visuels à télécharger</h2>
 <ul>{visuels}</ul>
 <h2>Qui est derrière ?</h2>
@@ -289,41 +289,45 @@ def enseignants_page(data: dict, docs) -> list[str]:
     cal = data.get("calendrier") or {}
     insc = next((x for x in cal.get("etapes", []) if x.get("id") == "inscription"), None)
     insc_txt = f" (jusqu'au {date_fr(insc['date'])})" if insc else ""
-    n = len([q for q in data["questions"] if not q.get("avance")])
-    body = f"""<h1>Enseignants : débattre de la présidentielle en classe</h1>
-<p class="lead">Un outil gratuit, neutre et sans compte pour parler des programmes avec vos élèves : on vote sur des idées, puis on découvre qui les défend, sources à l'appui. Aucune donnée n'est collectée.</p>
-<p><a class="btn" href="../#v=classe">Ouvrir le mode classe</a></p>
-<h2>Le mode classe</h2>
+    body = f"""<h1>Enseignants : le grand quiz de la présidentielle</h1>
+<p class="lead">Un jeu par équipes, au vidéoprojecteur, pour apprendre comment on élit le président et ce que proposent les candidats, sources à l'appui. Gratuit, neutre, sans compte : aucune donnée n'est collectée.</p>
+<p><a class="btn" href="../#v=classe">Lancer une partie</a></p>
+<h2>Le jeu</h2>
+<p>De 2 à 4 équipes, 9 questions (environ 25 minutes) ou 15 questions (environ 40 minutes), en trois manches :</p>
 <ul>
-<li>Une affirmation s'affiche en grand, au vidéoprojecteur ou sur le tableau numérique ({n} affirmations, ou un seul thème).</li>
-<li>La classe vote à main levée : d'accord, sans avis, pas d'accord. Vous pouvez compter les mains à l'écran ; ce décompte n'est ni enregistré ni envoyé.</li>
-<li>Un clic révèle la position de chaque candidat déclaré, avec la citation et le lien vers la source.</li>
-<li>À la fin, l'écran récapitule les sujets qui ont le plus partagé la classe.</li>
-<li>Chaque affirmation existe en version « Facile à lire », utile pour les élèves allophones ou dyslexiques.</li>
-<li>Au clavier : flèche droite pour avancer, Entrée pour révéler, F pour le plein écran, L pour la version facile à lire.</li>
+<li><b>Les règles de l'élection</b> : durée du mandat, majorité absolue, second tour, parrainages, âge et inscription sur les listes électorales{insc_txt}. Chaque réponse cite son texte de référence (Constitution, service-public.gouv.fr).</li>
+<li><b>Qui a dit ça ?</b> : une vraie citation d'un candidat sur un sujet du débat, et quatre noms. Les autres propositions sont des candidats qui pensent autrement sur ce sujet : on peut donc raisonner à partir du contenu, pas seulement de la notoriété.</li>
+<li><b>Pour ou contre ?</b> : un candidat et une affirmation. Est-il d'accord ou non ?</li>
 </ul>
+<p>Après chaque question, l'encadré <b>« À retenir »</b> donne la réponse, le contexte du sujet (ce que dit la loi aujourd'hui) et le lien vers la source. À la fin, un podium et la liste de tout ce que la classe a appris, à imprimer.</p>
+<h2>Comment jouer</h2>
+<ol>
+<li>Formez les équipes et donnez-leur un nom à l'écran.</li>
+<li>Chaque équipe écrit sa réponse (A, B, C ou D) sur une ardoise ou une feuille avant la fin du compte à rebours de 20 secondes.</li>
+<li>Révélez la réponse, touchez les équipes qui ont trouvé (ou tapez 1, 2, 3, 4), puis lisez ensemble l'encadré « À retenir ».</li>
+<li>Prolongez si vous le souhaitez : « qui pense quoi ? » montre la position de tous les candidats sur le même sujet.</li>
+</ol>
 <h2>Une séance de 55 minutes</h2>
 <ol>
-<li><b>5 minutes : la règle du jeu.</b> On vote sur des idées, pas sur des personnes. Les noms des candidats n'apparaissent qu'après le vote.</li>
-<li><b>20 minutes : quatre ou cinq affirmations.</b> Vote à main levée, puis un élève défend le « d'accord » et un autre le « pas d'accord », avant de révéler les positions.</li>
-<li><b>15 minutes : vérifier une source.</b> Par groupes, les élèves ouvrent la source d'une position (« Les sources et les citations ») et répondent : la citation figure-t-elle sur la page ? Est-ce un programme, une déclaration ou un vote ? De quand date-t-elle ?</li>
-<li><b>10 minutes : débat.</b> Sur les sujets qui ont le plus partagé la classe, affichés à la fin de la séance.</li>
-<li><b>5 minutes : pour aller plus loin.</b> Le questionnaire complet à faire chez soi, et, pour les élèves majeurs, l'inscription sur les listes électorales{insc_txt}.</li>
+<li><b>5 minutes : la règle du jeu.</b> On joue sur des faits : ce que dit la Constitution, ce que disent les candidats. Personne n'a à donner son opinion.</li>
+<li><b>25 minutes : la partie courte</b> (9 questions).</li>
+<li><b>15 minutes : vérifier une source.</b> Par groupes, les élèves ouvrent la source d'une réponse et répondent : la citation figure-t-elle sur la page ? Est-ce un programme, une déclaration ou un vote ? De quand date-t-elle ?</li>
+<li><b>10 minutes : retour collectif.</b> Le récapitulatif « Ce que la classe a appris », puis, pour les élèves majeurs, l'inscription sur les listes électorales.</li>
 </ol>
 <h2>Objectifs</h2>
 <ul>
-<li>Distinguer un fait (une position sourcée) d'une opinion (la sienne).</li>
+<li>Connaître les règles de l'élection présidentielle et le calendrier : <a href="../calendrier/">le calendrier 2027</a>.</li>
+<li>Distinguer un fait (une position sourcée) d'une opinion.</li>
 <li>Vérifier une source : qui parle, quand, dans quel cadre.</li>
 <li>Comprendre le pluralisme : sur chaque sujet, des candidats différents défendent des positions différentes.</li>
-<li>Connaître le déroulement de l'élection : <a href="../calendrier/">le calendrier</a>.</li>
 </ul>
 <h2>Neutralité</h2>
-<p>Tous les candidats déclarés sont présentés selon les mêmes règles, par ordre alphabétique, sans couleur de parti. Une position n'est indiquée que si une source publique l'établit ; sinon, elle est « inconnue ». Les règles complètes sont dans la <a href="../#v=methode">méthode</a>, et chaque position peut être signalée si elle paraît inexacte.</p>
+<p>Les candidats sont tirés au hasard, chacun au plus une fois par manche, parmi ceux qui ont au moins 12 positions sourcées (même règle pour tous). Les citations qui donnent le nom du candidat ou de son parti sont écartées. Une position n'est indiquée que si une source publique l'établit. Les règles complètes sont dans la <a href="../#v=methode">méthode</a>, et chaque position peut être signalée si elle paraît inexacte.</p>
 <h2>Sans compte, sans collecte</h2>
-<p>Pas d'inscription, pas de cookie, pas de publicité. Les votes de la classe restent à l'écran et disparaissent quand on ferme la page. Après une première visite, le site fonctionne aussi sans connexion.</p>"""
+<p>Pas d'inscription, pas de cookie, pas de publicité. Les scores restent à l'écran et disparaissent quand on ferme la page. Après une première visite, le site fonctionne aussi sans connexion.</p>"""
     (docs / "enseignants" / "index.html").write_text(page(
-        title="Enseignants : débattre de la présidentielle 2027 en classe – A voté !", path="enseignants/", prefix="../",
-        desc="Un mode classe gratuit et neutre : projeter des affirmations, faire voter la classe à main levée, découvrir les positions sourcées des candidats. Déroulé d'une séance d'EMC.",
+        title="Enseignants : le grand quiz de la présidentielle 2027 en classe – A voté !", path="enseignants/", prefix="../",
+        desc="Un jeu par équipes gratuit et neutre pour la classe : les règles de l'élection, « Qui a dit ça ? », « Pour ou contre ? », avec ce qu'il faut retenir et les sources. Déroulé d'une séance d'EMC.",
         body=body, crumbs=[("A voté !", "../"), ("Enseignants", None)]), encoding="utf-8")
     return ["enseignants/"]
 
