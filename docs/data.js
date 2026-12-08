@@ -4,6 +4,11 @@ window.QUIZ_DATA = {
  "journal": [
   {
    "date": "2026-12-08",
+   "texte": "34 positions complétées, chacune avec citation exacte et source : Olivier Becht (5), Raphaël Glucksmann (4), Fabien Roussel (3), Marine Tondelier (3), Antoine Mikolajczak (2), Gilles Platret (2), Florian Philippot (2), Nicolas Dupont-Aignan (2), Dominique de Villepin (1), Anasse Kazib (1), Juan Branco (1), Sébastien Bonnal (1), Erwan Rohou (1), Bernard Cazeneuve (1), Éric Zemmour (1), Édouard Philippe (1), Delphine Batho (1), Selma Labib (1), David Lisnard (1).",
+   "h": "ac26398c2aa311b64f83cce046ba316b8d724ee8606b123c422f7bf48e799406"
+  },
+  {
+   "date": "2026-12-08",
    "texte": "Juan Branco : 1 position complétée (service militaire), avec citation exacte et source.",
    "h": "69a2535bcb93b3de25a9e5350bdc39fad5ffadbd6b1a3e4e346128ae3bf0ad1e"
   },
@@ -123,7 +128,7 @@ window.QUIZ_DATA = {
    "h": "95312576474d9ec290a9ec1ec83c690c2b19c100d970d9f22872f1d939b45e88"
   }
  ],
- "empreinte": "b46ecffc98eb3d147f6fc4a07b45854582bd31cc24c68e6657132b76bffcecf9",
+ "empreinte": "6631a1fe265a5f3f81256ff73ca0cc7dd9a36bb8841d487b442bc1c1ba9470fd",
  "themes": [
   {
    "id": "eco",
@@ -1487,10 +1492,11 @@ window.QUIZ_DATA = {
      "cite": "Sauver notre agriculture et sortir des pesticides en cinq ans"
     },
     "q35": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "A voté contre la loi Duplomb « visant à lever les contraintes à l'exercice du métier d'agriculteur » (scrutin n° 2957, 8 juillet 2025).",
+     "src": "https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/seance/session-extraordinaire-de-2024-2025/premiere-seance-du-mardi-08-juillet-2025-annexe.pdf",
+     "date": "2025-07",
+     "cite": "sur l’ensemble de la proposition de loi visant à lever les contraintes à l’exercice du métier d’agriculteur (texte de la commission mixte paritaire)."
     },
     "q36": {
      "v": null,
@@ -1547,10 +1553,11 @@ window.QUIZ_DATA = {
    },
    "positions": {
     "q1": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "Livre-programme : retraite par points avec âge de départ choisi après un nombre de trimestres ; juge « inévitable » l'allongement de la vie active.",
+     "src": "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-5-fcaa35990f220f19.pdf",
+     "date": "2026-10",
+     "cite": "L’allongement inévitable de la vie active, du fait de l’augmentation de l’espérance de vie, sera compensé par la possibilité de prendre 12 mois sabbatiques rémunérés tout au long de la vie."
     },
     "q2": {
      "v": null,
@@ -1592,10 +1599,11 @@ window.QUIZ_DATA = {
      "cite": "D’ici là, face à la flambée des prix à la pompe, Olivier Becht rejette le blocage des prix, qu’il juge risqué pour l’approvisionnement, ainsi que la baisse de la TVA"
     },
     "q8": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Livre-programme : « mettre fin à l'immigration subie », regroupement familial limité, nombre annuel d'asiles fixé par le Parlement.",
+     "src": "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-7-a99af3a0434069da.pdf",
+     "date": "2026-10",
+     "cite": "Pour attirer les talents dont la France a besoin et mettre fin à l’immigration subie, nous lancerons le plus grand plan de contrôle de l’immigration jamais entrepris"
     },
     "q9": {
      "v": null,
@@ -1704,10 +1712,11 @@ window.QUIZ_DATA = {
      "cite": "Je veux une faculté de médecine dans presque chaque département, adossée à un hôpital, pour fixer les médecins là où ils étudient et font leur vie, plutôt que de concentrer la formation avant de les contraindre à déménager."
     },
     "q26": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Livre-programme : transmettre sans être « écrasé par les droits de succession » ; exonération pour l'épargne placée 7 ans dans un « Fonds Marianne ».",
+     "src": "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-4-d23eb5f5d21db80b.pdf",
+     "date": "2026-10",
+     "cite": "Permettre à chacun de se constituer un petit patrimoine et de le transmettre à ses enfants sans être écrasé par les droits de succession."
     },
     "q27": {
      "v": null,
@@ -1752,10 +1761,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q34": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 0,
+     "note": "Livre-programme : sortie des pesticides en 10 ans (« Ambition Phyto Zéro »), mais aucune suppression sans maintien ou hausse de la production.",
+     "src": "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-8-51a3e2d478b8f0ba.pdf",
+     "date": "2026-10",
+     "cite": "un grand plan « Ambition Phyto Zéro », visant à se passer des pesticides d’ici 10 ans, alors même que les mauvaises herbes y deviennent résistantes. Aucune suppression ne se fera sans réunir quatre conditions : maintenir ou augmenter la production pour notre souveraineté alimentaire"
     },
     "q35": {
      "v": null,
@@ -1764,10 +1774,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q36": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 0,
+     "note": "Livre-programme : engagement citoyen de 10 mois pour chaque Français (armées, police, gendarmerie, pompiers) ; service militaire maintenu volontaire.",
+     "src": "https://becht2027.fr/wp-content/uploads/livre/olivier-becht-projet-france-partie-7-a99af3a0434069da.pdf",
+     "date": "2026-10",
+     "cite": "nous revitaliserons la culture de défense en créant, à côté du service militaire volontaire, un engagement citoyen : chaque Français consacrera, au cours de sa vie active, 10 mois à la protection de la Nation, d’un bloc au sein des armées ou par séquences aux côtés de la gendarmerie"
     },
     "q37": {
      "v": null,
@@ -2512,10 +2523,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q30": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Blog de campagne : retrait de la nationalité française aux personnes l'ayant obtenue par le droit du sol entre 1980 et 2002.",
+     "src": "https://paintingshennernew.wordpress.com/2024/01/29/je-supprimerai-la-nationalite-francaise-a-ceux-qui-lont-obtenu-par-le-sol-entre-1980-et-2002/",
+     "date": "2024-01",
+     "cite": "je supprimerai la nationalité française à ceux qui l’ont obtenu par le sol entre 1980 et 2002."
     },
     "q31": {
      "v": null,
@@ -2759,10 +2771,11 @@ window.QUIZ_DATA = {
      "cite": "Réforme radicale de la fiscalité de l’héritage. Fin des DMTG pour 90% des foyers fiscaux."
     },
     "q27": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 0,
+     "note": "Projet 2027 : dégressivité des allocations dès la première année, et ouverture de 3 mois de droits en cas de démission (limitée à une fois par 5 ans).",
+     "src": "https://ruches.org/le-projet",
+     "date": "2026-12",
+     "cite": "Dégressivité des allocations chômage à partir de la première année"
     },
     "q28": {
      "v": 2,
@@ -3096,10 +3109,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q38": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "Lettre aux Français : écarte un changement de régime ; propose de rétablir le septennat et de redonner son rôle au Premier ministre.",
+     "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
+     "date": "2026-07",
+     "cite": "Faut-il pour autant précipiter un changement de régime, alors que la Nation, dans son histoire, a si souvent souffert du grand fracas institutionnel ? Mieux vaut, par la loi comme par la pratique, rendre au Président son rôle de garant du pacte républicain"
     },
     "q39": {
      "v": null,
@@ -3779,10 +3793,11 @@ window.QUIZ_DATA = {
      "date": "2026-06"
     },
     "q22": {
-     "v": null,
-     "note": "Seule source : programme DLF de 2017 (dose de proportionnelle) ; le projet 2026 ne traite pas du mode de scrutin.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Proposition de loi constitutionnelle déposée en 2019 : au moins 15 % des députés élus à la proportionnelle sur une liste nationale.",
+     "src": "https://www.assemblee-nationale.fr/dyn/15/textes/l15b1618_proposition-loi.pdf",
+     "date": "2019-01",
+     "cite": "il faut une dose de représentation proportionnelle dont l’effet serait renforcé par un calcul compensatoire réduisant l’avantage des partis politiques déjà surreprésentés par le scrutin majoritaire."
     },
     "q23": {
      "v": -2,
@@ -3888,10 +3903,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q39": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Projet DLF : conditionner l'activation de la carte Vitale à la participation au vote.",
+     "src": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
+     "date": "2026-06",
+     "cite": "Favoriser la participation des citoyens aux scrutins en conditionnant l’activation de la carte Vitale à la participation au vote."
     },
     "q40": {
      "v": 2,
@@ -4611,10 +4627,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q27": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "Acte I : propose d'abroger la dernière réforme de l'assurance chômage.",
+     "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
+     "date": "2026-10",
+     "cite": "Abroger la réforme Macron de l’assurance chômage, injuste et inefficace."
     },
     "q28": {
      "v": null,
@@ -4623,10 +4640,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q29": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Acte I : encadrement des loyers dans les « zones en grande tension ».",
+     "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
+     "date": "2026-10",
+     "cite": "Encadrer les loyers dans les zones en grande tension pour garantir l’accès au logement aux ménages modestes."
     },
     "q30": {
      "v": null,
@@ -4641,10 +4659,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q32": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "Acte I : généralisation des récépissés de contrôle d'identité.",
+     "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
+     "date": "2026-10",
+     "cite": "Généraliser les récépissés de contrôle d’identité."
     },
     "q33": {
      "v": null,
@@ -4653,10 +4672,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q34": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Acte I : interdiction du glyphosate et des néonicotinoïdes, réduction « massive » des intrants chimiques.",
+     "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
+     "date": "2026-10",
+     "cite": "Éliminer les produits chimiques dangereux en interdisant les pesticides les plus néfastes, glyphosate, néonicotinoïdes tueurs d’abeilles"
     },
     "q35": {
      "v": null,
@@ -5139,10 +5159,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q27": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "Programme 2022, toujours publié sur le site de campagne 2027 : opposition à toute réduction des prestations versées aux chômeurs.",
+     "src": "https://anasse2027.fr/programme/programme-2022.pdf",
+     "date": "2021-11",
+     "cite": "Nous nous opposons radicalement à toute réduction des prestations allouées aux chômeurs"
     },
     "q28": {
      "v": 2,
@@ -5453,10 +5474,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q36": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "Présente le « retour du service militaire » comme une préparation de « guerres impérialistes ».",
+     "src": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+     "date": "2026-09",
+     "cite": "La France c’est donc le retour du service militaire, c’est un record de dépenses militaires pour préparer des guerres impérialistes qui ne sont pas les guerres des travailleurs mais des guerres pour les profits"
     },
     "q37": {
      "v": null,
@@ -6504,10 +6526,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q34": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "Programme : « usage raisonné des phytosanitaires sur base scientifique » et fin des surtranspositions françaises.",
+     "src": "https://www.unenouvelleenergie.fr/notre-programme/agriculture/",
+     "date": "2026-07",
+     "cite": "Enfin, nous plaidons pour l’autorisation des nouvelles techniques génomiques (NTG), l’usage raisonné des phytosanitaires sur base scientifique, et une réduction de la part des aides conditionnées à des critères idéologiques."
     },
     "q35": {
      "v": 2,
@@ -7561,10 +7584,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q34": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Programme : application en France des recommandations de l'Anses et des interdictions de l'UE sur les pesticides, fin des dérogations d'urgence.",
+     "src": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf",
+     "date": "2026-11",
+     "cite": "Les recommandations de l’Anses et les interdictions de l’Union européenne concernant les pesticides sont respectées en France. Les dérogations d’urgence accordées actuellement cessent"
     },
     "q35": {
      "v": null,
@@ -7603,10 +7627,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q41": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Contre-budget 2027 : baisse des dotations aux établissements privés sous contrat ne respectant pas la mixité obligatoire (0,6 Md€).",
+     "src": "https://parti-equinoxe.fr/contre-budget-2027/",
+     "date": "2026-11",
+     "cite": "Nous proposons des efforts supplémentaires en réduisant les dotations aux établissements privés sous contrat ne respectant pas la mixité obligatoire (0,6 Md)."
     }
    },
    "slug": "antoine-mikolajczak"
@@ -8353,10 +8378,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q35": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Programme : « zéro surtransposition agricole », aucune règle française ne s'ajoutant à celles de l'UE ; propose aussi de supprimer des normes existantes.",
+     "src": "https://www.edouardphilippe.fr/programme/adaptation-climatique",
+     "date": "2026-11",
+     "cite": "Édouard Philippe veut zéro surtransposition agricole : aucune règle française ne viendra plus s’ajouter à celles de l’Union européenne."
     },
     "q36": {
      "v": 0,
@@ -8427,10 +8453,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q3": {
-     "v": null,
-     "note": "Aucune position sur un impôt sur la fortune ; le projet vise la « justice fiscale » et la lutte contre l'optimisation des grands groupes.",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "Charte des Patriotes : hausse de l'impôt des plus riches, notamment par le rétablissement de l'ISF.",
+     "src": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+     "date": "2023-09",
+     "cite": "En conséquence, ils allégeront l’impôt des classes moyennes et l’augmenteront pour les plus riches, notamment par le rétablissement de l’ISF."
     },
     "q4": {
      "v": 0,
@@ -8463,10 +8490,11 @@ window.QUIZ_DATA = {
      "date": "2026-09"
     },
     "q9": {
-     "v": null,
-     "note": "Aucune position publique vérifiable trouvée.",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "Charte des Patriotes : supprimer l'AME et la remplacer par une prise en charge des urgences vitales et des risques épidémiques.",
+     "src": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+     "date": "2023-09",
+     "cite": "L’AME doit être supprimée et remplacée par un dispositif de prise en charge des urgences vitales et des risques épidémiques."
     },
     "q10": {
      "v": null,
@@ -8804,10 +8832,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q20": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Annonce de candidature : « accélération du réarmement militaire français face aux menaces extérieures » (CNews, reprenant son communiqué).",
+     "src": "https://www.cnews.fr/france/2026-10-10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-annonce-sa",
+     "date": "2026-10",
+     "cite": "accélération du réarmement militaire français face aux menaces extérieures"
     },
     "q21": {
      "v": null,
@@ -8816,10 +8845,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q22": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "Annonce de candidature : scrutin uninominal à un tour aux législatives (modèle anglo-saxon) pour dégager une majorité stable (CNews, reprenant son communiqué).",
+     "src": "https://www.cnews.fr/france/2026-10-10/presidentielle-2027-le-maire-de-chalon-sur-saone-gilles-platret-annonce-sa",
+     "date": "2026-10",
+     "cite": "instauration du mode de scrutin uninominal à un tour aux législatives (modèle anglo-saxon) pour mettre un terme à l'émiettement du paysage politique et dégager une majorité stable à l'Assemblée nationale"
     },
     "q23": {
      "v": null,
@@ -9949,10 +9979,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q34": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Position du MEI : sortie progressive des pesticides avec accompagnement des agriculteurs ; interdiction immédiate des plus dangereux, dont l'acétamipride.",
+     "src": "https://les-ecologistes-mei.org/la-position-du-mei-sur-les-pesticides/",
+     "date": "2026-11",
+     "cite": "Nous sommes favorables à une sortie progressive des pesticides, fondée sur la responsabilisation et l’accompagnement des agriculteurs plutôt que sur la coercition."
     },
     "q35": {
      "v": null,
@@ -10087,10 +10118,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q13": {
-     "v": null,
-     "note": "Aucune position vérifiable trouvée sur la légalisation du cannabis.",
-     "src": null,
-     "date": null
+     "v": 0,
+     "note": "Programme 2022 : renvoie la légalisation ou la dépénalisation du cannabis à un « débat démocratique », sans trancher.",
+     "src": "https://www.pcf.fr/objectif_2",
+     "date": "2022",
+     "cite": "Quant aux questions de légalisation ou de dépénalisation de l’usage du cannabis, les enjeux qu’elles soulèvent comme la diversité des opinions en présence, nécessiteront un débat démocratique"
     },
     "q14": {
      "v": 2,
@@ -10204,10 +10236,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q32": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "Programme 2022 : mise en place d'un récépissé lors des contrôles d'identité.",
+     "src": "https://www.pcf.fr/objectif_6",
+     "date": "2022",
+     "cite": "Les contrôles au faciès seront combattus, grâce à la mise en place du récépissé justifiant qu’une personne a déjà été contrôlée."
     },
     "q33": {
      "v": null,
@@ -10234,10 +10267,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q37": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "Programme 2022 : veut mettre fin à la règle des 3 % de déficit et au pacte de stabilité européen.",
+     "src": "https://www.pcf.fr/moyen_3",
+     "date": "2022",
+     "cite": "La France agira pour rendre définitif la fin des 3 % de déficits publics autorisés et du carcan austéritaire que constitue le pacte dit « de stabilité »"
     },
     "q38": {
      "v": null,
@@ -10452,16 +10486,18 @@ window.QUIZ_DATA = {
      "cite": "Les autoroutes seront progressivement renationalisées et la vitesse maximale réduite à 110 kilomètres par heure."
     },
     "q29": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "Projet d'accord LFI-Écologistes : gel des loyers le temps de déployer l'encadrement des loyers.",
+     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
+     "date": "2026-11",
+     "cite": "Nous gèlerons les loyers, dans le temps nécessaire au déploiement de l’encadrement des loyers"
     },
     "q30": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "Projet d'accord LFI-Écologistes : « rétablirons le droit du sol ».",
+     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
+     "date": "2026-11",
+     "cite": "Nous garantirons le droit d’asile, rétablirons le droit du sol et nous régulariserons les travailleur·ses, les étudiant·es et les parents d’enfants scolarisés sans-papiers."
     },
     "q31": {
      "v": null,
@@ -10470,10 +10506,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q32": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "Projet d'accord LFI-Écologistes : création d'un récépissé en cas de contrôle d'identité.",
+     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
+     "date": "2026-11",
+     "cite": "la généralisation des campagnes de testing pouvant donner lieu à des sanctions ou la création d’un récépissé en cas de contrôle d’identité"
     },
     "q33": {
      "v": 2,
@@ -10779,10 +10816,11 @@ window.QUIZ_DATA = {
      "cite": "En dessinant une trajectoire réaliste pour passer sous les 3 % de déficits"
     },
     "q38": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "Programme : propose « de faire avec ce que nous avons » plutôt qu'une VIe République, jugée impossible dans le cadre actuel des institutions.",
+     "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-2.html",
+     "date": "2026-11",
+     "cite": "Je propose de faire avec ce que nous avons, pas d’inventer des ordonnances imaginaires, des VIe République qui ne peuvent pas advenir dans le cadre actuel de nos institutions, sans un coup de force"
     },
     "q39": {
      "v": 1,
@@ -11062,10 +11100,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q40": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Programme 2022 (rien de plus récent trouvé) : port de la blouse obligatoire à l'école primaire.",
+     "src": "https://assets.nationbuilder.com/themes/61c071ce4764e8b1483d1a8c/attachments/original/1648220408/programme_eric_zemmour_presidentielle_2022.pdf?1648220408=",
+     "date": "2022-03",
+     "cite": "Lutter contre le harcèlement scolaire, le communautarisme et les inégalités sociales en rendant le port de la blouse obligatoire à l’école primaire"
     },
     "q41": {
      "v": null,

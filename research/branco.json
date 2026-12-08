@@ -30,7 +30,7 @@
     "q24": {"v": null, "note": "Propose un référendum sur la loi de laïcité ou un régime concordataire ; rien sur le voile.", "src": null, "date": null},
     "q25": {"v": 1, "note": "Projet 2027 : obligations d'exercice en zones sous-dotées et régulation de l'installation, sans cibler explicitement les jeunes médecins.", "src": "https://ruches.org/le-projet", "date": "2026"},
     "q26": {"v": 2, "note": "Le programme prévoit la fin des droits de mutation à titre gratuit (DMTG) pour 90 % des foyers, avec une taxation renforcée des très gros héritages.", "src": "https://ruches.org/le-projet", "date": "2026-12", "cite": "Réforme radicale de la fiscalité de l’héritage. Fin des DMTG pour 90% des foyers fiscaux."},
-    "q27": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
+    "q27": {"v": 0, "note": "Projet 2027 : dégressivité des allocations dès la première année, et ouverture de 3 mois de droits en cas de démission (limitée à une fois par 5 ans).", "src": "https://ruches.org/le-projet", "date": "2026-12", "cite": "Dégressivité des allocations chômage à partir de la première année"},
     "q28": {"v": 2, "note": "Le programme prévoit la nationalisation de l'électricité, de l'eau, de la santé, des télécoms et des autoroutes.", "src": "https://ruches.org/le-projet", "date": "2026-12", "cite": "Nationalisation du marché de l’électricité, de l’eau, de la santé, des télécoms et des autoroutes"},
     "q29": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
     "q30": {"v": null, "note": "Aucune position publique trouvée pour l'instant.", "src": null, "date": null},
