@@ -11118,6 +11118,17 @@ window.QUIZ_DATA = {
  ],
  "fil": [
   {
+   "date": "2026-12-08",
+   "type": "proposition",
+   "candidats": [
+    "lepen"
+   ],
+   "theme": "eco",
+   "titre": "Marine Le Pen propose d'interdire les frais bancaires abusifs et de rémunérer les comptes courants",
+   "cite": "Marine Le Pen propose d'\"interdire les frais abusifs\" et de \"rémunérer les comptes courants\"",
+   "src": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html"
+  },
+  {
    "date": "2026-12-07",
    "type": "proposition",
    "candidats": [
@@ -11127,6 +11138,17 @@ window.QUIZ_DATA = {
    "titre": "Jean-Luc Mélenchon propose de créer un conseil de déontologie de la presse permettant un recours",
    "cite": "Il faut qu'il y ait un vrai conseil de déontologie, qui permette un recours.",
    "src": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html"
+  },
+  {
+   "date": "2026-12-07",
+   "type": "proposition",
+   "candidats": [
+    "roussel"
+   ],
+   "theme": "eco",
+   "titre": "Fabien Roussel propose de ramener la TVA sur le gaz et l'électricité de 20 % à 5,5 %",
+   "cite": "Pour baisser de 30% les factures, il a proposé de ramener la TVA sur le gaz et l'électricité de 20% à 5,5%, de réduire les taxes sur l'essence et de créer un pôle public de l'énergie autour d'EDF, de TotalEnergies et d'Engie.",
+   "src": "https://www.fabienroussel2027.fr/posts"
   },
   {
    "date": "2026-12-06",
@@ -11151,6 +11173,17 @@ window.QUIZ_DATA = {
    "src": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-veut-realiser-une-grande-reforme-politique-de-l-union-europeenne-et-appelle-depuis-rome-a-une-alliance-entre-la-france-l-italie-et-espagne_8317323.html"
   },
   {
+   "date": "2026-12-06",
+   "type": "proposition",
+   "candidats": [
+    "roussel"
+   ],
+   "theme": "societe",
+   "titre": "Fabien Roussel propose le remboursement de tous les soins à 100 % par la Sécurité sociale",
+   "cite": "Il a proposé de porter le SMIC à 2 200 euros brut, d'indexer les salaires et les retraites sur l'inflation, de faire rembourser tous les soins à 100% par la Sécurité sociale et de nationaliser TotalEnergies.",
+   "src": "https://www.fabienroussel2027.fr/posts"
+  },
+  {
    "date": "2026-12-03",
    "type": "retrait",
    "candidats": [
@@ -11169,41 +11202,29 @@ window.QUIZ_DATA = {
    "titre": "Karim Bouamrane apporte son soutien à Raphaël Glucksmann",
    "cite": "Aujourd'hui, force est de constater que le meilleur candidat pour incarner la social-démocratie, c'est [lui]",
    "src": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et"
-  },
-  {
-   "date": "2026-12-03",
-   "type": "proposition",
-   "candidats": [
-    "lepen"
-   ],
-   "theme": "monde",
-   "titre": "Marine Le Pen propose de dénoncer la reconnaissance de l'État de Palestine par la France",
-   "cite": "Oui, je dénoncerai la reconnaissance tout en expliquant que je serai la première fervente à défendre l'existence de deux Etats, et donc la reconnaissance de la Palestine, lorsque cet Etat ne sera plus un Etat terroriste à la main du Hamas",
-   "src": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312049.html"
-  },
-  {
-   "date": "2026-12-02",
-   "type": "programme",
-   "candidats": [
-    "attal"
-   ],
-   "titre": "Gabriel Attal présente ses 74 engagements dans un livret programmatique",
-   "cite": "prenne un temps d’avance",
-   "src": "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne"
-  },
-  {
-   "date": "2026-12-02",
-   "type": "programme",
-   "candidats": [
-    "polony"
-   ],
-   "theme": "societe",
-   "titre": "Natacha Polony publie son programme sur le handicap",
-   "cite": "Je créerai un congé handicap rémunéré de 16 semaines.",
-   "src": "https://www.npolony.fr/projet/handicap/programme-handicap.pdf"
   }
  ],
  "filc": {
+  "lepen": [
+   {
+    "date": "2026-12-08",
+    "type": "proposition",
+    "titre": "Marine Le Pen propose d'interdire les frais bancaires abusifs et de rémunérer les comptes courants",
+    "a": "f-2026-12-08-0"
+   },
+   {
+    "date": "2026-12-06",
+    "type": "proposition",
+    "titre": "Marine Le Pen propose une alliance entre la France, l'Italie et l'Espagne pour réformer l'Union européenne",
+    "a": "f-2026-12-06-1"
+   },
+   {
+    "date": "2026-12-03",
+    "type": "proposition",
+    "titre": "Marine Le Pen propose de dénoncer la reconnaissance de l'État de Palestine par la France",
+    "a": "f-2026-12-03-2"
+   }
+  ],
   "melenchon": [
    {
     "date": "2026-12-07",
@@ -11218,10 +11239,30 @@ window.QUIZ_DATA = {
     "a": "f-2026-11-30-0"
    },
    {
-    "date": "2026-11-25",
-    "type": "programme",
-    "titre": "Jean-Luc Mélenchon publie son plan pour les droits des femmes",
-    "a": "f-2026-11-25-1"
+    "date": "2026-11-30",
+    "type": "proposition",
+    "titre": "Jean-Luc Mélenchon propose de rendre le Nutri-Score obligatoire et d'interdire la publicité des aliments les plus nocifs visant les enfants",
+    "a": "f-2026-11-30-1"
+   }
+  ],
+  "roussel": [
+   {
+    "date": "2026-12-07",
+    "type": "proposition",
+    "titre": "Fabien Roussel propose de ramener la TVA sur le gaz et l'électricité de 20 % à 5,5 %",
+    "a": "f-2026-12-07-1"
+   },
+   {
+    "date": "2026-12-06",
+    "type": "proposition",
+    "titre": "Fabien Roussel propose le remboursement de tous les soins à 100 % par la Sécurité sociale",
+    "a": "f-2026-12-06-2"
+   },
+   {
+    "date": "2026-12-03",
+    "type": "proposition",
+    "titre": "Fabien Roussel propose de nationaliser TotalEnergies et de créer un pôle public de l'énergie avec EDF et Engie",
+    "a": "f-2026-12-03-3"
    }
   ],
   "glucksmann": [
@@ -11238,20 +11279,6 @@ window.QUIZ_DATA = {
     "a": "f-2026-12-03-1"
    }
   ],
-  "lepen": [
-   {
-    "date": "2026-12-06",
-    "type": "proposition",
-    "titre": "Marine Le Pen propose une alliance entre la France, l'Italie et l'Espagne pour réformer l'Union européenne",
-    "a": "f-2026-12-06-1"
-   },
-   {
-    "date": "2026-12-03",
-    "type": "proposition",
-    "titre": "Marine Le Pen propose de dénoncer la reconnaissance de l'État de Palestine par la France",
-    "a": "f-2026-12-03-2"
-   }
-  ],
   "bouamrane": [
    {
     "date": "2026-12-03",
@@ -11264,6 +11291,26 @@ window.QUIZ_DATA = {
     "type": "ralliement",
     "titre": "Karim Bouamrane apporte son soutien à Raphaël Glucksmann",
     "a": "f-2026-12-03-1"
+   }
+  ],
+  "philippe": [
+   {
+    "date": "2026-12-03",
+    "type": "proposition",
+    "titre": "Édouard Philippe propose que la Corse dispose d'un statut garantissant une forme d'autonomie importante",
+    "a": "f-2026-12-03-4"
+   },
+   {
+    "date": "2026-11-26",
+    "type": "programme",
+    "titre": "Édouard Philippe publie ses propositions sur la santé",
+    "a": "f-2026-11-26-0"
+   },
+   {
+    "date": "2026-11-25",
+    "type": "proposition",
+    "titre": "Édouard Philippe propose de rendre obligatoire la vaccination contre les papillomavirus",
+    "a": "f-2026-11-25-0"
    }
   ],
   "attal": [
@@ -11294,20 +11341,12 @@ window.QUIZ_DATA = {
     "type": "proposition",
     "titre": "David Lisnard propose de supprimer la contribution sociale de solidarité des sociétés (C3S)",
     "a": "f-2026-12-02-2"
-   }
-  ],
-  "roussel": [
+   },
    {
     "date": "2026-12-01",
     "type": "proposition",
-    "titre": "Fabien Roussel propose un ministère du Tourisme de plein exercice",
-    "a": "f-2026-12-01-0"
-   },
-   {
-    "date": "2026-11-29",
-    "type": "proposition",
-    "titre": "Fabien Roussel propose que l'État régule les marges de la grande distribution",
-    "a": "f-2026-11-29-0"
+    "titre": "David Lisnard propose de remplacer, chaque fois que possible, les autorisations administratives préalables par un régime déclaratif",
+    "a": "f-2026-12-01-1"
    }
   ],
   "tondelier": [
@@ -11316,20 +11355,6 @@ window.QUIZ_DATA = {
     "type": "ralliement",
     "titre": "Marine Tondelier annonce un accord avec LFI pour soutenir Jean-Luc Mélenchon, soumis au vote des adhérents écologistes",
     "a": "f-2026-11-30-0"
-   }
-  ],
-  "philippe": [
-   {
-    "date": "2026-11-26",
-    "type": "programme",
-    "titre": "Édouard Philippe publie ses propositions sur la santé",
-    "a": "f-2026-11-26-0"
-   },
-   {
-    "date": "2026-11-25",
-    "type": "proposition",
-    "titre": "Édouard Philippe propose de rendre obligatoire la vaccination contre les papillomavirus",
-    "a": "f-2026-11-25-0"
    }
   ],
   "becht": [
