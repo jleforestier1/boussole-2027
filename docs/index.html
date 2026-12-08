@@ -262,6 +262,7 @@ p { margin: 0 0 14px; max-width: 38rem; }
 .gauge.sm .trk, .gauge.sm .val { stroke-width: 9; }
 .gauge.sm .num { font-size: 1.05rem; }
 @media (max-width: 520px) { .lead-row { grid-template-columns: auto 1fr; } .lead-row .lw { grid-column: 1 / -1; grid-row: 2; } .lead-row .gauge { justify-self: end; } }
+.tie .tiemore { margin-top: 12px; font-weight: 700; }
 .verdict .grp { list-style: none; padding: 0; margin: 0; }
 .verdict .grp li { display: flex; align-items: center; gap: 14px; padding: 12px 0; border-top: 1px solid var(--rule); }
 .verdict .grp li:first-child { border-top: 0; padding-top: 0; }
@@ -270,6 +271,21 @@ p { margin: 0 0 14px; max-width: 38rem; }
 .verdict .grp .small { display: block; }
 .verdict .grp .linkbtn { padding: 0; }
 @media (max-width: 420px) { .verdict .grp .avatar.lg { width: 56px; height: 56px; } }
+/* Plus de trois candidats au coude-à-coude : lignes resserrées sur téléphone, pour que le verdict tienne en un écran et demi au lieu de trois. */
+@media (max-width: 520px) {
+  .verdict .grp.many li { gap: 10px; padding: 8px 0; }
+  .verdict .grp.many .avatar.lg { width: 42px; height: 42px; }
+  .verdict .grp.many b { font-size: 1.05rem; }
+  .verdict .grp.many li { position: relative; }
+  .verdict .grp.many .small { font-size: .8rem; }
+  /* Toute la ligne ouvre la fiche (bouton étendu à la ligne) ; un chevron remplace « Voir sa fiche ». */
+  .verdict .grp.many .linkbtn { position: absolute; inset: 0; margin: 0; font-size: 0; color: transparent; text-decoration: none; border-radius: 12px; }
+  .verdict .grp.many .linkbtn:focus-visible { outline: 3px solid var(--bleu); outline-offset: 2px; }
+  .verdict .grp.many li::after { content: "›"; color: var(--mute); font-size: 1.4rem; line-height: 1; margin-left: -2px; }
+  .verdict .grp.many .gauge.sm { width: 50px; height: 50px; }
+  .verdict .grp.many .gauge.sm .trk, .verdict .grp.many .gauge.sm .val { stroke-width: 8; }
+  .verdict .grp.many .gauge.sm .num { font-size: .85rem; }
+}
 /* Portraits : tous en noir et blanc, même cercle, même taille (aucune couleur ne doit évoquer un parti). */
 .avatar { width: 46px; height: 46px; border-radius: 50%; background: var(--chip); color: var(--graphite); display: grid; place-items: center; font-family: var(--display); font-weight: 700; font-size: 1rem; flex: none; letter-spacing: -0.02em; overflow: hidden; position: relative; }
 .avatar img { width: 100%; height: 100%; object-fit: cover; display: block; filter: grayscale(1) contrast(1.06); }
@@ -317,6 +333,16 @@ p { margin: 0 0 14px; max-width: 38rem; }
 .cand.top .bar i { background: var(--ink); }
 .cflags { grid-column: 3 / -1; font-size: .84rem; color: var(--graphite); display: flex; gap: 4px 14px; flex-wrap: wrap; }
 .cflags .warn { font-weight: 700; }
+@media (max-width: 520px) {
+  /* Classement complet plus dense sur téléphone : mêmes informations, lignes moins hautes. */
+  .crow { padding: 10px 0; grid-template-columns: 1.3rem 38px 1fr auto; gap: 4px 10px; }
+  .crow .avatar { width: 38px; height: 38px; }
+  .cname { font-size: 1.02rem; }
+  .cname small { font-size: .8rem; }
+  .cpct { font-size: 1.15rem; }
+  .bar { height: 8px; }
+  .cflags { font-size: .78rem; }
+}
 .nw { white-space: nowrap; }
 .chev { display: inline-block; transition: transform .2s; color: var(--mute); margin-left: 4px; }
 .crow[aria-expanded="true"] .chev { transform: rotate(90deg); }
@@ -2402,7 +2428,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     } else {
       const g = L.group;
       V.innerHTML = `<p class="lab">${g.length > 1 ? `Au coude-à-coude : ${g.length} candidats sont proches de vos idées, avec moins de 8 points d'écart` : "Le candidat le plus proche de vos idées, sans se détacher nettement"}</p>
-        <ul class="grp">${g.map(r => `<li><span class="halo">${avatar(r.c, "lg")}</span><span class="nm"><b>${esc(r.c.nom)}</b><span class="small">${esc(r.c.parti)}</span><button class="linkbtn" data-cand="${esc(r.c.id)}">Voir sa fiche</button></span>${gauge(r.score, "sm")}</li>`).join("")}</ul>${STAMP}`;
+        <ul class="grp${g.length > 3 ? " many" : ""}">${g.map(r => `<li><span class="halo">${avatar(r.c, "lg")}</span><span class="nm"><b>${esc(r.c.nom)}</b><span class="small">${esc(r.c.parti)}</span><button class="linkbtn" data-cand="${esc(r.c.id)}" aria-label="Voir la fiche de ${esc(r.c.nom)}">Voir sa fiche</button></span>${gauge(r.score, "sm")}</li>`).join("")}</ul>${STAMP}`;
     }
     if (reveal) V.insertAdjacentHTML("beforeend", `<div class="confetti" aria-hidden="true">${Array.from({ length: 36 }, (_, i) => `<i style="--c:${["var(--bleu)", "#fff", "var(--rouge)"][i % 3]};--x:${Math.round(Math.random() * 100)}%;--d:${1150 + Math.round(Math.random() * 500)}ms;--r:${Math.round(Math.random() * 720 - 360)}deg"></i>`).join("")}</div>`);
     if (!state.boost.length) { state.tieIds = !L.clear && L.group.length > 1 ? L.group.slice(0, 3).map(r => r.c.id) : null; save(); }
@@ -2601,6 +2627,9 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     });
   }
   // « Départagez-les » : les sujets où les candidats au coude-à-coude s'opposent.
+  // Les trois sujets les plus clivants d'abord ; les autres sur demande, pour ne pas allonger la page.
+  const TIE_SHOWN = 3;
+  let tieOpen = false;
   function renderTie(cands) {
     const rows = Q.filter(q => isNum(state.answers[q.id]) && cands.every(c => known(c, q.id)))
       .map(q => { const vs = cands.map(c => c.positions[q.id].v); return { q, spread: Math.max(...vs) - Math.min(...vs) }; })
@@ -2611,12 +2640,14 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     $("tie").innerHTML = `<div class="tie">
       <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7l-3 7a3 3 0 0 0 6 0zM17 7l-3 7a3 3 0 0 0 6 0z"/></svg>Départagez-les</h3>
       <p class="small">Sur ces sujets, ${cands.map(c => esc(c.nom)).join(cands.length > 2 ? ", " : " et ").replace(/, ([^,]*)$/, " et $1")} ne sont pas d'accord. Lesquels sont décisifs pour vous ? Ils compteront double.</p>
-      ${rows.map(({ q }) => `<div class="q" style="--c:${tColor(q.theme)}">
+      ${rows.map(({ q }, i) => `<div class="q" style="--c:${tColor(q.theme)}"${i >= TIE_SHOWN && !tieOpen && !state.boost.includes(q.id) ? " hidden" : ""}>
         <div class="qt">${tIcon(q.theme)}<span>${esc(q.texte)}</span></div>
         <div class="pos"><span>Vous : <b>${esc(USER_LABEL[state.answers[q.id]])}</b></span>${cands.map(c => `<span>${esc(c.nom)} : <b>${esc(CAND_LABEL[c.positions[q.id].v])}</b></span>`).join("")}</div>
         <button class="boost" data-q="${q.id}" aria-pressed="${state.boost.includes(q.id)}"><span class="box" aria-hidden="true">${state.boost.includes(q.id) ? "✓" : ""}</span>C'est décisif pour moi</button>
       </div>`).join("")}
+      ${rows.length > TIE_SHOWN && !tieOpen ? `<button class="linkbtn tiemore" id="tieMore">Voir ${rows.length - TIE_SHOWN === 1 ? "l'autre sujet" : `les ${rows.length - TIE_SHOWN} autres sujets`} où ils s'opposent</button>` : ""}
     </div>`;
+    if ($("tieMore")) $("tieMore").onclick = () => { tieOpen = true; $("tie").querySelectorAll(".q[hidden]").forEach(d => d.hidden = false); $("tieMore").remove(); };
     $("tie").querySelectorAll(".boost").forEach(b => b.onclick = () => {
       const id = b.dataset.q, i = state.boost.indexOf(id);
       if (i >= 0) state.boost.splice(i, 1); else state.boost.push(id);
