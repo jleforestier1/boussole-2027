@@ -29,7 +29,7 @@ Ce fichier est le mode d'emploi de la routine qui met à jour « A voté ! ». I
    1. combler les `null` (traiter d'abord les candidats ayant le plus de `null`, pour équilibrer l'effort) ;
    2. remplacer les sources secondaires (fiches de l'Institut Montaigne, sites d'information non référencés, reprises de dépêches) par une source primaire ou de presse de référence ;
    3. remplacer les sources antérieures à 2025 par des sources plus récentes quand elles existent.
-   Limiter chaque passage à environ 60 recherches web au total ; ce qui n'est pas traité le sera au passage suivant.
+   Limiter chaque passage à environ 70 recherches web au total, dont environ 26 pour le fil (voir « Le fil de la campagne ») ; ce qui n'est pas traité le sera au passage suivant.
 3. **Générer** : `python3 build.py` doit se terminer sans erreur. Il régénère `docs/data.js` et aussi les pages publiques `docs/candidats/`, `docs/sujets/`, `docs/sitemap.xml` : elles font partie du commit (`git add -A`).
 4. **Journal** : ajouter une entrée par changement significatif dans `data/journal.json`, au format `{"date": "AAAA-MM-JJ", "texte": "…"}`. Exemples : « Ajout de X (candidature annoncée le …) », « Retrait de Y », « Z : position mise à jour sur l'âge de la retraite (programme publié le …) », « 12 positions complétées pour W ». Pas d'entrée s'il n'y a rien de nouveau.
 5. **Publier** : un seul commit par mise à jour, message en français résumant les changements, puis push sur `main` (GitHub Pages republie automatiquement). Si rien n'a changé, ne rien committer.
@@ -37,6 +37,12 @@ Ce fichier est le mode d'emploi de la routine qui met à jour « A voté ! ». I
 ## Le fil de la campagne (`data/fil.json`)
 
 Chaque matin, ajouter les faits nouveaux de la campagne depuis le dernier passage. Le fil rapporte **des faits, jamais des avis**.
+
+**Le fil est le rendez-vous quotidien du site** : il ne doit jamais rester plusieurs jours sans nouvelle entrée quand la campagne avance. À **chaque passage** (matin et soir), avant les positions :
+
+1. **Recherches générales** sur les dernières 36 heures (environ 6 recherches) : « présidentielle 2027 propose », « présidentielle 2027 programme », « candidat présidentielle 2027 annonce », « présidentielle 2027 candidature », « présidentielle 2027 soutien », plus le flux politique d'une source de référence (franceinfo, Le Monde, Public Sénat ou LCP).
+2. **Tour des candidats par roulement** (environ 20 recherches) : trier les identifiants des fiches actives par ordre alphabétique et les répartir en trois groupes (1er, 4e, 7e… ; 2e, 5e, 8e… ; 3e, 6e, 9e…). Groupe du passage = (numéro du jour dans l'année × 2 + 0 le matin ou 1 le soir) modulo 3. Pour chaque candidat du groupe : sa page d'actualités ou de programme officielle si elle existe, puis une recherche presse « <Nom> présidentielle 2027 » sur les dernières 48 heures. Ainsi, chaque candidat est vérifié au moins toutes les 36 heures, quelle que soit sa notoriété.
+3. Ajouter les faits qui passent les règles ci-dessous. Si une journée de campagne n'apporte vraiment aucun fait vérifiable, ne rien inventer : le fil reste tel quel.
 
 Format d'une entrée (le fichier est trié du plus récent au plus ancien) :
 ```json
