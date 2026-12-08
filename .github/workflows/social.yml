@@ -1,4 +1,5 @@
-# Publie les nouvelles entrées du fil de la campagne sur Bluesky et Mastodon (tools/social.py).
+# Publie les nouvelles entrées du fil de la campagne sur Bluesky et Mastodon (tools/social.py),
+# et une « affirmation du jour » une fois par jour (passage de 7 h 35 UTC), même quand le fil est calme.
 # Déclenché à chaque mise à jour de data/fil.json sur main, et deux fois par jour en secours.
 # Identifiants : secrets du dépôt (Settings > Secrets and variables > Actions). Sans secrets, rien n'est publié.
 name: Fil vers les réseaux
@@ -32,10 +33,11 @@ jobs:
           MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
       - name: Noter les entrées publiées
         run: |
-          if ! git diff --quiet data/fil-publie.json; then
+          git add -N data/social-quotidien.json 2>/dev/null || true
+          if ! git diff --quiet data/fil-publie.json data/social-quotidien.json; then
             git config user.name "github-actions[bot]"
             git config user.email "41898341+github-actions[bot]@users.noreply.github.com"
-            git add data/fil-publie.json
+            git add data/fil-publie.json data/social-quotidien.json
             git commit -m "Fil : entrées publiées sur les réseaux"
             git pull --rebase
             git push

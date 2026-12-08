@@ -7,6 +7,13 @@ Chaque entrée n'est publiée qu'une fois : les entrées déjà publiées sont n
 Neutralité : le message reprend mot pour mot l'entrée du fil (titre factuel, citation, source),
 sans commentaire ni adjectif. Au plus MAX_PAR_PASSAGE entrées par passage, les plus anciennes d'abord.
 
+Affirmation du jour : pour publier au moins une fois par jour, un message quotidien reprend une des
+affirmations du questionnaire, choisie mécaniquement (rang = nombre de jours depuis une date fixe,
+modulo le nombre d'affirmations : toutes passent à tour de rôle, aucune n'est choisie à la main),
+avec le décompte des positions connues des candidats et le lien vers la page du sujet. Une seule
+fois par jour, à partir de HEURE_QUOTIDIEN (UTC) ; la date du dernier envoi est notée dans
+data/social-quotidien.json.
+
 Identifiants (secrets GitHub, jamais dans le dépôt) :
   BLUESKY_HANDLE, BLUESKY_APP_PASSWORD      → compte Bluesky (mot de passe d'application)
   MASTODON_INSTANCE, MASTODON_TOKEN          → ex. https://mastodon.social et un jeton « write:statuses »
@@ -26,6 +33,10 @@ from datetime import date, datetime, timedelta, timezone
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FIL = ROOT / "data" / "fil.json"
 PUBLIE = ROOT / "data" / "fil-publie.json"
+QUOTIDIEN = ROOT / "data" / "social-quotidien.json"
+DATA = ROOT / "docs" / "data.js"
+HEURE_QUOTIDIEN = 6  # UTC : le passage de 7 h 35 UTC (8 h 35 à Paris)
+ORIGINE = date(2026, 12, 1)
 SITE = "https://avote2027.fr/"
 MAX_PAR_PASSAGE = 4
 FRAICHEUR_JOURS = 3  # une entrée plus ancienne n'est pas publiée (marquée comme traitée)
@@ -65,6 +76,38 @@ def message(it: dict, limite: int, lien: str | None) -> str:
     return tete + cite + fin
 
 
+def quotidien(jour: date) -> dict | None:
+    """L'affirmation du jour et ses deux messages (Bluesky sans lien, la carte le porte ; Mastodon avec lien)."""
+    if not DATA.exists():
+        return None
+    t = DATA.read_text(encoding="utf-8")
+    d = json.loads(t[t.index("{"): t.rindex("}") + 1])
+    qs, cands = d["questions"], d["candidats"]
+    if not qs or not cands:
+        return None
+    q = qs[(jour - ORIGINE).days % len(qs)]
+    vs = [c["positions"].get(q["id"], {}).get("v") for c in cands]
+    pour, contre, nuance = sum(v in (1, 2) for v in vs), sum(v in (-1, -2) for v in vs), sum(v == 0 for v in vs)
+    connus = pour + contre + nuance
+    parts = [f"{pour} d'accord", f"{contre} pas d'accord"] + ([f"{nuance} nuancé{'s' if nuance > 1 else ''}"] if nuance else [])
+    compte = (f"{connus} des {len(cands)} candidats suivis ont une position sourcée : " + ", ".join(parts[:-1]) + " et " + parts[-1] + "."
+              if connus else f"Aucune position sourcée pour l'instant parmi les {len(cands)} candidats suivis.")
+    j1 = date.fromisoformat(d["calendrier"]["tours"][0]) if d.get("calendrier", {}).get("tours") else None
+    avant = (j1 - jour).days if j1 else -1
+    tete = f"J-{avant} avant le premier tour. " if avant > 0 else ""
+    lien = f"{SITE}sujets/{q['slug']}.html"
+    corps = f"{tete}L'affirmation du jour :\n« {q['texte']} »\n\n{compte}\nEt vous ?"
+    # Bluesky (300 caractères) : on retire d'abord « Et vous ? », puis le compte à rebours, jamais le décompte des positions.
+    fin = f"\n#{TAG}"
+    for v in (corps, f"{tete}L'affirmation du jour :\n« {q['texte']} »\n\n{compte}", f"« {q['texte']} »\n\n{compte}"):
+        if len(v + fin) <= 300:
+            break
+    return {"cle": f"quotidien|{jour.isoformat()}", "lien": lien, "titre": q["texte"],
+            "desc": "Qui est pour, qui est contre : les positions sourcées des candidats. Et comparez-vous à eux.",
+            "bsky": couper(v, 300 - len(fin)) + fin,
+            "masto": f"{corps}\n{lien}\n#{TAG}"}
+
+
 def http(url: str, data: dict | bytes | None = None, headers: dict | None = None, ctype: str = "application/json") -> dict:
     body = data if isinstance(data, (bytes, type(None))) else json.dumps(data).encode()
     req = urllib.request.Request(url, data=body, headers={"Content-Type": ctype, "User-Agent": "avote2027-fil", **(headers or {})})
@@ -85,13 +128,15 @@ class Bluesky:
             self.vignette = http(self.API + "com.atproto.repo.uploadBlob", img.read_bytes(), self.auth, "image/png").get("blob")
 
     def publier(self, it: dict, lien: str) -> None:
-        texte = message(it, 290, None)
+        self.poster(message(it, 290, None), lien, "Le fil de la campagne – A voté !",
+                    "Les faits de la présidentielle 2027, jour après jour, avec les sources.")
+
+    def poster(self, texte: str, lien: str, titre: str, desc: str) -> None:
         b = texte.encode()
         i = b.rfind(f"#{TAG}".encode())
         facettes = [{"index": {"byteStart": i, "byteEnd": i + len(f"#{TAG}".encode())},
                      "features": [{"$type": "app.bsky.richtext.facet#tag", "tag": TAG}]}]
-        carte = {"uri": lien, "title": "Le fil de la campagne – A voté !",
-                 "description": "Les faits de la présidentielle 2027, jour après jour, avec les sources."}
+        carte = {"uri": lien, "title": titre, "description": desc}
         if self.vignette:
             carte["thumb"] = self.vignette
         http(self.API + "com.atproto.repo.createRecord", {"repo": self.did, "collection": "app.bsky.feed.post", "record": {
@@ -107,8 +152,11 @@ class Mastodon:
         self.auth = {"Authorization": f"Bearer {jeton}"}
 
     def publier(self, it: dict, lien: str) -> None:
-        http(self.url, {"status": message(it, 480, lien), "language": "fr", "visibility": "public"},
-             {**self.auth, "Idempotency-Key": cle(it)[:60]})
+        self.poster(message(it, 480, lien), cle(it))
+
+    def poster(self, texte: str, cle_: str) -> None:
+        http(self.url, {"status": texte, "language": "fr", "visibility": "public"},
+             {**self.auth, "Idempotency-Key": cle_[:60]})
 
 
 def main() -> int:
@@ -119,10 +167,16 @@ def main() -> int:
     limite = (date.today() - timedelta(days=FRAICHEUR_JOURS)).isoformat()
     anciens = [it for it in fil if cle(it) not in deja and it["date"] < limite]
     nouveaux = sorted([it for it in fil if cle(it) not in deja and it["date"] >= limite], key=lambda x: x["date"])[:MAX_PAR_PASSAGE]
-    if not nouveaux and not anciens:
+    now = datetime.now(timezone.utc)
+    etat = json.loads(QUOTIDIEN.read_text(encoding="utf-8")) if QUOTIDIEN.exists() else {}
+    jour = now.date()
+    q = quotidien(jour) if (etat.get("dernier") != jour.isoformat() and now.hour >= HEURE_QUOTIDIEN) or essai else None
+    if not nouveaux and not anciens and not q:
         print("Rien de nouveau à publier.")
         return 0
     if essai:
+        if q:
+            print("— Affirmation du jour, Bluesky —\n" + q["bsky"] + f"\n[carte : {q['lien']}]  ({len(q['bsky'])} car.)\n— Mastodon —\n" + q["masto"] + "\n")
         for it in nouveaux:
             lien = f"{SITE}fil/#{a[cle(it)]}"
             print("— Bluesky —\n" + message(it, 290, None) + f"\n[carte : {lien}]\n— Mastodon —\n" + message(it, 480, lien) + "\n")
@@ -146,6 +200,17 @@ def main() -> int:
                 print(f"{nom} : échec pour « {it['titre']} » ({e})")
         deja.add(cle(it))
     PUBLIE.write_text(json.dumps(sorted(deja), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    if q:
+        ok = False
+        for nom, r in reseaux:
+            try:
+                r.poster(q["bsky"], q["lien"], q["titre"], q["desc"]) if nom == "Bluesky" else r.poster(q["masto"], q["cle"])
+                print(f"{nom} : affirmation du jour publiée « {q['titre']} »")
+                ok = True
+            except Exception as e:  # noqa: BLE001
+                print(f"{nom} : échec de l'affirmation du jour ({e})")
+        if ok:
+            QUOTIDIEN.write_text(json.dumps({"dernier": jour.isoformat()}, ensure_ascii=False) + "\n", encoding="utf-8")
     return 0
 
 
