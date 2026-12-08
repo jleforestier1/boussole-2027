@@ -1389,6 +1389,14 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
 .promises b { font-size: 1.02rem; }
 .promises span { font-size: .9rem; }
 @media (min-width: 960px) { .promises { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+/* Haut de l'accueil centré sur le défi entre proches */
+.hseason { display: inline-block; margin: 0 0 14px; padding: 3px 12px; background: var(--rouge); color: #fff; border-radius: 999px; font-size: .82rem; font-weight: 700; transform: rotate(-2deg); }
+.hero h1 { max-width: 13ch; }
+@media (min-width: 960px) { .hero h1 { font-size: clamp(3.2rem, 5.2vw, 4.8rem); } }
+#heroDefi.want { animation: heroWant 1s ease 2; }
+@keyframes heroWant { 50% { transform: translateY(-3px) scale(1.04); box-shadow: var(--hard-lg); } }
+@media (prefers-reduced-motion: reduce) { #heroDefi.want { animation: none; } }
 </style>
 </head>
 <body>
@@ -1418,13 +1426,15 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     <div class="banner" id="friendBanner" hidden><span id="friendBannerTxt"><b>Un proche vous a lancé un défi.</b> Devinez ses réponses, puis découvrez sur quels sujets vous êtes d'accord.</span> <button class="btn sm" id="friendBannerGo" hidden>Relever le défi</button></div>
     <div class="hero">
       <div class="hcopy">
-        <h1 id="t-intro">Quel candidat partage le plus vos idées&nbsp;?</h1>
-        <p class="lead">Dites si vous êtes d'accord ou non avec 25 affirmations, puis découvrez de quels candidats vous êtes le plus proche, sources à l'appui.</p>
+        <p class="hseason" id="heroSeason" hidden>Spécial repas de fêtes</p>
+        <h1 id="t-intro">Confrontez vos amis. Si vous l'osez.</h1>
+        <p class="lead">10 affirmations sur la présidentielle 2027, un lien à envoyer à vos proches : chacun devine vos réponses. Qui vous connaît le mieux&nbsp;? Et quel candidat vous ressemble vraiment, sources à l'appui&nbsp;?</p>
         <div class="actions hgo-row">
-          <button class="btn big" id="start">Commencer le test <span class="bt">5 min</span></button>
+          <button class="btn big" id="heroDefi">Lancer un défi <span class="bt">2 min</span></button>
+          <button class="btn ghost" id="start">Faire le test seul <span class="bt">5 min</span></button>
           <button class="btn ghost" id="resume" hidden>Reprendre où j'en étais</button>
         </div>
-        <p class="halt">Aussi en <button class="linkbtn" id="express">version express <span class="nw">(2 min)</span></button> ou <button class="linkbtn" id="deep">approfondie <span class="nw">(10 min)</span></button>.</p>
+        <p class="halt">Le test seul existe aussi en <button class="linkbtn" id="express">version express <span class="nw">(2 min)</span></button> ou <button class="linkbtn" id="deep">approfondie <span class="nw">(10 min)</span></button>.</p>
         <ul class="hfacts" aria-label="En bref">
           <li><b id="hfCands">40</b><span>candidats</span></li>
           <li><b id="hfPos">600</b><span>positions sourcées</span></li>
@@ -1458,8 +1468,8 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     <div class="playrow">
     <button class="dfband" id="toDefi">
       <span class="dfmini" aria-hidden="true"><span class="dfp">?</span><span class="dfx">VS</span><span class="dfp them">!</span></span>
-      <span class="dfb-t"><span class="dfseason" id="dfSeason" hidden>Spécial repas de fêtes</span><b>Confrontez vos amis. Si vous l'osez.</b><span>Répondez à 10 affirmations, envoyez le lien à vos proches ou dans le groupe de la famille : chacun devine vos réponses. Classement de qui vous connaît le mieux, taux d'accord… et le sujet qui fâche.</span></span>
-      <span class="hgo">Lancer un défi <span class="bt">2 min</span></span>
+      <span class="dfb-t"><span class="dfseason" id="dfSeason" hidden>Spécial repas de fêtes</span><b>Toute la famille autour de la table&nbsp;?</b><span>Défiez tout le groupe : chacun donne son avis et devine celui des autres. Vous découvrez qui pense comme qui, les duos les plus d'accord et le sujet qui divise.</span></span>
+      <span class="hgo">Défier le groupe <span class="bt">2 min</span></span>
     </button>
     <button class="hcard" id="toBattle" style="--c:var(--c-monde)">
         <span class="pi" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M14.5 17.5 3 6V3h3l11.5 11.5M13 19l6-6M16 16l4 4M19 21l2-2"/><path d="M9.5 17.5 21 6V3h-3L6.5 14.5M11 19l-6-6M8 16l-4 4M5 21l-2-2"/></svg></span>
@@ -2978,8 +2988,9 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
   $("friendBannerGo").onclick = () => { const f = state.friend; if (f && f.a) startDefi({ a: f.a, n: f.n, g: f.g }); };
   { // Du 1er décembre au 6 janvier : le défi se présente comme celui des repas de fêtes.
     const d = new Date(), m = d.getMonth(), j = d.getDate();
-    if (m === 11 || (m === 0 && j <= 6)) $("dfSeason").hidden = false;
+    if (m === 11 || (m === 0 && j <= 6)) { $("dfSeason").hidden = false; $("heroSeason").hidden = false; }
   }
+  $("heroDefi").onclick = () => $("toDefi").click();
   $("toDefi").onclick = () => {
     if (myDone()) { state.wantDefi = true; showResults(true); return; }
     const f = state.friend; state = fresh(true); state.friend = f; state.wantDefi = true; save(); renderQ(); show("v-q");
@@ -3841,7 +3852,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     else if (dv === "duel") openBattle();
     else if (dv === "defi") setTimeout(() => {
       // Lien direct vers le défi entre proches (avote2027.fr/defi/) : on montre l'invitation, sans lancer le questionnaire d'office.
-      const b = $("toDefi"); b.scrollIntoView({ block: "center", behavior: "auto" });
+      const b = $("heroDefi"); b.scrollIntoView({ block: "center", behavior: "auto" });
       b.classList.remove("want"); void b.offsetWidth; b.classList.add("want");
       if (!coarse) try { b.focus({ preventScroll: true }); } catch (e) {}
     }, 60);
