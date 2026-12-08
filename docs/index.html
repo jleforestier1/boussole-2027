@@ -3550,13 +3550,23 @@ footer p { max-width: none; }
       const trick = r.sim !== undefined;
       announce(r.res ? (bt.streak >= 2 ? [trick ? "Piège déjoué !" : "Bien vu !", `Combo ×${bt.streak}`] : [trick ? "Piège déjoué !" : "Bien vu !"]) : [trick ? "Pris au piège !" : "Raté !"], r.res ? "good" : "bad");
       $("btNext").focus({ preventScroll: true });
+      // Après une réponse, la page ne bouge pas, sauf si le bouton « Manche suivante » est sous le bas de l'écran.
+      const nb = $("btNext").getBoundingClientRect();
+      if (nb.bottom > innerHeight - 12) window.scrollBy({ top: nb.bottom - innerHeight + 24, behavior: reduced ? "auto" : "smooth" });
     });
     if (rev) $("btNext").onclick = () => {
       bt.answered = false;
       if (bt.i < N - 1) { bt.i++; renderBattle("enter"); announce([bt.i === N - 1 ? "Dernière manche" : `Manche ${bt.i + 1}`]); }
       else { bt.done = true; renderBattle(); }
-      window.scrollTo({ top: 0, behavior: reduced ? "auto" : "smooth" });
+      btFocusStage();
     };
+  }
+  // Nouvelle manche : la barre de score se cale juste sous l'en-tête, pour que l'affirmation et les deux candidats
+  // tiennent à l'écran, même sur un petit portable (jamais de retour tout en haut de la page).
+  function btFocusStage() {
+    const head = document.querySelector("header.top"), off = (head ? head.getBoundingClientRect().bottom : 0) + 12;
+    const top = $("btStage").getBoundingClientRect().top + window.scrollY - off;
+    window.scrollTo({ top: Math.max(0, top), behavior: reduced ? "auto" : "smooth" });
   }
   const canSwap = r => { const list = poolCands(); if (r.quad) return !!r.type && quadPairs(r.q, r.type, list, r.pair.map(c => c.id)).length > 0; return list.filter(c => btPos(c, r.q) > 0).length > 1 || list.filter(c => btPos(c, r.q) < 0).length > 1; };
   const openBattle = () => {
