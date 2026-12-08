@@ -442,6 +442,7 @@ a.pill:hover { box-shadow: var(--shadow-lg); }
 .vsres b { font-family: var(--display); font-size: 1.25rem; }
 .legend { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: .88rem; color: var(--graphite); margin: 18px 0 0; }
 .legend > span { display: inline-flex; align-items: center; gap: 8px; }
+.cfilt { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; }
 .tsec { --c: var(--mute); }
 .tsec h2 { display: flex; align-items: center; gap: 12px; margin: 40px 0 12px; font-size: 1.4rem; }
 .tsec h2 .ti { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; color: var(--c); background: color-mix(in srgb, var(--c) 16%, var(--sheet)); }
@@ -2788,7 +2789,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
   }
 
   // ---------- Fiche candidat et face-à-face ----------
-  let cmpId = "";
+  let cmpId = "", candFilt = "all", candLast = "";
   const youMk = () => `<span class="mk you" aria-hidden="true">Vous</span>`;
   const track = entries => `<div class="track" aria-hidden="true">${[-2, -1, 0, 1, 2].map(v => `<span class="slot">${entries.filter(e => e.v === v).map(e => e.html).join("")}</span>`).join("")}</div><div class="tlabels" aria-hidden="true"><span>Pas du tout d'accord</span><span>Tout à fait d'accord</span></div>`;
   function posLine(x, q, named) {
@@ -2817,6 +2818,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     const c = CANDS.find(x => x.id === id);
     if (!c) return;
     if (cmpId === id) cmpId = "";
+    if (candLast !== id) { candFilt = "all"; candLast = id; }
     const b = CANDS.find(x => x.id === cmpId) || null;
     const sc = myScores(), r = sc && sc[c.id];
     const n = nKnown(c), prog = safeUrl(c.programme_url), ph = c.photo;
@@ -2839,10 +2841,14 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
         if (known(c, q.id)) ent.push({ v: c.positions[q.id].v, html: avatar(c, "mk a") });
         if (b && known(b, q.id)) ent.push({ v: b.positions[q.id].v, html: avatar(b, "mk b") });
         if (isNum(u)) ent.push({ v: u, html: youMk() });
-        return `<li><p class="st">${esc(q.texte)}</p>${track(ent)}${posLine(c, q, !!b)}${b ? posLine(b, q, true) : ""}${isNum(u) ? `<p class="pv">Vous : <b>${esc(USER_LABEL[u])}</b></p>` : ""}</li>`;
+        const g = isNum(u) && known(c, q.id) ? (Math.abs(u - c.positions[q.id].v) <= 1 ? "acc" : "div") : "";
+        return `<li${g ? ` data-g="${g}"` : ""}><p class="st">${esc(q.texte)}</p>${track(ent)}${posLine(c, q, !!b)}${b ? posLine(b, q, true) : ""}${isNum(u) ? `<p class="pv">Vous : <b>${esc(USER_LABEL[u])}</b></p>` : ""}</li>`;
       }).join("")}</ul></section>`;
     }).join("");
     const unknownQs = Q.filter(q => !known(c, q.id));
+    // Filtre « d'accord / divergent » : écart d'au plus un cran sur l'échelle = d'accord ; deux crans ou plus = divergent.
+    const mine = Q.filter(q => isNum(state.answers[q.id]) && known(c, q.id));
+    const nAcc = mine.filter(q => Math.abs(state.answers[q.id] - c.positions[q.id].v) <= 1).length, nDiv = mine.length - nAcc;
     $("candBody").innerHTML = `
       <div class="chero">${avatar(c, "xxl")}<div><h1 id="t-cand">${esc(c.nom)}</h1><p class="party">${esc(c.parti)}</p>
         <div class="facts"><span class="pill">${plural(n, "position")} sourcée${n > 1 ? "s" : ""} sur ${Q.length}</span>${prog ? `<a class="pill" href="${esc(prog)}" target="_blank" rel="noopener noreferrer">Programme et site officiel</a>` : ""}${c.slug ? `<button class="pill" data-share="candidats/${esc(c.slug)}.html" data-text="Les positions de ${esc(c.nom)} pour 2027, sources à l'appui :">Partager la fiche</button>` : ""}</div></div>
@@ -2852,8 +2858,18 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
       ${ph ? `<p class="credit">Photo : ${esc(ph.auteur)}, ${esc(ph.licence)}, ${safeUrl(ph.source) ? `<a href="${esc(ph.source)}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>` : "Wikimedia Commons"}.</p>` : ""}
       <div class="vsbar"><label for="vsSel">Face-à-face</label><select class="select" id="vsSel"><option value="">Choisir un candidat…</option>${opts}</select>${vs}</div>
       <div class="legend"><span>${avatar(c, "mk a")}${esc(c.nom)}</span>${b ? `<span>${avatar(b, "mk b")}${esc(b.nom)}</span>` : ""}${hasMe ? `<span>${youMk()}Vos réponses</span>` : ""}</div>
+      ${nAcc + nDiv ? `<div class="cfilt" role="group" aria-label="Afficher les affirmations"><button class="chip" data-f="all">Tout</button><button class="chip" data-f="acc">Où vous êtes d'accord (${nAcc})</button><button class="chip" data-f="div">Où vous divergez (${nDiv})</button></div>` : ""}
       ${sections || `<p class="empty">Aucune position sourcée pour l'instant. La fiche sera complétée dès qu'une source sera trouvée.</p>`}
       ${unknownQs.length && n ? `<details class="unknown"><summary>${plural(unknownQs.length, "affirmation")} sans position connue de ${esc(c.nom)}</summary><ul>${unknownQs.map(q => `<li>${esc(q.texte)}</li>`).join("")}</ul></details>` : ""}`;
+    const applyFilt = () => {
+      const body = $("candBody");
+      body.querySelectorAll(".plist > li").forEach(li => li.hidden = candFilt !== "all" && li.dataset.g !== candFilt);
+      body.querySelectorAll(".tsec").forEach(sec => sec.hidden = ![...sec.querySelectorAll(".plist > li")].some(li => !li.hidden));
+      body.querySelectorAll(".cfilt .chip").forEach(ch => ch.setAttribute("aria-pressed", ch.dataset.f === candFilt));
+    };
+    if (!(nAcc + nDiv)) candFilt = "all";
+    $("candBody").querySelectorAll(".cfilt .chip").forEach(ch => ch.onclick = () => { candFilt = ch.dataset.f; applyFilt(); });
+    applyFilt();
     $("vsSel").onchange = e => { cmpId = e.target.value; renderCand(c.id); const b = document.querySelector("#vsSel + .cpick .cp-btn"); if (b) b.focus({ preventScroll: true }); };
     enhancePicker($("vsSel"));
     requestAnimationFrame(() => requestAnimationFrame(() => animateGauges($("candBody"))));
