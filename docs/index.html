@@ -1414,6 +1414,33 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
 .rwb[aria-pressed="true"] { border-color: var(--c); background: color-mix(in srgb, var(--c) 16%, var(--sheet)); }
 .rwb .x2 { font-size: .72rem; background: var(--c); color: #fff; border-radius: 999px; padding: 1px 7px; }
 .rwb:hover { border-color: var(--ink); }
+
+/* Le candidat mystère */
+.pstack { display: grid; gap: 16px; }
+.mday { margin: 0 0 12px; font-weight: 700; color: var(--graphite); }
+.mclues { list-style: none; padding: 0; margin: 0 0 16px; display: grid; gap: 10px; max-width: 46rem; }
+.mclue { display: flex; gap: 14px; align-items: flex-start; background: var(--sheet); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 0 14px 14px 0; padding: 12px 16px; animation: rise .35s cubic-bezier(.2,.8,.2,1) both; }
+.mclue .mn { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--ink); color: var(--paper); font-family: var(--display); font-weight: 700; font-size: .9rem; }
+.mq { margin: 0 0 4px; font-family: var(--display); font-weight: 700; font-size: 1.08rem; line-height: 1.25; max-width: none; }
+.ms { margin: 0; font-size: .92rem; color: var(--graphite); }
+.ms b { color: var(--ink); }
+.mguess { list-style: none; padding: 0; margin: 0 0 16px; display: grid; gap: 8px; max-width: 46rem; }
+.mg { display: grid; grid-template-columns: auto minmax(0, 1fr) 7rem; gap: 12px; align-items: center; padding: 8px 12px; border: 1px dashed var(--line); border-radius: 14px; }
+.mg > span:nth-child(2) { display: flex; flex-direction: column; }
+.mg .small { margin: 0; }
+.mg.ok { border: 2px solid var(--bleu); border-style: solid; background: color-mix(in srgb, var(--bleu) 8%, var(--sheet)); grid-template-columns: auto 1fr; }
+.mbar { height: 8px; background: var(--chip); border-radius: 99px; overflow: hidden; }
+.mbar i { display: block; height: 100%; background: var(--ink); border-radius: 99px; }
+.mplay { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; max-width: 46rem; }
+.mplay .select { flex: 1 1 16rem; }
+.mrule { margin-top: 22px; max-width: 46rem; }
+.mend { position: relative; overflow: hidden; background: var(--sheet); border: 1px solid var(--line); border-radius: 20px; box-shadow: var(--hard-lg); padding: 24px 22px 22px; max-width: 46rem; margin-top: 8px; }
+.mend::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 6px; background: var(--tri); }
+.mhead { display: flex; gap: 16px; align-items: center; }
+.mres { margin: 0; font-weight: 700; color: var(--graphite); }
+.mname { margin: 2px 0; font-family: var(--display); font-weight: 800; font-size: clamp(1.6rem, 5vw, 2.3rem); line-height: 1.05; letter-spacing: -0.02em; }
+.mstreak { margin: 14px 0 0; }
+@media (max-width: 520px) { .mg { grid-template-columns: auto minmax(0, 1fr); } .mbar { grid-column: 2; } }
 </style>
 </head>
 <body>
@@ -1494,12 +1521,20 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
       <span class="dfb-t"><span class="dfseason" id="dfSeason" hidden>Spécial repas de fêtes</span><b>Toute la famille autour de la table&nbsp;?</b><span>Défiez tout le groupe : chacun donne son avis et devine celui des autres. Vous découvrez qui pense comme qui, les duos les plus d'accord et le sujet qui divise.</span></span>
       <span class="hgo">Défier le groupe <span class="bt">2 min</span></span>
     </button>
+<div class="pstack">
     <button class="hcard" id="toBattle" style="--c:var(--c-monde)">
         <span class="pi" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M14.5 17.5 3 6V3h3l11.5 11.5M13 19l6-6M16 16l4 4M19 21l2-2"/><path d="M9.5 17.5 21 6V3h-3L6.5 14.5M11 19l-6-6M8 16l-4 4M5 21l-2-2"/></svg></span>
         <h2>Le duel</h2>
         <p>Une affirmation, deux candidats : lequel est d'accord ? Dix manches pour tester ce que vous savez vraiment des programmes.</p>
         <span class="hgo">Jouer</span>
       </button>
+    <button class="hcard" id="toMyst" style="--c:var(--c-instit)">
+        <span class="pi" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1.9-1.1 1.8M12 16.5h.01"/></svg></span>
+        <h2>Le candidat mystère</h2>
+        <p id="mystHomeTxt">Un candidat à deviner chaque jour, d'après ses positions. Six essais.</p>
+        <span class="hgo">Jouer</span>
+      </button>
+    </div>
     </div>
     <button class="faces" id="facesBtn"><span class="stack" id="faceStack" aria-hidden="true"></span><span class="ft"><b id="facesTitle">Tous les candidats déclarés</b><span>Leurs positions sur chaque sujet, avec la source, et un face-à-face entre deux d'entre eux.</span></span></button>
     <ul class="promises">
@@ -1655,6 +1690,13 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
   </section>
 
   <!-- MÉTHODE -->
+  <section class="view" id="v-myst" aria-labelledby="t-myst">
+    <a class="back" href="#" data-back>‹ Retour</a>
+    <h1 id="t-myst">Le candidat mystère</h1>
+    <p class="lead">Chaque jour, un candidat à deviner d'après ses positions sourcées. Six essais. Un nouveau mystère demain.</p>
+    <div id="mystStage"></div>
+  </section>
+
   <section class="view method" id="v-method" aria-labelledby="t-method">
     <h1 id="t-method">Méthode et sources</h1>
     <p class="lead">Tout ce qui détermine votre résultat est expliqué ici, pour que chacun puisse le vérifier.</p>
@@ -1801,7 +1843,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
   };
   compter(location.pathname);
   // Écrans de l'application comptés comme des événements (aucune information sur les réponses ni sur les candidats consultés).
-  const VUES = { "v-themes": "questionnaire", "v-res": "resultat", "v-battle": "duel", "v-defi": "defi", "v-cands": "candidats", "v-cand": "fiche-candidat", "v-qq": "qui-pense-quoi", "v-method": "methode" };
+  const VUES = { "v-themes": "questionnaire", "v-res": "resultat", "v-battle": "duel", "v-defi": "defi", "v-cands": "candidats", "v-myst": "mystere", "v-cand": "fiche-candidat", "v-qq": "qui-pense-quoi", "v-method": "methode" };
   const vuesComptees = new Set();
   if (AUD) {
     document.getElementById("privCollecte").innerHTML = "<b>Aucune donnée personnelle</b> : pas de compte, pas de cookie, pas de publicité, aucune revente de données. Une mesure d'audience anonyme (GoatCounter, sans cookie ni identifiant) compte les visites : elle reçoit l'adresse de la page sans ce qui suit le « # », son titre, le site d'où vous venez, la taille de l'écran et les écrans ouverts (questionnaire, résultat, duel…), jamais vos réponses. Elle ne compte rien si votre navigateur demande à ne pas être suivi.";
@@ -1903,12 +1945,12 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
 
   // Navigation : chaque écran est une entrée de l'historique, pour que le bouton « retour » du téléphone fonctionne.
   let lastView = "v-intro";
-  const SIDE = ["v-method", "v-cands", "v-cand", "v-qq", "v-battle"];
+  const SIDE = ["v-method", "v-cands", "v-cand", "v-qq", "v-battle", "v-myst"];
   // Fond : trois halos aux couleurs des thèmes, qui changent d'un écran à l'autre (aucune couleur de parti).
   // Hors questions : bleu, bleu ciel, rouge. Pendant les questions : la couleur du thème.
   const TRI = { bleu: "var(--bleu)", ciel: "#8FB0FF", rouge: "var(--rouge)" };
   const AURA = { "v-defi": ["rouge", "ciel", "bleu"], "v-intro": ["bleu", "ciel", "rouge"], "v-themes": ["bleu", "ciel", "rouge"], "v-res": ["bleu", "ciel", "rouge"],
-    "v-cands": ["ciel", "bleu", "rouge"], "v-cand": ["bleu", "ciel", "rouge"], "v-qq": ["ciel", "bleu", "rouge"], "v-method": ["bleu", "ciel", "rouge"] };
+    "v-cands": ["ciel", "bleu", "rouge"], "v-cand": ["bleu", "ciel", "rouge"], "v-qq": ["ciel", "bleu", "rouge"], "v-method": ["bleu", "ciel", "rouge"], "v-myst": ["ciel", "rouge", "bleu"] };
   const aura = ids => ids.forEach((t, i) => $("aura").style.setProperty(`--a${i + 1}`, TRI[t] || tColor(t)));
   function show(id, extra = {}, fromHistory = false) {
     if (VUES[id] && !vuesComptees.has(id)) { vuesComptees.add(id); compter("vue/" + VUES[id], VUES[id], true); }
@@ -1957,6 +1999,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     }
     else if (s.v === "v-qq") renderQQ(s.qi || 0);
     else if (s.v === "v-battle") { if (!bt) newBattle(); renderBattle(); }
+    else if (s.v === "v-myst") renderMyst();
     show(s.v, {}, true);
   }
   window.addEventListener("popstate", e => { if (e.state && e.state.v) route(e.state); });
@@ -3878,6 +3921,109 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     sync();
   })();
 
+
+  // ---------- Le candidat mystère (jeu quotidien) ----------
+  // Tirage mécanique : parmi les candidats ayant au moins MYST_MIN positions sourcées (même règle pour tous),
+  // triés par identifiant, le rang du jour = (jours depuis le 1er décembre 2026 × un pas fixe) modulo leur nombre.
+  // Personne ne choisit le candidat. Les indices sont ses positions, des plus partagées aux plus distinctives.
+  const MYST_KEY = "avote-mystere", MYST_MAX = 6, MYST_MIN = 12, MYST_O = "2026-12-01";
+  const isoLocal = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  const gcd = (a, b) => b ? gcd(b, a % b) : a;
+  function mystOfDay(iso) {
+    const pool = CANDS.filter(c => Q.filter(q => known(c, q.id)).length >= MYST_MIN).sort((a, b) => a.id.localeCompare(b.id));
+    if (pool.length < 3) return null;
+    const n = Math.round((new Date(iso + "T12:00:00") - new Date(MYST_O + "T12:00:00")) / 864e5);
+    let step = 7; while (gcd(step, pool.length) !== 1) step++;
+    const c = pool[(((n * step) % pool.length) + pool.length) % pool.length];
+    const share = q => CANDS.filter(o => known(o, q.id) && o.positions[q.id].v === c.positions[q.id].v).length;
+    const all = Q.filter(q => known(c, q.id)).map(q => ({ q, n: share(q) }))
+      .sort((x, y) => (y.n - x.n) || x.q.id.localeCompare(y.q.id, "fr", { numeric: true })).map(x => x.q);
+    const clues = [];
+    for (let i = 0; i < MYST_MAX; i++) { const q = all[Math.round(i * (all.length - 1) / (MYST_MAX - 1))]; if (!clues.includes(q)) clues.push(q); }
+    return { c, clues, n, pool };
+  }
+  const mystLoad = () => { try { return JSON.parse(localStorage.getItem(MYST_KEY)) || {}; } catch (e) { return {}; } };
+  const mystSave = m => { try { localStorage.setItem(MYST_KEY, JSON.stringify(m)); } catch (e) {} };
+  function mystToday() {
+    const iso = isoLocal(new Date()), m = mystLoad();
+    if (m.d !== iso) { m.d = iso; m.g = []; m.done = false; m.won = false; mystSave(m); }
+    return m;
+  }
+  const openMyst = () => { renderMyst(); show("v-myst"); window.scrollTo(0, 0); };
+  function renderMyst() {
+    const el = $("mystStage"), iso = isoLocal(new Date()), day = mystOfDay(iso), m = mystToday();
+    if (!day) { el.innerHTML = `<p>Le jeu revient dès que les positions des candidats seront assez complètes.</p>`; return; }
+    const { c, clues } = day, guesses = m.g.map(id => CANDS.find(x => x.id === id)).filter(Boolean);
+    const wrong = guesses.filter(g => g.id !== c.id).length;
+    const shown = m.done ? clues.length : Math.min(clues.length, 1 + wrong);
+    const fmtD = new Date(iso + "T12:00:00").toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
+    const clueHtml = clues.slice(0, shown).map((q, i) => `<li class="mclue" style="--c:${tColor(q.theme)}"><span class="mn">${i + 1}</span><div><p class="mq">${esc(q.texte)}</p><p class="ms">Le mystère : <b>${esc(CAND_LABEL[c.positions[q.id].v])}</b></p></div></li>`).join("");
+    const guessHtml = guesses.map(g => {
+      if (g.id === c.id) return `<li class="mg ok">${avatar(g)}<span><b>${esc(g.nom)}</b><span class="small">Trouvé&nbsp;!</span></span></li>`;
+      const sim = simOf(g, c);
+      return `<li class="mg">${avatar(g)}<span><b>${esc(g.nom)}</b><span class="small">${sim === null ? "Trop peu de positions en commun pour comparer" : `D'accord à ${Math.round(sim * 100)} % avec le mystère`}</span></span>${sim === null ? "" : `<span class="mbar" aria-hidden="true"><i style="width:${Math.round(sim * 100)}%"></i></span>`}</li>`;
+    }).join("");
+    const left = MYST_MAX - guesses.length;
+    const inPool = new Set(day.pool.map(x => x.id));
+    const opts = BY_NAME.filter(x => inPool.has(x.id) && !m.g.includes(x.id)).map(x => `<option value="${esc(x.id)}">${esc(x.nom)}</option>`).join("");
+    let end = "";
+    if (m.done) {
+      const st = mystLoad();
+      const grid = guesses.map(g => g.id === c.id ? "🟩" : "🟥").join("");
+      end = `<div class="mend ${m.won ? "won" : "lost"}">
+        <div class="mhead">${avatar(c, "xl")}<div><p class="mres">${m.won ? `Trouvé en ${guesses.length} essai${guesses.length > 1 ? "s" : ""}&nbsp;!` : "Le mystère était…"}</p><p class="mname">${esc(c.nom)}</p><p class="small">${esc(c.parti)}</p></div></div>
+        <p class="mstreak">${st.streak ? `Série en cours : <b>${st.streak}</b> jour${st.streak > 1 ? "s" : ""} gagné${st.streak > 1 ? "s" : ""}. ` : ""}Un nouveau mystère demain.</p>
+        <div class="actions"><button class="btn" id="mystShare">Partager mon résultat</button><button class="btn ghost" data-cand="${esc(c.id)}">Voir sa fiche et ses sources</button></div>
+      </div>`;
+      setTimeout(() => {
+        const b = $("mystShare");
+        if (b) b.onclick = () => {
+          const txt = `Le candidat mystère du ${fmtD} : ${m.won ? `trouvé en ${guesses.length}/${MYST_MAX}` : `raté`}\n${grid}\n${location.origin}/#v=mystere`;
+          if (navigator.share) navigator.share({ text: txt }).catch(() => {});
+          else if (navigator.clipboard) navigator.clipboard.writeText(txt).then(() => toast("Résultat copié : collez-le où vous voulez."), () => toast(txt));
+          else toast(txt);
+        };
+      }, 0);
+    }
+    el.innerHTML = `<p class="mday">Mystère du ${esc(fmtD)}</p>
+      <ol class="mclues">${clueHtml}</ol>
+      ${guessHtml ? `<ul class="mguess">${guessHtml}</ul>` : ""}
+      ${m.done ? end : `<div class="mplay"><label class="sr" for="mystSel">Votre proposition</label><select class="select" id="mystSel"><option value="">Choisir un candidat…</option>${opts}</select><button class="btn" id="mystGo">Proposer</button></div>
+      <p class="small">${left} essai${left > 1 ? "s" : ""} restant${left > 1 ? "s" : ""}. Chaque erreur révèle un indice de plus et dit à quel point votre proposition pense comme le mystère.</p>`}
+      <p class="small mrule">Le candidat du jour est tiré à tour de rôle parmi les ${day.pool.length} candidats qui ont au moins ${MYST_MIN} positions sourcées (ce sont eux que vous pouvez proposer) : personne ne le choisit. Les indices sont ses positions, des plus partagées aux plus distinctives.</p>`;
+    const go = $("mystGo");
+    if (go) go.onclick = () => {
+      const id = $("mystSel").value;
+      if (!id) { toast("Choisissez d'abord un candidat."); return; }
+      const mm = mystToday();
+      if (mm.done || mm.g.includes(id)) return;
+      mm.g.push(id);
+      if (id === c.id || mm.g.length >= MYST_MAX) {
+        mm.done = true; mm.won = id === c.id;
+        const yest = isoLocal(new Date(Date.now() - 864e5));
+        mm.streak = mm.won ? ((mm.lastWin === yest ? (mm.streak || 0) : 0) + 1) : 0;
+        if (mm.won) mm.lastWin = iso;
+      }
+      mystSave(mm);
+      renderMyst();
+      const sel = $("mystSel"); if (sel) try { sel.focus({ preventScroll: true }); } catch (e) {}
+      if (mm.done && mm.won && !reduced) mystConfetti();
+      mystHome();
+    };
+  }
+  function mystConfetti() {
+    const box = document.querySelector("#mystStage .mend");
+    if (!box) return;
+    box.insertAdjacentHTML("beforeend", `<div class="confetti" aria-hidden="true">${Array.from({ length: 36 }, (_, i) => `<i style="--c:${["var(--bleu)", "#fff", "var(--rouge)"][i % 3]};--x:${Math.round(Math.random() * 100)}%;--d:${Math.round(Math.random() * 300)}ms;--r:${Math.round(Math.random() * 720 - 360)}deg"></i>`).join("")}</div>`);
+  }
+  function mystHome() {
+    const m = mystLoad();
+    if (m.d === isoLocal(new Date()) && m.done)
+      $("mystHomeTxt").textContent = m.won ? `Trouvé aujourd'hui en ${m.g.length} essai${m.g.length > 1 ? "s" : ""}. Revenez demain pour le prochain.` : "Raté aujourd'hui. Revenez demain pour le prochain.";
+  }
+  $("toMyst").onclick = openMyst;
+  mystHome();
+
   // Liens directs : #c=<candidat> (fiche), #q=<affirmation> (qui pense quoi), #v=candidats|methode|express.
   const dc = params.get("c"), dq = params.get("q"), dv = params.get("v"), dDuel = duelDecode(params.get("b"), params.get("k"), params.get("l") === "d");
   renderSinceBanner();
@@ -3899,6 +4045,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     else if (dv === "express") $("express").click();
     else if (dv === "approfondi") $("deep").click();
     else if (dv === "duel") openBattle();
+    else if (dv === "mystere") openMyst();
     else if (dv === "defi") setTimeout(() => {
       // Lien direct vers le défi entre proches (avote2027.fr/defi/) : on montre l'invitation, sans lancer le questionnaire d'office.
       const b = $("heroDefi"); b.scrollIntoView({ block: "center", behavior: "auto" });
