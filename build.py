@@ -133,6 +133,12 @@ def reseaux() -> dict:
     return out
 
 
+def audience() -> str:
+    """Code GoatCounter (data/site.json) pour la mesure d'audience anonyme. Vide : rien n'est compté."""
+    c = site_cfg().get("goatcounter") or ""
+    return c if re.fullmatch(r"[a-z0-9-]{2,40}", c) else ""
+
+
 def don_url() -> str:
     """Lien de dons (data/site.json). Vide tant que les dons ne sont pas ouverts."""
     u = site_cfg().get("don_url") or ""
@@ -214,6 +220,7 @@ def main() -> int:
         "don": don_url(),
         "don_plateforme": str(site_cfg().get("don_plateforme") or "")[:40],
         "reseaux": reseaux(),
+        "audience": audience(),
         "contact": contact_presse(),
         "calendrier": load_calendrier(errors),
     }

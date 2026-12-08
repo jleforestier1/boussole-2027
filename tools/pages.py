@@ -68,6 +68,15 @@ def avatar(c: dict, prefix: str, cls: str = "") -> str:
 
 DON = ""  # lien de dons, fixé par generate() depuis data/site.json
 RESEAUX: dict = {}  # comptes où le fil est publié
+AUD = ""  # code GoatCounter (mesure d'audience anonyme), vide : rien
+
+
+def compteur() -> str:
+    """Mesure d'audience anonyme (GoatCounter, sans cookie) : chemin, titre, provenance, taille d'écran. Rien si aucun code."""
+    if not re.fullmatch(r"[a-z0-9-]{2,40}", AUD):
+        return ""
+    js = 'function(p,t){try{var a=__AUD__;if(!a||navigator.doNotTrack==="1"||/^(localhost|127\\.|\\[::1\\])/.test(location.hostname))return;var q=new URLSearchParams({p:p,t:t||document.title,s:screen.width+","+screen.height+","+(window.devicePixelRatio||1),rnd:Math.random().toString(36).slice(2)});var r=document.referrer;if(r&&r.indexOf(location.origin)!==0)q.set("r",r.split("#")[0]);new Image().src="https://"+a+".goatcounter.com/count?"+q}catch(e){}}'.replace("__AUD__", json.dumps(AUD))
+    return f"<script>({js})(location.pathname);</script>\n"
 
 
 def page(*, title: str, desc: str, path: str, prefix: str, body: str, crumbs: list[tuple[str, str | None]]) -> str:
@@ -99,7 +108,7 @@ def page(*, title: str, desc: str, path: str, prefix: str, body: str, crumbs: li
 {FONTS}
 <link rel="stylesheet" href="{prefix}pages.css">
 <script type="application/ld+json">{ld}</script>
-</head>
+{compteur()}</head>
 <body>
 <div class="wrap">
 <div class="topbar"><header class="top"><a class="brand" href="{prefix}"><span class="logo">{LOGO}</span>A voté !</a><a class="btn sm" href="{prefix}">Faire le test</a></header></div>
@@ -398,8 +407,9 @@ def fil_page(fil: list, cands: list, themes: dict, docs, retraits: list = ()) ->
 
 def generate(data: dict, docs, fil: list = ()) -> list[str]:
     """Écrit docs/candidats/*.html, docs/sujets/*.html, docs/fil/, docs/sitemap.xml, docs/robots.txt. Renvoie les chemins publiés."""
-    global DON, RESEAUX
+    global DON, RESEAUX, AUD
     DON = data.get("don") or ""
+    AUD = data.get("audience") or ""
     RESEAUX = data.get("reseaux") or {}
     themes = {t["id"]: t for t in data["themes"]}
     qs = data["questions"]
