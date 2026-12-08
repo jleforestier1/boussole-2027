@@ -120,6 +120,16 @@
  },
  {
   "date": "2026-12-02",
+  "type": "proposition",
+  "candidats": [
+   "lisnard"
+  ],
+  "titre": "David Lisnard propose de supprimer l'ADEME et les directions régionales de l'environnement (DREAL)",
+  "cite": "supprimer l’ADEME et les directions régionales de l’environnement, de l’aménagement et du logement (DREAL)",
+  "src": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/"
+ },
+ {
+  "date": "2026-12-02",
   "type": "programme",
   "candidats": [
    "attal"

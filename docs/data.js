@@ -11313,12 +11313,32 @@ window.QUIZ_DATA = {
     "a": "f-2026-11-25-0"
    }
   ],
+  "lisnard": [
+   {
+    "date": "2026-12-02",
+    "type": "proposition",
+    "titre": "David Lisnard propose de supprimer l'ADEME et les directions régionales de l'environnement (DREAL)",
+    "a": "f-2026-12-02-0"
+   },
+   {
+    "date": "2026-12-02",
+    "type": "proposition",
+    "titre": "David Lisnard propose de supprimer la contribution sociale de solidarité des sociétés (C3S)",
+    "a": "f-2026-12-02-3"
+   },
+   {
+    "date": "2026-12-01",
+    "type": "proposition",
+    "titre": "David Lisnard propose de remplacer, chaque fois que possible, les autorisations administratives préalables par un régime déclaratif",
+    "a": "f-2026-12-01-1"
+   }
+  ],
   "attal": [
    {
     "date": "2026-12-02",
     "type": "programme",
     "titre": "Gabriel Attal présente ses 74 engagements dans un livret programmatique",
-    "a": "f-2026-12-02-0"
+    "a": "f-2026-12-02-1"
    },
    {
     "date": "2026-11-24",
@@ -11332,21 +11352,7 @@ window.QUIZ_DATA = {
     "date": "2026-12-02",
     "type": "programme",
     "titre": "Natacha Polony publie son programme sur le handicap",
-    "a": "f-2026-12-02-1"
-   }
-  ],
-  "lisnard": [
-   {
-    "date": "2026-12-02",
-    "type": "proposition",
-    "titre": "David Lisnard propose de supprimer la contribution sociale de solidarité des sociétés (C3S)",
     "a": "f-2026-12-02-2"
-   },
-   {
-    "date": "2026-12-01",
-    "type": "proposition",
-    "titre": "David Lisnard propose de remplacer, chaque fois que possible, les autorisations administratives préalables par un régime déclaratif",
-    "a": "f-2026-12-01-1"
    }
   ],
   "tondelier": [
