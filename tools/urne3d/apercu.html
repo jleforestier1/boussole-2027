@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>Aperçu : urne 3D</title>
+<style>
+body{margin:0;font-family:system-ui,sans-serif;display:grid;grid-template-columns:1fr 1fr;min-height:100vh}
+section{display:grid;place-items:center;align-content:center;gap:14px;padding:30px}
+.clair{background:#F3F5FA;color:#13204A}.sombre{background:#0C1330;color:#EEF1FA}
+video{width:300px;height:350px;cursor:pointer}
+p{margin:0;font-size:14px;opacity:.8}
+</style></head><body>
+<section class="clair"><video autoplay muted playsinline poster="../../docs/urne.png"><source src="../../docs/urne.mp4" type='video/mp4; codecs="hvc1"'><source src="../../docs/urne.webm" type="video/webm"></video><p>Thème clair : cliquez pour rejouer</p></section>
+<section class="sombre"><video autoplay muted playsinline poster="../../docs/urne.png"><source src="../../docs/urne.mp4" type='video/mp4; codecs="hvc1"'><source src="../../docs/urne.webm" type="video/webm"></video><p>Thème sombre : cliquez pour rejouer</p></section>
+<script>document.querySelectorAll("video").forEach(v=>v.onclick=()=>{v.currentTime=0;v.play()})</script>
+</body></html>

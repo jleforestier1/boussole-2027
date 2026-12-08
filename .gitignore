@@ -3,3 +3,4 @@ __pycache__/
 .claude/settings.local.json
 directions-graphiques.png
 presse-prive/
+tools/urne3d/apercu/

@@ -1303,6 +1303,14 @@ h1 { font-weight: 800; letter-spacing: -0.03em; }
   .btnext { padding: 0 14px 14px; }
   .bthint { margin: 0 12px 10px; padding: 6px 10px; font-size: .88rem; }
 }
+
+/* Urne 3D (vidéo transparente) : même place que l'ancienne illustration, ombre douce dessous. */
+.urn video, .urn img { width: 100%; height: 100%; display: block; object-fit: contain; }
+.urn::after { content: ""; position: absolute; left: 16%; right: 16%; bottom: 2%; height: 6%; border-radius: 50%; z-index: -1;
+  background: radial-gradient(closest-side, rgba(19,32,74,.2), transparent); }
+:root[data-theme="dark"] .urn::after { background: radial-gradient(closest-side, rgba(0,0,0,.45), transparent); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .urn::after { background: radial-gradient(closest-side, rgba(0,0,0,.45), transparent); } }
+.urn::before { opacity: .3; }
 </style>
 </head>
 <body>
@@ -1841,86 +1849,25 @@ h1 { font-weight: 800; letter-spacing: -0.03em; }
   window.addEventListener("hashchange", () => { if (/[#&](r|c|q|v|b|gp)=/.test(location.hash)) location.reload(); });
 
   // ---------- Accueil ----------
-  // L'urne transparente : une enveloppe descend en se balançant, passe la fente, rejoint la pile ;
-  // le compteur avance et « A voté ! » s'affiche. Un clic fait voter tout de suite. Pure décoration.
+  // L'urne transparente, rendue en 3D dans Blender (tools/urne3d/) : une enveloppe passe la fente et rejoint la pile.
+  // Vidéo avec transparence : MP4 HEVC pour Safari et les navigateurs iOS, WebM VP9 ailleurs. Elle joue une fois à l'arrivée
+  // sur l'accueil et se rejoue au clic. Mouvement réduit : image fixe. Pure décoration.
   (() => {
-    const el = $("urn"), NS = "http://www.w3.org/2000/svg";
-    const cols = ["#1D3C9E", "#D3262E", "#5F86EA", "#F0797D", "#2C4FB8", "#C9282F"]; // bleu et rouge, en plusieurs nuances
-    const envSvg = c => `<rect x="-18" y="-12" width="36" height="24" rx="3.5" fill="${c}"/><path class="shade" d="M-18 8.5h36v-.5a3.5 3.5 0 0 1-3.5 3.5h-29a3.5 3.5 0 0 1-3.5-3.5z"/><path class="flap" d="M-15 -9 0 2.5 15 -9"/>`;
-    el.innerHTML = `<svg viewBox="0 0 240 292" aria-hidden="true">
-      <defs><linearGradient id="urnGlass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".42"/><stop offset=".55" stop-color="#fff" stop-opacity=".1"/><stop offset="1" stop-color="#fff" stop-opacity=".22"/></linearGradient>
-      <clipPath id="urnIn"><rect x="40" y="112" width="160" height="152" rx="14"/></clipPath></defs>
-      <ellipse class="shadow" cx="120" cy="276" rx="98" ry="10"/>
-      <g class="tilt">
-        <rect class="back" x="40" y="112" width="160" height="152" rx="14"/>
-        <g class="pile" clip-path="url(#urnIn)"></g>
-        <g class="drops"></g>
-        <rect class="front" x="40" y="112" width="160" height="152" rx="14"/>
-        <g clip-path="url(#urnIn)"><path class="refl" opacity=".38" d="M52 112h22l-40 152H12z"/><path class="refl" opacity=".2" d="M86 112h9l-40 152h-9z"/></g>
-        <line class="post" x1="52" y1="116" x2="52" y2="260"/><line class="post" x1="188" y1="116" x2="188" y2="260"/>
-        <rect class="frame" x="40" y="112" width="160" height="152" rx="14"/>
-        <rect class="plate" x="96" y="124" width="48" height="24" rx="6"/>
-        <text class="dig" x="108" y="141">0</text><text class="dig" x="120" y="141">0</text><text class="dig" x="132" y="141">0</text>
-        <text class="plab" x="120" y="159">VOTANTS</text>
-        <rect class="lid" x="28" y="92" width="184" height="24" rx="9"/><rect class="lidtop" x="31" y="95" width="178" height="6" rx="3"/>
-        <rect class="uslot" x="88" y="100" width="64" height="7" rx="3.5"/>
-        <g class="lever"><rect x="193" y="72" width="6" height="26" rx="3"/><circle cx="196" cy="72" r="6"/></g>
-        <g class="bub"><rect x="128" y="26" width="78" height="31" rx="11"/><path d="M137 55l-9 13 18-12z"/><text x="167" y="47" text-anchor="middle">A voté !</text></g>
-      </g></svg>`;
-    const pile = el.querySelector(".pile"), drops = el.querySelector(".drops"), digs = [...el.querySelectorAll(".dig")], bub = el.querySelector(".bub"), tilt = el.querySelector(".tilt");
-    let count = 0, inFlight = 0, timer = 0;
-    const rnd = (a, b) => a + Math.random() * (b - a);
-    const place = (x, y, r, c) => { const g = document.createElementNS(NS, "g"); g.setAttribute("class", "ev"); g.setAttribute("transform", `translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${r.toFixed(1)})`); g.innerHTML = envSvg(c); pile.appendChild(g); return g; };
-    const landing = () => { const n = pile.children.length; return [rnd(64, 176), 251 - Math.min(5, Math.floor(n / 4)) * 6 - rnd(0, 3), rnd(-24, 24)]; };
-    const setCount = (n, anim) => {
-      const s = String(n % 1000).padStart(3, "0");
-      digs.forEach((d, i) => { if (d.textContent !== s[i]) { d.textContent = s[i]; if (anim) d.animate([{ transform: "translateY(-7px)", opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 260, easing: "cubic-bezier(.3,1.5,.5,1)" }); } });
+    const el = $("urn"), ua = navigator.userAgent;
+    const webkit = (/AppleWebKit/.test(ua) && !/Chrome|Chromium|Edg|OPR|Android/.test(ua)) || /CriOS|FxiOS|EdgiOS/.test(ua);
+    if (reduced) { el.innerHTML = '<img src="urne.png" alt="" width="480" height="560">'; return; }
+    el.innerHTML = `<video muted playsinline disablepictureinpicture preload="auto" poster="urne.png" src="${webkit ? "urne.mp4" : "urne.webm"}" width="480" height="560"></video>`;
+    const v = el.querySelector("video"), intro = $("v-intro");
+    let last = 0;
+    const play = () => {
+      if (document.hidden || !intro.classList.contains("on") || Date.now() - last < 600) return;
+      last = Date.now();
+      try { v.currentTime = 0; const p = v.play(); if (p) p.catch(() => {}); } catch (e) {}
     };
-    // Pile de départ (même rendu sans animation).
-    for (let i = 0; i < 14; i++) { const [x, y, r] = landing(); place(x, y, r, cols[i % cols.length]); }
-    count = 14; setCount(count, false);
-    const lever = el.querySelector(".lever");
-    function vote() {
-      if (reduced || inFlight > 2) return;
-      inFlight++;
-      const c = cols[Math.floor(Math.random() * cols.length)], [lx, ly, lr] = landing(), sx = rnd(70, 170);
-      const g = document.createElementNS(NS, "g"); g.innerHTML = envSvg(c); drops.appendChild(g);
-      const a = g.animate([
-        { transform: `translate(${sx}px, 0px) rotate(-16deg)`, opacity: 0 },
-        { transform: `translate(${sx + (sx < 120 ? 18 : -18)}px, 26px) rotate(12deg)`, opacity: 1, offset: .2 },
-        { transform: `translate(${120 + (sx < 120 ? -10 : 10)}px, 52px) rotate(-7deg)`, offset: .42, easing: "ease-in-out" },
-        { transform: "translate(120px, 80px) rotate(0deg)", offset: .6, easing: "ease-out" },
-        { transform: "translate(120px, 82px) rotate(0deg)", offset: .68, easing: "cubic-bezier(.5,0,.9,.6)" },
-        { transform: `translate(${lx}px, ${ly}px) rotate(${lr}deg)`, offset: 1 }
-      ], { duration: 2300, easing: "linear", fill: "forwards" });
-      a.onfinish = () => {
-        g.remove(); const p = place(lx, ly, lr, c);
-        p.animate([{ transform: `translate(${lx}px, ${ly - 5}px) rotate(${lr}deg)` }, { transform: `translate(${lx}px, ${ly}px) rotate(${lr}deg)` }], { duration: 220, easing: "cubic-bezier(.3,1.8,.5,1)" });
-        while (pile.children.length > 22) { const old = pile.firstElementChild; old.remove(); }
-        setCount(++count, true);
-        lever.animate([{ transform: "rotate(0deg)" }, { transform: "rotate(-38deg)", offset: .35 }, { transform: "rotate(6deg)", offset: .7 }, { transform: "rotate(0deg)" }], { duration: 600, easing: "ease-out" });
-        bub.animate([{ transform: "scale(.2) rotate(-12deg)", opacity: 0 }, { transform: "scale(1.12) rotate(3deg)", opacity: 1, offset: .18 }, { transform: "scale(1) rotate(0)", opacity: 1, offset: .3 }, { opacity: 1, offset: .8 }, { transform: "scale(.92)", opacity: 0 }], { duration: 1500, easing: "ease-out" });
-        tilt.animate([{ transform: "translateY(0)" }, { transform: "translateY(2px)" }, { transform: "translateY(0)" }], { duration: 260 });
-        inFlight--;
-      };
-    }
-    const loop = () => {
-      clearTimeout(timer);
-      if (!document.hidden && $("v-intro").classList.contains("on")) vote();
-      timer = setTimeout(loop, rnd(2600, 3600));
-    };
-    if (!reduced) {
-      setTimeout(loop, 700);
-      el.addEventListener("click", vote);
-      if (matchMedia("(hover: hover) and (pointer: fine)").matches) {
-        let raf = 0;
-        window.addEventListener("pointermove", e => {
-          if (raf || !$("v-intro").classList.contains("on")) return;
-          raf = requestAnimationFrame(() => { raf = 0; const b = el.getBoundingClientRect(); if (!b.width) return;
-            const dx = Math.max(-1, Math.min(1, (e.clientX - b.left - b.width / 2) / 420)); tilt.style.transform = `rotate(${(dx * 4).toFixed(2)}deg)`; });
-        });
-      }
-    }
+    el.addEventListener("click", play);
+    // À l'arrivée sur l'accueil (premier affichage ou retour depuis un autre écran).
+    new MutationObserver(() => { if (intro.classList.contains("on")) setTimeout(play, 250); }).observe(intro, { attributes: true, attributeFilter: ["class"] });
+    if (v.readyState >= 2) setTimeout(play, 300); else v.addEventListener("loadeddata", () => setTimeout(play, 300), { once: true });
   })();
   // Accueil : une affirmation tirée au hasard parmi celles de la version express ; y répondre lance la version express.
   (() => {
