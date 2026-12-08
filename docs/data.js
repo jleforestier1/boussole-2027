@@ -180,7 +180,8 @@ window.QUIZ_DATA = {
    "id": "q1",
    "theme": "eco",
    "texte": "L'âge légal de départ à la retraite devrait être ramené à 62 ans ou moins.",
-   "aide": "La réforme de 2023 l'a porté progressivement de 62 à 64 ans.",
+   "aide": "La réforme de 2023 le porte progressivement de 62 à 64 ans ; sa hausse est suspendue jusqu'en janvier 2028 (âge bloqué à 62 ans et 9 mois).",
+   "facile": "L'âge légal de la retraite, c'est l'âge à partir duquel on a le droit de partir à la retraite. Il faudrait le baisser à 62 ans, ou moins.",
    "slug": "age-legal-depart-retraite-ramene-62-ans-moins"
   },
   {
@@ -188,6 +189,7 @@ window.QUIZ_DATA = {
    "theme": "eco",
    "texte": "Le SMIC devrait être augmenté nettement, au-delà de la revalorisation automatique.",
    "aide": "Le SMIC est revalorisé chaque année selon l'inflation et l'évolution des salaires.",
+   "facile": "Le SMIC est le salaire minimum. Il faudrait l'augmenter beaucoup, plus que la hausse automatique de chaque année.",
    "slug": "smic-augmente-nettement-dela-revalorisation-automatique"
   },
   {
@@ -195,6 +197,7 @@ window.QUIZ_DATA = {
    "theme": "eco",
    "texte": "Il faut créer ou renforcer un impôt sur les très grandes fortunes.",
    "aide": "Par exemple un rétablissement de l'ISF ou un impôt plancher sur les plus hauts patrimoines (« taxe Zucman »).",
+   "facile": "Les personnes très riches devraient payer un impôt sur leur fortune : un nouvel impôt, ou un impôt plus fort qu'aujourd'hui. La fortune, c'est tout ce qu'une personne possède : argent, maisons, parts d'entreprises.",
    "slug": "creer-renforcer-impot-tres-grandes-fortunes"
   },
   {
@@ -202,6 +205,7 @@ window.QUIZ_DATA = {
    "theme": "eco",
    "texte": "La priorité budgétaire doit être de réduire fortement la dépense publique, y compris le nombre de fonctionnaires.",
    "aide": "La dépense publique représente environ 57 % de la richesse produite (PIB), l'un des niveaux les plus élevés d'Europe ; la fonction publique compte environ 5,7 millions d'agents.",
+   "facile": "La priorité doit être de baisser beaucoup les dépenses publiques. C'est l'argent dépensé par l'État, les communes, les départements, les régions et la Sécurité sociale. Il faudrait aussi moins de fonctionnaires (les personnes qui travaillent pour les services publics).",
    "slug": "priorite-budgetaire-doit-reduire-fortement-depense-publique-compris"
   },
   {
@@ -209,6 +213,7 @@ window.QUIZ_DATA = {
    "theme": "eco",
    "texte": "Il faut assouplir ou dépasser les 35 heures pour permettre de travailler davantage.",
    "aide": "La durée légale du travail est de 35 heures par semaine depuis 2000 ; au-delà, les heures supplémentaires sont payées avec une majoration.",
+   "facile": "Aujourd'hui, la durée légale du travail est de 35 heures par semaine. Après 35 heures, les heures en plus sont payées plus cher. Il faudrait rendre cette règle plus souple, ou aller au-delà, pour permettre de travailler plus.",
    "slug": "assouplir-depasser-35-heures-permettre-travailler-davantage"
   },
   {
@@ -216,6 +221,7 @@ window.QUIZ_DATA = {
    "theme": "eco",
    "texte": "Il faut baisser les impôts et cotisations des entreprises pour soutenir leur compétitivité.",
    "aide": "Le taux de l'impôt sur les sociétés est passé de 33,3 % à 25 % entre 2017 et 2022, et une partie des impôts de production a été supprimée.",
+   "facile": "Les entreprises devraient payer moins d'impôts et de cotisations, pour mieux résister à la concurrence.",
    "slug": "baisser-impots-cotisations-entreprises-soutenir-leur-competitivite"
   },
   {
@@ -223,6 +229,7 @@ window.QUIZ_DATA = {
    "theme": "eco",
    "texte": "L'État devrait bloquer les prix de produits de première nécessité (alimentation, énergie).",
    "aide": "Pendant la crise de l'énergie, l'État a plafonné la hausse des tarifs de l'électricité et du gaz (« bouclier tarifaire ») ; les prix alimentaires sont libres.",
+   "facile": "L'État devrait bloquer les prix des produits indispensables, comme la nourriture et l'énergie.",
    "slug": "etat-bloquer-prix-produits-premiere-necessite-alimentation-energie"
   },
   {
@@ -230,6 +237,7 @@ window.QUIZ_DATA = {
    "theme": "immi",
    "texte": "L'immigration devrait être fortement réduite.",
    "aide": "Plus de 320 000 premiers titres de séjour sont délivrés chaque année ces dernières années (études, famille, travail, protection).",
+   "facile": "Il faudrait que beaucoup moins d'étrangers viennent s'installer en France.",
    "slug": "immigration-fortement-reduite"
   },
   {
@@ -237,6 +245,7 @@ window.QUIZ_DATA = {
    "theme": "immi",
    "texte": "L'Aide médicale d'État devrait être supprimée ou limitée aux soins urgents.",
    "aide": "L'AME prend en charge les soins des étrangers en situation irrégulière résidant en France depuis plus de 3 mois, sous conditions de ressources.",
+   "facile": "L'Aide médicale d'État paie les soins d'étrangers sans papiers qui ont peu de revenus. Il faudrait la supprimer, ou la garder seulement pour les soins urgents.",
    "slug": "aide-medicale-etat-supprimee-limitee-soins-urgents"
   },
   {
@@ -244,6 +253,7 @@ window.QUIZ_DATA = {
    "theme": "immi",
    "texte": "Les Français devraient être prioritaires sur les étrangers pour l'accès au logement social et à certaines aides.",
    "aide": "Ce principe est souvent appelé « priorité nationale » ou « préférence nationale ».",
+   "facile": "Pour avoir un logement social (HLM) et certaines aides, les Français devraient passer avant les étrangers.",
    "slug": "francais-prioritaires-etrangers-acces-logement-social-certaines-aides"
   },
   {
@@ -251,6 +261,7 @@ window.QUIZ_DATA = {
    "theme": "immi",
    "texte": "Les travailleurs sans papiers employés dans les métiers qui recrutent difficilement devraient pouvoir être régularisés.",
    "aide": "La régularisation se fait aujourd'hui au cas par cas, sur décision du préfet ; une circulaire de janvier 2025 en a durci les critères.",
+   "facile": "Certains métiers manquent de travailleurs. Les étrangers sans papiers qui y travaillent devraient pouvoir obtenir des papiers.",
    "slug": "travailleurs-sans-papiers-employes-metiers-recrutent-difficilement-pouvoir"
   },
   {
@@ -258,6 +269,7 @@ window.QUIZ_DATA = {
    "theme": "immi",
    "texte": "Il faut instaurer des peines minimales obligatoires pour certains délits.",
    "aide": "On parle aussi de « peines planchers ». Elles ont existé en France entre 2007 et 2014.",
+   "facile": "Pour certains délits, la loi devrait fixer une peine minimum. Le juge ne pourrait pas donner moins.",
    "slug": "instaurer-peines-minimales-obligatoires-certains-delits"
   },
   {
@@ -265,6 +277,7 @@ window.QUIZ_DATA = {
    "theme": "immi",
    "texte": "La consommation de cannabis devrait être légalisée et encadrée.",
    "aide": "L'usage du cannabis est interdit ; depuis 2020, il peut être sanctionné par une amende forfaitaire de 200 €. Le cannabis à usage médical est expérimenté depuis 2021.",
+   "facile": "Consommer du cannabis devrait être permis par la loi, avec des règles.",
    "slug": "consommation-cannabis-legalisee-encadree"
   },
   {
@@ -272,6 +285,7 @@ window.QUIZ_DATA = {
    "theme": "eco_logie",
    "texte": "La France doit construire de nouveaux réacteurs nucléaires.",
    "aide": "La France compte 57 réacteurs nucléaires en service, qui produisent environ deux tiers de son électricité ; un programme de six nouveaux réacteurs (EPR2) a été annoncé en 2022.",
+   "facile": "La France doit construire de nouveaux réacteurs nucléaires pour produire de l'électricité.",
    "slug": "france-doit-construire-nouveaux-reacteurs-nucleaires"
   },
   {
@@ -279,6 +293,7 @@ window.QUIZ_DATA = {
    "theme": "eco_logie",
    "texte": "Il faut continuer à développer fortement l'éolien et le solaire.",
    "aide": "L'éolien et le solaire produisent environ 13 % de l'électricité française en 2024, le nucléaire environ deux tiers.",
+   "facile": "Il faut construire encore beaucoup d'éoliennes et de panneaux solaires.",
    "slug": "continuer-developper-fortement-eolien-solaire"
   },
   {
@@ -286,6 +301,7 @@ window.QUIZ_DATA = {
    "theme": "eco_logie",
    "texte": "La lutte contre le changement climatique justifie des règles plus contraignantes (transports, logement, agriculture), même si cela a un coût.",
    "aide": "Dans le cadre européen, la France s'est fixé l'objectif de la neutralité carbone en 2050 ; les transports, le logement et l'agriculture sont parmi les principales sources d'émissions.",
+   "facile": "Pour lutter contre le réchauffement du climat, il faut des règles plus strictes, par exemple pour les transports, les logements et l'agriculture. Il le faut même si cela a un coût.",
    "slug": "lutte-contre-changement-climatique-justifie-regles-plus-contraignantes"
   },
   {
@@ -293,6 +309,7 @@ window.QUIZ_DATA = {
    "theme": "monde",
    "texte": "L'Union européenne devrait avoir davantage de compétences, par exemple une défense commune ou un emprunt commun.",
    "aide": "L'Union européenne a déjà emprunté en commun pour son plan de relance de 2020 ; la défense reste une compétence des États.",
+   "facile": "L'Union européenne devrait pouvoir décider de plus de choses. Par exemple : une défense commune entre les pays, ou emprunter de l'argent ensemble.",
    "slug": "union-europeenne-avoir-davantage-competences-exemple-defense-commune"
   },
   {
@@ -300,6 +317,7 @@ window.QUIZ_DATA = {
    "theme": "monde",
    "texte": "La France devrait quitter l'OTAN ou son commandement militaire intégré.",
    "aide": "La France a réintégré le commandement intégré de l'OTAN en 2009.",
+   "facile": "L'OTAN est une alliance militaire entre la France, les États-Unis et d'autres pays. La France devrait la quitter, ou au moins quitter son commandement militaire commun.",
    "slug": "france-quitter-otan-commandement-militaire-integre"
   },
   {
@@ -307,6 +325,7 @@ window.QUIZ_DATA = {
    "theme": "monde",
    "texte": "La France doit continuer à soutenir militairement l'Ukraine.",
    "aide": "Depuis l'invasion russe de février 2022, la France livre des armes et du matériel militaire à l'Ukraine.",
+   "facile": "La France doit continuer à aider l'Ukraine sur le plan militaire (armes, matériel, formation).",
    "slug": "france-doit-continuer-soutenir-militairement-ukraine"
   },
   {
@@ -314,6 +333,7 @@ window.QUIZ_DATA = {
    "theme": "monde",
    "texte": "Le budget de la défense doit continuer à augmenter fortement.",
    "aide": "La loi de programmation militaire 2024-2030 prévoit 413 milliards d'euros sur sept ans, avec une hausse chaque année.",
+   "facile": "L'argent que l'État donne à l'armée doit continuer à augmenter beaucoup.",
    "slug": "budget-defense-doit-continuer-augmenter-fortement"
   },
   {
@@ -321,6 +341,7 @@ window.QUIZ_DATA = {
    "theme": "instit",
    "texte": "Il faut instaurer un référendum d'initiative citoyenne (RIC).",
    "aide": "Un référendum déclenché par une pétition signée par un nombre défini de citoyens.",
+   "facile": "Il faudrait créer le référendum d'initiative citoyenne (RIC). Si assez de citoyens signent une demande, un référendum a lieu. Un référendum, c'est un vote de tous les électeurs sur une question.",
    "slug": "instaurer-referendum-initiative-citoyenne-ric"
   },
   {
@@ -328,6 +349,7 @@ window.QUIZ_DATA = {
    "theme": "instit",
    "texte": "Les députés devraient être élus à la proportionnelle.",
    "aide": "Aujourd'hui, ils sont élus au scrutin majoritaire à deux tours, circonscription par circonscription.",
+   "facile": "Les députés devraient être élus à la proportionnelle : chaque parti aurait un nombre de députés selon son nombre de voix.",
    "slug": "deputes-elus-proportionnelle"
   },
   {
@@ -335,6 +357,7 @@ window.QUIZ_DATA = {
    "theme": "societe",
    "texte": "L'aide active à mourir devrait être autorisée, sous conditions strictes.",
    "aide": "L'euthanasie et le suicide assisté sont interdits ; la loi Claeys-Leonetti de 2016 permet une sédation profonde en fin de vie. Une proposition de loi sur l'aide à mourir a été adoptée en première lecture par l'Assemblée en mai 2025.",
+   "facile": "Il faudrait autoriser l'aide active à mourir, avec des conditions strictes. L'aide active à mourir, c'est donner à une personne qui le demande un produit qui la fait mourir, ou l'aider à le prendre elle-même.",
    "slug": "aide-active-mourir-autorisee-sous-conditions-strictes"
   },
   {
@@ -342,6 +365,7 @@ window.QUIZ_DATA = {
    "theme": "societe",
    "texte": "Le port du voile devrait être interdit dans davantage de lieux (université, compétitions sportives, sorties scolaires…).",
    "aide": "Le voile est interdit aux élèves des écoles, collèges et lycées publics depuis 2004 ; il est autorisé à l'université et pour les parents qui accompagnent les sorties scolaires.",
+   "facile": "Il faudrait interdire le voile dans plus d'endroits, par exemple à l'université, dans les compétitions de sport ou pendant les sorties scolaires.",
    "slug": "port-voile-interdit-davantage-lieux-universite-competitions-sportives"
   },
   {
@@ -349,6 +373,7 @@ window.QUIZ_DATA = {
    "theme": "societe",
    "texte": "Les jeunes médecins devraient être obligés d'exercer, pour un temps, dans les zones qui en manquent.",
    "aide": "Les médecins choisissent aujourd'hui librement leur lieu d'installation ; des aides financières incitent à s'installer dans les zones qui en manquent.",
+   "facile": "Les jeunes médecins devraient être obligés de travailler quelque temps dans les endroits où il manque des médecins.",
    "slug": "jeunes-medecins-obliges-exercer-temps-zones-manquent"
   },
   {
@@ -357,6 +382,7 @@ window.QUIZ_DATA = {
    "texte": "Les droits de succession devraient être allégés pour la plupart des familles.",
    "aide": "Aujourd'hui, chaque enfant peut recevoir 100 000 € de chacun de ses parents sans payer de droits ; au-delà, le taux augmente par tranches.",
    "avance": true,
+   "facile": "Quand une personne meurt, ceux qui reçoivent son héritage peuvent devoir payer un impôt : les droits de succession. Cet impôt devrait baisser pour la plupart des familles.",
    "slug": "droits-succession-alleges-plupart-familles"
   },
   {
@@ -365,6 +391,7 @@ window.QUIZ_DATA = {
    "texte": "Les règles de l'assurance chômage devraient être durcies (durée d'indemnisation, conditions d'accès).",
    "aide": "Elles ont déjà été resserrées par plusieurs réformes depuis 2019.",
    "avance": true,
+   "facile": "Les règles de l'assurance chômage devraient être plus strictes. Par exemple : les chômeurs seraient aidés moins longtemps, ou il faudrait remplir plus de conditions pour être aidé.",
    "slug": "regles-assurance-chomage-durcies-duree-indemnisation-conditions-acces"
   },
   {
@@ -373,6 +400,7 @@ window.QUIZ_DATA = {
    "texte": "L'État devrait reprendre le contrôle d'entreprises stratégiques, comme les autoroutes ou l'énergie.",
    "aide": "Les concessions d'autoroutes arrivent à échéance à partir de 2031 ; EDF est redevenue publique à 100 % en 2023.",
    "avance": true,
+   "facile": "L'État devrait reprendre le contrôle d'entreprises très importantes pour le pays, comme celles des autoroutes ou de l'énergie. Reprendre le contrôle, c'est pouvoir décider de ce que fait l'entreprise.",
    "slug": "etat-reprendre-controle-entreprises-strategiques-comme-autoroutes-energie"
   },
   {
@@ -381,6 +409,7 @@ window.QUIZ_DATA = {
    "texte": "Les loyers devraient être encadrés dans toutes les grandes villes.",
    "aide": "L'encadrement est aujourd'hui appliqué dans une partie des villes, dont Paris, Lyon, Lille ou Bordeaux, à leur demande.",
    "avance": true,
+   "facile": "Dans toutes les grandes villes, la loi devrait limiter le prix des loyers.",
    "slug": "loyers-encadres-toutes-grandes-villes"
   },
   {
@@ -389,6 +418,7 @@ window.QUIZ_DATA = {
    "texte": "Le droit du sol devrait être supprimé ou restreint.",
    "aide": "Un enfant né en France de parents étrangers peut devenir français à sa majorité, sous condition de résidence. Mayotte a déjà un régime plus restrictif.",
    "avance": true,
+   "facile": "Aujourd'hui, un enfant né en France de parents étrangers peut, sous conditions, devenir français : c'est le droit du sol. Il faudrait supprimer ce droit, ou le limiter.",
    "slug": "droit-sol-supprime-restreint"
   },
   {
@@ -397,6 +427,7 @@ window.QUIZ_DATA = {
    "texte": "La France devrait pouvoir s'écarter de la Convention européenne des droits de l'homme en matière d'immigration.",
    "aide": "Cette convention, appliquée par la Cour de Strasbourg, encadre notamment les expulsions et le regroupement familial.",
    "avance": true,
+   "facile": "La Convention européenne des droits de l'homme est un traité signé par la France et les autres pays du Conseil de l'Europe. Une cour à Strasbourg vérifie qu'il est respecté. Pour l'immigration, la France devrait pouvoir ne pas suivre ce traité.",
    "slug": "france-pouvoir-s-ecarter-convention-europeenne-droits-homme"
   },
   {
@@ -405,6 +436,7 @@ window.QUIZ_DATA = {
    "texte": "Les contrôles d'identité devraient donner lieu à la remise d'un récépissé.",
    "aide": "Ce document, proposé pour lutter contre les contrôles au faciès, n'existe pas aujourd'hui en France.",
    "avance": true,
+   "facile": "Quand la police contrôle l'identité d'une personne, elle devrait lui donner un papier (un récépissé) qui prouve ce contrôle.",
    "slug": "controles-identite-donner-lieu-remise-recepisse"
   },
   {
@@ -413,6 +445,7 @@ window.QUIZ_DATA = {
    "texte": "La fin de la vente des voitures neuves essence et diesel en 2035 doit être maintenue.",
    "aide": "C'est une règle européenne adoptée en 2023, dont un assouplissement est débattu.",
    "avance": true,
+   "facile": "La fin de la vente des voitures neuves à essence et diesel, prévue en 2035, doit être gardée.",
    "slug": "fin-vente-voitures-neuves-essence-diesel-2035-doit"
   },
   {
@@ -421,6 +454,7 @@ window.QUIZ_DATA = {
    "texte": "L'usage des pesticides devrait être davantage restreint, même si les rendements agricoles baissent.",
    "aide": "Les débats récents ont notamment porté sur la réautorisation de certains néonicotinoïdes (loi Duplomb, 2025).",
    "avance": true,
+   "facile": "Il faudrait limiter davantage les pesticides (produits contre les insectes, les mauvaises herbes ou les maladies des plantes), même si les récoltes baissent.",
    "slug": "usage-pesticides-davantage-restreint-meme-si-rendements-agricoles"
   },
   {
@@ -429,6 +463,7 @@ window.QUIZ_DATA = {
    "texte": "Il faut alléger les normes environnementales qui s'appliquent aux agriculteurs.",
    "aide": "C'était une demande forte des mobilisations agricoles de 2024.",
    "avance": true,
+   "facile": "Les agriculteurs doivent respecter des règles sur l'environnement. Ces règles devraient être allégées : moins nombreuses, ou moins strictes.",
    "slug": "alleger-normes-environnementales-s-appliquent-agriculteurs"
   },
   {
@@ -437,6 +472,7 @@ window.QUIZ_DATA = {
    "texte": "Il faut rétablir un service militaire obligatoire.",
    "aide": "Il est suspendu depuis 1997. Un service national universel puis un service militaire volontaire ont été créés depuis.",
    "avance": true,
+   "facile": "Le service militaire devrait redevenir obligatoire.",
    "slug": "retablir-service-militaire-obligatoire"
   },
   {
@@ -445,6 +481,7 @@ window.QUIZ_DATA = {
    "texte": "La France doit respecter les règles budgétaires européennes, quitte à faire d'importantes économies.",
    "aide": "Ces règles limitent le déficit public à 3 % du PIB ; la France en est éloignée et fait l'objet d'une procédure pour déficit excessif.",
    "avance": true,
+   "facile": "La France doit respecter les règles de l'Union européenne sur le déficit (quand l'État dépense plus que ce qu'il reçoit) et sur la dette, même s'il faut faire beaucoup d'économies.",
    "slug": "france-doit-respecter-regles-budgetaires-europeennes-quitte-faire"
   },
   {
@@ -453,6 +490,7 @@ window.QUIZ_DATA = {
    "texte": "Il faut passer à une VIe République.",
    "aide": "C'est-à-dire changer en profondeur la Constitution de 1958, par exemple pour réduire les pouvoirs du président.",
    "avance": true,
+   "facile": "Il faut changer de Constitution (les règles de base qui organisent le pouvoir en France) et passer à une VIe République.",
    "slug": "passer-vie-republique"
   },
   {
@@ -461,6 +499,7 @@ window.QUIZ_DATA = {
    "texte": "Le vote devrait être obligatoire.",
    "aide": "C'est le cas en Belgique ou en Australie, avec une amende en cas d'abstention.",
    "avance": true,
+   "facile": "Aller voter devrait être obligatoire.",
    "slug": "vote-obligatoire"
   },
   {
@@ -469,6 +508,7 @@ window.QUIZ_DATA = {
    "texte": "L'uniforme devrait être obligatoire à l'école.",
    "aide": "Une « tenue unique » est expérimentée depuis 2024 dans des établissements volontaires.",
    "avance": true,
+   "facile": "Les élèves devraient être obligés de porter un uniforme à l'école.",
    "slug": "uniforme-obligatoire-ecole"
   },
   {
@@ -477,6 +517,7 @@ window.QUIZ_DATA = {
    "texte": "Les écoles privées sous contrat devraient recevoir moins d'argent public.",
    "aide": "L'État y rémunère les enseignants et les collectivités participent au fonctionnement. Ces établissements accueillent environ 17 % des élèves.",
    "avance": true,
+   "facile": "Les écoles privées sous contrat (dont les professeurs sont payés par l'État) devraient recevoir moins d'argent public.",
    "slug": "ecoles-privees-sous-contrat-recevoir-moins-argent-public"
   }
  ],

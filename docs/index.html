@@ -168,6 +168,9 @@ p { margin: 0 0 14px; max-width: 38rem; }
 .deck .g2 { transform: translateY(24px) scale(.92); opacity: .5; }
 .statement { font-family: var(--display); font-size: clamp(1.65rem, 4.6vw, 2.45rem); line-height: 1.12; letter-spacing: -0.025em; font-weight: 700; margin: 0 0 auto; max-width: 34rem; }
 .ctx { margin-top: 20px; }
+.qtools { display: flex; flex-wrap: wrap; gap: 8px; }
+.ctx-btn[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+@media (max-width: 520px) { .qtools { gap: 6px; } .qtools .ctx-btn { padding: 5px 7px; font-size: .8rem; gap: 4px; } }
 .ctx-btn { background: var(--chip); border: 0; padding: 6px 12px; border-radius: 999px; color: var(--graphite); font-size: .88rem; font-weight: 700; display: inline-flex; gap: 6px; align-items: center; }
 .ctx-btn:hover { color: var(--ink); }
 .ctx p { margin: 10px 0 0; font-size: .95rem; color: var(--graphite); }
@@ -1657,7 +1660,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
         <div class="band"><span class="tn" id="qTheme"></span><span class="count" id="qCount"></span></div>
         <div class="body">
           <p class="statement" id="qText"></p>
-          <div class="ctx" id="ctx"><button class="ctx-btn" id="ctxBtn" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24" style="width:16px;height:16px"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>Contexte</button><p id="qAide" hidden></p></div>
+          <div class="ctx" id="ctx"><span class="qtools"><button class="ctx-btn" id="easyBtn" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" style="width:16px;height:16px" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7"/></svg>Facile à lire</button><button class="ctx-btn" id="sayBtn" hidden><svg class="ico" viewBox="0 0 24 24" style="width:16px;height:16px" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>Écouter</button><button class="ctx-btn" id="ctxBtn" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24" style="width:16px;height:16px"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>Contexte</button></span><p id="qAide" hidden></p></div>
         </div>
       </article>
     </div>
@@ -1820,6 +1823,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
       <li>L'ordre des thèmes et des questions est tiré au hasard pour chaque personne.</li>
       <li>Les cinq réponses possibles sont présentées de façon symétrique : même taille, même style, aucune ne ressort plus qu'une autre.</li>
       <li>Les couleurs du site désignent uniquement les thèmes, jamais un parti ni un candidat. Aucun logo de parti n'est affiché.</li>
+      <li>Chaque affirmation existe aussi en version « Facile à lire » : phrases courtes, mots courants, termes expliqués, sans rien changer au sens ni à la portée. Les deux versions ont été relues l'une contre l'autre ; votre réponse est comparée aux positions des candidats sur la même affirmation. Le bouton « Écouter » la lit à voix haute, avec la voix de votre appareil (rien n'est envoyé).</li>
     </ul>
     <div class="palette-note" id="paletteNote"></div>
 
@@ -2322,8 +2326,9 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     aura([q.theme, q.theme, q.theme]);
     $("qTheme").innerHTML = tIcon(q.theme) + `<span>${esc(THEMES[q.theme].nom)}</span>` + (state.themes.includes(q.theme) ? `<span class="prio">×2</span>` : "");
     $("qCount").textContent = `${state.idx + 1} / ${state.order.length}`;
-    $("qText").textContent = q.texte;
-    $("ctx").hidden = !q.aide;
+    $("qText").textContent = easyText(q);
+    $("ctxBtn").hidden = !q.aide;
+    easySync(q);
     $("qAide").textContent = q.aide || "";
     $("qAide").hidden = true;
     $("ctxBtn").setAttribute("aria-expanded", "false");
@@ -2336,6 +2341,36 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     $("skip").setAttribute("aria-pressed", a === SKIP);
     $("prev").style.visibility = state.idx === 0 ? "hidden" : "visible";
   }
+  // Version « facile à lire » (phrases courtes, mots courants, même sens) et lecture à voix haute par le navigateur.
+  // Le choix est mémorisé ; la réponse reste comparée à l'affirmation originale, de même sens.
+  const EASY_KEY = "avote-facile";
+  let easyOn = false; try { easyOn = localStorage.getItem(EASY_KEY) === "1"; } catch (e) {}
+  const easyText = q => easyOn && q.facile ? q.facile : q.texte;
+  const canSay = "speechSynthesis" in window && typeof SpeechSynthesisUtterance === "function";
+  function say(txt) {
+    if (!canSay) return;
+    try {
+      speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(txt); u.lang = "fr-FR"; u.rate = easyOn ? 0.92 : 1;
+      const v = speechSynthesis.getVoices().find(v => /^fr(-|_)FR/i.test(v.lang)) || speechSynthesis.getVoices().find(v => /^fr/i.test(v.lang));
+      if (v) u.voice = v;
+      speechSynthesis.speak(u);
+    } catch (e) {}
+  }
+  const hush = () => { try { if (canSay) speechSynthesis.cancel(); } catch (e) {} };
+  function easySync(q) {
+    hush();
+    $("easyBtn").hidden = !q.facile;
+    $("easyBtn").setAttribute("aria-pressed", easyOn);
+    $("sayBtn").hidden = !canSay;
+    $("qText").lang = "fr";
+  }
+  $("easyBtn").onclick = () => {
+    easyOn = !easyOn; try { localStorage.setItem(EASY_KEY, easyOn ? "1" : "0"); } catch (e) {}
+    const q = curQ(); $("qText").textContent = easyText(q); easySync(q);
+    toast(easyOn ? "Version facile à lire activée." : "Version originale.");
+  };
+  $("sayBtn").onclick = () => say(easyText(curQ()));
   $("ctxBtn").onclick = () => { const open = $("qAide").hidden; $("qAide").hidden = !open; $("ctxBtn").setAttribute("aria-expanded", open); };
 
   let busy = false;
@@ -4278,7 +4313,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
       st.innerHTML = `${head}
         ${t2At === 0 ? `<p class="lead">Les sujets qui les séparent, d'après leurs positions sourcées. Votre avis d'abord, puis la comparaison.</p>` : ""}
         <div class="deck"><article class="card"><div class="band"><span class="tn">${tIcon(q.theme)}<span>${esc(THEMES[q.theme].nom)}</span></span><span class="count">${t2At + 1} / ${t2Queue.length}</span></div>
-        <div class="body"><p class="statement">${esc(q.texte)}</p>${q.aide ? `<div class="ctx"><button class="ctx-btn" id="t2Ctx" aria-expanded="false">${tIcon("x").replace('<circle cx="12" cy="12" r="8"/>', '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>')}Contexte</button><p id="t2Aide" hidden>${esc(q.aide)}</p></div>` : ""}</div></article></div>
+        <div class="body"><p class="statement" id="t2Text">${esc(easyText(q))}</p><div class="ctx"><span class="qtools">${q.facile ? `<button class="ctx-btn" id="t2Easy" aria-pressed="${easyOn}">${$("easyBtn").innerHTML}</button>` : ""}${canSay ? `<button class="ctx-btn" id="t2Say">${$("sayBtn").innerHTML}</button>` : ""}${q.aide ? `<button class="ctx-btn" id="t2Ctx" aria-expanded="false">${$("ctxBtn").innerHTML}</button>` : ""}</span>${q.aide ? `<p id="t2Aide" hidden>${esc(q.aide)}</p>` : ""}</div></div></article></div>
         <div class="scale" role="group" aria-label="Votre avis">${SCALE.map((s, i) => `<button class="opt" data-v="${s.v}" aria-pressed="${a === s.v}"><span class="dotbox"><span class="dot${s.ring ? " ring" : ""}" style="width:${s.size}px;height:${s.size}px"></span></span><span>${s.label}</span><span class="k" aria-hidden="true">${i + 1}</span></button>`).join("")}</div>
         <div class="qnav"><button class="linkbtn" id="t2Prev"${t2At === 0 ? ' style="visibility:hidden"' : ""}>Précédente</button><button class="skipbtn" id="t2Skip">Je ne sais pas, passer</button></div>
         ${nAns >= 5 ? `<p style="text-align:center;margin-top:14px"><button class="linkbtn" id="t2Now">Voir le résultat maintenant</button></p>` : ""}`;
@@ -4287,6 +4322,9 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
       $("t2Skip").onclick = () => go(SKIP);
       $("t2Prev").onclick = () => { t2At = Math.max(0, t2At - 1); renderT2(); };
       if ($("t2Now")) $("t2Now").onclick = () => { t2At = t2Queue.length; renderT2(); window.scrollTo(0, 0); };
+      hush();
+      if ($("t2Easy")) $("t2Easy").onclick = () => { easyOn = !easyOn; try { localStorage.setItem(EASY_KEY, easyOn ? "1" : "0"); } catch (e) {} $("t2Text").textContent = easyText(q); $("t2Easy").setAttribute("aria-pressed", easyOn); hush(); };
+      if ($("t2Say")) $("t2Say").onclick = () => say(easyText(q));
       if ($("t2Ctx")) $("t2Ctx").onclick = () => { const o = $("t2Aide").hidden; $("t2Aide").hidden = !o; $("t2Ctx").setAttribute("aria-expanded", o); };
       return;
     }
