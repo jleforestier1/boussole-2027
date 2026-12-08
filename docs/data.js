@@ -181,35 +181,35 @@ window.QUIZ_DATA = {
    "id": "q4",
    "theme": "eco",
    "texte": "La priorité budgétaire doit être de réduire fortement la dépense publique, y compris le nombre de fonctionnaires.",
-   "aide": null,
+   "aide": "La dépense publique représente environ 57 % de la richesse produite (PIB), l'un des niveaux les plus élevés d'Europe ; la fonction publique compte environ 5,7 millions d'agents.",
    "slug": "priorite-budgetaire-doit-reduire-fortement-depense-publique-compris"
   },
   {
    "id": "q5",
    "theme": "eco",
    "texte": "Il faut assouplir ou dépasser les 35 heures pour permettre de travailler davantage.",
-   "aide": null,
+   "aide": "La durée légale du travail est de 35 heures par semaine depuis 2000 ; au-delà, les heures supplémentaires sont payées avec une majoration.",
    "slug": "assouplir-depasser-35-heures-permettre-travailler-davantage"
   },
   {
    "id": "q6",
    "theme": "eco",
    "texte": "Il faut baisser les impôts et cotisations des entreprises pour soutenir leur compétitivité.",
-   "aide": null,
+   "aide": "Le taux de l'impôt sur les sociétés est passé de 33,3 % à 25 % entre 2017 et 2022, et une partie des impôts de production a été supprimée.",
    "slug": "baisser-impots-cotisations-entreprises-soutenir-leur-competitivite"
   },
   {
    "id": "q7",
    "theme": "eco",
    "texte": "L'État devrait bloquer les prix de produits de première nécessité (alimentation, énergie).",
-   "aide": null,
+   "aide": "Pendant la crise de l'énergie, l'État a plafonné la hausse des tarifs de l'électricité et du gaz (« bouclier tarifaire ») ; les prix alimentaires sont libres.",
    "slug": "etat-bloquer-prix-produits-premiere-necessite-alimentation-energie"
   },
   {
    "id": "q8",
    "theme": "immi",
    "texte": "L'immigration devrait être fortement réduite.",
-   "aide": null,
+   "aide": "Plus de 320 000 premiers titres de séjour sont délivrés chaque année ces dernières années (études, famille, travail, protection).",
    "slug": "immigration-fortement-reduite"
   },
   {
@@ -230,7 +230,7 @@ window.QUIZ_DATA = {
    "id": "q11",
    "theme": "immi",
    "texte": "Les travailleurs sans papiers employés dans les métiers qui recrutent difficilement devraient pouvoir être régularisés.",
-   "aide": null,
+   "aide": "La régularisation se fait aujourd'hui au cas par cas, sur décision du préfet ; une circulaire de janvier 2025 en a durci les critères.",
    "slug": "travailleurs-sans-papiers-employes-metiers-recrutent-difficilement-pouvoir"
   },
   {
@@ -244,35 +244,35 @@ window.QUIZ_DATA = {
    "id": "q13",
    "theme": "immi",
    "texte": "La consommation de cannabis devrait être légalisée et encadrée.",
-   "aide": null,
+   "aide": "L'usage du cannabis est interdit ; depuis 2020, il peut être sanctionné par une amende forfaitaire de 200 €. Le cannabis à usage médical est expérimenté depuis 2021.",
    "slug": "consommation-cannabis-legalisee-encadree"
   },
   {
    "id": "q14",
    "theme": "eco_logie",
    "texte": "La France doit construire de nouveaux réacteurs nucléaires.",
-   "aide": null,
+   "aide": "La France compte 57 réacteurs nucléaires en service, qui produisent environ deux tiers de son électricité ; un programme de six nouveaux réacteurs (EPR2) a été annoncé en 2022.",
    "slug": "france-doit-construire-nouveaux-reacteurs-nucleaires"
   },
   {
    "id": "q15",
    "theme": "eco_logie",
    "texte": "Il faut continuer à développer fortement l'éolien et le solaire.",
-   "aide": null,
+   "aide": "L'éolien et le solaire produisent environ 13 % de l'électricité française en 2024, le nucléaire environ deux tiers.",
    "slug": "continuer-developper-fortement-eolien-solaire"
   },
   {
    "id": "q16",
    "theme": "eco_logie",
    "texte": "La lutte contre le changement climatique justifie des règles plus contraignantes (transports, logement, agriculture), même si cela a un coût.",
-   "aide": null,
+   "aide": "Dans le cadre européen, la France s'est fixé l'objectif de la neutralité carbone en 2050 ; les transports, le logement et l'agriculture sont parmi les principales sources d'émissions.",
    "slug": "lutte-contre-changement-climatique-justifie-regles-plus-contraignantes"
   },
   {
    "id": "q17",
    "theme": "monde",
    "texte": "L'Union européenne devrait avoir davantage de compétences, par exemple une défense commune ou un emprunt commun.",
-   "aide": null,
+   "aide": "L'Union européenne a déjà emprunté en commun pour son plan de relance de 2020 ; la défense reste une compétence des États.",
    "slug": "union-europeenne-avoir-davantage-competences-exemple-defense-commune"
   },
   {
@@ -286,14 +286,14 @@ window.QUIZ_DATA = {
    "id": "q19",
    "theme": "monde",
    "texte": "La France doit continuer à soutenir militairement l'Ukraine.",
-   "aide": null,
+   "aide": "Depuis l'invasion russe de février 2022, la France livre des armes et du matériel militaire à l'Ukraine.",
    "slug": "france-doit-continuer-soutenir-militairement-ukraine"
   },
   {
    "id": "q20",
    "theme": "monde",
    "texte": "Le budget de la défense doit continuer à augmenter fortement.",
-   "aide": null,
+   "aide": "La loi de programmation militaire 2024-2030 prévoit 413 milliards d'euros sur sept ans, avec une hausse chaque année.",
    "slug": "budget-defense-doit-continuer-augmenter-fortement"
   },
   {
@@ -314,21 +314,21 @@ window.QUIZ_DATA = {
    "id": "q23",
    "theme": "societe",
    "texte": "L'aide active à mourir devrait être autorisée, sous conditions strictes.",
-   "aide": null,
+   "aide": "L'euthanasie et le suicide assisté sont interdits ; la loi Claeys-Leonetti de 2016 permet une sédation profonde en fin de vie. Une proposition de loi sur l'aide à mourir a été adoptée en première lecture par l'Assemblée en mai 2025.",
    "slug": "aide-active-mourir-autorisee-sous-conditions-strictes"
   },
   {
    "id": "q24",
    "theme": "societe",
    "texte": "Le port du voile devrait être interdit dans davantage de lieux (université, compétitions sportives, sorties scolaires…).",
-   "aide": null,
+   "aide": "Le voile est interdit aux élèves des écoles, collèges et lycées publics depuis 2004 ; il est autorisé à l'université et pour les parents qui accompagnent les sorties scolaires.",
    "slug": "port-voile-interdit-davantage-lieux-universite-competitions-sportives"
   },
   {
    "id": "q25",
    "theme": "societe",
    "texte": "Les jeunes médecins devraient être obligés d'exercer, pour un temps, dans les zones qui en manquent.",
-   "aide": null,
+   "aide": "Les médecins choisissent aujourd'hui librement leur lieu d'installation ; des aides financières incitent à s'installer dans les zones qui en manquent.",
    "slug": "jeunes-medecins-obliges-exercer-temps-zones-manquent"
   },
   {
