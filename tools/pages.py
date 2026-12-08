@@ -10,7 +10,7 @@ import json
 import re
 import shutil
 import unicodedata
-from urllib.parse import urljoin
+from urllib.parse import quote, urljoin
 from datetime import date
 
 SITE = "https://avote2027.fr/"
@@ -68,6 +68,7 @@ def avatar(c: dict, prefix: str, cls: str = "") -> str:
 
 DON = ""  # lien de dons, fixé par generate() depuis data/site.json
 RESEAUX: dict = {}  # comptes où le fil est publié
+CONTACT = ""  # adresse de contact (data/site.json), pour signaler une erreur sans compte
 AUD = ""  # code GoatCounter (mesure d'audience anonyme), vide : rien
 
 
@@ -119,7 +120,7 @@ def page(*, title: str, desc: str, path: str, prefix: str, body: str, crumbs: li
 </main>
 <footer>
 <p>« A voté ! » est un outil indépendant et gratuit, sans affiliation politique. Chaque position est établie d'après une source publique (programme, déclaration, vote) ; sans source, elle est indiquée comme inconnue. <a href="{prefix}#v=methode">Méthode</a>.</p>
-<p class="flinks"><a href="{prefix}#v=mentions">Mentions légales</a><a href="{prefix}#v=confidentialite">Confidentialité</a><a href="https://github.com/jleforestier1/boussole-2027/issues/new" rel="noopener" target="_blank">Signaler une erreur</a><a href="{prefix}calendrier/">Calendrier</a><a href="{prefix}presse/">Presse</a>{f'<a href="{e(DON)}" rel="noopener" target="_blank">Soutenir</a>' if DON else ""}{"".join(f'<a href="{e(u)}" rel="me noopener" target="_blank">{e(n)}</a>' for n, u in RESEAUX.items())}</p>
+<p class="flinks"><a href="{prefix}#v=mentions">Mentions légales</a><a href="{prefix}#v=confidentialite">Confidentialité</a>{f'<a href="mailto:{e(CONTACT)}?subject=' + quote("Erreur à signaler") + '">Signaler une erreur</a>' if CONTACT else '<a href="https://github.com/jleforestier1/boussole-2027/issues/new" rel="noopener" target="_blank">Signaler une erreur</a>'}<a href="{prefix}calendrier/">Calendrier</a><a href="{prefix}presse/">Presse</a>{f'<a href="{e(DON)}" rel="noopener" target="_blank">Soutenir</a>' if DON else ""}{"".join(f'<a href="{e(u)}" rel="me noopener" target="_blank">{e(n)}</a>' for n, u in RESEAUX.items())}</p>
 </footer>
 </div>
 </body>
@@ -408,8 +409,9 @@ def fil_page(fil: list, cands: list, themes: dict, docs, retraits: list = ()) ->
 
 def generate(data: dict, docs, fil: list = ()) -> list[str]:
     """Écrit docs/candidats/*.html, docs/sujets/*.html, docs/fil/, docs/sitemap.xml, docs/robots.txt. Renvoie les chemins publiés."""
-    global DON, RESEAUX, AUD
+    global DON, RESEAUX, AUD, CONTACT
     DON = data.get("don") or ""
+    CONTACT = data.get("contact") or ""
     AUD = data.get("audience") or ""
     RESEAUX = data.get("reseaux") or {}
     themes = {t["id"]: t for t in data["themes"]}

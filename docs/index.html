@@ -1863,7 +1863,8 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     <div class="embed"><code id="embedCode"></code><button class="btn sm ghost" id="copyEmbed">Copier le code</button></div>
 
     <h2 id="t-error">Une erreur&nbsp;?</h2>
-    <p>Si une position vous semble mal reportée, signalez-la avec la source correcte : elle sera vérifiée et corrigée selon les mêmes règles pour tous.</p>
+    <p>Si une position vous semble mal reportée, signalez-la avec la source correcte : elle sera vérifiée et corrigée selon les mêmes règles pour tous. Pas besoin de compte : sous chaque position, « Signaler une erreur » prépare un courriel avec tout ce qu'il faut. Les équipes de campagne peuvent faire de même pour signaler une position nouvelle ou modifiée, avec sa source.</p>
+    <p><a class="btn sm ghost" id="errMail" href="#">Écrire à l'équipe</a></p>
     <h2>Journal des mises à jour</h2>
     <p>Les données sont vérifiées deux fois par jour : nouvelles candidatures, retraits, nouvelles positions publiées. Chaque modification est publiée ici et dans l'historique public du code source.</p>
     <p class="small">Dernière mise à jour : <span id="majDate"></span>.</p>
@@ -1899,7 +1900,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
       <li><b>Ce qui a changé depuis votre dernier résultat</b> : le navigateur garde une copie des positions des candidats sur vos affirmations au moment de votre résultat, pour vous signaler les changements à votre retour. Elle ne quitte pas votre navigateur ; « Recommencer à zéro » l'efface.</li>
       <li><b>Hors connexion</b> : le navigateur garde une copie des pages du site et des positions des candidats, pour ouvrir le site sans réseau. Cette copie ne contient aucune de vos réponses ; elle est remplacée à chaque visite en ligne.</li>
       <li id="privTiers"><b>Aucun service tiers</b> : les polices de caractères et les photos sont hébergées sur le site ; votre navigateur ne contacte aucun autre serveur. L'hébergeur (GitHub) peut conserver des journaux techniques de connexion pour la sécurité de son service.</li>
-      <li><b>Signaler une erreur</b> ouvre un ticket public sur GitHub : n'y mettez pas d'informations personnelles.</li>
+      <li><b>Signaler une erreur</b> ouvre votre messagerie avec un message pré-rempli (candidat, affirmation, position et source affichées), adressé à l'équipe du site : rien n'est envoyé tant que vous ne l'envoyez pas vous-même. Vous pouvez aussi passer par un ticket public sur GitHub ; n'y mettez pas d'informations personnelles.</li>
     </ul>
     <div class="actions"><button class="btn ghost" data-back>Retour</button></div>
   </section>
@@ -2898,15 +2899,19 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     if (!known(x, q.id)) return `<p class="pv">${esc(x.nom)} : <b>position inconnue</b> (aucune source trouvée)</p>`;
     const p = x.positions[q.id], src = safeUrl(p.src);
     return `<p class="pv">${named ? `${esc(x.nom)} : ` : ""}<b>${esc(CAND_LABEL[p.v])}</b>${p.note ? `. ${esc(p.note)}` : ""}${src ? ` <a href="${esc(src)}" target="_blank" rel="noopener noreferrer">Source</a>` : ""}${p.date ? ` (${esc(p.date)})` : ""}
-      <a class="rep" href="${esc(reportUrl(x, q))}" target="_blank" rel="noopener noreferrer">Signaler une erreur</a></p>${p.cite ? `<q class="cite">${esc(p.cite)}</q>` : ""}`;
+      <a class="rep" href="${esc(reportUrl(x, q))}"${CONTACT ? "" : ' target="_blank" rel="noopener noreferrer"'}>Signaler une erreur</a></p>${p.cite ? `<q class="cite">${esc(p.cite)}</q>` : ""}`;
   }
   // Signalement d'erreur : ticket public pré-rempli sur le dépôt du projet (aucune donnée envoyée par le site).
   const REPO = "https://github.com/jleforestier1/boussole-2027";
+  const CONTACT = /^[^\s@<>"]+@[^\s@<>"]+\.[a-z]{2,}$/i.test(D.contact || "") ? D.contact : "";
+  if ($("errMail")) $("errMail").href = reportUrl(null, null);
   function reportUrl(c, q) {
     const p = (c && q && c.positions[q.id]) || {};
     const title = c && q ? `Position à vérifier : ${c.nom}, ${q.id}` : "Erreur à signaler";
     const body = c && q ? `Candidat : ${c.nom}\nAffirmation : ${q.texte}\nPosition affichée : ${isNum(p.v) ? CAND_LABEL[p.v] : "inconnue"}\nSource affichée : ${p.src || "aucune"}\n\nCe qui est inexact, et la source qui le montre :\n`
       : "Page concernée :\nCe qui est inexact, et la source qui le montre :\n";
+    // Sans compte : un courriel pré-rempli vers l'adresse de contact. À défaut d'adresse, ticket public sur le dépôt.
+    if (CONTACT) return `mailto:${CONTACT}?subject=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
     return `${REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
   }
   // Les dernières entrées du fil de la campagne pour ce candidat.
