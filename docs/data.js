@@ -4,6 +4,11 @@ window.QUIZ_DATA = {
  "journal": [
   {
    "date": "2026-12-08",
+   "texte": "111 citations exactes ajoutées pour les autres candidats, avec la même vérification mot pour mot et la même relecture que pour les principaux : Florian Philippot (14), Juan Branco (12), François Asselineau (12), Philippe Herlin (12), Antoine Mikolajczak (9), Alain Mourguy (9), Bernard Cazeneuve (7), Anasse Kazib (7), Selma Labib (7), Jean-François Legendre (5), Francis Lalanne (4), Delphine Batho (3), Erwan Rohou (3), Emmanuel Dubuisson (2), Mira Markovic (2), Teddy Riner (1), Joël Chevé (1), Manolo Mlekuz (1). 494 positions sur 620 portent désormais la citation du candidat ou de son programme.",
+   "h": "5a7bd07e51772152033d92f4fbdbc8f83275d3c2dd5a934a9266ec5a69b92f91"
+  },
+  {
+   "date": "2026-12-08",
    "texte": "21 positions complétées sur les 25 affirmations du test, chacune avec citation exacte vérifiée sur sa source : Éric Zemmour (6), Fabien Roussel (4), Xavier Bertrand (3), Raphaël Glucksmann (2), Dominique de Villepin (2), David Lisnard (2), Gabriel Attal (1), Édouard Philippe (1).",
    "h": "9e9315549bd978a9b3fbc056503cd8171ebd9d4231ad0022073790af0ea61d04"
   },
@@ -143,7 +148,7 @@ window.QUIZ_DATA = {
    "h": "95312576474d9ec290a9ec1ec83c690c2b19c100d970d9f22872f1d939b45e88"
   }
  ],
- "empreinte": "9a40710bf1c447e0a14795c97a162a0575606d9041a0cbaec64b2a55248563cc",
+ "empreinte": "b4055667777c6e61faf39f27eb2529e1a61ae65be2fd0494a96d73df12c0b6c3",
  "themes": [
   {
    "id": "eco",
@@ -776,19 +781,22 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme UPR 2022 : « augmenter le SMIC brut de +24 % sur le quinquennat » (programme 2027 en cours d'élaboration).",
      "src": "https://upr.fr/notre-programme/programme-2022",
-     "date": "2022"
+     "date": "2022",
+     "cite": "Nous augmenterons le SMIC brut de +24% sur le quinquennat (soit une moyenne de +4,4% par an cumulés sur 5 ans)"
     },
     "q3": {
      "v": 1,
      "note": "Programme UPR 2022 : « impôt exceptionnel de solidarité » sur les quelques dizaines de très grandes fortunes, sans rétablissement de l'ISF.",
      "src": "https://upr.fr/notre-programme/programme-2022",
-     "date": "2022"
+     "date": "2022",
+     "cite": "À la création de deux nouvelles tranches d’imposition pour les très hauts revenus (supérieurs à 250 000 € et 500 000 € par an), ainsi que d’un impôt exceptionnel de solidarité pour les quelques dizaines de très grandes fortunes s’étant accrues pendant la crise de la Covid-19."
     },
     "q4": {
      "v": 1,
      "note": "Programme UPR 2022 : « plus grand plan d'économies budgétaires des 50 dernières années » ; pas de baisse du nombre de fonctionnaires annoncée.",
      "src": "https://upr.fr/notre-programme/programme-2022",
-     "date": "2022"
+     "date": "2022",
+     "cite": "Nous réaliserons le plus grand plan d’économies budgétaires des 50 dernières années, sans dégrader la qualité des services publics."
     },
     "q5": {
      "v": null,
@@ -800,19 +808,22 @@ window.QUIZ_DATA = {
      "v": 1,
      "note": "Programme UPR 2022 : baisse de 50 % des charges patronales des PME, mais suppression du CICE.",
      "src": "https://upr.fr/notre-programme/programme-2022",
-     "date": "2022"
+     "date": "2022",
+     "cite": "Nous diminuerons les charges patronales de 50% pour les petites et moyennes entreprises et rétablirons le solde commercial de la France en 3 ans."
     },
     "q7": {
      "v": 1,
      "note": "Programme UPR 2022 : gel des tarifs de l'électricité et du gaz pendant au moins deux ans ; pas de blocage général des prix.",
      "src": "https://upr.fr/notre-programme/programme-2022",
-     "date": "2022"
+     "date": "2022",
+     "cite": "Parce que les services publics doivent aussi jouer un rôle de justice sociale, les tarifs de l’électricité et du gaz seront gelés pendant au moins les deux premières années du mandat, et nous imposerons une baisse de 10% des tarifs autoroutiers."
     },
     "q8": {
      "v": 1,
      "note": "Programme UPR 2022 : sortie de Schengen, contrôle des frontières, 75 % d'expulsions effectives ; pas d'objectif chiffré de baisse.",
      "src": "https://upr.fr/notre-programme/programme-2022",
-     "date": "2022"
+     "date": "2022",
+     "cite": "Nous ferons respecter nos frontières dès la première année du quinquennat, en donnant un coup d’arrêt à l’immigration subie."
     },
     "q9": {
      "v": null,
@@ -836,7 +847,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme UPR 2022 : rétablissement des peines planchers pour les récidivistes d'infractions violentes.",
      "src": "https://upr.fr/notre-programme/programme-2022",
-     "date": "2022"
+     "date": "2022",
+     "cite": "Nous rétablirons des peines planchers pour les auteurs récidivistes de ces mêmes infractions, avec des planchers augmentant à chaque nouvelle récidive"
     },
     "q13": {
      "v": null,
@@ -866,13 +878,15 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Programme UPR 2022 : dénoncer les traités européens, sortir de l'UE et de l'euro (Frexit par l'article 50).",
      "src": "https://upr.fr/notre-programme/programme-2022",
-     "date": "2022"
+     "date": "2022",
+     "cite": "Cela impose en premier lieu de dénoncer juridiquement les traités européens, de sortir de l’UE et de l’euro, de sortir de l’OTAN et de soustraire l’économie, les services publics et les médias à la mainmise des féodalités privées."
     },
     "q18": {
      "v": 2,
      "note": "Programme UPR 2022 : « Nous engagerons notre retrait de l'OTAN ».",
      "src": "https://upr.fr/notre-programme/programme-2022",
-     "date": "2022"
+     "date": "2022",
+     "cite": "Nous engagerons notre retrait de l’OTAN, indispensable pour retrouver une diplomatie souveraine et respectée dans le monde entier"
     },
     "q19": {
      "v": -2,
@@ -885,19 +899,22 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme UPR 2022 : porter le budget de la défense à 3 % du PIB en fin de quinquennat.",
      "src": "https://upr.fr/notre-programme/programme-2022",
-     "date": "2022"
+     "date": "2022",
+     "cite": "Nous porterons le budget de la défense à 3% du PIB en fin de quinquennat pour garantir notre indépendance, et redéploierons nos efforts militaires vers les enjeux de défense du XXle siècle."
     },
     "q21": {
      "v": 2,
      "note": "Programme UPR 2022 : proposer aux Français d'adopter le référendum d'initiative citoyenne.",
      "src": "https://upr.fr/notre-programme/programme-2022",
-     "date": "2022"
+     "date": "2022",
+     "cite": "Nous proposerons aux Français d’adopter le référendum d’initiative citoyenne et démocratiserons les institutions."
     },
     "q22": {
      "v": 1,
      "note": "Programme UPR 2022 : « introduire un système de proportionnelle partielle aux élections législatives ».",
      "src": "https://upr.fr/notre-programme/programme-2022",
-     "date": "2022"
+     "date": "2022",
+     "cite": "Introduire un système de proportionnelle partielle aux élections législatives"
     },
     "q23": {
      "v": -2,
@@ -1335,7 +1352,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Proposait le « rétablissement d'un impôt de solidarité sur la fortune au bénéfice de l'écologie » (Reporterre, 2021, non réitéré depuis).",
      "src": "https://reporterre.net/Delphine-Batho-La-decroissance-est-le-seul-projet-politique-reellement-alternatif",
-     "date": "2021-09"
+     "date": "2021-09",
+     "cite": "Je suis aussi pour un rétablissement d’un impôt de solidarité sur la fortune au bénéfice de l’écologie."
     },
     "q4": {
      "v": null,
@@ -1401,7 +1419,8 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Voulait « un coup d'arrêt » aux six EPR et sortir progressivement du nucléaire (2021). En 2026, dit que le débat sur le mix « occulte l'essentiel ».",
      "src": "https://reporterre.net/Delphine-Batho-La-decroissance-est-le-seul-projet-politique-reellement-alternatif",
-     "date": "2021-09"
+     "date": "2021-09",
+     "cite": "D’abord en mettant un coup d’arrêt au projet de construction d’un nouveau parc nucléaire de six EPR en France."
     },
     "q15": {
      "v": 1,
@@ -1413,7 +1432,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Appelle à un effort « comparable à la reconstruction » ; retrait immédiat des pesticides CMR, aides agricoles conditionnées au bio en fin de mandat.",
      "src": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
-     "date": "2026-10"
+     "date": "2026-10",
+     "cite": "Au terme du quinquennat, les aides publiques en agriculture seront conditionnées à l’agriculture biologique et à l’agroécologie régénérative, pour s’adapter au réchauffement climatique"
     },
     "q17": {
      "v": null,
@@ -2666,19 +2686,22 @@ window.QUIZ_DATA = {
      "v": 1,
      "note": "Projet 2027 : rehaussement du seuil minimal national à 1 500 € net, avec déconcentration du SMIC.",
      "src": "https://ruches.org/le-projet",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Déconcentration du SMIC, avec rehaussement du seuil minimal national à 1500 euros net."
     },
     "q3": {
      "v": 2,
      "note": "Projet 2027 : « Rétablissement de l'ISF avec un mécanisme de précompte sur les droits de succession ».",
      "src": "https://ruches.org/le-projet",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Rétablissement de l’ISF avec un mécanisme de précompte sur les droits de succession."
     },
     "q4": {
      "v": 1,
      "note": "Projet 2027 : « Baisse des prélèvements obligatoires et des dépenses publiques » ; fusion de corps, sans chiffrage d'effectifs.",
      "src": "https://ruches.org/le-projet",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Baisse des prélèvements obligatoires et des dépenses publiques"
     },
     "q5": {
      "v": 1,
@@ -2690,7 +2713,8 @@ window.QUIZ_DATA = {
      "v": -1,
      "note": "Projet 2027 : suppression des exonérations issues du CICE et du crédit d'impôt recherche.",
      "src": "https://ruches.org/le-projet",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Suppression des exonérations fiscales issues du CICE (RGDU)."
     },
     "q7": {
      "v": null,
@@ -2732,19 +2756,22 @@ window.QUIZ_DATA = {
      "v": 1,
      "note": "Projet 2027 : option soumise à référendum de dépénalisation de l'usage et de monopole d'État sur la distribution des drogues.",
      "src": "https://ruches.org/le-projet",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Réforme « portugaise » du suivi socio-sanitaire de la consommation de drogues, doublé d’une nationalisation monopolistique du marché de la production et de la distribution proposant des licences sous strict contrôle étatique ; accompagnée d’une dépénalisation de l’usage de toute drogue"
     },
     "q14": {
      "v": 2,
      "note": "Projet 2027 : « Construction de 14 EPR 2 » et développement d'une filière intégrée de réacteurs à neutrons rapides.",
      "src": "https://ruches.org/le-projet",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Construction de 14 EPR 2, développement d’une filière intégrée RNR-NA."
     },
     "q15": {
      "v": 0,
      "note": "Projet 2027 : subventions photovoltaïques concentrées sur les emprises existantes, fin de l'agrivoltaïsme ; rien sur l'éolien.",
      "src": "https://ruches.org/le-projet",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Concentration des subventions photovoltaïques aux installations sur emprises déjà existantes (terrains militaires, gares, parkings…), renforcement de la conditionnalité des aides et fin de l’agro-voltaïque en dehors des emprises déjà existantes."
     },
     "q16": {
      "v": null,
@@ -2762,13 +2789,15 @@ window.QUIZ_DATA = {
      "v": 1,
      "note": "Projet 2027 : référendum sur la sortie de l'OTAN et abandon de l'interopérabilité systématique avec l'OTAN.",
      "src": "https://ruches.org/le-projet",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Sortie de l’OTAN (commandement intégré ou du Traité)."
     },
     "q19": {
      "v": -2,
      "note": "Projet 2027 : « Arrêt des livraisons d'armes à l'Ukraine ».",
      "src": "https://ruches.org/le-projet",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Arrêt des livraisons d’armes à l’Ukraine."
     },
     "q20": {
      "v": null,
@@ -2780,13 +2809,15 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Projet 2027 : « Création d'un RIC en toutes matières », champ défini par une Constituante.",
      "src": "https://ruches.org/le-projet",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Référendum fondé sur l’article 11 de la Constitution proposant : ◆ Création d’un RIC en toutes matières."
     },
     "q22": {
      "v": 1,
      "note": "Projet 2027 : option d'une chambre de 200 députés élus à la proportionnelle et 101 au scrutin uninominal.",
      "src": "https://ruches.org/le-projet",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Concernant la chambre basse : élection à scrutin proportionnel sur listes à un tour pour 200 députés, au scrutin uninominal à un tour pour 101 députés sur les circonscriptions départementales"
     },
     "q23": {
      "v": null,
@@ -2804,7 +2835,8 @@ window.QUIZ_DATA = {
      "v": 1,
      "note": "Projet 2027 : obligations d'exercice en zones sous-dotées et régulation de l'installation, sans cibler explicitement les jeunes médecins.",
      "src": "https://ruches.org/le-projet",
-     "date": "2026"
+     "date": "2026",
+     "cite": "en une politique unique, dirigée par des centres de santé départementaux dotés d’antennes, accompagnés d’obligations d’exercice en zones sous-dotées, d’une régulation de l’installation décennale"
     },
     "q26": {
      "v": 2,
@@ -2945,7 +2977,8 @@ window.QUIZ_DATA = {
      "v": 1,
      "note": "Lettre : « une fiscalité qui atteint réellement les très grandes fortunes » et les hauts revenus du capital ; ni ISF ni taxe Zucman nommés.",
      "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
-     "date": "2026-07"
+     "date": "2026-07",
+     "cite": "Une fiscalité qui atteint réellement les très grandes fortunes, les plus hauts revenus du capital, les rentes financières qui s’accumulent sans contribuer au financement de l’innovation et à l’investissement productif relève de l’équité et non de la démagogie."
     },
     "q4": {
      "v": null,
@@ -2963,7 +2996,8 @@ window.QUIZ_DATA = {
      "v": 1,
      "note": "Lettre : baisse des impôts de production financée par une réduction des aides fiscales, au bénéfice des ETI, PME et TPE.",
      "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
-     "date": "2026-07"
+     "date": "2026-07",
+     "cite": "De même, une réduction des aides fiscales financerait plus utilement une baisse des impôts pesant sur la production, plus élevés en France que chez nos principaux voisins."
     },
     "q7": {
      "v": null,
@@ -3011,7 +3045,8 @@ window.QUIZ_DATA = {
      "v": 1,
      "note": "Lettre : « assumer l'atout » de la filière électronucléaire ; « le renouvellement du parc impliquera une planification ». Nombre de réacteurs non précisé.",
      "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
-     "date": "2026-07"
+     "date": "2026-07",
+     "cite": "Elle suppose d’assumer l’atout que représente pour la Nation la filière électronucléaire. Il serait irresponsable de s’en passer. Le renouvellement du parc impliquera une planification"
     },
     "q15": {
      "v": 0,
@@ -3029,13 +3064,15 @@ window.QUIZ_DATA = {
      "v": 1,
      "note": "Lettre : fin de l'unanimité au profit de la majorité, politique industrielle commune, réforme budgétaire et Europe de la défense.",
      "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
-     "date": "2026-07"
+     "date": "2026-07",
+     "cite": "Ce sursaut appelle une réforme budgétaire et une politique industrielle commune ; une doctrine de la concurrence moins dogmatique et une approche commerciale moins naïve ; une défense crédible, enfin, et une politique migratoire pensée à l’échelle du continent."
     },
     "q18": {
      "v": -2,
      "note": "Lettre : « Demeurer dans l'OTAN, sans rien y abdiquer ».",
      "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
-     "date": "2026-07"
+     "date": "2026-07",
+     "cite": "Demeurer dans l’OTAN, sans rien y abdiquer, et contribuer à l’Europe de la défense sans prétendre s’y substituer."
     },
     "q19": {
      "v": 1,
@@ -3047,7 +3084,8 @@ window.QUIZ_DATA = {
      "v": 1,
      "note": "Lettre : « réarmer, à proportion de la menace » et donner aux forces « les moyens qui leur manquent » ; aucun montant cité.",
      "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
-     "date": "2026-07"
+     "date": "2026-07",
+     "cite": "Cela suppose de réarmer, à proportion de la menace. De consolider notre industrie de défense et de planifier nos coopérations européennes, en privilégiant les productions nationales et continentales. Et de donner enfin à nos forces les moyens qui leur manquent."
     },
     "q21": {
      "v": null,
@@ -3059,7 +3097,8 @@ window.QUIZ_DATA = {
      "v": 1,
      "note": "Lettre : « Introduire une dose de proportionnelle dans le mode de scrutin législatif ».",
      "src": "https://assets.nationbuilder.com/laconvention/pages/2515/attachments/original/1784151599/Auxfrancaisversionfinale1507.pdf?1784151599",
-     "date": "2026-07"
+     "date": "2026-07",
+     "cite": "Introduire une dose de proportionnelle dans le mode de scrutin législatif y contribuerait utilement."
     },
     "q23": {
      "v": null,
@@ -3311,7 +3350,8 @@ window.QUIZ_DATA = {
      "v": 0,
      "note": "Propose une « Remontée Citoyenne », outil permanent présenté « comme un RIC, mais en mieux », plutôt que le RIC lui-même.",
      "src": "https://joelcheve.fr/programme/",
-     "date": "2026"
+     "date": "2026",
+     "cite": "4) Vous pouvez choisir d’émettre une proposition de travail au Gouvernement. C’est comme un référendum d’initiative citoyenne, mais en mieux (voir : joelcheve.fr/comparons/)."
     },
     "q22": {
      "v": null,
@@ -3460,7 +3500,8 @@ window.QUIZ_DATA = {
      "v": -1,
      "note": "Rejette la taxe de 2 % sur les patrimoines de plus de 100 M€, tout en disant que les grandes fortunes doivent contribuer autrement.",
      "src": "https://dubuisson2027.fr/dossiers/9-fiscalite-budget",
-     "date": "2026-12"
+     "date": "2026-12",
+     "cite": "Je ne dis pas que les grandes fortunes ne doivent pas contribuer. Bien au contraire. Mais il existe d’autres méthodes qui permettent un transfert de richesse bien plus important que les 2 % prélevés sur le patrimoine"
     },
     "q4": {
      "v": -1,
@@ -3478,7 +3519,8 @@ window.QUIZ_DATA = {
      "v": 1,
      "note": "Propose un « allègement de charges fiscales et sociales » en contrepartie de la suppression des aides publiques aux entreprises.",
      "src": "https://dubuisson2027.fr/qui-suis-je",
-     "date": "2026-12"
+     "date": "2026-12",
+     "cite": "En contrepartie d’un allègement de charges fiscales et sociales, rendu largement possible par un transfert de richesse aux travailleurs, les aides publiques aux entreprises seront supprimées."
     },
     "q7": {
      "v": null,
@@ -4819,25 +4861,29 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "« Déprogramme » : supprimer l'impôt sur les successions et l'IFI.",
      "src": "https://www.herlin27.fr/programme",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Il faut notamment supprimer l’impôt sur les successions, l’IFI, baisser les tranches les plus élevées de l’impôt sur le revenu, supprimer les impôts de production, baisser l’impôt sur les sociétés, la taxe sur la plus-value."
     },
     "q4": {
      "v": 2,
      "note": "Prélèvements de 48 % à 35 % du PIB ; nouveaux fonctionnaires embauchés au statut du privé ; primes au départ des agents.",
      "src": "https://www.herlin27.fr/programme",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Pour accélérer la baisse de la dépense publique, constituée en grande partie par les salaires des fonctionnaires, je propose cette idée : étant donné qu’ils bénéficient de la sécurité de l’emploi, l’État offrira un chèque"
     },
     "q5": {
      "v": 2,
      "note": "« Suppression des 35 heures et retour aux 40 heures hebdomadaires ».",
      "src": "https://www.herlin27.fr/programme",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Suppression des 35 heures et retour aux 40 heures hebdomadaires."
     },
     "q6": {
      "v": 2,
      "note": "Supprimer les impôts de production, baisser l'impôt sur les sociétés et les charges.",
      "src": "https://www.herlin27.fr/programme",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Il faut notamment supprimer l’impôt sur les successions, l’IFI, baisser les tranches les plus élevées de l’impôt sur le revenu, supprimer les impôts de production, baisser l’impôt sur les sociétés, la taxe sur la plus-value."
     },
     "q7": {
      "v": null,
@@ -4849,7 +4895,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Fin du droit du sol et du regroupement familial ; « remigration » des délinquants et des personnes sans ressources.",
      "src": "https://www.herlin27.fr/programme",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Fin du droit du sol, fin du regroupement familial, instauration de la préférence nationale."
     },
     "q9": {
      "v": null,
@@ -4861,7 +4908,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "« Instauration de la préférence nationale ».",
      "src": "https://www.herlin27.fr/programme",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Fin du droit du sol, fin du regroupement familial, instauration de la préférence nationale."
     },
     "q11": {
      "v": null,
@@ -4873,7 +4921,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "« Rétablissement des peines planchers » et fin de la confusion des peines.",
      "src": "https://www.herlin27.fr/programme",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Rétablissement des peines planchers. Fin de la confusion des peines."
     },
     "q13": {
      "v": null,
@@ -4891,19 +4940,22 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Veut supprimer les subventions et « démanteler les éoliennes et panneaux solaires déjà installés ».",
      "src": "https://www.herlin27.fr/programme",
-     "date": "2026"
+     "date": "2026",
+     "cite": "C’est simple, il faut tout supprimer (éoliennes, panneaux solaires, subventions aux véhicules électrique, décarbonation de l’industrie, DPE…), et démanteler les éoliennes et panneaux solaires déjà installés."
     },
     "q16": {
      "v": -2,
      "note": "Qualifie le réchauffement climatique de « mensonge » ; abrogation de la loi Hulot, exploitation des hydrocarbures.",
      "src": "https://www.herlin27.fr/programme",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Je commence par l’énergie parce que toutes les lois qui relèvent de la lutte contre le soi-disant réchauffement climatique anthropique et pour la \"transition énergétique\" constituent la contrainte le plus lourde qui pèse sur l’économie française."
     },
     "q17": {
      "v": -2,
      "note": "Défend une « Europe des nations » ; juge illégitime ce qui a été fait dans l'UE après 2005, tout en écartant le Frexit.",
      "src": "https://www.herlin27.fr/programme",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Considérer que tout ce qui a été fait dans l’UE après 2005 (vote non au référendum) est illégitime. Défendre une Europe des nations (la France ne l’a jamais fait, une majorité est possible)."
     },
     "q18": {
      "v": null,
@@ -4927,7 +4979,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "« Mise en place du Référendum d'initiative citoyenne (RIC), au niveau national et au niveau local ».",
      "src": "https://www.herlin27.fr/programme",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Mise en place du Référendum d’initiative citoyenne (RIC), au niveau national et au niveau local (après avoir simplifié le millefeuille territorial)."
     },
     "q22": {
      "v": null,
@@ -4939,7 +4992,8 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Propose l'« abrogation de la loi sur l'euthanasie (par référendum) ».",
      "src": "https://www.herlin27.fr/programme",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Retour au septennat, instauration de la préférence nationale, abrogation de la loi sur le mariage des personnes de même sexe, abrogation de la loi sur l’euthanasie (par référendum)."
     },
     "q24": {
      "v": null,
@@ -5074,13 +5128,15 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme : « Retraite à 60 ans et 55 ans pour les métiers pénibles, sans conditions d'annuité ».",
      "src": "https://anasse2027.fr/programme",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Retraite à 60 ans et 55 ans pour les métiers pénibles, sans conditions d'annuité."
     },
     "q2": {
      "v": 2,
      "note": "Programme : « SMIC à 2000 € net », hausse des salaires de 500 € et indexation sur l'inflation.",
      "src": "https://anasse2027.fr/programme",
-     "date": "2026"
+     "date": "2026",
+     "cite": "SMIC à 2000 € net, revalorisation de toutes les allocations, augmentation des salaires de 500 €, indexation sur l'inflation."
     },
     "q3": {
      "v": 2,
@@ -5099,7 +5155,8 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Programme : « semaine de 28h sans baisse de salaire » et interdiction des licenciements.",
      "src": "https://anasse2027.fr/programme",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Répartition du travail pour une semaine de 28h sans baisse de salaire."
     },
     "q6": {
      "v": -1,
@@ -5118,7 +5175,8 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Programme : « liberté de circulation et d'installation ».",
      "src": "https://anasse2027.fr/programme",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Régularisation de tous les sans-papiers, liberté de circulation et d'installation."
     },
     "q9": {
      "v": null,
@@ -5136,7 +5194,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme : « régularisation de tous les sans-papiers ».",
      "src": "https://anasse2027.fr/programme",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Régularisation de tous les sans-papiers, liberté de circulation et d'installation."
     },
     "q12": {
      "v": null,
@@ -5191,7 +5250,8 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Programme : « Pas un euro pour la guerre, démantèlement de la machine de guerre française ».",
      "src": "https://anasse2027.fr/programme",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Pas un euro pour la guerre, démantèlement de la machine de guerre française, 2ème exportateur d'armes mondial."
     },
     "q21": {
      "v": null,
@@ -5215,7 +5275,8 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Programme : abroger les lois « sécuritaires, racistes et islamophobes, à commencer par la loi de 2004 ».",
      "src": "https://anasse2027.fr/programme",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Abrogation de toutes les lois sécuritaires, racistes et islamophobes, à commencer par la loi de 2004."
     },
     "q25": {
      "v": null,
@@ -5344,7 +5405,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Fête de l'Humanité : +400 € par mois pour tous les salaires et pensions, et « pas un seul revenu sous les 2000 euros net ».",
      "src": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "Il faut augmenter les salaires et les pensions de 400 euros par mois pour tous et toutes. Il ne faut pas un seul revenu sous les 2000 euros net."
     },
     "q3": {
      "v": 1,
@@ -5362,7 +5424,8 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Fête de l'Humanité : « drastiquement diminuer le temps de travail sans perte de salaire ».",
      "src": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "oui il faut drastiquement diminuer le temps de travail sans perte de salaire et sans augmentation de la charge de travail"
     },
     "q6": {
      "v": -2,
@@ -5380,7 +5443,8 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Fête de l'Humanité : revendique la « liberté de circulation et d'installation ».",
      "src": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "pas un euro pour les guerres impérialistes, liberté de circulation et d’installation, régularisation de tous les sans-papiers !"
     },
     "q9": {
      "v": null,
@@ -5392,13 +5456,15 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Qualifie de « racistes » le référendum sur la préférence nationale proposé par Marine Le Pen.",
      "src": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "l’interdiction du voile dans la rue et un référendum pour instaurer la préférence nationale. C’est du pur racisme !"
     },
     "q11": {
      "v": 2,
      "note": "Fête de l'Humanité : « régularisation de tous les sans-papiers ».",
      "src": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "liberté de circulation et d’installation, régularisation de tous les sans-papiers !"
     },
     "q12": {
      "v": null,
@@ -5452,7 +5518,8 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Dénonce « un record de dépenses militaires pour préparer des guerres impérialistes » ; « À bas le militarisme ».",
      "src": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "« À bas le militarisme, pas un homme, pas une femme, pas un euro pour les guerres impérialistes"
     },
     "q21": {
      "v": null,
@@ -5476,7 +5543,8 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Qualifie de « racistes » l'interdiction du voile dans la rue proposée par Marine Le Pen.",
      "src": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "l’interdiction du voile dans la rue et un référendum pour instaurer la préférence nationale. C’est du pur racisme !"
     },
     "q25": {
      "v": null,
@@ -5633,7 +5701,8 @@ window.QUIZ_DATA = {
      "v": 1,
      "note": "Programme : « Soutien aux TPE/PME et artisans », avec une « baisse drastique des charges ».",
      "src": "https://dieudolalanne2027.com/programme",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Soutien aux TPE/PME et artisans : Baisse drastique des charges et fin de la concurrence déloyale des multinationales."
     },
     "q7": {
      "v": null,
@@ -5699,13 +5768,15 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Programme : « Frexit organisé », sortie de l'Union européenne, et retour au franc.",
      "src": "https://dieudolalanne2027.com/programme",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Frexit organisé : Sortie de l'Union Européenne pour retrouver la maîtrise de nos lois et de nos frontières."
     },
     "q18": {
      "v": 2,
      "note": "Programme : « Sortie de l'OTAN » pour retrouver l'indépendance militaire et diplomatique.",
      "src": "https://dieudolalanne2027.com/programme",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Sortie de l'OTAN : Retrouver notre indépendance militaire et diplomatique, refuser de participer aux guerres impérialistes."
     },
     "q19": {
      "v": null,
@@ -5723,7 +5794,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme : inscription du RIC « en toutes matières » dans la Constitution.",
      "src": "https://dieudolalanne2027.com/programme",
-     "date": "2026"
+     "date": "2026",
+     "cite": "RIC (Référendum d'Initiative Citoyenne) : Inscription du RIC en toutes matières dans la Constitution."
     },
     "q22": {
      "v": null,
@@ -5862,7 +5934,8 @@ window.QUIZ_DATA = {
      "v": -1,
      "note": "Manifeste : le passage de la retraite à 60 ans en 1981 « était irresponsable » ; ailleurs l'âge est à 64, 65 ou 67 ans.",
      "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Le passage de l'âge de la retraite de 65 ans à 60 ans en 1981 était irresponsable, le passage au 35 heures payées 39 l'était tout autant. Aucun autre pays au monde n'a pris ces décisions, ils ont au contraire allongé la durée de cotisation en passant l'âge de la retraite à 64, 65 ou 67 ans."
     },
     "q2": {
      "v": null,
@@ -5880,7 +5953,8 @@ window.QUIZ_DATA = {
      "v": 1,
      "note": "Manifeste : budgets votés à l'équilibre, « réduire la voilure », baisse des prestations ; rien sur le nombre de fonctionnaires.",
      "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Les efforts demandés ne seront pas des taxes supplémentaires, ils consisteront en des réductions des versements de l’État en termes d'exonérations, de subventions, ou encore de prestations."
     },
     "q5": {
      "v": 1,
@@ -5892,7 +5966,8 @@ window.QUIZ_DATA = {
      "v": 0,
      "note": "Manifeste : ni impôts ni charges notables pour les entreprises les trois premières années, mais « moins d'aides diverses aux entreprises ».",
      "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Nous proposerons qu’il n’y ait pas d'impôts et seulement des charges sociales symboliques pendant les trois premières années d'existence."
     },
     "q7": {
      "v": null,
@@ -5964,7 +6039,8 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Manifeste : les alliances dont l'OTAN « doivent perdurer et être renforcées ».",
      "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Nos alliances et partenariats sont nombreux (Union Européenne, Organisation du traité de l'Atlantique nord, Organisation des Nations unies, Organisation Mondiale du Commerce…) : ils doivent perdurer et être renforcés."
     },
     "q19": {
      "v": null,
@@ -5982,7 +6058,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Manifeste : RIC (et référendum d'initiative gouvernementale) dont le résultat « deviendra une loi ».",
      "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Le RIG et le RIC associés, constituent une des bases de la démocratie citoyenne que nous défendons."
     },
     "q22": {
      "v": null,
@@ -6819,13 +6896,15 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme national du Parti animaliste : RIC législatif et abrogatoire « en toutes matières », seuil d'un million de signatures.",
      "src": "https://parti-animaliste.fr/programme-legislatives",
-     "date": "2022"
+     "date": "2022",
+     "cite": "Instaurer le Référendum d’initiative citoyenne – législatif et abrogatoire – (RIC) en toutes matières et notamment pour les questions relatives à la condition animale, avec un seuil d’un million de signatures."
     },
     "q22": {
      "v": 2,
      "note": "Programme national du Parti animaliste : « Instaurer un scrutin proportionnel pour les élections législatives ».",
      "src": "https://parti-animaliste.fr/programme-legislatives",
-     "date": "2022"
+     "date": "2022",
+     "cite": "Instaurer un scrutin proportionnel pour les élections législatives."
     },
     "q23": {
      "v": null,
@@ -7519,13 +7598,15 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Contre-budget 2027 : ISF rétabli sur le patrimoine non professionnel (barème d'avant 2018) et contribution de 0,3 % des très grandes fortunes.",
      "src": "https://parti-equinoxe.fr/contre-budget-2027/",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Nous rétablissons un ISF sur le patrimoine non professionnel, selon le barème d’avant 2018. Une contribution de 0,3% s’applique en plus au patrimoine professionnel des très grandes fortunes."
     },
     "q4": {
      "v": 0,
      "note": "Contre-budget : 14 Md€ d'économies (gel des dotations, opérateurs) et baisse des hautes pensions, sans baisse d'effectifs ; hausses d'impôts.",
      "src": "https://parti-equinoxe.fr/contre-budget-2027/",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Nous réduisons la dépense sans coups de rabot aveugles : nous allons chercher l’argent là où il se perd, et nous demandons des efforts partagés. En parallèle, nous renforçons ce qui protège, comme l’hôpital, l’école ou la protection de l’enfance."
     },
     "q5": {
      "v": null,
@@ -7537,7 +7618,8 @@ window.QUIZ_DATA = {
      "v": -1,
      "note": "Contre-budget : +6,6 Md€ demandés aux grands groupes, recentrage du CIR ; baisse ciblée de la C3S pour l'industrie.",
      "src": "https://parti-equinoxe.fr/contre-budget-2027/",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Nous demandons aux acteurs économiques les plus solides de contribuer à l’effort national : lutte contre l’évasion fiscale, fin des rentes et des niches, recentrage du crédit d’impôt recherche, en limitant l’impact sur les petites et moyennes entreprises."
     },
     "q7": {
      "v": null,
@@ -7585,19 +7667,22 @@ window.QUIZ_DATA = {
      "v": 1,
      "note": "Contre-budget : « Nous investissons dans le nucléaire » (0,6 Md€) ; pas de nombre de réacteurs précisé.",
      "src": "https://parti-equinoxe.fr/contre-budget-2027/",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "En parallèle, nous prêtons deux milliards d’euros à EDF pour les EPR2 et apportons 0,3 milliard aux petits réacteurs modulaires et 0,5 milliard à l’éolien et au solaire."
     },
     "q15": {
      "v": 1,
      "note": "Contre-budget : « nous soutenons le solaire et l'éolien » (0,8 Md€).",
      "src": "https://parti-equinoxe.fr/contre-budget-2027/",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Nous investissons dans le nucléaire (0,6 milliard d’euros), nous finançons le réseau électrique (0,6) et nous soutenons le solaire et l’éolien (0,8)."
     },
     "q16": {
      "v": 2,
      "note": "Programme : taxe carbone redistributive visant au moins 100 €/tCO2e en 2030, avec hausse assumée des prix des biens carbonés.",
      "src": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Le prix du carbone est progressivement ajusté pour suivre une trajectoire de réduction des émissions fixée démocratiquement, en visant a minima 100€/tCO2e à horizon 2030. En conséquence, les prix des biens et services consommateurs de carbone augmentent."
     },
     "q17": {
      "v": 1,
@@ -7623,19 +7708,22 @@ window.QUIZ_DATA = {
      "v": 1,
      "note": "Contre-budget : « inclut l'augmentation des dépenses de défense » prévue par la loi de programmation militaire (+6,4 Md€).",
      "src": "https://parti-equinoxe.fr/contre-budget-2027/",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Notre contre-budget inclut l’augmentation des dépenses de défense prévue par la loi de programmation militaire de 6,4 milliards d’euros."
     },
     "q21": {
      "v": 1,
      "note": "Programme : dispositifs de démocratie directe pouvant prendre la forme de « référendums d'initiative citoyenne », entre autres.",
      "src": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Des dispositifs de démocratie directe et participative sont mis en place afin de permettre aux citoyennes et citoyens d’intervenir de manière effective dans les décisions politiques et le processus législatif. Ils peuvent prendre différentes formes : référendums d’initiative citoyenne"
     },
     "q22": {
      "v": 1,
      "note": "Programme : scrutin mixte, 227 députés élus à la proportionnelle nationale et 350 en circonscription.",
      "src": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle-1.pdf",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "L’Assemblée nationale associe représentation proportionnelle des forces politiques et ancrage territorial, grâce à un scrutin mixte."
     },
     "q23": {
      "v": null,
@@ -7888,7 +7976,8 @@ window.QUIZ_DATA = {
      "v": 1,
      "note": "Programme détaillé (livre blanc) : rendre la Constitution révisable par RIC constituant, sur pétition d'un million de signatures.",
      "src": "https://trajectoire2027.fr/docs/programme-detaille-trajectoire.pdf",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Revoir la procédure de modification de la Vème République en ajoutant la possibilité de la réviser à l’avenir par référendum d’initiative citoyenne."
     },
     "q22": {
      "v": null,
@@ -8032,7 +8121,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme : revalorisation du SMIC et des minima sociaux qui « peut être de l'ordre de 25 % ».",
      "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Qui ira nous faire croire qu'en relevant le SMIC, on encourage le smicard à placer de l'argent dans un paradis fiscal ? Cette revalorisation sera aussitôt redistribuée dans notre économie. Cette revalorisation peut être de l'ordre de 25% sans faire s'effondrer notre déficit public"
     },
     "q3": {
      "v": null,
@@ -8050,13 +8140,15 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme : « Nous sommes résolument contre les 35 heures », réservées selon lui au travail de nuit ou pénible.",
      "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Nous sommes résolument contre les 35 heures : il s'agit d'une erreur historique pour notre pays, ce n'est pas en réduisant les heures de travail que nous solutionnerons le problème du chômage"
     },
     "q6": {
      "v": 1,
      "note": "Programme : « profonde réforme fiscale, par étapes, pour réduire la pression sur les entreprises ».",
      "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
-     "date": "2026"
+     "date": "2026",
+     "cite": "La France a besoin d'une profonde réforme fiscale, par étapes, pour réduire la pression sur les entreprises, remettre la TVA à un niveau acceptable, mais aussi changer certaines règles."
     },
     "q7": {
      "v": null,
@@ -8068,7 +8160,8 @@ window.QUIZ_DATA = {
      "v": 0,
      "note": "Programme : « une immigration certes limitée » par quota, ouvert « notamment [aux] plus pauvres » ; pas d'objectif de réduction.",
      "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
-     "date": "2026"
+     "date": "2026",
+     "cite": "A partir de là, effectivement, nous proposons une immigration certes limitée, mais répondant à des critères humains (pas de casier judiciaire grave dans le pays d’origine…)."
     },
     "q9": {
      "v": null,
@@ -8111,7 +8204,8 @@ window.QUIZ_DATA = {
      "v": 1,
      "note": "Programme : « développer les énergies renouvelables », avec une installation « raisonnée et raisonnable » d'éoliennes et panneaux solaires.",
      "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Nous devons développer les énergies renouvelables et optimiser les techniques comme l'installation raisonnée et raisonnable d'éoliennes, de panneaux solaires, etc..."
     },
     "q16": {
      "v": null,
@@ -8123,7 +8217,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme : armée européenne commune (y compris nucléaire), politique étrangère commune et harmonisation fiscale, après référendum.",
      "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Dans l'optique d'une politique européenne \"commune\", il est souhaitable de disposer d'une armée européenne \"commune\" à tous les pays membres de cette Union"
     },
     "q18": {
      "v": null,
@@ -8141,19 +8236,22 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Programme : avec une armée européenne, « la France pourra diminuer considérablement son budget militaire ».",
      "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
-     "date": "2026"
+     "date": "2026",
+     "cite": "1) La France pourra diminuer considérablement son budget militaire, disproportionné par rapport à tous les autres membres, ce rééquilibrage ne pourra qu'être bénéfique au budget de notre pays"
     },
     "q21": {
      "v": 2,
      "note": "Programme : « vrai » référendum d'initiative populaire (ou RIC) dès 500 000 signatures citoyennes et 300 de maires.",
      "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Nous proposons aux citoyens de légaliser un vrai système de Référendum d’Initiative Populaire, appelé RIP (appelé aussi Référendum d’Initiative Citoyenne - RIC), dans des conditions bien délimitées."
     },
     "q22": {
      "v": 2,
      "note": "Programme : « proportionnelle totale » aux législatives, une fois le vote blanc reconnu.",
      "src": "http://www.udg.fr/programme-UDG-MOURGUY-election-presidentielle-2027.php",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Une fois ce vote blanc reconnu, il sera alors juste de proposer une représentation parlementaire à la proportionnelle totale."
     },
     "q23": {
      "v": null,
@@ -8579,7 +8677,8 @@ window.QUIZ_DATA = {
      "v": 1,
      "note": "Projet Les Patriotes 2026-2027 : « Baisser l'âge de départ à la retraite » après le Frexit, sans âge cible précisé.",
      "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "Baisser l’âge de départ à la retraite. Délivrée de la menace bruxelloise, la France pourra souverainement déterminer les conditions d’accession à la retraite et baisser l’âge de départ si les Français le désirent."
     },
     "q2": {
      "v": null,
@@ -8598,7 +8697,8 @@ window.QUIZ_DATA = {
      "v": 0,
      "note": "Projet : réduire le « train de vie de l'État » (ministères non régaliens, doublons territoriaux) mais « mettre un terme aux plans d'austérité ».",
      "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "Pour réaliser ce redressement sans augmenter le niveau d’imposition déjà record subi par les Français, la solution devra d’abord venir d’une réduction du train de vie de l’Etat, ciblant les ministères « non régaliens » et les régimes spéciaux des élus de la République"
     },
     "q5": {
      "v": null,
@@ -8610,19 +8710,22 @@ window.QUIZ_DATA = {
      "v": 1,
      "note": "Projet : allègement des impôts des indépendants et petites entreprises ; lutte contre l'optimisation fiscale des grands groupes.",
      "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "l’allègement des taxes et impôts pour les indépendants et les petites entreprises, la lutte contre l’optimisation fiscale des grands groupes"
     },
     "q7": {
      "v": 1,
      "note": "Projet (volet outre-mer) : « encadrement plus strict des prix des produits de première nécessité » ; rien de tel pour la métropole.",
      "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "Il faut agir sur tous les leviers : création de circuits courts, développement de la production locale, soutien au fret maritime, encadrement plus strict des prix des produits de première nécessité, et lutte contre les monopoles."
     },
     "q8": {
      "v": 2,
      "note": "Projet : mettre fin à l'immigration massive en revenant à « des flux extrêmement limités ».",
      "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "L’objectif est de mettre un terme à la politique d’immigration massive en revenant à des flux extrêmement limités et en reconduisant aux frontières ceux qui n’ont rien à faire en France."
     },
     "q9": {
      "v": 2,
@@ -8647,7 +8750,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Projet : « réinstaurer les peines planchers » et généraliser les sanctions dès la première infraction.",
      "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "Il convient donc de réinstaurer les peines planchers et de généraliser les sanctions dès la première infraction."
     },
     "q13": {
      "v": null,
@@ -8659,13 +8763,15 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Projet : « plan d'investissement massif dans le nucléaire de nouvelle génération ».",
      "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "Il faut non seulement préserver cet avantage stratégique, mais aussi le renforcer par un plan d’investissement massif dans le nucléaire de nouvelle génération et les infrastructures hydroélectriques."
     },
     "q15": {
      "v": -2,
      "note": "Projet : moratoire « total et définitif » sur les éoliennes terrestres et en mer, et plan de démantèlement.",
      "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "il n’y a aucune raison de poursuivre le développement des éoliennes en France. Il faut donc un moratoire total et définitif sur cette méthode de production d’électricité"
     },
     "q16": {
      "v": -1,
@@ -8677,37 +8783,43 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Projet : sortie de l'UE (Frexit), de l'euro et de Schengen ; rejette la création d'une armée européenne.",
      "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "Rejeter la création d’une armée européenne."
     },
     "q18": {
      "v": 2,
      "note": "Projet : « Quitter l'OTAN », condition de « notre indépendance sur la scène internationale ».",
      "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "Quitter l’OTAN. Quitter l’OTAN est l’une des conditions de notre indépendance sur la scène internationale."
     },
     "q19": {
      "v": -2,
      "note": "Projet : « Cesser d'entretenir la guerre en Ukraine » et couper les financements de la guerre.",
      "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "Couper les financements de la guerre en Ukraine, qui disparaissent dans la corruption."
     },
     "q20": {
      "v": 2,
      "note": "Programme présidentiel 2022 : « Doublement du budget de la défense en 5 ans ». Le projet 2026-2027 ne chiffre pas ce budget.",
      "src": "https://www.politique-animaux.fr/sites/www.politique-animaux.fr/fichiers/prises-de-positions/pieces-jointes/programme2022.pdf",
-     "date": "2022"
+     "date": "2022",
+     "cite": "Doublement du budget de la défense en 5 ans pour faire face aux nouvelles menaces."
     },
     "q21": {
      "v": 2,
      "note": "Projet : « Créer le référendum d'initiative citoyenne (RIC) sur tout sujet et l'inscrire dans la Constitution ».",
      "src": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "Créer le référendum d’initiative citoyenne (RIC) sur tout sujet et l’inscrire dans la Constitution."
     },
     "q22": {
      "v": 2,
      "note": "Programme présidentiel 2022 : « Proportionnelle intégrale à toutes les élections ». Rien de plus récent trouvé.",
      "src": "https://www.politique-animaux.fr/sites/www.politique-animaux.fr/fichiers/prises-de-positions/pieces-jointes/programme2022.pdf",
-     "date": "2022"
+     "date": "2022",
+     "cite": "Proportionnelle intégrale à toutes les élections."
     },
     "q23": {
      "v": -2,
@@ -9701,7 +9813,8 @@ window.QUIZ_DATA = {
      "v": 1,
      "note": "Veut « sortir du carcan figé des 35 heures, mais sans le remettre en question » et permettre de gagner plus en travaillant plus.",
      "src": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Le médaillé olympique propose de \"sortir du carcan figé des 35 heures, mais sans le remettre en question\". \"Je veux aussi permettre aux Français qui le veulent, d’augmenter leurs revenus en travaillant plus\""
     },
     "q6": {
      "v": 1,
@@ -10013,7 +10126,8 @@ window.QUIZ_DATA = {
      "v": 1,
      "note": "Estime que le nucléaire « satisfait largement » ses critères et que la France peut « attendre sereinement la mise en service des 14 EPR2 ».",
      "src": "https://les-ecologistes-mei.org/decarboner-sans-denaturer-refonder-la-politique-energetique-francaise/",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "Autrement dit, la France n’a pas besoin d’ajouter encore des capacités intermittentes, elle peut attendre sereinement la mise en service des 14 EPR2"
     },
     "q15": {
      "v": -2,
@@ -10055,13 +10169,15 @@ window.QUIZ_DATA = {
      "v": 1,
      "note": "Projet MEI : le RIC « peut constituer un outil supplémentaire », avec débat contradictoire et participation suffisante.",
      "src": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
-     "date": "2026-10"
+     "date": "2026-10",
+     "cite": "Le référendum d’initiative citoyenne peut constituer un outil supplémentaire permettant aux électeurs de saisir directement certaines questions relevant de leur niveau de compétence."
     },
     "q22": {
      "v": 1,
      "note": "Projet MEI : « une représentation davantage proportionnelle » pour renforcer le pluralisme des assemblées.",
      "src": "https://les-ecologistes-mei.org/projet-politique-du-mei-pour-2027/",
-     "date": "2026-10"
+     "date": "2026-10",
+     "cite": "Une représentation davantage proportionnelle permettrait aux différentes sensibilités politiques d’être mieux représentées et favoriserait la recherche de compromis."
     },
     "q23": {
      "v": null,
