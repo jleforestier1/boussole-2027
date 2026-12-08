@@ -4130,6 +4130,8 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
       try { $("introGo").focus(); } catch (e) {}
     }, 450);
   })();
+  // Hors connexion : après une première visite, le site s'ouvre même sans réseau (voir sw.js).
+  if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
 })();
 </script>
 </body>

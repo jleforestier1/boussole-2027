@@ -108,6 +108,7 @@ def page(*, title: str, desc: str, path: str, prefix: str, body: str, crumbs: li
 {FONTS}
 <link rel="stylesheet" href="{prefix}pages.css">
 <script type="application/ld+json">{ld}</script>
+<script>if("serviceWorker" in navigator)addEventListener("load",function(){{navigator.serviceWorker.register("{prefix}sw.js").catch(function(){{}})}});</script>
 {compteur()}</head>
 <body>
 <div class="wrap">
