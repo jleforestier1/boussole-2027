@@ -4,6 +4,11 @@ window.QUIZ_DATA = {
  "journal": [
   {
    "date": "2026-12-08",
+   "texte": "21 positions complétées sur les 25 affirmations du test, chacune avec citation exacte vérifiée sur sa source : Éric Zemmour (6), Fabien Roussel (4), Xavier Bertrand (3), Raphaël Glucksmann (2), Dominique de Villepin (2), David Lisnard (2), Gabriel Attal (1), Édouard Philippe (1).",
+   "h": "9e9315549bd978a9b3fbc056503cd8171ebd9d4231ad0022073790af0ea61d04"
+  },
+  {
+   "date": "2026-12-08",
    "texte": "Trois positions revérifiées sur des sources plus récentes ou plus précises : Fabien Roussel sur le soutien militaire à l'Ukraine (de « plutôt pas d'accord » à « plutôt d'accord », d'après sa déclaration du 17 novembre 2026), Marine Le Pen sur l'impôt sur les grandes fortunes (de « neutre » à « plutôt d'accord », impôt sur la fortune financière) et sur le budget de la défense (inchangée, désormais appuyée sur son vote de l'actualisation de la programmation militaire, juillet 2026).",
    "h": "41493cc58cd472f445578284ff641bd01ee75735dc0ae60ddad2ff2cb63e9de2"
   },
@@ -138,7 +143,7 @@ window.QUIZ_DATA = {
    "h": "95312576474d9ec290a9ec1ec83c690c2b19c100d970d9f22872f1d939b45e88"
   }
  ],
- "empreinte": "396eccc07198e52d0e4b53bb2425f7498f31c218be91477190a598820004bf83",
+ "empreinte": "9a40710bf1c447e0a14795c97a162a0575606d9041a0cbaec64b2a55248563cc",
  "themes": [
   {
    "id": "eco",
@@ -1187,10 +1192,11 @@ window.QUIZ_DATA = {
      "cite": "Le parti Renaissance que dirige l’ancien Premier ministre Gabriel Attal souhaite interdire le port du voile dans l’espace public pour les mineurs de moins de 15 ans et propose également une seconde loi séparatisme."
     },
     "q25": {
-     "v": null,
-     "note": "Aucune position explicite trouvée (PM, 04/2024 : déplore que la liberté d'installation soit devenue secondaire ; absent du scrutin PPL Garot, 2025).",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "Juge contre-productif d'imposer aux médecins généralistes leur lieu d'installation ; veut former plus de médecins et libérer du temps médical (2026).",
+     "src": "https://attalpresident.fr/actualites/gabriel-attal-debat-avec-les-francais-a-blois-et-a-bourges",
+     "date": "2026-10",
+     "cite": "Imposer aux généralistes leur lieu d'installation serait contre-productif, car on ne réussirait pas à couvrir tous les besoins."
     },
     "q26": {
      "v": 1,
@@ -1897,10 +1903,11 @@ window.QUIZ_DATA = {
      "cite": "Toutes les entreprises bénéficieront d’un allégement de cotisations sociales."
     },
     "q7": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Mars 2026 : demande que l'État plafonne les marges des pétroliers et des stations-service pour contenir le prix des carburants ; refuse une baisse de TVA.",
+     "src": "https://actu.orange.fr/politique/xavier-bertrand-fustige-ceux-qui-ont-profite-de-l-inflation-sur-le-carburant-et-demande-un-plafonnement-des-prix-magic-CNT000002nOQnd.html",
+     "date": "2026-03",
+     "cite": "Xavier Bertrand propose de plafonner les marges des pétroliers et des stations-service pour contrôler le prix de l’essence pour les consommateurs."
     },
     "q8": {
      "v": 2,
@@ -1956,16 +1963,18 @@ window.QUIZ_DATA = {
      "cite": "Les énergies renouvelables, il en faut, mais je suis opposé au déploiement de l’éolien terrestre: on est en train de détruire les paysages de la France. En revanche, on peut envisager de l’éolien flottant au large de nos côtes."
     },
     "q16": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "2022 : veut simplifier et étaler les zones à faibles émissions, contre la fin des voitures thermiques en 2035 ; favorable à une taxe carbone aux frontières.",
+     "src": "https://www.nousfrance.fr/2022/11/video-il-faut-en-terminer-avec-lere-de-la-naivete-xavier-bertrand-replonge-dans-le-bain-politique-nice-matin-tv5-monde/",
+     "date": "2022-11",
+     "cite": "On n’a pas le droit d’interdire l’accès aux centres-villes à des gens qui n’ont pas les moyens de changer de voiture. On doit simplifier le dispositif, l’étaler dans le temps"
     },
     "q17": {
-     "v": null,
-     "note": "Se dit « Européens convaincus » et souhaite que l'Europe « s'affirme comme puissance », sans proposition précise sur ses compétences.",
-     "src": null,
-     "date": null
+     "v": 0,
+     "note": "2023 : veut une Europe de la défense « pleinement autonome », mais aussi recentrer les prérogatives de la Commission et renforcer la subsidiarité.",
+     "src": "https://www.nousfrance.fr/2023/05/leurope-face-a-son-destin/",
+     "date": "2023-05",
+     "cite": "poursuivre la coopération en matière de terrorisme, l’intensifier dans la lutte contre le trafic de drogue ou encore de cybercriminalité, et également pour disposer d’une Europe de la Défense pleinement autonome."
     },
     "q18": {
      "v": null,
@@ -4569,10 +4578,11 @@ window.QUIZ_DATA = {
      "cite": "\" Non, l'immigration zéro n'est ni souhaitable, ni possible. Et non, s'installer en France n'est pas un droit universel \", défend le leader de Place publique."
     },
     "q9": {
-     "v": null,
-     "note": "Aucune position trouvée.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "Refuse toute remise en cause de l'AME : « il ne faut pas toucher à l'aide médicale d'Etat » (Sud Radio, janvier 2025, rapporté par l'AFP).",
+     "src": "https://www.lagazettefrance.fr/article/censure-lfi-previent-le-ps-que-c-est-retailleau-qui-va-ecrire-la-suite",
+     "date": "2025-01",
+     "cite": "C'est clair, depuis le début on l'a formulé, il n'y aura pas de nouvelle loi immigration et il ne faut pas toucher à l'aide médicale d'Etat"
     },
     "q10": {
      "v": -2,
@@ -4663,10 +4673,11 @@ window.QUIZ_DATA = {
      "cite": "Instaurer immédiatement la proportionnelle, de préférence par circonscriptions régionales avec un fléchage départemental des candidats."
     },
     "q23": {
-     "v": null,
-     "note": "Aucune position trouvée.",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "Favorable à l'aide à mourir sous conditions strictes : y voit « un progrès supplémentaire de la liberté » (Quotidien, mars 2024).",
+     "src": "https://toutelatele.ouest-france.fr/quotidien-raphael-glucksmann-emeut-yann-barthes-en-evoquant-la-triste-fin-de-vie-de-ses-parents-163554",
+     "date": "2024-03",
+     "cite": "Je ne vois pas au nom de quoi on empêcherait quelqu’un de choisir la manière dont il part"
     },
     "q24": {
      "v": null,
@@ -6512,10 +6523,11 @@ window.QUIZ_DATA = {
      "cite": "Il refuse en revanche l’idée de souveraineté européenne, qu’il qualifie d’« oxymore », et veut obtenir, comme le Danemark, que la France soit dispensée des règles communes d’asile et d’immigration."
     },
     "q18": {
-     "v": null,
-     "note": "Aucune position publique vérifiable trouvée.",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "Juge la sécurité européenne indissociable du cadre atlantique à court terme ; veut une alliance atlantique « redéfinie et, si possible, solide ».",
+     "src": "https://www.unenouvelleenergie.fr/le-grand-entretien-avec-david-lisnard-quelle-strategie-pour-la-france-dans-le-nouveau-desordre-mondial/",
+     "date": "2026-06",
+     "cite": "La sécurité européenne demeure, à court terme, indissociable du cadre atlantique."
     },
     "q19": {
      "v": 2,
@@ -6539,10 +6551,11 @@ window.QUIZ_DATA = {
      "cite": "Le référendum d’initiative populaire sera vraiment institué et rendu praticable, avec un seuil de signatures atteignable et, au terme du délai, un vote garanti."
     },
     "q22": {
-     "v": null,
-     "note": "Aucune position publique vérifiable trouvée.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "Oppose l'instauration du scrutin proportionnel, qu'il présente comme une manière de défaire les institutions de la Ve République.",
+     "src": "https://www.unenouvelleenergie.fr/david-lisnard-rend-hommage-a-lappel-du-18-juin-un-rendez-vous-pour-lavenir/",
+     "date": "2025-06",
+     "cite": "Grâce à des institutions que certaines s’évertuent à vouloir détruire, dont l’instauration du scrutin proportionnel serait la dernière expression pour cacher leur propre incapacité à gouverner."
     },
     "q23": {
      "v": -2,
@@ -8285,10 +8298,11 @@ window.QUIZ_DATA = {
      "cite": "Porter progressivement l’âge de départ à 65 ans et la durée de cotisation à 45 ans, en moins de dix ans."
     },
     "q2": {
-     "v": null,
-     "note": "Pas de proposition de hausse du SMIC trouvée ; le programme vise une hausse du net via la baisse de la dépense sociale.",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "Juge illusoire de répondre aux difficultés sociales par une hausse du Smic, vu la faible croissance ; veut que le travail paie davantage (2026).",
+     "src": "https://www.edouardphilippe.fr/actualites/au-20-heures-de-tf1-edouard-philippe-defend-le-travail-la-responsabilite-et-l",
+     "date": "2026-11",
+     "cite": "Sur le salaire minimum, Édouard Philippe juge illusoire de répondre aux difficultés sociales par une hausse du Smic, dans un contexte de croissance faible et de difficultés de compétitivité."
     },
     "q3": {
      "v": -1,
@@ -10235,16 +10249,18 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q9": {
-     "v": null,
-     "note": "Aucune position vérifiable trouvée sur l'AME.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "Député, cosigne en 2023 l'amendement contre la suppression de l'AME et son remplacement par une aide médicale d'urgence. Rien de plus récent trouvé.",
+     "src": "https://www.assemblee-nationale.fr/dyn/16/amendements/1855/CION_LOIS/CL1155",
+     "date": "2023-11",
+     "cite": "Les auteurs de cet amendement s'opposent à cet article qui supprime l’AME (aide médicale d’Etat) et lui substitue une « aide médicale d’urgence » (AMU) restreignant drastiquement le périmètre des soins"
     },
     "q10": {
-     "v": null,
-     "note": "Aucune position vérifiable trouvée sur la priorité nationale.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "Rejette la préférence nationale pour les HLM : « La priorité, ce n'est pas la préférence nationale », préfère construire (BFMTV-RMC, 16 septembre 2026).",
+     "src": "https://www.journaldelagence.com/1414457-presidentielle-2027-les-propositions-de-fabien-roussel-pour-relancer-le-logement",
+     "date": "2026-09",
+     "cite": "La priorité, ce n’est pas la préférence nationale. La priorité, c’est de construire des logements pour que tout le monde puisse être bien logé."
     },
     "q11": {
      "v": 2,
@@ -10254,10 +10270,11 @@ window.QUIZ_DATA = {
      "cite": "Les travailleuses et travailleurs sans papiers en activité seront régularisés, car l’égalité de statut est une arme contre le travail clandestin et la mise en concurrence des salarié·e·s"
     },
     "q12": {
-     "v": null,
-     "note": "Aucune position vérifiable trouvée sur les peines planchers.",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "Dit ne pas être favorable à une automaticité des peines (BFM Politique, juin 2025) ; avait promis en 2021 des peines planchers pour la délinquance financière.",
+     "src": "https://actu.orange.fr/videos/politique/peines-planchers-qu-il-y-ait-une-automaticite-des-peines-je-n-y-suis-pas-favorable-declare-fabien-roussel-pcf-CNT000002j4ODI.html",
+     "date": "2025-06",
+     "cite": "Peines planchers: \"Qu'il y ait une automaticité des peines, je n'y suis pas favorable\", déclare Fabien Roussel (PCF)"
     },
     "q13": {
      "v": 0,
@@ -10281,10 +10298,11 @@ window.QUIZ_DATA = {
      "cite": "Fabien Roussel propose de doubler la production d'électricité stable et décarbonée d'ici 2050, en s'appuyant autant sur les énergies renouvelables que sur le nucléaire."
     },
     "q16": {
-     "v": null,
-     "note": "Plan climat « Empreinte 2050 » (neutralité carbone) annoncé, mais pas de position trouvée sur des contraintes supplémentaires.",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "En 2023, demande un moratoire sur les ZFE et défend « l'écologie pour tous et pas d'une écologie punitive », misant sur l'investissement public.",
+     "src": "https://www.linfodurable.fr/roussel-pcf-veut-revenir-en-arriere-sur-les-zones-faible-emission-37112",
+     "date": "2023-02",
+     "cite": "On a besoin de pouvoir additionner la réponse aux urgences sociales et la réponse aux urgences climatiques, on a besoin de mettre les richesses que nous avons au service du développement humain, au service de l'écologie pour tous et pas d'une écologie punitive"
     },
     "q17": {
      "v": -1,
@@ -10783,10 +10801,11 @@ window.QUIZ_DATA = {
      "cite": "Restructurer une fonction publique digne et efficace en stabilisant strictement le nombre de fonctionnaires des trois fonctions publiques et en réindexant le point d’indice sur l’inflation"
     },
     "q5": {
-     "v": null,
-     "note": "Aucune position sur les 35 heures : le programme confie la durée du travail aux partenaires sociaux, sans orientation.",
-     "src": null,
-     "date": null
+     "v": 0,
+     "note": "Veut sortir de la norme unique sur le temps de travail (35 heures, heures supplémentaires) et confier davantage la négociation aux branches, selon les métiers.",
+     "src": "https://lafrancehumaniste.fr/articles/un-nouveau-monde-du-travail.html",
+     "date": "2025-12",
+     "cite": "les 35 heures ou les heures supplémentaires, comme sur les retraites et en particulier afin de gérer les conséquences de la pénibilité et permettre des départs anticipés, pour sortir des débats théologiques comme ceux où l’on mélange tout, n’est-il pas possible de sortir de la cote unique"
     },
     "q6": {
      "v": 1,
@@ -10907,10 +10926,11 @@ window.QUIZ_DATA = {
      "date": "2026-09"
     },
     "q25": {
-     "v": null,
-     "note": "Aucune position publique trouvée (le programme vise un accès rapide aux soins sans mesure sur l'installation).",
-     "src": null,
-     "date": null
+     "v": 0,
+     "note": "Prend acte de la loi régulant l'installation des médecins, sans bureaucratie excessive ; propose des bourses contre un engagement d'exercer en zone en crise.",
+     "src": "https://lafrancehumaniste.fr/articles/sante-et-environnement.html",
+     "date": "2025-08",
+     "cite": "J’entends aller plus loin en conditionnant l’attribution de bourses exceptionnelles aux étudiants en médecine à un engagement d’exercice dans les territoires les plus en crise."
     },
     "q26": {
      "v": 1,
@@ -11060,10 +11080,11 @@ window.QUIZ_DATA = {
      "cite": "Eric Zemmour, candidat Reconquête à la présidentielle, compte sanctuariser 2,2 millions d'emplois dans la fonction publique et compte ne pas renouveler 800 000 emplois dans ce secteur."
     },
     "q5": {
-     "v": null,
-     "note": "Pas de position vérifiée sur les 35 heures ; le programme 2022 prévoyait l'exonération totale des heures supplémentaires.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "2022 : veut rétablir l'exonération de charges et la défiscalisation totales des heures supplémentaires, pour que ceux qui veulent travailler plus gagnent plus.",
+     "src": "https://www.ericzemmour.fr/discours-lille",
+     "date": "2022-02",
+     "cite": "nous rétablirons l’exonération totale de charges et la défiscalisation totale des heures supplémentaires, pour que les Français qui souhaitent travailler plus, gagnent plus !"
     },
     "q6": {
      "v": 2,
@@ -11073,10 +11094,11 @@ window.QUIZ_DATA = {
      "cite": "Réduire les impôts de production de 30 milliards d’euros supplémentaires"
     },
     "q7": {
-     "v": null,
-     "note": "Aucune proposition de blocage des prix ; propose « 40 centimes de baisse de taxes sur les carburants ».",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "2022 : proposait de bloquer le prix des carburants à 1,80 € le litre. En 2026, ses priorités retiennent une baisse de 40 centimes des taxes sur les carburants.",
+     "src": "https://www.ici.fr/infos/politique/carburants-gaz-ce-que-proposent-les-candidats-a-la-presidentielle-pour-faire-face-a-la-hausse-des-1646844771",
+     "date": "2022-03",
+     "cite": "je bloquerai les prix des carburants à leur niveau d’avant-crise, soit 1,80 euro par litre"
     },
     "q8": {
      "v": 2,
@@ -11114,10 +11136,11 @@ window.QUIZ_DATA = {
      "cite": "Peines plancher et loi anti-casseurs . Fin des aménagements de peine et de l’excuse de minorité ."
     },
     "q13": {
-     "v": null,
-     "note": "Avait évoqué en 2021 (CNews, avant sa candidature) une légalisation « organisée » ; aucune position récente vérifiée.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "Décembre 2021, candidat : « Je suis contre la légalisation du cannabis. » En mai 2021, avant sa candidature, il s'était demandé s'il fallait l'envisager.",
+     "src": "https://x.com/ZemmourEric/status/1471586684169076736",
+     "date": "2021-12",
+     "cite": "Je suis contre la légalisation du cannabis."
     },
     "q14": {
      "v": 2,
@@ -11134,10 +11157,11 @@ window.QUIZ_DATA = {
      "cite": "Le candidat indique, de plus, vouloir interdire tout nouveau projet éolien terrestre et maritime ( offshore )."
     },
     "q16": {
-     "v": null,
-     "note": "Aucune position vérifiable trouvée sur des contraintes climatiques supplémentaires.",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "2022 : refuse de « sacrifier les Français et l'industrie française » à la lutte contre le réchauffement ; les États-Unis et la Chine doivent agir d'abord.",
+     "src": "https://www.franceinfo.fr/environnement/crise-climatique/vrai-ou-fake-la-france-represente-1-des-emissions-de-co2-on-vous-explique-les-limites-de-l-argument-d-eric-zemmour-sur-le-dereglement-climatique_4952091.html",
+     "date": "2022-02",
+     "cite": "Nous n'avons pas à sacrifier les Français et l'industrie française sur l'autel de la lutte contre le réchauffement climatique. Que les Américains et les Chinois commencent"
     },
     "q17": {
      "v": -2,
@@ -11167,10 +11191,11 @@ window.QUIZ_DATA = {
      "cite": "Augmenter annuellement le budget de la défense jusqu’à 70 milliards d’euros en 2030"
     },
     "q21": {
-     "v": null,
-     "note": "Propose des référendums (immigration), mais aucune position vérifiable trouvée sur un référendum d'initiative citoyenne.",
-     "src": null,
-     "date": null
+     "v": 0,
+     "note": "2021 : « il faut envisager » des référendums d'initiative citoyenne, tout en préférant que le président en propose ; pas de RIC au programme.",
+     "src": "https://www.publicsenat.fr/actualites/politique/presidentielle-ric-rip-50-nuances-de-referendums-dans-les-programmes-des-candidats",
+     "date": "2021-09",
+     "cite": "Il faut envisager des référendums d’initiative citoyenne, ça nourrira la démocratie"
     },
     "q22": {
      "v": null,
@@ -11193,10 +11218,11 @@ window.QUIZ_DATA = {
      "cite": "Imposer la discrétion. Interdire le port du voile islamique dans l’espace public"
     },
     "q25": {
-     "v": null,
-     "note": "Propose d'« agir contre les déserts médicaux », sans mesure d'obligation d'installation précisée.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "2022 : refuse de remettre en cause la liberté d'installation ; préfère inciter, avec une consultation majorée de 10 à 15 € en zone sous-dotée.",
+     "src": "https://www.lequotidiendumedecin.fr/actus-medicales/politique-de-sante/eric-zemmour-reconquete-un-conventionnement-preferentiel-pourra-etre-mis-en-place",
+     "date": "2022-04",
+     "cite": "Il n’est pas question de remettre en cause la liberté d’installation, que ce soit par la contrainte dans les secteurs sous-dotés ou par un conventionnement sélectif, car la coercition n’est pas une solution."
     },
     "q26": {
      "v": 2,
