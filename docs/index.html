@@ -1397,6 +1397,8 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
 #heroDefi.want { animation: heroWant 1s ease 2; }
 @keyframes heroWant { 50% { transform: translateY(-3px) scale(1.04); box-shadow: var(--hard-lg); } }
 @media (prefers-reduced-motion: reduce) { #heroDefi.want { animation: none; } }
+.urn.duelanim::after { display: none; }
+.urn.duelanim { cursor: pointer; }
 </style>
 </head>
 <body>
@@ -1443,7 +1445,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
         <p class="fresh"><span class="pulse" aria-hidden="true"></span><span id="freshTxt"></span></p>
       </div>
       <div class="hside">
-        <div class="urn" id="urn" aria-hidden="true"></div>
+        <div class="urn duelanim" id="urn" aria-hidden="true"></div>
         <a class="cdown" id="cdHome" href="calendrier/" hidden></a>
       </div>
     </div>
@@ -1967,8 +1969,10 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
   (() => {
     const el = $("urn"), ua = navigator.userAgent;
     const webkit = (/AppleWebKit/.test(ua) && !/Chrome|Chromium|Edg|OPR|Android/.test(ua)) || /CriOS|FxiOS|EdgiOS/.test(ua);
-    if (reduced) { el.innerHTML = '<img src="urne.png" alt="" width="480" height="560">'; return; }
-    el.innerHTML = `<video muted playsinline disablepictureinpicture preload="auto" poster="urne.png" src="${webkit ? "urne.mp4" : "urne.webm"}" width="480" height="560"></video>`;
+    // Le haut de l'accueil met en avant le défi entre proches : deux bulles « ? » et « ! » s'affrontent (tools/defi3d/).
+    // L'urne (tools/urne3d/, docs/urne.*) reste disponible pour d'autres usages.
+    if (reduced) { el.innerHTML = '<img src="defi-anim.png" alt="" width="480" height="560">'; return; }
+    el.innerHTML = `<video muted playsinline disablepictureinpicture preload="auto" poster="defi-anim.png" src="${webkit ? "defi-anim.mp4" : "defi-anim.webm"}" width="480" height="560"></video>`;
     const v = el.querySelector("video"), intro = $("v-intro");
     let last = 0;
     const play = () => {
