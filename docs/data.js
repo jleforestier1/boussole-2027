@@ -11785,5 +11785,6 @@ window.QUIZ_DATA = {
     "src": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/"
    }
   ]
- }
+ },
+ "second_tour": null
 };

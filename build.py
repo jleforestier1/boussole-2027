@@ -139,6 +139,24 @@ def audience() -> str:
     return c if re.fullmatch(r"[a-z0-9-]{2,40}", c) else ""
 
 
+def second_tour(candidats: list, errors: list) -> dict | None:
+    """Mode second tour (data/site.json « second_tour ») : les deux finalistes officiels et la source des résultats.
+    Vide tant que le premier tour n'a pas eu lieu. Les identifiants doivent être ceux de deux candidats en lice."""
+    t = site_cfg().get("second_tour") or {}
+    f = [x for x in (t.get("finalistes") or []) if x]
+    if not f:
+        return None
+    ids = {c["id"] for c in candidats}
+    src = t.get("src") or ""
+    if len(f) != 2 or len(set(f)) != 2 or any(x not in ids for x in f):
+        errors.append(f"site.json : second_tour.finalistes doit contenir deux identifiants de candidats en lice ({f})")
+        return None
+    if not re.fullmatch(r"https://[^\s\"'<>]+", src):
+        errors.append("site.json : second_tour.src (source officielle des résultats du premier tour) manquante")
+        return None
+    return {"f": f, "src": src}
+
+
 def don_url() -> str:
     """Lien de dons (data/site.json). Vide tant que les dons ne sont pas ouverts."""
     u = site_cfg().get("don_url") or ""
@@ -192,6 +210,7 @@ def main() -> int:
 
     pages.add_slugs(q["questions"], candidats)
     fil = load_fil({c["id"] for c in candidats} | {r["id"] for r in retraits}, {t["id"] for t in q["themes"]}, errors)
+    t2 = second_tour(candidats, errors)
     if errors:
         print("\nErreurs :", *errors, sep="\n  ")
         return 1
@@ -223,6 +242,7 @@ def main() -> int:
         "audience": audience(),
         "contact": contact_presse(),
         "calendrier": load_calendrier(errors),
+        "second_tour": t2,
     }
     OUT.write_text(
         "// Fichier généré par build.py — ne pas modifier à la main.\n"

@@ -77,3 +77,16 @@ Grandes étapes officielles (page `/calendrier/`, fichier agenda et compte à re
 - **Décret de convocation des électeurs** : dès sa publication au Journal officiel, remplacer la date de l'étape `decret` par la date réelle de publication, retirer `"statut": "limite"`, mettre la source Légifrance, et ajouter une entrée `calendrier` au fil.
 - **Liste officielle des candidats** (Conseil constitutionnel) : dès sa publication, mettre la date réelle, retirer `"statut": "prevu"`, source officielle, entrée `calendrier` au fil.
 - Ne jamais ajouter d'étape sans source officielle ou de presse nationale ; jamais de date de sondage, de débat télévisé ou de meeting.
+
+## Soir du premier tour : mode second tour
+
+Le site a un mode « second tour » : sur l'accueil et la page de résultat, un bandeau propose de se comparer aux deux finalistes, sur les sujets qui les séparent (même traitement pour les deux, ordre alphabétique). Il s'active par `data/site.json` :
+
+```json
+"second_tour": {"finalistes": ["id1", "id2"], "src": "https://…"}
+```
+
+- **Quand** : dès que le ministère de l'Intérieur publie des résultats du premier tour qui désignent sans ambiguïté les deux candidats qualifiés (passage suivant le 18 avril 2027 au soir, donc en principe celui du 19 avril à 8 h). En cas de doute sur la deuxième place, attendre la proclamation du Conseil constitutionnel.
+- **Quoi** : les deux identifiants (`research/<id>.json`) et, dans `src`, l'adresse de la page officielle des résultats. `build.py` refuse tout autre format.
+- **Ensuite** : entrée `calendrier` dans le fil (« X et Y qualifiés pour le second tour », avec la source officielle) et entrée au journal. Ne rien modifier d'autre : le bandeau disparaît seul après le jour du second tour.
+- Avant le soir du premier tour, laisser `finalistes` vide. Ne jamais y mettre des candidats d'après des sondages ou des estimations.

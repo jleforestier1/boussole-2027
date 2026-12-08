@@ -209,20 +209,20 @@ p { margin: 0 0 14px; max-width: 38rem; }
 }
 @media (max-width: 520px) {
   /* Écran de question compact : l'affirmation, les cinq réponses et « passer » tiennent sur un écran de téléphone, sans défiler. */
-  #v-q { padding-top: 16px; }
-  #v-q .ticks { margin-bottom: 12px; }
-  #v-q .deck { margin-bottom: 16px; }
-  #v-q .deck .g1 { transform: translateY(6px) scale(.97); }
-  #v-q .deck .g2 { transform: translateY(12px) scale(.94); }
-  #v-q .card { min-height: 0; border-radius: 20px; }
-  #v-q .band { padding: 8px 14px; font-size: .86rem; }
-  #v-q .card .body { padding: 16px 18px; }
-  #v-q .statement { font-size: clamp(1.22rem, 5.7vw, 1.5rem); line-height: 1.2; margin-bottom: 12px; }
-  #v-q .ctx { margin-top: 0; }
-  #v-q .swipe-hint { margin: -6px 0 10px; font-size: .8rem; }
-  #v-q .scale { gap: 6px; }
-  #v-q .opt { padding: 10px 14px; border-radius: 14px; }
-  #v-q .qnav { margin-top: 8px; }
+  :is(#v-q, #v-t2) { padding-top: 16px; }
+  :is(#v-q, #v-t2) .ticks { margin-bottom: 12px; }
+  :is(#v-q, #v-t2) .deck { margin-bottom: 16px; }
+  :is(#v-q, #v-t2) .deck .g1 { transform: translateY(6px) scale(.97); }
+  :is(#v-q, #v-t2) .deck .g2 { transform: translateY(12px) scale(.94); }
+  :is(#v-q, #v-t2) .card { min-height: 0; border-radius: 20px; }
+  :is(#v-q, #v-t2) .band { padding: 8px 14px; font-size: .86rem; }
+  :is(#v-q, #v-t2) .card .body { padding: 16px 18px; }
+  :is(#v-q, #v-t2) .statement { font-size: clamp(1.22rem, 5.7vw, 1.5rem); line-height: 1.2; margin-bottom: 12px; }
+  :is(#v-q, #v-t2) .ctx { margin-top: 0; }
+  :is(#v-q, #v-t2) .swipe-hint { margin: -6px 0 10px; font-size: .8rem; }
+  :is(#v-q, #v-t2) .scale { gap: 6px; }
+  :is(#v-q, #v-t2) .opt { padding: 10px 14px; border-radius: 14px; }
+  :is(#v-q, #v-t2) .qnav { margin-top: 8px; }
 }
 .qnav { display: flex; justify-content: space-between; align-items: center; margin-top: 18px; gap: 12px; }
 .skipbtn { background: none; border: 2px dashed var(--mute); border-radius: 999px; padding: 9px 18px; color: var(--graphite); font-size: .95rem; font-weight: 700; }
@@ -1359,6 +1359,52 @@ h1 { font-weight: 800; letter-spacing: -0.03em; }
 /* Écran d'accueil (première visite) : animation Blender de la carte tamponnée, puis le principe du site en trois étapes. */
 dialog.intro { border: 1px solid var(--line); border-radius: 20px; padding: 0; width: min(34rem, calc(100vw - 24px)); max-height: calc(100dvh - 24px); overflow: auto;
   background: var(--sheet); color: var(--ink); box-shadow: var(--hard-lg); }
+/* Mode second tour : bandeau d'accueil, duo des finalistes (même traitement pour les deux, ordre alphabétique). */
+.t2band { display: flex; align-items: center; gap: 14px; width: 100%; text-align: left; margin: 0 0 22px; padding: 16px 18px; background: var(--ink); color: var(--paper); border: 0; border-radius: 18px; box-shadow: var(--hard); cursor: pointer; }
+.t2band .t2f { display: flex; flex: none; }
+.t2band .t2f .avatar { width: 46px; height: 46px; box-shadow: 0 0 0 3px var(--ink); }
+.t2band .t2f .avatar + .avatar { margin-left: -12px; }
+.t2band .t2t { flex: 1; min-width: 0; }
+.t2band .t2t b { display: block; font-family: var(--display); font-size: 1.2rem; line-height: 1.2; }
+.t2band .t2t span { font-size: .9rem; opacity: .85; }
+.t2band .hgo { flex: none; background: var(--paper); color: var(--ink); border-radius: 999px; padding: 8px 14px; font-weight: 700; font-size: .92rem; }
+.t2res { margin: 22px 0; }
+#v-t2 { max-width: 54rem; }
+/* Pendant les questions, le titre se fait discret pour laisser la place à l'affirmation et aux réponses. */
+#t2Stage.t2quiz h1 { font-size: clamp(1.35rem, 4.6vw, 1.9rem); margin: 0 0 8px; }
+#t2Stage.t2quiz .lead { font-size: .95rem; margin: 0 0 14px; }
+@media (max-width: 520px) { #t2Stage.t2quiz .t2k { display: none; } }
+.t2k { color: var(--graphite); font-weight: 700; margin: 0 0 4px; }
+.t2pair { display: flex; align-items: center; justify-content: center; gap: 18px; margin: 10px 0 18px; }
+.t2pair > span { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; font-weight: 700; max-width: 11rem; }
+.t2pair .t2vs { font-family: var(--display); font-size: 1.3rem; color: var(--mute); }
+.t2duo { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 18px 0 8px; }
+.t2c { background: var(--sheet); border: var(--bw) solid var(--line); border-radius: 18px; padding: 18px 12px; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; }
+.t2c b { font-family: var(--display); font-size: 1.25rem; line-height: 1.15; }
+.t2c .linkbtn { font-size: .88rem; }
+.t2v { font-family: var(--display); font-size: 1.35rem; font-weight: 700; text-align: center; margin: 14px 0 4px; }
+.t2th { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 8px; }
+.t2th li { display: flex; align-items: center; gap: 10px; background: var(--sheet); border: var(--bw) solid var(--line); border-radius: 14px; padding: 10px 14px; }
+.t2th li .ti { color: var(--c); display: grid; }
+.t2th li span:nth-child(2) { flex: 1; font-weight: 700; }
+.t2th li .small { text-align: right; }
+.t2act { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0 8px; }
+#v-t2 .plist { --c: var(--ink); margin-top: 10px; }
+#v-t2 h2 { margin: 34px 0 6px; font-size: 1.35rem; }
+#v-t2 details.t2same { margin-top: 18px; }
+#v-t2 details.t2same summary { cursor: pointer; font-weight: 700; }
+@media (max-width: 520px) {
+  .t2band { padding: 14px; gap: 10px 12px; flex-wrap: wrap; }
+  .t2band .t2t { flex-basis: calc(100% - 90px); }
+  .t2band .hgo { flex-basis: 100%; display: flex; justify-content: center; padding: 10px; }
+  .t2band .t2f .avatar { width: 38px; height: 38px; }
+  .t2band .t2t b { font-size: 1.02rem; }
+  .t2band .hgo { padding: 7px 11px; font-size: .84rem; }
+  .t2c { padding: 14px 8px; }
+  .t2c b { font-size: 1.05rem; }
+}
+.sdopts { display: grid; gap: 10px; margin: 16px 0 8px; }
+.sdnote { margin-top: 4px; }
 dialog.intro::backdrop { background: rgba(12,19,48,.45); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); }
 dialog.intro[open] { animation: rise .35s cubic-bezier(.2,.8,.2,1) both; }
 .introv { position: relative; aspect-ratio: 16 / 10; background: var(--paper); border-bottom: 1px solid var(--rule); }
@@ -1510,6 +1556,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
 
   <!-- ACCUEIL -->
   <section class="view on" id="v-intro" aria-labelledby="t-intro">
+    <button class="t2band" id="t2Home" hidden></button>
     <div class="banner sinceb" id="sinceBanner" hidden></div>
     <div class="banner" id="friendBanner" hidden><span id="friendBannerTxt"><b>Un proche vous a lancé un défi.</b> Devinez ses réponses, puis découvrez sur quels sujets vous êtes d'accord.</span> <button class="btn sm" id="friendBannerGo" hidden>Relever le défi</button></div>
     <div class="hero">
@@ -1639,6 +1686,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     <div class="verdict" id="verdict"></div>
     <div class="reweight" id="reweight"></div>
     <div id="sinceRes"></div>
+    <button class="t2band t2res" id="t2Res" hidden></button>
     <section class="duel" id="duel" aria-labelledby="duelT">
       <div class="dc1"><h2 id="duelT">Confrontez vos amis. Si vous l'osez.</h2><span>Envoyez le lien à un proche ou dans un groupe : chacun devine vos réponses, puis donne son avis. Vous saurez qui vous connaît le mieux, et sur quoi vous n'êtes pas d'accord.</span></div>
       <div class="dc2"><label class="nmin">Votre prénom <small>affiché aux personnes défiées ; facultatif à deux, nécessaire pour un groupe</small><input class="myname" maxlength="20" autocomplete="given-name" spellcheck="false"></label>
@@ -1675,6 +1723,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     <div class="share">
       <button class="btn sm" id="copyLink">Copier le lien à partager</button>
       <button class="btn sm ghost" id="dlImg">Télécharger l'image du résultat</button>
+      <button class="btn sm ghost" id="storyBtn">Partager en story</button>
     </div>
 
     <div class="actions">
@@ -1739,6 +1788,11 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     <h1 id="t-myst">Le candidat mystère</h1>
     <p class="lead">Chaque jour, un candidat à deviner d'après ses positions sourcées. Six essais. Un nouveau mystère demain.</p>
     <div id="mystStage"></div>
+  </section>
+
+  <section class="view" id="v-t2" aria-labelledby="t-t2">
+    <a class="back" href="#" data-back>‹ Retour</a>
+    <div id="t2Stage"><h1 id="t-t2" class="sr">Second tour</h1></div>
   </section>
 
   <section class="view method" id="v-method" aria-labelledby="t-method">
@@ -1855,6 +1909,18 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
 <div class="toast" id="toast" role="status"></div>
 
 <script src="data.js"></script>
+<dialog class="intro sdlg" id="storyDlg" aria-labelledby="sdT">
+  <div class="introb">
+    <h2 id="sdT">Partager en story</h2>
+    <p class="small">Image verticale pour Instagram, TikTok, Snapchat ou WhatsApp. Ajoutez ensuite le lien du site avec l'outil « Lien » de votre réseau.</p>
+    <div class="sdopts">
+      <button class="btn" data-s="with">Avec mon résultat</button>
+      <button class="btn ghost" data-s="without">Sans dévoiler mon résultat</button>
+    </div>
+    <p class="small sdnote">« Sans dévoiler » invite vos amis à faire le test sans montrer de quels candidats vous êtes proche.</p>
+    <div class="actions"><button class="linkbtn" data-s="close">Annuler</button></div>
+  </div>
+</dialog>
 <dialog class="intro" id="introDlg" aria-labelledby="introT">
   <button class="introx" id="introX" aria-label="Fermer">×</button>
   <div class="introv" id="introV"></div>
@@ -1888,7 +1954,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
   };
   compter(location.pathname);
   // Écrans de l'application comptés comme des événements (aucune information sur les réponses ni sur les candidats consultés).
-  const VUES = { "v-themes": "questionnaire", "v-res": "resultat", "v-battle": "duel", "v-defi": "defi", "v-cands": "candidats", "v-myst": "mystere", "v-cand": "fiche-candidat", "v-qq": "qui-pense-quoi", "v-method": "methode" };
+  const VUES = { "v-themes": "questionnaire", "v-res": "resultat", "v-battle": "duel", "v-defi": "defi", "v-cands": "candidats", "v-myst": "mystere", "v-t2": "second-tour", "v-cand": "fiche-candidat", "v-qq": "qui-pense-quoi", "v-method": "methode" };
   const vuesComptees = new Set();
   if (AUD) {
     document.getElementById("privCollecte").innerHTML = "<b>Aucune donnée personnelle</b> : pas de compte, pas de cookie, pas de publicité, aucune revente de données. Une mesure d'audience anonyme (GoatCounter, sans cookie ni identifiant) compte les visites : elle reçoit l'adresse de la page sans ce qui suit le « # », son titre, le site d'où vous venez, la taille de l'écran et les écrans ouverts (questionnaire, résultat, duel…), jamais vos réponses. Elle ne compte rien si votre navigateur demande à ne pas être suivi.";
@@ -1995,7 +2061,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
   // Hors questions : bleu, bleu ciel, rouge. Pendant les questions : la couleur du thème.
   const TRI = { bleu: "var(--bleu)", ciel: "#8FB0FF", rouge: "var(--rouge)" };
   const AURA = { "v-defi": ["rouge", "ciel", "bleu"], "v-intro": ["bleu", "ciel", "rouge"], "v-themes": ["bleu", "ciel", "rouge"], "v-res": ["bleu", "ciel", "rouge"],
-    "v-cands": ["ciel", "bleu", "rouge"], "v-cand": ["bleu", "ciel", "rouge"], "v-qq": ["ciel", "bleu", "rouge"], "v-method": ["bleu", "ciel", "rouge"], "v-myst": ["ciel", "rouge", "bleu"] };
+    "v-cands": ["ciel", "bleu", "rouge"], "v-cand": ["bleu", "ciel", "rouge"], "v-qq": ["ciel", "bleu", "rouge"], "v-method": ["bleu", "ciel", "rouge"], "v-myst": ["ciel", "rouge", "bleu"], "v-t2": ["bleu", "ciel", "rouge"] };
   const aura = ids => ids.forEach((t, i) => $("aura").style.setProperty(`--a${i + 1}`, TRI[t] || tColor(t)));
   function show(id, extra = {}, fromHistory = false) {
     if (VUES[id] && !vuesComptees.has(id)) { vuesComptees.add(id); compter("vue/" + VUES[id], VUES[id], true); }
@@ -2045,6 +2111,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     else if (s.v === "v-qq") renderQQ(s.qi || 0);
     else if (s.v === "v-battle") { if (!bt) newBattle(); renderBattle(); }
     else if (s.v === "v-myst") renderMyst();
+    else if (s.v === "v-t2") { if (!T2_ON) s = { v: "v-intro" }; else renderT2(); }
     show(s.v, {}, true);
   }
   window.addEventListener("popstate", e => { if (e.state && e.state.v) route(e.state); });
@@ -2106,7 +2173,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     });
   })();
   const resumeLabel = () => {
-    const n = Object.keys(state.answers).length;
+    const n = state.order.filter(id => id in state.answers).length;
     $("resume").hidden = !n;
     $("tryit").hidden = n > 0; // ne jamais écraser un questionnaire en cours
     $("resume").textContent = state.order.every(id => id in state.answers) ? "Revoir mon résultat" : `Reprendre où j'en étais (${n} sur ${state.order.length})`;
@@ -2978,8 +3045,21 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     }
     x.save(); x.beginPath(); x.arc(cx, cy, r, 0, Math.PI * 2); x.clip(); x.drawImage(oc, cx - r, cy - r); x.restore();
   }
-  $("dlImg").onclick = async () => {
-    try { await Promise.all(['800 80px "Bricolage Grotesque"', '400 30px "Atkinson Hyperlegible Next"', '700 30px "Atkinson Hyperlegible Next"'].map(f => document.fonts.load(f))); } catch (e) {}
+  const fontsReady = async () => { try { await Promise.all(['800 80px "Bricolage Grotesque"', '400 30px "Atkinson Hyperlegible Next"', '700 30px "Atkinson Hyperlegible Next"'].map(f => document.fonts.load(f))); } catch (e) {} };
+  // Partage d'une image : feuille de partage du téléphone si possible, sinon téléchargement.
+  async function shareCanvas(cv, name) {
+    if (canShareFile) {
+      try {
+        const blob = await new Promise(r => cv.toBlob(r, "image/png"));
+        await navigator.share({ files: [new File([blob], name, { type: "image/png" })], title: "A voté !" });
+        return;
+      } catch (e) { if (e && e.name === "AbortError") return; }
+    }
+    const a = document.createElement("a"); a.download = name; a.href = cv.toDataURL("image/png"); a.click();
+  }
+  $("dlImg").onclick = async () => shareCanvas(await resultCanvas(), "a-vote-2027.png");
+  async function resultCanvas() {
+    await fontsReady();
     const { res } = scoreOn(state.answers, state, Q);
     const L = leaders(res);
     const W = 1080, H = 1350, cv = document.createElement("canvas"); cv.width = W; cv.height = H;
@@ -3029,16 +3109,84 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     x.fillText("Outil indépendant et gratuit. Ce n'est pas une consigne de vote.", 80, H - 130);
     x.fillStyle = INK; x.font = F(700, 32);
     x.fillText("Faites le test : " + (location.host || "A voté !"), 80, H - 78);
-    if (canShareFile) {
-      try {
-        const blob = await new Promise(r => cv.toBlob(r, "image/png"));
-        await navigator.share({ files: [new File([blob], "a-vote-2027.png", { type: "image/png" })], title: "A voté !" });
-        return;
-      } catch (e) { if (e && e.name === "AbortError") return; }
-    }
-    const a = document.createElement("a");
-    a.download = "a-vote-2027.png"; a.href = cv.toDataURL("image/png"); a.click();
-  };
+    return cv;
+  }
+
+  // ---------- Stories (format vertical 1080 × 1920) ----------
+  // Zones sûres : en haut et en bas, les réseaux affichent leurs boutons ; le contenu utile reste entre 250 et 1670 px.
+  const SITE_HOST = location.host && !/^(localhost|127\.)/.test(location.host) ? location.host : "avote2027.fr";
+  function storyBase(kicker) {
+    const W = 1080, H = 1920, cv = document.createElement("canvas"); cv.width = W; cv.height = H;
+    const x = cv.getContext("2d");
+    x.fillStyle = "#13204A"; x.fillRect(0, 0, W, H);
+    ["#1D3C9E", "#FFFFFF", "#D3262E"].forEach((c, i) => { x.fillStyle = c; x.fillRect(i * W / 3, 0, W / 3 + 1, 18); });
+    x.fillStyle = "#FFFFFF"; x.font = '800 60px "Bricolage Grotesque", system-ui, sans-serif'; x.fillText("A voté !", 80, 190);
+    if (kicker) { x.fillStyle = "#D4E1FF"; x.font = '400 38px "Atkinson Hyperlegible Next", system-ui, sans-serif'; x.fillText(kicker, 80, 248); }
+    return { cv, x, W, H };
+  }
+  const wrapLines = (x, txt, max) => { const out = []; let line = ""; for (const w of String(txt).split(" ")) { const t = line ? line + " " + w : w; if (x.measureText(t).width > max && line) { out.push(line); line = w; } else line = t; } if (line) out.push(line); return out; };
+  function storyCta(x, W, l1, l2) {
+    x.fillStyle = "#FFFFFF"; x.font = '800 60px "Bricolage Grotesque", system-ui, sans-serif';
+    wrapLines(x, l1, W - 160).slice(0, 2).forEach((l, i, a) => x.fillText(l, 80, 1560 - (a.length - 1 - i) * 70));
+    x.fillStyle = "#D4E1FF"; x.font = '700 46px "Atkinson Hyperlegible Next", system-ui, sans-serif'; x.fillText(l2, 80, 1640);
+  }
+  // Une image carrée-portrait (1080 × 1350) posée sur le fond de story, avec une phrase d'appel en bas.
+  function storyFrom(inner, kicker, l1, l2) {
+    const { cv, x, W } = storyBase(kicker);
+    // Carte réduite pour laisser respirer la phrase d'appel (fin de carte vers 1380 px, texte à partir de 1490 px).
+    const w = 860, k = w / inner.width, h = inner.height * k, x0 = (W - w) / 2, y0 = 300;
+    x.save(); x.beginPath(); x.roundRect(x0, y0, w, h, 34); x.clip(); x.drawImage(inner, x0, y0, w, h); x.restore();
+    storyCta(x, W, l1, l2);
+    return cv;
+  }
+  // Story sans résultat : une affirmation du test (la même pour tout le monde ce jour-là), pour donner envie de répondre.
+  function storyTeaser(kicker, title, faces) {
+    const { cv, x, W } = storyBase(kicker);
+    return (async () => {
+      x.fillStyle = "#FFFFFF"; x.font = '800 84px "Bricolage Grotesque", system-ui, sans-serif';
+      let y = 470;
+      for (const l of wrapLines(x, title, W - 160).slice(0, 4)) { x.fillText(l, 80, y); y += 96; }
+      if (faces && faces.length) {
+        y += 70;
+        for (let i = 0; i < faces.length; i++) await drawFace(x, faces[i], 80 + 160 + i * 380, y + 160, 160);
+        y += 380;
+      } else {
+        const base = Q.filter(q => !q.avance), d = Math.floor(Date.now() / 864e5), q = base[((d % base.length) + base.length) % base.length];
+        y += 50;
+        x.font = '700 46px "Atkinson Hyperlegible Next", system-ui, sans-serif';
+        const lines = wrapLines(x, "« " + q.texte + " »", W - 240).slice(0, 6), bh = 120 + lines.length * 60;
+        x.fillStyle = "#FFFFFF"; x.beginPath(); x.roundRect(80, y, W - 160, bh, 34); x.fill();
+        x.fillStyle = "#475079"; x.font = '700 34px "Atkinson Hyperlegible Next", system-ui, sans-serif'; x.fillText("D'accord ou pas\u00a0?", 120, y + 66);
+        x.fillStyle = "#13204A"; x.font = '700 46px "Atkinson Hyperlegible Next", system-ui, sans-serif';
+        lines.forEach((l, i) => x.fillText(l, 120, y + 130 + i * 60));
+        x.fillStyle = "#D4E1FF"; x.font = '400 38px "Atkinson Hyperlegible Next", system-ui, sans-serif';
+        x.fillText("25 affirmations, 5 minutes, sources à l'appui.", 80, y + bh + 90);
+      }
+      return cv;
+    })();
+  }
+  // Choix « avec / sans mon résultat », puis partage.
+  let storyJob = null;
+  function openStory(withFn, withoutFn) {
+    storyJob = { withFn, withoutFn };
+    const d = $("storyDlg");
+    d.querySelector('[data-s="without"]').hidden = !withoutFn;
+    d.querySelector(".sdnote").hidden = !withoutFn;
+    d.querySelector('[data-s="with"]').textContent = withoutFn ? "Avec mon résultat" : "Créer la story";
+    if (typeof d.showModal === "function") d.showModal(); else withFn();
+  }
+  $("storyDlg").addEventListener("click", async e => {
+    const b = e.target.closest("[data-s]"), d = $("storyDlg");
+    if (e.target === d || (b && b.dataset.s === "close")) { d.close(); return; }
+    if (!b || !storyJob) return;
+    const fn = b.dataset.s === "with" ? storyJob.withFn : storyJob.withoutFn;
+    d.close();
+    await fontsReady();
+    try { const cv = await fn(); if (cv) await shareCanvas(cv, "a-vote-story.png"); } catch (err) { toast("L'image n'a pas pu être créée."); }
+  });
+  $("storyBtn").onclick = () => openStory(
+    async () => storyFrom(await resultCanvas(), "Mon résultat au test", "Et vous, de qui êtes-vous proche\u00a0?", "Faites le test sur " + SITE_HOST),
+    () => storyTeaser("Présidentielle 2027", "J'ai comparé mes idées aux programmes des candidats.", null).then(cv => { const x = cv.getContext("2d"); storyCta(x, 1080, "Et vous, de qui êtes-vous proche\u00a0?", "Faites le test sur " + SITE_HOST); return cv; }));
 
   $("edit").onclick = () => { state.idx = 0; save(); renderQ(true); show("v-q"); };
   $("restart").onclick = () => { wipe(); try { localStorage.removeItem(SNAP_KEY); } catch (e) {} state = fresh(); resumeLabel(); $("friendBanner").hidden = true; $("sinceBanner").hidden = true; show("v-intro"); };
@@ -3314,6 +3462,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
         ${mg ? `<button class="btn" id="dfReply">${f.n ? `Envoyer mon score à ${N}` : "Envoyer mon score"}</button>` : chIds(f.a) ? `<button class="btn" id="dfPlay">Deviner ses réponses</button>` : ""}
         <button class="btn ghost" id="dfOther">Défier quelqu'un d'autre</button>
         <button class="btn ghost" id="dfImg">${canShareFile ? "Partager l'image" : "Image du défi"}</button>
+        <button class="btn ghost" id="dfStory">Story</button>
         <button class="linkbtn" id="forgetFriend">Ne plus afficher</button>
       </div></section>`;
     bindNames($("friendRes"));
@@ -3323,6 +3472,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     if ($("dfPlay")) $("dfPlay").onclick = () => startDefi({ a: f.a, n: f.n, g: f.g });
     $("dfOther").onclick = sendDefi;
     $("dfImg").onclick = () => defiImage(f, ac, mg, tg, far);
+    $("dfStory").onclick = () => openStory(async () => storyFrom(await defiCanvas(f, ac, mg, tg, far), "Le défi entre proches", "Et toi, tu me connais vraiment\u00a0?", "Défie tes proches sur " + SITE_HOST), null);
     $("forgetFriend").onclick = () => { state.friend = null; save(); $("friendRes").innerHTML = ""; };
     countUp($("friendRes"));
   }
@@ -3515,8 +3665,9 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
   }
 
   // Image du défi : aucun candidat, seulement les deux scores et le sujet qui fâche.
-  async function defiImage(f, ac, mg, tg, far) {
-    try { await Promise.all(['800 80px "Bricolage Grotesque"', '400 30px "Atkinson Hyperlegible Next"', '700 30px "Atkinson Hyperlegible Next"'].map(t => document.fonts.load(t))); } catch (e) {}
+  async function defiImage(f, ac, mg, tg, far) { return shareCanvas(await defiCanvas(f, ac, mg, tg, far), "defi-a-vote.png"); }
+  async function defiCanvas(f, ac, mg, tg, far) {
+    await fontsReady();
     const W = 1080, H = 1350, cv = document.createElement("canvas"); cv.width = W; cv.height = H;
     const x = cv.getContext("2d");
     const F = (w, z) => `${w} ${z}px "Atkinson Hyperlegible Next", system-ui, sans-serif`;
@@ -3556,14 +3707,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     }
     x.fillStyle = GR; x.font = F(400, 28); x.fillText("Outil indépendant et gratuit. Ce n'est pas une consigne de vote.", 80, H - 130);
     x.fillStyle = INK; x.font = F(700, 34); x.fillText("Défiez vos proches : " + (location.host || "A voté !"), 80, H - 76);
-    if (canShareFile) {
-      try {
-        const blob = await new Promise(r => cv.toBlob(r, "image/png"));
-        await navigator.share({ files: [new File([blob], "defi-a-vote.png", { type: "image/png" })], title: "A voté !" });
-        return;
-      } catch (e) { if (e && e.name === "AbortError") return; }
-    }
-    const a = document.createElement("a"); a.download = "defi-a-vote.png"; a.href = cv.toDataURL("image/png"); a.click();
+    return cv;
   }
 
 
@@ -4090,6 +4234,147 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
       $("mystHomeTxt").textContent = m.won ? `Trouvé aujourd'hui en ${m.g.length} essai${m.g.length > 1 ? "s" : ""}. Revenez demain pour le prochain.` : "Raté aujourd'hui. Revenez demain pour le prochain.";
   }
   $("toMyst").onclick = openMyst;
+  // ---------- Second tour ----------
+  // Activé par data/site.json (les deux finalistes officiels, avec la source des résultats). Ordre alphabétique, même traitement pour les deux.
+  // Aperçu avant activation : uniquement en local (#v=second-tour&t2=id1,id2), jamais sur le site public.
+  const T2_LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+  const T2_IDS = (D.second_tour && D.second_tour.f) || (T2_LOCAL ? (params.get("t2") || "").split(",").filter(Boolean).slice(0, 2) : []);
+  const T2 = T2_IDS.length === 2 ? BY_NAME.filter(c => T2_IDS.includes(c.id)) : [];
+  const T2_ON = T2.length === 2;
+  const T2_DAY = (D.calendrier && Array.isArray(D.calendrier.tours) && D.calendrier.tours[1]) || "";
+  const T2_ASK = 12;
+  const t2Both = () => Q.filter(q => known(T2[0], q.id) && known(T2[1], q.id));
+  const t2Gap = q => Math.abs(T2[0].positions[q.id].v - T2[1].positions[q.id].v);
+  // Les sujets qui les séparent : deux crans d'écart ou plus, les plus clivants d'abord (questionnaire de base avant l'approfondi).
+  const t2Div = () => t2Both().filter(q => t2Gap(q) >= 2).sort((a, b) => t2Gap(b) - t2Gap(a) || (!!a.avance - !!b.avance) || Q.indexOf(a) - Q.indexOf(b));
+  const t2Near = () => t2Both().filter(q => t2Gap(q) <= 1);
+  let t2Queue = [], t2At = 0;
+  function t2Score() {
+    const qs = t2Both().filter(q => isNum(state.answers[q.id]));
+    const s = T2.map(c => qs.length ? qs.reduce((t, q) => t + 1 - Math.abs(state.answers[q.id] - c.positions[q.id].v) / 4, 0) / qs.length : 0);
+    return { qs, s };
+  }
+  function t2Plan() {
+    const div = t2Div(), done = div.filter(q => isNum(state.answers[q.id])).length;
+    t2Queue = div.filter(q => !(q.id in state.answers)).slice(0, Math.max(0, T2_ASK - done));
+    t2At = 0;
+  }
+  const t2When = () => T2_DAY ? `Second tour, le ${fmtDate(T2_DAY).replace(/ \d{4}$/, "")}` : "Second tour";
+  const t2Names = () => `${T2[0].nom} ou ${T2[1].nom}`;
+  function openT2(fresh = true) {
+    if (!T2_ON) return;
+    if (fresh) t2Plan();
+    renderT2(); show("v-t2");
+  }
+  function renderT2() {
+    const st = $("t2Stage");
+    const head = `<p class="t2k">${esc(t2When())}</p><h1 id="t-t2">${esc(T2[0].nom)} ou ${esc(T2[1].nom)}&nbsp;?</h1>`;
+    if (t2At < t2Queue.length) {
+      const q = t2Queue[t2At], a = state.answers[q.id];
+      $("v-t2").style.setProperty("--tc", tColor(q.theme));
+      aura([q.theme, q.theme, q.theme]);
+      const nAns = t2Both().filter(x => isNum(state.answers[x.id])).length;
+      st.className = "t2quiz";
+      st.innerHTML = `${head}
+        ${t2At === 0 ? `<p class="lead">Les sujets qui les séparent, d'après leurs positions sourcées. Votre avis d'abord, puis la comparaison.</p>` : ""}
+        <div class="deck"><article class="card"><div class="band"><span class="tn">${tIcon(q.theme)}<span>${esc(THEMES[q.theme].nom)}</span></span><span class="count">${t2At + 1} / ${t2Queue.length}</span></div>
+        <div class="body"><p class="statement">${esc(q.texte)}</p>${q.aide ? `<div class="ctx"><button class="ctx-btn" id="t2Ctx" aria-expanded="false">${tIcon("x").replace('<circle cx="12" cy="12" r="8"/>', '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>')}Contexte</button><p id="t2Aide" hidden>${esc(q.aide)}</p></div>` : ""}</div></article></div>
+        <div class="scale" role="group" aria-label="Votre avis">${SCALE.map((s, i) => `<button class="opt" data-v="${s.v}" aria-pressed="${a === s.v}"><span class="dotbox"><span class="dot${s.ring ? " ring" : ""}" style="width:${s.size}px;height:${s.size}px"></span></span><span>${s.label}</span><span class="k" aria-hidden="true">${i + 1}</span></button>`).join("")}</div>
+        <div class="qnav"><button class="linkbtn" id="t2Prev"${t2At === 0 ? ' style="visibility:hidden"' : ""}>Précédente</button><button class="skipbtn" id="t2Skip">Je ne sais pas, passer</button></div>
+        ${nAns >= 5 ? `<p style="text-align:center;margin-top:14px"><button class="linkbtn" id="t2Now">Voir le résultat maintenant</button></p>` : ""}`;
+      const go = v => { state.answers[q.id] = v; save(); t2At++; renderT2(); window.scrollTo(0, 0); };
+      st.querySelectorAll(".scale .opt").forEach(b => b.onclick = () => go(Number(b.dataset.v)));
+      $("t2Skip").onclick = () => go(SKIP);
+      $("t2Prev").onclick = () => { t2At = Math.max(0, t2At - 1); renderT2(); };
+      if ($("t2Now")) $("t2Now").onclick = () => { t2At = t2Queue.length; renderT2(); window.scrollTo(0, 0); };
+      if ($("t2Ctx")) $("t2Ctx").onclick = () => { const o = $("t2Aide").hidden; $("t2Aide").hidden = !o; $("t2Ctx").setAttribute("aria-expanded", o); };
+      return;
+    }
+    // Résultat
+    st.className = "";
+    $("v-t2").style.removeProperty("--tc");
+    aura(["bleu", "ciel", "rouge"]);
+    const { qs, s } = t2Score();
+    const div = t2Div(), near = t2Near(), rest = div.filter(q => !(q.id in state.answers));
+    const nUnknown = Q.length - t2Both().length;
+    if (qs.length < 3) {
+      st.innerHTML = `${head}<p class="lead">Donnez votre avis sur quelques sujets qui les séparent pour comparer.</p><div class="t2act"><button class="btn" id="t2Go">Comparer <span class="bt">3 min</span></button></div>`;
+      $("t2Go").onclick = () => { t2Plan(); if (!t2Queue.length) t2Queue = div.slice(0, T2_ASK); renderT2(); };
+      return;
+    }
+    const d = s[0] - s[1], closer = d > 0 ? T2[0] : T2[1];
+    const verdict = Math.abs(d) < 0.03 ? `Vous êtes à égale distance des deux` : `Vous êtes plus proche de ${esc(closer.nom)}`;
+    const themes = T_ORDER.map(t => {
+      const tq = qs.filter(q => q.theme === t.id);
+      if (!tq.length) return "";
+      const ts = T2.map(c => tq.reduce((u, q) => u + 1 - Math.abs(state.answers[q.id] - c.positions[q.id].v) / 4, 0) / tq.length);
+      const td = ts[0] - ts[1];
+      return `<li style="--c:${tColor(t.id)}"><span class="ti">${tIcon(t.id)}</span><span>${esc(t.nom)}</span><span class="small">${Math.abs(td) < 0.03 ? "À égalité" : `Plus proche de ${esc((td > 0 ? T2[0] : T2[1]).nom)}`} (${tq.length} sujet${tq.length > 1 ? "s" : ""})</span></li>`;
+    }).join("");
+    const item = q => {
+      const u = state.answers[q.id], ent = [{ v: T2[0].positions[q.id].v, html: avatar(T2[0], "mk a") }, { v: T2[1].positions[q.id].v, html: avatar(T2[1], "mk b") }];
+      if (isNum(u)) ent.push({ v: u, html: youMk() });
+      return `<li><p class="st">${esc(q.texte)}</p>${track(ent)}${isNum(u) ? `<p class="pv">Vous : <b>${esc(USER_LABEL[u])}</b></p>` : ""}${posLine(T2[0], q, true)}${posLine(T2[1], q, true)}</li>`;
+    };
+    const src = safeUrl(D.second_tour && D.second_tour.src);
+    st.innerHTML = `${head}
+      <div class="t2duo">${T2.map((c, i) => `<div class="t2c">${avatar(c, "xl")}<b>${esc(c.nom)}</b><span class="small">${esc(c.parti)}</span>${gauge(s[i], "sm")}<span class="small">d'accord avec vous</span><button class="linkbtn" data-cand="${esc(c.id)}">Voir sa fiche</button></div>`).join("")}</div>
+      <p class="t2v">${verdict}</p>
+      <p class="small" style="text-align:center">Sur les ${qs.length} affirmations où vous avez donné votre avis et où leurs deux positions sont connues. Chaque affirmation compte autant. Ce n'est pas une consigne de vote.</p>
+      <div class="t2act"><button class="btn" id="t2Story">Partager en story</button>${rest.length ? `<button class="btn ghost" id="t2More">Répondre à ${rest.length} autre${rest.length > 1 ? "s" : ""} sujet${rest.length > 1 ? "s" : ""}</button>` : ""}<button class="btn ghost" id="t2Edit">Modifier mes réponses</button></div>
+      ${themes ? `<h2>Thème par thème</h2><ul class="t2th">${themes}</ul>` : ""}
+      <div class="legend"><span>${avatar(T2[0], "mk a")}${esc(T2[0].nom)}</span><span>${avatar(T2[1], "mk b")}${esc(T2[1].nom)}</span><span>${youMk()}Vos réponses</span></div>
+      <h2>Les ${div.length} sujets qui les séparent</h2>
+      <ul class="plist">${div.map(item).join("")}</ul>
+      ${near.length ? `<details class="t2same"><summary>Les ${near.length} sujets où leurs positions sont proches</summary><ul class="plist">${near.map(item).join("")}</ul></details>` : ""}
+      ${nUnknown ? `<p class="small" style="margin-top:14px">${nUnknown} affirmation${nUnknown > 1 ? "s" : ""} sans position connue de l'un ou de l'autre : non comparée${nUnknown > 1 ? "s" : ""}.</p>` : ""}
+      ${src ? `<p class="small">Finalistes d'après les <a href="${esc(src)}" target="_blank" rel="noopener noreferrer">résultats officiels du premier tour</a>.</p>` : (T2_LOCAL ? `<p class="small"><b>Aperçu local</b> : mode non activé sur le site public.</p>` : "")}`;
+    requestAnimationFrame(() => requestAnimationFrame(() => animateGauges(st)));
+    $("t2Story").onclick = () => openStory(
+      async () => storyFrom(await t2Canvas(s, qs.length), t2When(), "Et vous, de qui êtes-vous le plus proche\u00a0?", "Comparez sur " + SITE_HOST),
+      () => storyTeaser(t2When(), `${t2Names()}\u00a0? Comparez vos idées aux leurs.`, T2).then(cv => { storyCta(cv.getContext("2d"), 1080, "Et vous, de qui êtes-vous le plus proche\u00a0?", "Comparez sur " + SITE_HOST); return cv; }));
+    if ($("t2More")) $("t2More").onclick = () => { t2Queue = rest.slice(0, T2_ASK); t2At = 0; renderT2(); window.scrollTo(0, 0); };
+    $("t2Edit").onclick = () => { t2Queue = div.slice(0, Math.max(T2_ASK, div.filter(q => q.id in state.answers).length)); t2At = 0; renderT2(); window.scrollTo(0, 0); };
+  }
+  // Image du résultat de second tour (1080 × 1350) : les deux finalistes au même format, côte à côte.
+  async function t2Canvas(s, n) {
+    await fontsReady();
+    const W = 1080, H = 1350, cv = document.createElement("canvas"); cv.width = W; cv.height = H;
+    const x = cv.getContext("2d"), INK = "#13204A", GR = "#475079";
+    const F = (w, z) => `${w} ${z}px "Atkinson Hyperlegible Next", system-ui, sans-serif`, DF = z => `800 ${z}px "Bricolage Grotesque", system-ui, sans-serif`;
+    x.fillStyle = "#F3F5FA"; x.fillRect(0, 0, W, H);
+    x.fillStyle = INK; x.font = DF(50); x.fillText(t2When(), 80, 130);
+    x.fillStyle = GR; x.font = F(400, 36); x.fillText("Mon accord avec chacun des deux finalistes", 80, 194);
+    for (let i = 0; i < 2; i++) {
+      const cx = 80 + 220 + i * 480, c = T2[i];
+      await drawFace(x, c, cx, 420, 160);
+      x.fillStyle = INK; x.textAlign = "center";
+      let z = 54; x.font = DF(z); while (x.measureText(c.nom).width > 440 && z > 30) { z -= 2; x.font = DF(z); }
+      x.fillText(c.nom, cx, 660);
+      x.font = DF(130); x.fillText(pct(s[i]) + " %", cx, 820);
+      x.fillStyle = GR; x.font = F(400, 32); x.fillText("d'accord avec moi", cx, 870);
+      x.textAlign = "left";
+    }
+    const d = s[0] - s[1];
+    x.fillStyle = INK; x.font = DF(52);
+    const v = Math.abs(d) < 0.03 ? "À égale distance des deux" : `Plus proche de ${(d > 0 ? T2[0] : T2[1]).nom}`;
+    wrapLines(x, v, W - 160).slice(0, 2).forEach((l, i) => x.fillText(l, 80, 1010 + i * 62));
+    x.fillStyle = GR; x.font = F(400, 30); x.fillText(`Sur ${n} affirmations, positions sourcées. Pas une consigne de vote.`, 80, H - 120);
+    x.fillStyle = INK; x.font = F(700, 32); x.fillText("Comparez : " + SITE_HOST, 80, H - 70);
+    return cv;
+  }
+  // Bandeaux : accueil (jusqu'au jour du second tour inclus) et page de résultat.
+  if (T2_ON) {
+    const live = !T2_DAY || new Date().toISOString().slice(0, 10) <= T2_DAY || T2_LOCAL;
+    const band = sub => `<span class="t2f">${avatar(T2[0])}${avatar(T2[1])}</span><span class="t2t"><b>${esc(t2When())} : ${esc(t2Names())}&nbsp;?</b><span>${sub}</span></span><span class="hgo">Comparer</span>`;
+    if (live) {
+      $("t2Home").innerHTML = band("Comparez vos idées aux leurs, sources à l'appui. 3 minutes.");
+      $("t2Home").hidden = false; $("t2Home").onclick = () => openT2();
+      $("t2Res").innerHTML = band("Comparez-vous aux deux finalistes, sur les sujets qui les séparent.");
+      $("t2Res").hidden = false; $("t2Res").onclick = () => openT2();
+    }
+  }
+
   mystHome();
 
   // Liens directs : #c=<candidat> (fiche), #q=<affirmation> (qui pense quoi), #v=candidats|methode|express.
@@ -4114,6 +4399,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     else if (dv === "approfondi") $("deep").click();
     else if (dv === "duel") openBattle();
     else if (dv === "mystere") openMyst();
+    else if (dv === "second-tour" && T2_ON) openT2();
     else if (dv === "defi") setTimeout(() => {
       // Lien direct vers le défi entre proches (avote2027.fr/defi/) : on montre l'invitation, sans lancer le questionnaire d'office.
       const b = $("heroDefi"); b.scrollIntoView({ block: "center", behavior: "auto" });
