@@ -4,6 +4,11 @@ window.QUIZ_DATA = {
  "journal": [
   {
    "date": "2026-12-08",
+   "texte": "19 positions complétées pour les candidats qui ont publié un programme ou pris de nombreuses positions (au moins 19 positions sourcées), chacune avec citation exacte vérifiée et relue contre le test d'énoncé explicite : Xavier Bertrand (4), Gabriel Attal (3), Marine Le Pen (2), Marine Tondelier (2), Fabien Roussel (2), Édouard Philippe (2), Jean-Luc Mélenchon (1), Nicolas Dupont-Aignan (1), Bruno Retailleau (1), Nathalie Arthaud (1). 639 positions sourcées au total.",
+   "h": "e4e1a31a6de9f28b2eb6650759e50c1d9c1b44bd243c459d328d6af32caf327b"
+  },
+  {
+   "date": "2026-12-08",
    "texte": "111 citations exactes ajoutées pour les autres candidats, avec la même vérification mot pour mot et la même relecture que pour les principaux : Florian Philippot (14), Juan Branco (12), François Asselineau (12), Philippe Herlin (12), Antoine Mikolajczak (9), Alain Mourguy (9), Bernard Cazeneuve (7), Anasse Kazib (7), Selma Labib (7), Jean-François Legendre (5), Francis Lalanne (4), Delphine Batho (3), Erwan Rohou (3), Emmanuel Dubuisson (2), Mira Markovic (2), Teddy Riner (1), Joël Chevé (1), Manolo Mlekuz (1). 494 positions sur 620 portent désormais la citation du candidat ou de son programme.",
    "h": "5a7bd07e51772152033d92f4fbdbc8f83275d3c2dd5a934a9266ec5a69b92f91"
   },
@@ -148,7 +153,7 @@ window.QUIZ_DATA = {
    "h": "95312576474d9ec290a9ec1ec83c690c2b19c100d970d9f22872f1d939b45e88"
   }
  ],
- "empreinte": "b4055667777c6e61faf39f27eb2529e1a61ae65be2fd0494a96d73df12c0b6c3",
+ "empreinte": "6950da906a83e53328d02b98d5b63b5d6bdee06f7e8aab468b0bc233d5a2d021",
  "themes": [
   {
    "id": "eco",
@@ -722,10 +727,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q30": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "S'oppose à la restriction du droit du sol prévue par la loi immigration, qu'elle qualifie d'« attaque contre tous les travailleurs » (2023).",
+     "src": "https://nathalie-arthaud.info/communiques/loi-immigration-une-attaque-contre-tous-les-travailleurs-728294.html",
+     "date": "2023-12",
+     "cite": "Avec cette loi, un jeune né sur le sol français de parents étrangers n’est plus automatiquement considéré comme Français."
     },
     "q31": {
      "v": null,
@@ -1155,10 +1161,11 @@ window.QUIZ_DATA = {
      "date": "2024-01"
     },
     "q10": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "Défend une attribution du logement social fondée davantage sur le travail que sur la nationalité, contre la priorité nationale proposée par Marine Le Pen.",
+     "src": "https://attalpresident.fr/actualites/gabriel-attal-lci-restos-du-coeur-nouveau-modele-social",
+     "date": "2026-11",
+     "cite": "Sur le logement social, Gabriel Attal a défendu une attribution davantage fondée sur le travail que sur la nationalité, s'opposant ainsi aux propositions de Marine Le Pen."
     },
     "q11": {
      "v": null,
@@ -1277,10 +1284,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q29": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "Critique l'encadrement des loyers, qui selon lui ne crée pas de logements et peut bloquer le marché, sans prôner de supprimer les protections existantes.",
+     "src": "https://attalpresident.fr/actualites/gabriel-attal-sud-ouest-tous-proprietaires-banque-investissement-logement",
+     "date": "2026-11",
+     "cite": "Il se montre également critique à l'égard de l'encadrement des loyers. Sans défendre une suppression brutale des protections existantes, il estime que ce dispositif ne permet pas de créer de nouveaux logements et peut contribuer à bloquer le marché."
     },
     "q30": {
      "v": 1,
@@ -1308,10 +1316,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q34": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "A voté en juillet 2025 pour la loi Duplomb, qui réautorise sous conditions un néonicotinoïde (scrutin public n°2957).",
+     "src": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2957",
+     "date": "2025-07",
+     "cite": "Scrutin public n°2957 sur l'ensemble de la proposition de loi visant à lever les contraintes à l'exercice du métier d'agriculteur (texte de la commission mixte paritaire)."
     },
     "q35": {
      "v": 1,
@@ -2101,10 +2110,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q28": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Jugeait en 2022 la nationalisation d'EDF « la seule solution » pour retrouver la souveraineté énergétique ; rien trouvé sur les autoroutes.",
+     "src": "https://www.nousfrance.fr/2022/07/xavier-bertrand-ne-pas-etre-dans-le-camp-des-bloqueurs-le-point/",
+     "date": "2022-07",
+     "cite": "Nationaliser EDF, c’est une bonne chose ? C’est la seule solution pour retrouver notre souveraineté énergétique."
     },
     "q29": {
      "v": null,
@@ -2131,22 +2141,25 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q33": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "Jugeait en 2022 que le passage au tout-électrique en 2035 revient à « se tirer une balle dans le pied » face à l'industrie chinoise.",
+     "src": "https://www.nousfrance.fr/2022/11/video-il-faut-en-terminer-avec-lere-de-la-naivete-xavier-bertrand-replonge-dans-le-bain-politique-nice-matin-tv5-monde/",
+     "date": "2022-11",
+     "cite": "On se tire une balle dans le pied. On était les champions des véhicules thermiques. Et là, en 2035, on remet notre titre en jeu alors que les champions du monde de l’électrique, ce sont les Chinois!"
     },
     "q34": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "Demandait en 2023 de revenir sur le décret Le Foll confiant à l'Anses l'autorisation des pesticides, pour éviter de nouvelles interdictions.",
+     "src": "https://www.nousfrance.fr/2023/04/nous-demandons-la-creation-dune-commission-denquete-sur-la-perte-de-notre-souverainete-agricole-par-julien-dive-et-xavier-bertrand-lopinion/",
+     "date": "2023-04",
+     "cite": "Il faut donc revenir sur ce décret Le Foll et proposer un outil de décision collégial afin d’éviter qu’une énième interdiction imposée sans queue ni tête ne vienne saper notre souveraineté alimentaire."
     },
     "q35": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Veut « revenir sur les surtranspositions franco-françaises » en agriculture (Le Parisien, janvier 2026).",
+     "src": "https://www.nousfrance.fr/2026/01/xavier-bertrand-on-ne-dirige-pas-un-pays-par-la-peur-le-parisien/",
+     "date": "2026-01",
+     "cite": "Hors de question de faire la même chose avec l’agriculture ! Déjà, revenons sur les surtranspositions franco-françaises dès cette année."
     },
     "q36": {
      "v": null,
@@ -3806,10 +3819,11 @@ window.QUIZ_DATA = {
      "cite": "Augmenter le SMIC à 1600 euros net (98 euros supplémentaires par mois) en compensant cette hausse par une baisse proportionnelle des cotisations salariales pour ne pas pénaliser les entreprises."
     },
     "q3": {
-     "v": null,
-     "note": "Aucune position récente trouvée ; le projet 2026 ne traite ni de l'ISF ni de la taxe Zucman.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Projet DLF : rétablir l'impôt sur les très grandes fortunes, hors résidence principale, avec déduction possible pour investissement dans l'ESS ou des PME.",
+     "src": "https://www.debout-la-france.fr/projet/sport-associations/",
+     "date": "2026",
+     "cite": "Permettre de déduire 100% de l’impôt sur les très grandes fortunes (que nous rétablirons en en excluant du calcul la résidence principale)"
     },
     "q4": {
      "v": 0,
@@ -6419,10 +6433,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q28": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "Programme présidentiel 2022 : renationaliser les sociétés d'autoroutes pour baisser les péages de 15 %.",
+     "src": "https://mlafrance.fr/programme",
+     "date": "2022-03",
+     "cite": "Renationaliser les autoroutes pour baisser de 15% les péages"
     },
     "q29": {
      "v": null,
@@ -6458,10 +6473,11 @@ window.QUIZ_DATA = {
      "cite": "le présent amendement vise à supprimer l’article 35 afin de protéger les ménages modestes, les territoires et l’industrie française."
     },
     "q34": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "A voté pour la loi Duplomb (juillet 2025), qui prévoyait notamment la réautorisation dérogatoire de l'acétamipride, un néonicotinoïde.",
+     "src": "https://www.assemblee-nationale.fr/dyn/17/scrutins/2957",
+     "date": "2025-07",
+     "cite": "Scrutin public n°2957 sur l'ensemble de la proposition de loi visant à lever les contraintes à l'exercice du métier d'agriculteur (texte de la commission mixte paritaire)."
     },
     "q35": {
      "v": 1,
@@ -7399,10 +7415,11 @@ window.QUIZ_DATA = {
      "cite": "Garantir l’accès à l’aide médicale d’État (AME) et assurer un accès effectif au soutien psychosocial pour les demandeurs d’asile"
     },
     "q10": {
-     "v": null,
-     "note": "Aucune déclaration explicite trouvée ; L'Avenir en commun ne mentionne pas la priorité nationale.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "Juge que la préférence nationale (droits et allocations différenciés selon la nationalité) relève d'une « logique d'apartheid » (blog, 2025).",
+     "src": "https://melenchon.fr/2025/02/13/identite-moi-non-plus/",
+     "date": "2025-02",
+     "cite": "on ne pourra obliger à cotiser ceux qu’on refusera d’assurer. Cela resterait cependant une logique d’apartheid, c’est-à-dire de développement séparé."
     },
     "q11": {
      "v": 2,
@@ -8628,10 +8645,11 @@ window.QUIZ_DATA = {
      "cite": "Mayotte est en état de saturation migratoire. Édouard Philippe propose d’y suspendre le droit du sol"
     },
     "q31": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Veut une réserve d'interprétation de l'article 8 de la CEDH (vie familiale) pour limiter le regroupement familial, au besoin inscrite dans la Constitution.",
+     "src": "https://www.lagazettefrance.fr/article/l-immigration-est-necessaire-mais-doit-etre-controlee-dit-edouard-philippe",
+     "date": "2026-03",
+     "cite": "On peut aussi modifier la Constitution pour dire: voilà comment on interprète l'article 8, on a une interprétation différente et on l'assume"
     },
     "q32": {
      "v": null,
@@ -8672,10 +8690,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q38": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "Dit ne pas vouloir sortir de la Ve République (conférence de présentation de son programme, novembre 2026).",
+     "src": "https://www.lagazettefrance.fr/article/presidentielle-en-recul-dans-les-sondages-philippe-mise-sur-un-projet-radical-et-serieux",
+     "date": "2026-11",
+     "cite": "je ne veux pas sortir de l'économie de marché, ni de la construction européenne, ni de l'état de droit, ni de la Ve République, ni de l'universalisme républicain"
     },
     "q39": {
      "v": null,
@@ -9803,10 +9822,11 @@ window.QUIZ_DATA = {
      "cite": "l'uniforme généralisé au collège"
     },
     "q41": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "Programme : mettre fin à la règle du « 80-20 » qui limite les postes d'enseignants du privé sous contrat et rééquilibrer les moyens en sa faveur.",
+     "src": "https://www.avecretailleau.fr/projet/mesure/02.01",
+     "date": "2026-09",
+     "cite": "La dépense publique par élève dans l'enseignement sous contrat est inférieure de 46 % dans le second degré et de 55 % dans le premier à celle d'un élève du public, selon le rapport parlementaire Vannier-Weissberg d'avril 2024. Rééquilibrer les moyens ne coûte donc rien à la collectivité"
     }
    },
    "slug": "bruno-retailleau"
@@ -10528,10 +10548,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q27": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "Programme PCF 2022 : abroger la loi Borne sur l'assurance chômage et rendre aux chômeurs leurs droits (délai d'ouverture, niveau d'allocation).",
+     "src": "https://www.pcf.fr/objectif_1",
+     "date": "2022-01",
+     "cite": "Les demandeuses et demandeurs d’emploi retrouveront leurs droits attaqués sous les précédents quinquennats, sur le délai d’ouverture des droits comme sur le niveau de l’allocation."
     },
     "q28": {
      "v": 2,
@@ -10598,10 +10619,11 @@ window.QUIZ_DATA = {
      "cite": "La France agira pour rendre définitif la fin des 3 % de déficits publics autorisés et du carcan austéritaire que constitue le pacte dit « de stabilité »"
     },
     "q38": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "Programme PCF 2022 : « Bâtir une nouvelle République » ; fin de l'élection du président au suffrage universel, primauté au Parlement.",
+     "src": "https://www.pcf.fr/moyen_2",
+     "date": "2022-01",
+     "cite": "Bâtir une nouvelle République. Rendre au peuple sa pleine souveraineté"
     },
     "q39": {
      "v": null,
@@ -10901,16 +10923,18 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q40": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "Dossier de presse des Écologistes cosigné par M. Tondelier (août 2026) : oppose au projet d'uniforme au primaire et au collège « un autre choix ».",
+     "src": "https://marinetondelier.fr/s/dossierpresse-rentree.pdf",
+     "date": "2026-08",
+     "cite": "le RN propose d'établir l'autorité de l'institution scolaire par l'instauration d'un uniforme au primaire et au collège, nous faisons un autre choix : celui de l’émancipation, de la coopération, du commun et du vivant."
     },
     "q41": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "Dossier de presse des Écologistes cosigné par M. Tondelier (août 2026) : réviser la loi Debré pour ramener à 50 % le financement public du privé.",
+     "src": "https://marinetondelier.fr/s/dossierpresse-rentree.pdf",
+     "date": "2026-08",
+     "cite": "Réviser la loi Debré de 1959 pour diminuer la part de financement public à 50%, et le conditionner à des obligations de mixité sociale et d’inclusion scolaire."
     }
    },
    "slug": "marine-tondelier"
