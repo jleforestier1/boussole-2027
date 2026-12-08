@@ -207,6 +207,23 @@ p { margin: 0 0 14px; max-width: 38rem; }
   .opt .dotbox { width: 20px; flex: none; display: grid; place-items: center; }
   .opt .k { display: none; }
 }
+@media (max-width: 520px) {
+  /* Écran de question compact : l'affirmation, les cinq réponses et « passer » tiennent sur un écran de téléphone, sans défiler. */
+  #v-q { padding-top: 16px; }
+  #v-q .ticks { margin-bottom: 12px; }
+  #v-q .deck { margin-bottom: 16px; }
+  #v-q .deck .g1 { transform: translateY(6px) scale(.97); }
+  #v-q .deck .g2 { transform: translateY(12px) scale(.94); }
+  #v-q .card { min-height: 0; border-radius: 20px; }
+  #v-q .band { padding: 8px 14px; font-size: .86rem; }
+  #v-q .card .body { padding: 16px 18px; }
+  #v-q .statement { font-size: clamp(1.22rem, 5.7vw, 1.5rem); line-height: 1.2; margin-bottom: 12px; }
+  #v-q .ctx { margin-top: 0; }
+  #v-q .swipe-hint { margin: -6px 0 10px; font-size: .8rem; }
+  #v-q .scale { gap: 6px; }
+  #v-q .opt { padding: 10px 14px; border-radius: 14px; }
+  #v-q .qnav { margin-top: 8px; }
+}
 .qnav { display: flex; justify-content: space-between; align-items: center; margin-top: 18px; gap: 12px; }
 .skipbtn { background: none; border: 2px dashed var(--mute); border-radius: 999px; padding: 9px 18px; color: var(--graphite); font-size: .95rem; font-weight: 700; }
 .skipbtn:hover { border-color: var(--ink); color: var(--ink); }
@@ -1570,7 +1587,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
         </div>
       </article>
     </div>
-    <p class="swipe-hint">Glissez la carte à droite (d'accord) ou à gauche (pas d'accord), ou touchez une réponse.</p>
+    <p class="swipe-hint">Glissez la carte à droite si vous êtes d'accord, à gauche sinon, ou touchez une réponse.</p>
     <div class="scale" id="scale" role="group" aria-label="Votre avis"></div>
     <div class="qnav">
       <button class="linkbtn" id="prev">Précédente</button>
@@ -2145,11 +2162,12 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
   }
   resumeLabel();
 
-  $("start").onclick = () => { const f = state.friend; state = fresh(); state.friend = f; save(); renderThemes(); show("v-themes"); };
-  // Express : 10 affirmations, sans l'étape des thèmes. Le résultat peut ensuite être affiné avec les 15 autres.
+  $("start").onclick = () => { const f = state.friend; state = fresh(); state.friend = f; save(); renderQ(); show("v-q"); };
+  // Les trois versions commencent directement par la première affirmation : les thèmes prioritaires se choisissent sur la page de résultat.
+  // Express : 10 affirmations. Le résultat peut ensuite être affiné avec les 15 autres.
   $("express").onclick = () => { const f = state.friend; state = fresh(true); state.friend = f; save(); renderQ(); show("v-q"); };
-  // Approfondie : les 25 affirmations et les 16 supplémentaires, avec l'étape des thèmes prioritaires.
-  $("deep").onclick = () => { const f = state.friend; state = fresh(false, null, true); state.friend = f; save(); renderThemes(); show("v-themes"); };
+  // Approfondie : les 25 affirmations et les 16 supplémentaires.
+  $("deep").onclick = () => { const f = state.friend; state = fresh(false, null, true); state.friend = f; save(); renderQ(); show("v-q"); };
   $("resume").onclick = () => {
     const done = state.order.every(id => id in state.answers);
     if (done) { showResults(true); }
@@ -2199,6 +2217,8 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     const q = curQ();
     const a = state.answers[q.id];
     renderTicks();
+    // La consigne de glissement ne s'affiche qu'avant la première réponse : ensuite, elle prendrait la place des réponses.
+    document.querySelector("#v-q .swipe-hint").hidden = Object.keys(state.answers).length > 0;
     const card = $("card");
     card.className = "card" + (enter && !reduced ? " enter" : "");
     card.style.transform = "";
