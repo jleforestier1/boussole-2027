@@ -1371,6 +1371,24 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
   .hfacts li:nth-child(3) { padding-left: 0; border-left: 0; }
   .hfacts b { font-size: 1.25rem; }
 }
+
+/* Accueil, sous le haut de page : « Votre avis » à côté du candidat de cœur, puis les deux jeux côte à côte (défi et duel),
+   le fil, les candidats, et les principes en simple texte (la bande de chiffres du haut dit déjà l'essentiel). */
+.playrow { display: grid; gap: 16px; margin-top: 24px; }
+.playrow .dfband { margin: 0; }
+.playrow .hcard { margin: 0; }
+@media (min-width: 960px) {
+  .homegrid .duo { grid-template-columns: 1fr; }
+  .homegrid:has(#tryit[hidden]) { grid-template-columns: 1fr; }
+  .playrow { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 24px; align-items: stretch; }
+  .playrow .dfband { height: 100%; }
+}
+.promises { gap: 18px 28px; margin-top: 48px; }
+.promises li { background: none !important; border: 0 !important; box-shadow: none !important; border-top: 1px solid var(--line) !important; border-radius: 0 !important; padding: 16px 0 0; animation: none; }
+.promises .pi { display: none; }
+.promises b { font-size: 1.02rem; }
+.promises span { font-size: .9rem; }
+@media (min-width: 960px) { .promises { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 </style>
 </head>
 <body>
@@ -1434,19 +1452,22 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
         <div class="hrow"><select class="select" id="heartSel" aria-label="Choisir votre candidat"><option value="">Choisir un candidat…</option></select><button class="btn sm" id="heartGo">Vérifier <span class="bt">2 min</span></button></div>
         <p class="small hwarn" id="heartWarn" aria-live="polite"></p>
       </section>
-      <button class="hcard" id="toBattle" style="--c:var(--c-monde)">
+
+    </div>
+    </div>
+    <div class="playrow">
+    <button class="dfband" id="toDefi">
+      <span class="dfmini" aria-hidden="true"><span class="dfp">?</span><span class="dfx">VS</span><span class="dfp them">!</span></span>
+      <span class="dfb-t"><span class="dfseason" id="dfSeason" hidden>Spécial repas de fêtes</span><b>Confrontez vos amis. Si vous l'osez.</b><span>Répondez à 10 affirmations, envoyez le lien à vos proches ou dans le groupe de la famille : chacun devine vos réponses. Classement de qui vous connaît le mieux, taux d'accord… et le sujet qui fâche.</span></span>
+      <span class="hgo">Lancer un défi <span class="bt">2 min</span></span>
+    </button>
+    <button class="hcard" id="toBattle" style="--c:var(--c-monde)">
         <span class="pi" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M14.5 17.5 3 6V3h3l11.5 11.5M13 19l6-6M16 16l4 4M19 21l2-2"/><path d="M9.5 17.5 21 6V3h-3L6.5 14.5M11 19l-6-6M8 16l-4 4M5 21l-2-2"/></svg></span>
         <h2>Le duel</h2>
         <p>Une affirmation, deux candidats : lequel est d'accord ? Dix manches pour tester ce que vous savez vraiment des programmes.</p>
         <span class="hgo">Jouer</span>
       </button>
     </div>
-    </div>
-    <button class="dfband" id="toDefi">
-      <span class="dfmini" aria-hidden="true"><span class="dfp">?</span><span class="dfx">VS</span><span class="dfp them">!</span></span>
-      <span class="dfb-t"><span class="dfseason" id="dfSeason" hidden>Spécial repas de fêtes</span><b>Confrontez vos amis. Si vous l'osez.</b><span>Répondez à 10 affirmations, envoyez le lien à vos proches ou dans le groupe de la famille : chacun devine vos réponses. Classement de qui vous connaît le mieux, taux d'accord… et le sujet qui fâche.</span></span>
-      <span class="hgo">Lancer un défi <span class="bt">2 min</span></span>
-    </button>
     <section class="filhome" id="filHome" hidden aria-labelledby="filT">
       <div class="fhh"><h2 id="filT">Le fil de la campagne</h2><a class="btn sm ghost" href="fil/">Tout le fil</a></div>
       <p class="small">Les faits du jour, avec les mots des candidats et la source. Pas de sondages, pas de commentaires.</p>
