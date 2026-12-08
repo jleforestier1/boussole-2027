@@ -4,6 +4,11 @@ window.QUIZ_DATA = {
  "journal": [
   {
    "date": "2026-12-08",
+   "texte": "174 citations exactes ajoutées aux positions des principaux candidats, chacune vérifiée mot pour mot sur sa source : Marine Tondelier (18), David Lisnard (17), Bruno Retailleau (16), Marine Le Pen (13), Jean-Luc Mélenchon (15), Éric Zemmour (14), Édouard Philippe (14), Nicolas Dupont-Aignan (13), Raphaël Glucksmann (13), Fabien Roussel (11), Nathalie Arthaud (9), Gabriel Attal (9), Xavier Bertrand (6), Dominique de Villepin (6). 361 positions sur 601 portent désormais la citation du candidat ou de son programme.",
+   "h": "c9b7cad8b4c714444ec64d7b3bdcfb4732d3e32e26c4bf10acf6a3660156a787"
+  },
+  {
+   "date": "2026-12-08",
    "texte": "34 positions complétées, chacune avec citation exacte et source : Olivier Becht (5), Raphaël Glucksmann (4), Fabien Roussel (3), Marine Tondelier (3), Antoine Mikolajczak (2), Gilles Platret (2), Florian Philippot (2), Nicolas Dupont-Aignan (2), Dominique de Villepin (1), Anasse Kazib (1), Juan Branco (1), Sébastien Bonnal (1), Erwan Rohou (1), Bernard Cazeneuve (1), Éric Zemmour (1), Édouard Philippe (1), Delphine Batho (1), Selma Labib (1), David Lisnard (1).",
    "h": "ac26398c2aa311b64f83cce046ba316b8d724ee8606b123c422f7bf48e799406"
   },
@@ -128,7 +133,7 @@ window.QUIZ_DATA = {
    "h": "95312576474d9ec290a9ec1ec83c690c2b19c100d970d9f22872f1d939b45e88"
   }
  ],
- "empreinte": "6631a1fe265a5f3f81256ff73ca0cc7dd9a36bb8841d487b442bc1c1ba9470fd",
+ "empreinte": "c2c681fa6b9c199debf9ce0840ea7b1228bae5786fd7559198512ffe4e8c057d",
  "themes": [
   {
    "id": "eco",
@@ -480,13 +485,15 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Défend l'abrogation de la « retraite à 64 ans » (éditorial de décembre 2024).",
      "src": "https://www.lutte-ouvriere.org/portail/editoriaux/seules-luttes-peuvent-etre-dinteret-general-180251.html",
-     "date": "2024-12"
+     "date": "2024-12",
+     "cite": "Car l’intérêt général ne serait-il pas d’abroger la retraite à 64 ans et que les anciens, épuisés par le travail, laissent la place aux jeunes ?"
     },
     "q2": {
      "v": 2,
      "note": "Revendique 2 200 € net minimum, y compris pour retraités et chômeurs, et une hausse de 400 à 500 € de tous les salaires.",
      "src": "https://www.lutte-ouvriere.org/portail/journal/2-200-euros-serait-luxe-209985.html",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Pour se loger, se nourrir, élever ses enfants, avoir des loisirs, il faut au moins 2 200 euros, y compris pour les retraités, les chômeurs et les personnes en invalidité."
     },
     "q3": {
      "v": 1,
@@ -522,7 +529,8 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Fête de LO, mai 2026 : « liberté de circulation et d'installation pour chaque être humain de cette planète ».",
      "src": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure_caravane_2026-01_-_couleur.pdf",
-     "date": "2026-05"
+     "date": "2026-05",
+     "cite": "À bas les barbelés, les traques, les expulsions ! À bas l’Europe-forteresse ! Régularisation de tous les sans-papiers, liberté de circulation et d’installation pour chaque être humain de cette planète !"
     },
     "q9": {
      "v": -2,
@@ -534,25 +542,29 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Classe la « préférence nationale » parmi « les pires pièges » pour les travailleurs (éditorial du 30 novembre 2026).",
      "src": "https://www.lutte-ouvriere.org/portail/editoriaux/lextreme-droite-danger-travailleurs-210297.html",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "La préférence nationale et l’appel « aux patriotes » sont les pires pièges dans lesquels les travailleurs peuvent tomber."
     },
     "q11": {
      "v": 2,
      "note": "Fête de LO, mai 2026 : « Régularisation de tous les sans-papiers ».",
      "src": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure_caravane_2026-01_-_couleur.pdf",
-     "date": "2026-05"
+     "date": "2026-05",
+     "cite": "Régularisation de tous les sans-papiers, liberté de circulation et d’installation pour chaque être humain de cette planète !"
     },
     "q12": {
      "v": -2,
      "note": "Brève de LO : les peines planchers « n'ont pas diminué la délinquance » et seraient inapplicables (position du parti).",
      "src": "https://lutte-ouvriere.org/portail/breves/bas-plancher-184928.html",
-     "date": "2025-06"
+     "date": "2025-06",
+     "cite": "De telles « peines planchers », instaurées par Sarkozy puis supprimées sous Hollande, n’ont pas diminué la délinquance et, comme l’ont dit des juges, elles seraient aujourd’hui inapplicables car les prisons sont déjà plus que pleines."
     },
     "q13": {
      "v": 0,
      "note": "2022 : « pour la dépénalisation du cannabis » ; sur la légalisation, « bien difficile de le dire » si ce serait un progrès.",
      "src": "https://www.lutte-ouvriere.org/medias/presentation/fichiers/2022/03/Drogue-et-societe.pdf",
-     "date": "2022-03"
+     "date": "2022-03",
+     "cite": "La légalisation du cannabis serait-elle un progrès ? Il est bien difficile de le dire."
     },
     "q14": {
      "v": 0,
@@ -594,7 +606,8 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "« Il faut de l'argent pour les hôpitaux, pas pour Dassault » ; s'oppose à la hausse du budget des armées.",
      "src": "https://www.lutte-ouvriere.org/portail/editoriaux/budget-guerre-contre-monde-travail-187859.html",
-     "date": "2025-10"
+     "date": "2025-10",
+     "cite": "Il faut de l’argent pour les hôpitaux, pas pour Dassault, de l’argent pour les salaires, pas pour la guerre !"
     },
     "q21": {
      "v": null,
@@ -612,7 +625,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Lettre à l'ADMD (déc. 2021) : pour « que la loi permette le suicide assisté » en phase avancée ou terminale, avec garde-fous.",
      "src": "https://www.lutte-ouvriere.org/medias/presentation/fichiers/2022/03/Mourir-dans-la-dignite.pdf",
-     "date": "2021-12"
+     "date": "2021-12",
+     "cite": "Je suis pour que la loi permette le suicide assisté c'est-à-dire l’euthanasie pour les personnes en phase avancée ou terminale, à condition qu'elle comporte le maximum de garde-fous pour un choix aussi grave"
     },
     "q24": {
      "v": -1,
@@ -1018,7 +1032,8 @@ window.QUIZ_DATA = {
      "v": 0,
      "note": "Propose de supprimer l'âge légal au profit de la durée de cotisation (décote/surcote) ; refuse de trancher entre 62 et 64 ans.",
      "src": "https://lcp.fr/actualites/presidentielle-2027-qui-propose-quoi-sur-les-retraites-437864",
-     "date": "2026-05"
+     "date": "2026-05",
+     "cite": "Le sujet n'est plus de savoir si c'est 62, 63, 64 ans. La question de l’âge légal ne sert plus à rien"
     },
     "q2": {
      "v": null,
@@ -1036,19 +1051,22 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Propose 100 000 postes en moins dans l'État et les collectivités et 150 Md€ d'économies, régalien et éducation préservés.",
      "src": "https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins",
-     "date": "2026-07"
+     "date": "2026-07",
+     "cite": "Supprimer cent mille postes dans l'État et les collectivités, par départs volontaires et non-remplacement, sans licenciement."
     },
     "q5": {
      "v": 1,
      "note": "Propose de supprimer le plafond légal d'heures supplémentaires pour permettre de travailler davantage ; ne remet pas en cause les 35 h.",
      "src": "https://attalpresident.fr/programme/mesures/supprimer-plafond-heures-supplementaires",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "Supprimer le plafond d'heures supplémentaires fixé par le Code du travail, pour que chacun puisse travailler davantage s'il le souhaite."
     },
     "q6": {
      "v": 2,
      "note": "S'engage à poursuivre la baisse des impôts de production et à revenir sur plusieurs taxes décidées depuis la dissolution.",
      "src": "https://attalpresident.fr/programme/mesures/aucune-hausse-impots",
-     "date": "2026-07"
+     "date": "2026-07",
+     "cite": "Il veut au contraire revenir sur plusieurs taxes décidées depuis la dissolution et poursuivre la baisse des impôts de production."
     },
     "q7": {
      "v": 1,
@@ -1096,13 +1114,15 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Plan « Messmer II » : sécuriser le programme de 14 EPR et construire un réacteur par an.",
      "src": "https://attalpresident.fr/programme/mesures/plan-messmer-2",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "Gabriel Attal veut sécuriser le programme de 14 EPR, avec une vraie capacité de construction en série et l'objectif d'atteindre un réacteur construit par an."
     },
     "q15": {
      "v": 2,
      "note": "Plan « Messmer II » : accélérer aussi l'hydraulique, le solaire, l'éolien, les gaz verts et la géothermie.",
      "src": "https://attalpresident.fr/programme/mesures/plan-messmer-2",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "L'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi."
     },
     "q16": {
      "v": -1,
@@ -1114,7 +1134,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Propose des « États-Unis d'Europe » : président élu, union bancaire, dette commune climat ; le régalien reste aux États.",
      "src": "https://attalpresident.fr/programme/mesures/etats-unis-d-europe",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "Les États-Unis d'Europe bâtiront un « éco-continent » : interconnexions et stockage de l'énergie, sécurité des approvisionnements, économie circulaire et dette commune pour financer l'adaptation au dérèglement climatique."
     },
     "q18": {
      "v": null,
@@ -1125,8 +1146,9 @@ window.QUIZ_DATA = {
     "q19": {
      "v": 2,
      "note": "Premier ministre, a défendu à l'AN l'accord de sécurité franco-ukrainien (jusqu'à 3 Md€ d'aide militaire en 2024).",
-     "src": "https://www.info.gouv.fr/discours/declaration-du-gouvernement-suivie-dun-debat-et-dun-vote-article-50-1-de-la-constitution-sur-laccord-de-securite-franco-ukrainien-et-la-situation-en-ukraine",
-     "date": "2024-03"
+     "src": "https://www.assemblee-nationale.fr/dyn/16/comptes-rendus/seance/session-ordinaire-de-2023-2024/deuxieme-seance-du-mardi-12-mars-2024",
+     "date": "2024-03",
+     "cite": "En matière d’aide militaire, cet accord prévoit, pour l’année 2024, jusqu’à 3 milliards d’euros de soutien militaire additionnel ; c’est pratiquement une fois et demie ce que nous avons fourni en 2023"
     },
     "q20": {
      "v": 2,
@@ -1156,7 +1178,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Renaissance, sous sa direction, propose d'interdire le voile dans l'espace public aux moins de 15 ans (2025).",
      "src": "https://www.publicsenat.fr/actualites/politique/gabriel-attal-propose-dinterdire-le-voile-pour-les-moins-de-15-ans-et-souhaite-une-nouvelle-loi-separatisme",
-     "date": "2025-05"
+     "date": "2025-05",
+     "cite": "Le parti Renaissance que dirige l’ancien Premier ministre Gabriel Attal souhaite interdire le port du voile dans l’espace public pour les mineurs de moins de 15 ans et propose également une seconde loi séparatisme."
     },
     "q25": {
      "v": null,
@@ -1832,7 +1855,8 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "« Il faut accepter de travailler plus longtemps, de repousser l'âge légal » ; envisage un départ avant cet âge avec décote (L'Opinion).",
      "src": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
-     "date": "2026-08"
+     "date": "2026-08",
+     "cite": "« Si on vit plus longtemps, il faut accepter de travailler plus longtemps, de repousser l’âge légal », prévient-il, sans préciser encore où il fixerait le curseur."
     },
     "q2": {
      "v": null,
@@ -1844,13 +1868,15 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Qualifie la taxe Zucman de « connerie fiscale » ; dit préférer un relèvement de la « flat tax » (Le Point).",
      "src": "https://www.nousfrance.fr/2025/10/que-letat-arrete-de-nous-faire-les-poches-a-saint-quentin-xavier-bertrand-sechauffe-pour-la-presidentielle-le-point/",
-     "date": "2025-10"
+     "date": "2025-10",
+     "cite": "Ses flèches étaient d’ailleurs taillées contre la désormais très célèbre taxe Zucman. « Ce n’est plus de la justice fiscale, c’est une connerie fiscale"
     },
     "q4": {
      "v": 2,
      "note": "Veut réduire la dépense publique de 20 Md€ par an pendant cinq ans et baisser le nombre de fonctionnaires (L'Opinion).",
      "src": "https://www.nousfrance.fr/2026/08/presidentielle-2027-xavier-bertrand-un-non-candidat-en-campagne-lopinion/",
-     "date": "2026-08"
+     "date": "2026-08",
+     "cite": "Certes, Xavier Bertrand veut réduire de 20 milliards d’euros par an les dépenses publiques pendant cinq ans, et baisser le nombre de fonctionnaires."
     },
     "q5": {
      "v": 1,
@@ -1862,7 +1888,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "« Toutes les entreprises bénéficieront d'un allégement de cotisations sociales » (campagne 2022).",
      "src": "https://www.nousfrance.fr/2021/10/pour-une-societe-du-travail/",
-     "date": "2021-10"
+     "date": "2021-10",
+     "cite": "Toutes les entreprises bénéficieront d’un allégement de cotisations sociales."
     },
     "q7": {
      "v": null,
@@ -1880,7 +1907,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "« Il est impératif de supprimer l'aide médicale d'État pour les adultes » et de la limiter aux « soins urgents et vitaux » (2021).",
      "src": "https://www.nousfrance.fr/2021/11/immigration-reprenons-le-controle/",
-     "date": "2021-11"
+     "date": "2021-11",
+     "cite": "Enfin, il est impératif de supprimer l’aide médicale d’État pour les adultes, et de limiter leur prise en charge aux seuls soins urgents et vitaux."
     },
     "q10": {
      "v": 1,
@@ -1892,7 +1920,8 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Veut abroger la circulaire de régularisation de 2012 : « plus aucun étranger entré illégalement » ne serait régularisé (2021).",
      "src": "https://www.nousfrance.fr/2021/11/immigration-reprenons-le-controle/",
-     "date": "2021-11"
+     "date": "2021-11",
+     "cite": "C’est pourquoi j’abrogerai la circulaire de régularisation de novembre 2012. Et la loi posera une règle simple : plus aucun étranger entré illégalement en France ne pourra être régularisé."
     },
     "q12": {
      "v": 2,
@@ -3669,13 +3698,15 @@ window.QUIZ_DATA = {
      "v": 0,
      "note": "Programme DLF : maintenir l'âge minimum et la durée de cotisation aux niveaux actuels (62 ans et 9 mois) ; ni retour à 62 ans ni passage à 64.",
      "src": "https://www.debout-la-france.fr/projet/economie-travail/",
-     "date": "2026"
+     "date": "2026",
+     "cite": "L’âge de départ à la retraite restera au niveau actuel de 62 ans et 9 mois."
     },
     "q2": {
      "v": 1,
      "note": "Programme DLF : porter le SMIC à 1 600 euros net, hausse compensée par une baisse dégressive des cotisations salariales.",
      "src": "https://www.debout-la-france.fr/projet/economie-travail/",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Augmenter le SMIC à 1600 euros net (98 euros supplémentaires par mois) en compensant cette hausse par une baisse proportionnelle des cotisations salariales pour ne pas pénaliser les entreprises."
     },
     "q3": {
      "v": null,
@@ -3699,13 +3730,15 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme DLF : baisser les impôts de production ; « zéro taxe et zéro norme supplémentaire » pour les TPE/PME.",
      "src": "https://www.debout-la-france.fr/projet/economie-travail/",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Baisser les impôts de production (3,2 % du PIB, soit près du double de la médiane des pays européens et du quadruple de l’Allemagne, ce qui décourage nos entrepreneurs)."
     },
     "q7": {
      "v": 1,
      "note": "Programme DLF : tarif réglementé national de l'électricité (~11 c/kWh), plafonnement des marges des raffineurs ; TVA à 0 % sur 50 produits.",
      "src": "https://www.debout-la-france.fr/projet/economie-travail/",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Fixant un tarif réglementé national (un tarif de 11 centimes d’euro/ kWh, soit 110 € le MWh, sera garanti contractuellement)."
     },
     "q8": {
      "v": 2,
@@ -3717,25 +3750,29 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme DLF : supprimer l'AME et créer un dispensaire d'urgence dans chaque département.",
      "src": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
-     "date": "2026-03"
+     "date": "2026-03",
+     "cite": "Supprimer l’Aide Médicale d’État (AME) et mettre en place dans chaque département un dispensaire d’urgence pour les étrangers en situation irrégulière, avant leur expulsion."
     },
     "q10": {
      "v": 2,
      "note": "Programme DLF : supprimer les aides sociales non contributives pour les étrangers (RSA, allocations familiales, aides au logement).",
      "src": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
-     "date": "2026-03"
+     "date": "2026-03",
+     "cite": "Supprimer les aides sociales non contributives pour les étrangers (RSA, allocations familiales, aides au logement…)."
     },
     "q11": {
      "v": -2,
      "note": "Programme DLF : « supprimer la régularisation pour les étrangers en situation irrégulière ».",
      "src": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
-     "date": "2026-03"
+     "date": "2026-03",
+     "cite": "Durcir les règles de rapprochement familial et supprimer la régularisation pour les étrangers en situation irrégulière"
     },
     "q12": {
      "v": 2,
      "note": "Programme DLF : « réinstaurer et élargir les peines planchers » (atteintes aux policiers, pompiers, enseignants, soignants).",
      "src": "https://www.debout-la-france.fr/projet/justice/",
-     "date": "2026-06"
+     "date": "2026-06",
+     "cite": "Réinstaurer et élargir les peines plancher pour toute agression contre policiers, gendarmes, pompiers, enseignants, soignants."
     },
     "q13": {
      "v": -2,
@@ -3754,7 +3791,8 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Programme DLF : redéployer « les 4 milliards gâchés dans le solaire et l'éolien » ; juge que cette politique « ne pourra jamais tenir ses promesses ».",
      "src": "https://www.debout-la-france.fr/projet/environnement-energie/",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Mettre fin à l’augmentation de la Contribution au service public de l’électricité (CSPE) et redéployer les 4 milliards gâchés dans le solaire et l’éolien sur des filières d’avenir"
     },
     "q16": {
      "v": -2,
@@ -3772,7 +3810,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme DLF : sortir du commandement intégré de l'OTAN.",
      "src": "https://www.debout-la-france.fr/projet/defense/",
-     "date": "2025-04"
+     "date": "2025-04",
+     "cite": "Sortir du commandement intégré de l’OTAN pour regagner notre indépendance militaire et stratégique"
     },
     "q19": {
      "v": -1,
@@ -3784,13 +3823,15 @@ window.QUIZ_DATA = {
      "v": 1,
      "note": "Programme DLF : augmenter le budget de défense pour atteindre « le chiffre raisonnable de 2,5 % du PIB ».",
      "src": "https://www.debout-la-france.fr/projet/defense/",
-     "date": "2025-04"
+     "date": "2025-04",
+     "cite": "Aussi, nous nous engageons à augmenter notre budget de défense pour atteindre le chiffre raisonnable de 2,5% du PIB"
     },
     "q21": {
      "v": 2,
      "note": "Programme DLF : instaurer le RIC constituant (1 million de signatures) ; référendum révocatoire d'initiative citoyenne à mi-septennat.",
      "src": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
-     "date": "2026-06"
+     "date": "2026-06",
+     "cite": "Instaurer le référendum d’initiative citoyenne constituant (RIC) pour rendre les citoyens acteurs de l’élaboration des lois et maîtres de leur Constitution."
     },
     "q22": {
      "v": 1,
@@ -3809,7 +3850,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme DLF : interdire tous les signes religieux visibles dans le service public, « notamment dans les universités ».",
      "src": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
-     "date": "2026-03"
+     "date": "2026-03",
+     "cite": "Interdire tous les signes religieux visibles dans le service public , notamment dans les universités et les hôpitaux, et refuser tout accommodement."
     },
     "q25": {
      "v": 0,
@@ -4472,19 +4514,22 @@ window.QUIZ_DATA = {
      "v": 0,
      "note": "Veut abroger la réforme de 2023 sans fixer d'âge légal ; réforme fondée sur la pénibilité, sans retour général à 60 ans.",
      "src": "https://www.publicsenat.fr/actualites/politique/reculer-ou-avancer-lage-legal-avec-ou-sans-capitalisation-ce-que-proposent-les-principaux-candidats-a-lelection-presidentielle-sur-les-retraites",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "« cesser la focalisation sur le seul âge légal qui produit l’injustice et fonder notre philosophie sur les inégalités de conditions et d’espérance de vie »"
     },
     "q2": {
      "v": 2,
      "note": "Promet un SMIC à 1 700 € net (le projet « Acte I » de Place publique mentionnait 1 600 € net en deux ans).",
      "src": "https://www.publicsenat.fr/actualites/economie/presidentielle-que-proposent-les-candidats-pour-augmenter-les-salaires",
-     "date": "2026-10"
+     "date": "2026-10",
+     "cite": "Raphaël Glucksmann promet lui aussi une revalorisation du SMIC à 1 700 euros net par mois"
     },
     "q3": {
      "v": 2,
      "note": "Propose une contribution exceptionnelle de 5 % sur les patrimoines de plus de 100 M€, pour une année, affectée à un fonds climat.",
      "src": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Pour l’abonder, le candidat propose une nouvelle contribution exceptionnelle pour l’investissement climatique (CEPIC) qui prélèvera 5 % des patrimoines supérieurs à 100 millions d’euros, pour une seule année."
     },
     "q4": {
      "v": -1,
@@ -4508,7 +4553,8 @@ window.QUIZ_DATA = {
      "v": 1,
      "note": "Acte I (volet Outre-mer) : « Plafonner les prix des biens de première nécessité et des produits essentiels ».",
      "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
-     "date": "2026-10"
+     "date": "2026-10",
+     "cite": "Plafonner les prix des biens de première nécessité et des produits essentiels, pour aller au-delà du bouclier qualité-prix"
     },
     "q8": {
      "v": 0,
@@ -4533,7 +4579,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Acte I : « Faciliter les démarches de régularisation des travailleurs sans papiers », droit au travail dès la demande d'asile.",
      "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
-     "date": "2026-10"
+     "date": "2026-10",
+     "cite": "Faciliter les démarches de régularisation des travailleurs sans papiers"
     },
     "q12": {
      "v": null,
@@ -4545,31 +4592,36 @@ window.QUIZ_DATA = {
      "v": 0,
      "note": "Acte I : convention citoyenne sur la politique des drogues, « notamment la question de la légalisation du cannabis », sans trancher.",
      "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
-     "date": "2026-10"
+     "date": "2026-10",
+     "cite": "Organiser une convention citoyenne sur la politique vis-à-vis des drogues, notamment la question de la légalisation du cannabis."
     },
     "q14": {
      "v": 2,
      "note": "Juge nécessaire de construire de nouveaux EPR (août 2026) ; le livret du 9 nov. 2026, coécrit avec Y. Jadot, ne cite que le parc existant.",
      "src": "https://lcp.fr/actualites/presidentielle-2027-s-il-gagne-raphael-glucksmann-engagera-les-100-jours-de-la",
-     "date": "2026-08"
+     "date": "2026-08",
+     "cite": "Raphaël Glucksmann estime qu'il faut développer de nouveaux EPR, contrairement à Yannick Jadot."
     },
     "q15": {
      "v": 2,
      "note": "Livret « Révolution écologique » : « au moins doubler, d'ici 2035 » les capacités installées de production d'énergie renouvelable.",
      "src": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Nous proposerons donc aux régions un contrat avec l’État pour produire l’énergie au plus près des territoires, en concertation avec leurs habitants, et au moins doubler, d’ici 2035, compte tenu du retard pris, les capacités installées de production d’énergie renouvelable."
     },
     "q16": {
      "v": 2,
      "note": "Acte I : extension de l'interdiction des vols intérieurs, interdiction du glyphosate, trajectoire de -90 % d'émissions en 2040.",
      "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
-     "date": "2026-10"
+     "date": "2026-10",
+     "cite": "Mettre fin aux privilèges actuels des transports polluants : suppression des exonérations de TVA et de taxe sur le kérosène, étendre l’interdiction des vols intérieurs avec alternative ferroviaire viable, taxation des plus gros pollueurs individuels (jets privés, yachts, SUV…)"
     },
     "q17": {
      "v": 2,
      "note": "Acte I : fonds européen de défense de 500 Md€ par emprunt commun, majorité qualifiée au Conseil, hausse massive du budget de l'UE.",
      "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
-     "date": "2026-10"
+     "date": "2026-10",
+     "cite": "Oeuvrer à la mise en place rapide d’un fonds européen de défense de 500 milliards d’euros via un emprunt commun."
     },
     "q18": {
      "v": null,
@@ -4581,7 +4633,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Acte I : « Augmenter drastiquement l'aide militaire à l'Ukraine » ; a voté pour la résolution du PE sur la défense européenne (mars 2025).",
      "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
-     "date": "2026-10"
+     "date": "2026-10",
+     "cite": "Augmenter drastiquement l’aide militaire à l’Ukraine qui est notre première ligne de défense"
     },
     "q20": {
      "v": 1,
@@ -4594,13 +4647,15 @@ window.QUIZ_DATA = {
      "v": 1,
      "note": "Acte I : droit d'initiative citoyenne permettant des référendums locaux et nationaux ; le terme RIC n'est pas employé.",
      "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
-     "date": "2026-10"
+     "date": "2026-10",
+     "cite": "Instaurer un droit d’initiative citoyenne, permettant de déclencher des séquences démocratiques avec des référendums à l’échelle locale et nationale"
     },
     "q22": {
      "v": 2,
      "note": "Acte I : « Instaurer immédiatement la proportionnelle, de préférence par circonscriptions régionales ».",
      "src": "https://drive.google.com/file/d/1Ols_EJxRAxOJeR-fLEKp7IzEk8-TSI1Q/view",
-     "date": "2026-10"
+     "date": "2026-10",
+     "cite": "Instaurer immédiatement la proportionnelle, de préférence par circonscriptions régionales avec un fléchage départemental des candidats."
     },
     "q23": {
      "v": null,
@@ -6055,13 +6110,15 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Abrogation de la réforme 2023 au 1er janvier 2028 ; âge d'ouverture de 60 à 62 ans selon l'âge de début de carrière, décote si trimestres manquants.",
      "src": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "La candidate du Rassemblement national promet un départ à 60 ou 62 ans, un durcissement des règles d’acquisition des droits et la création d’un pilier de capitalisation obligatoire."
     },
     "q2": {
      "v": -1,
      "note": "Juge la France « trop fragile pour imposer […] une augmentation du SMIC de 10 % » ; propose d'exonérer de charges des hausses de salaires.",
      "src": "https://www.lagazettefrance.fr/article/hausse-du-smic-c-est-pas-l-urss-retorque-melenchon-a-le-pen",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "La candidate du Rassemblement national (RN) avait estimé début novembre que la France était \"dans une situation trop fragile pour imposer (...) de manière autoritaire, une augmentation du SMIC de 10%\", comme le demande la CGT, ce qui reviendrait à \"entrer dans l'URSS\"."
     },
     "q3": {
      "v": 0,
@@ -6085,7 +6142,8 @@ window.QUIZ_DATA = {
      "v": 1,
      "note": "Veut baisser l'impôt sur les sociétés et les normes ; a jugé en août 2026 qu'on ne peut plus baisser le coût du travail.",
      "src": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/entre-defense-du-pouvoir-d-achat-et-seduction-des-entreprises-marine-le-pen-entretient-une-ligne-parfois-difficile-a-concilier_8065598.html",
-     "date": "2026-10"
+     "date": "2026-10",
+     "cite": "Devant eux, elle a affiché sa volonté de baisser l'impôt sur les sociétés et de réduire les normes et réglementations qui, selon elle, empoisonnent la vie des entreprises."
     },
     "q7": {
      "v": 0,
@@ -6103,7 +6161,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme RN 2024 : suppression de l'AME, remplacée par une aide d'urgence vitale.",
      "src": "https://www.institutmontaigne.org/legislatives-2024/rassemblement-national/suppression-de-laide-medicale-detat-ame-et-remplacement-par-laide-durgence-vitale",
-     "date": "2024-06"
+     "date": "2024-06",
+     "cite": "Le Rassemblement National propose de remplacer l’AME par une aide d’urgence vitale et évoque une économie de 1 Md€ par an."
     },
     "q10": {
      "v": 2,
@@ -6115,7 +6174,8 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Le RN s'oppose à toute régularisation des travailleurs sans papiers, qualifiée de « ligne rouge » (porte-parole du RN, 2023).",
      "src": "https://www.publicsenat.fr/actualites/politique/loi-immigration-le-depute-rn-thomas-menage-denonce-un-nouvel-appel-dair-malgre-le-durcissement-du-texte-au-senat",
-     "date": "2023-11"
+     "date": "2023-11",
+     "cite": "Mais ce durcissement n’est toujours pas suffisant aux yeux du parti d’extrême droite, qui s’oppose à toute mesure de régularisation des travailleurs étrangers."
     },
     "q12": {
      "v": 2,
@@ -6133,13 +6193,15 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme 2022 : construction de 20 réacteurs (EPR puis EPR2), prolongation du parc existant à 60 ans.",
      "src": "https://www.institutmontaigne.org/presidentielle-2022/marine-le-pen/construire-6-epr-rouvrir-fessenheim-et-demanteler-toutes-les-eoliennes",
-     "date": "2022-03"
+     "date": "2022-03",
+     "cite": "Elle promet aussi la construction de « cinq paires d’EPR pour une mise en service en 2031 et cinq paires d’EPR 2 pour 2036 »."
     },
     "q15": {
      "v": -2,
      "note": "Veut arrêter les subventions aux énergies intermittentes « comme le solaire ou l'éolien » ; programme 2022 : démontage des éoliennes.",
      "src": "https://www.moneyvox.fr/impot/actualites/110673/140-milliards-economies-ce-quil-faut-retenir-de-intervention-de-marine-le-pen-a-assemblee-nationale",
-     "date": "2026-10"
+     "date": "2026-10",
+     "cite": "La candidate du RN a également promis une « grande réforme structurelle » de « la politique écologique et énergétique », s'engageant comme à son habitude à « cesser les subventionnements à perte des énergies intermittentes », comme le solaire ou l'éolien."
     },
     "q16": {
      "v": -2,
@@ -6151,19 +6213,22 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Dénonce « l'accélération de la fédéralisation » de la défense ; veut réduire la contribution française au budget de l'UE.",
      "src": "https://lcp.fr/index%2ephp/actualites/vote-sur-la-defense-nationale-a-l-assemblee-ce-qu-il-faut-retenir-du-debat-en-6-points",
-     "date": "2025-12"
+     "date": "2025-12",
+     "cite": "Marine Le Pen a également dénoncé la \" dérive \" que constitue selon elle \" l'accélération de la fédéralisation de notre système de défense \"."
     },
     "q18": {
      "v": 2,
      "note": "« We have to withdraw from NATO's integrated command » : sortie du commandement intégré, maintien dans l'Alliance.",
      "src": "https://www.thestar.com.my/news/world/2026/05/23/le-pen-says-france-should-quit-nato-command-structure",
-     "date": "2026-05"
+     "date": "2026-05",
+     "cite": "We have to withdraw from NATO’s integrated command. We should remain in NATO, but leaving the command does not prevent interoperability with allied forces"
     },
     "q19": {
      "v": 1,
      "note": "Poursuivrait la fourniture d'équipements et la formation de soldats ukrainiens, mais mettrait fin à l'aide financière.",
      "src": "https://kyivindependent.com/france-can-provide-defense-aid-to-ukraine-but-should-scale-back-financial-support-le-pen-says/",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "We can continue to train their soldiers, their armies; we can continue to provide them with equipment so they can defend themselves,\" Le Pen told the French media."
     },
     "q20": {
      "v": 1,
@@ -6175,13 +6240,15 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme 2022 : RIC déclenché par 500 000 électeurs pour abroger ou proposer une loi.",
      "src": "https://www.publicsenat.fr/actualites/politique/marine-le-pen-detaille-sa-revolution-referendaire-202358",
-     "date": "2022-04"
+     "date": "2022-04",
+     "cite": "Mais surtout, la mesure phare de cette « révolution référendaire » consiste à abaisser à 500 000 électeurs la barre de déclenchement d’un référendum d’initiative citoyenne (RIC), qui permettrait d’abroger une loi ou d’en proposer une nouvelle."
     },
     "q22": {
      "v": 2,
      "note": "Favorable à la proportionnelle ; défend le scrutin de 1986 (proportionnelle intégrale par département) comme « moindre mal ».",
      "src": "https://www.publicsenat.fr/actualites/politique/legislatives-marine-le-pen-prete-a-defendre-le-retour-la-proportionnelle-integrale-de-1986-0",
-     "date": "2025-04"
+     "date": "2025-04",
+     "cite": "« La proportionnelle est un élément de réparation de la confiance des Français envers leurs représentants », a-t-elle estimé à la sortie de son entretien avec le Premier ministre."
     },
     "q23": {
      "v": -2,
@@ -6193,7 +6260,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Veut interdire le voile, d'abord dans universités, sorties scolaires, fédérations sportives et bâtiments publics, après référendum.",
      "src": "https://www.lagazettefrance.fr/article/interdiction-du-voile-le-pen-veut-le-faire-de-maniere-progressive",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "Marine Le Pen a indiqué mercredi vouloir \"interdire le voile\" islamique \"de manière progressive\" si elle remporte la présidentielle, en commençant par un décret ciblant \"les universités, les sorties scolaires, les fédérations sportives (et) les bâtiments publics\"."
     },
     "q25": {
      "v": -1,
@@ -6326,7 +6394,8 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Programme Nouvelle Énergie : âge légal de 65 ans « impératif national urgent » ; relever l'âge jugé « incontournable » (BFMTV, nov. 2026).",
      "src": "https://unenouvelleenergie.fr/questions/quel-age-de-depart-a-la-retraite-david-lisnard-defend-il/",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "le système actuel de répartition, on va montrer comment on arrive à le sauver avec une dernière réforme paramétrique, c'est-à-dire d'augmenter l'âge de la retraite, ce qui est incontournable"
     },
     "q2": {
      "v": null,
@@ -6338,25 +6407,29 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Tribune : la taxe Zucman relève de la « fiction comptable » ; cite l'ISF comme exemple de capital détruit et d'entrepreneurs exilés.",
      "src": "https://www.unenouvelleenergie.fr/taxe-zucman-ou-les-habits-neufs-du-vieux-collectivisme/",
-     "date": "2025-09"
+     "date": "2025-09",
+     "cite": "L’expérience de l’impôt sur la fortune (ISF) devrait nous servir: chaque euro prélevé s’accompagnait de pertes supérieures en capital détruit et en entrepreneurs exilés."
     },
     "q4": {
      "v": 2,
      "note": "80 Md€ d'économies la 1re année, 200 Md€/an en fin de mandat ; environ 400 000 à 450 000 postes publics en moins sur le mandat.",
      "src": "https://unenouvelleenergie.fr/questions/quel-candidat-veut-reduire-le-nombre-de-fonctionnaires/",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "« Nous réduirons la masse salariale en ne remplaçant plus l'ensemble des cinq cent mille départs annuels, à commencer par les fonctions administratives. »"
     },
     "q5": {
      "v": 2,
      "note": "Programme : permettre à tout accord d'entreprise de déroger à la durée légale du travail, à la hausse comme à la baisse.",
      "src": "https://unenouvelleenergie.fr/questions/quel-candidat-veut-assouplir-les-35-heures/",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Sa solution consiste à permettre à tout accord d’entreprise de déroger à la durée légale, à la hausse comme à la baisse, dans le respect du repos minimum de onze heures."
     },
     "q6": {
      "v": 2,
      "note": "Baisser « significativement » les cotisations patronales et salariales ; 40 Md€ de baisse des impôts de production (C3S, CVAE).",
      "src": "https://unenouvelleenergie.fr/questions/david-lisnard-veut-il-baisser-les-impots/",
-     "date": "2026-07"
+     "date": "2026-07",
+     "cite": "Vous rendez quarante milliards, c'est-à-dire vingt pour cent, aux entreprises en baisse des impôts de production. Notamment, vous commencez par supprimer les C3S."
     },
     "q7": {
      "v": null,
@@ -6368,13 +6441,15 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme : « diviser par huit la délivrance de titres de séjour », quotas de main-d'œuvre qualifiée, fin de l'automaticité du droit du sol.",
      "src": "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Diviser par huit la délivrance de titres de séjour"
     },
     "q9": {
      "v": 2,
      "note": "Programme : supprimer l'AME et la remplacer par une aide d'urgence.",
      "src": "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Supprimer l’Aide Médicale d’État (AME) et la remplacer par une aide d’urgence : 700 millions d’euros d’économies"
     },
     "q10": {
      "v": 1,
@@ -6393,7 +6468,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme : « rétablir les peines planchers pour les récidivistes ».",
      "src": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Il faut un basculement radical et supprimer les réductions de peine automatiques, mettre fin aux aménagements dès l’audience, rétablir les peines planchers pour les récidivistes"
     },
     "q13": {
      "v": null,
@@ -6405,7 +6481,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme : construction d'EPR de nouvelle génération et déploiement de mini-réacteurs.",
      "src": "https://unenouvelleenergie.fr/questions/quel-candidat-veut-construire-de-nouveaux-reacteurs-nucleaires/",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "recherche sur les technologies laser pour le traitement des déchets, prolongation de la durée de vie des réacteurs jusqu’à 60 ans, construction d’EPR de nouvelle génération et déploiement de mini-réacteurs."
     },
     "q15": {
      "v": -1,
@@ -6417,13 +6494,15 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Climat jugé « vital » mais rejette « la multiplication des interdits » ; retirer le principe de précaution de la Constitution.",
      "src": "https://unenouvelleenergie.fr/questions/que-pense-david-lisnard-du-rechauffement-climatique/",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "Il écrit : « Nous ne gagnerons pas le combat climatique par un prêchi-prêcha démagogique et la multiplication des interdits »."
     },
     "q17": {
      "v": -1,
      "note": "Discours de Bayeux : « la souveraineté européenne est un oxymore », primauté du droit national, dérogation asile-immigration ; pas de sortie de l'UE.",
      "src": "https://unenouvelleenergie.fr/questions/que-pense-david-lisnard-de-l-union-europeenne/",
-     "date": "2026-06"
+     "date": "2026-06",
+     "cite": "Il refuse en revanche l’idée de souveraineté européenne, qu’il qualifie d’« oxymore », et veut obtenir, comme le Danemark, que la France soit dispensée des règles communes d’asile et d’immigration."
     },
     "q18": {
      "v": null,
@@ -6435,19 +6514,22 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "« L'urgence pour l'Ukraine, c'est d'envoyer des armes » (Sud Radio, 2024) ; souligne en 2026 la dépendance au renseignement américain.",
      "src": "https://unenouvelleenergie.fr/questions/quelle-est-la-position-de-david-lisnard-sur-la-guerre-en-ukraine/",
-     "date": "2026-04"
+     "date": "2026-04",
+     "cite": "Il ajoute : « l'urgence pour l'Ukraine, c'est d'envoyer des armes. Déjà de les produire. »"
     },
     "q20": {
      "v": 2,
      "note": "« Il faut augmenter le budget de la défense », jugé « incontournable » (RMC, avril 2026) ; a évoqué 3,5 % du PIB (Le Diplomate).",
      "src": "https://unenouvelleenergie.fr/questions/quel-candidat-veut-renforcer-l-armee/",
-     "date": "2026-04"
+     "date": "2026-04",
+     "cite": "Sur Les Grandes Gueules (RMC), en avril 2026, David Lisnard déclare que le système d’État-providence « est fini » et ajoute : « il faut augmenter le budget de la défense en tout cas. Oui c’est incontournable »."
     },
     "q21": {
      "v": 2,
      "note": "Discours de Bayeux : référendum d'initiative populaire « vraiment institué et rendu praticable », seuil atteignable et vote garanti.",
      "src": "https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf",
-     "date": "2026-06"
+     "date": "2026-06",
+     "cite": "Le référendum d’initiative populaire sera vraiment institué et rendu praticable, avec un seuil de signatures atteignable et, au terme du délai, un vote garanti."
     },
     "q22": {
      "v": null,
@@ -6459,19 +6541,22 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Se dit contre un droit à l'aide active à mourir, dénonce un « basculement anthropologique » ; propose 4 000 lits de soins palliatifs.",
      "src": "https://video-streaming.orange.fr/actu-politique/david-lisnard-contre-un-droit-a-l-aide-active-a-mourir-CNT000002gYwMd.html",
-     "date": "2025-01"
+     "date": "2025-01",
+     "cite": "David Lisnard dénonce un « basculement anthropologique majeur » qu'impliquerait une loi sur l’euthanasie active."
     },
     "q24": {
      "v": 2,
      "note": "Programme : « interdiction du voile à l'université » ; propose aussi d'interdire les signes ostentatoires aux parents accompagnateurs.",
      "src": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Face à l’islamisme : désignation claire de l’ennemi idéologique, interdiction des Frères musulmans, contrôle des écoles hors contrat, expulsion des prêcheurs radicaux, interdiction du voile à l’université, campagne républicaine de contre-discours."
     },
     "q25": {
      "v": -2,
      "note": "Programme santé : régulation « ni par la contrainte, ni par les injonctions administratives » ; meilleur remboursement en zones sous-dotées.",
      "src": "https://www.unenouvelleenergie.fr/notre-programme/sante/",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Nous affirmons un principe simple : les Français ont droit à une prise en charge médicale, où qu’ils vivent. Mais cela ne passe ni par la contrainte, ni par les injonctions administratives."
     },
     "q26": {
      "v": 2,
@@ -7117,19 +7202,22 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme 2027 : abroger la réforme des 64 ans puis abaisser l'âge jusqu'à restaurer la retraite à 60 ans à taux plein (40 annuités).",
      "src": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Abroger la réforme Macron passant l’âge de départ à la retraite à 64 ans, puis abaisser l’âge de départ jusqu’à restaurer le droit à la retraite à 60 ans à taux plein pour 40 annuités de cotisations"
     },
     "q2": {
      "v": 2,
      "note": "Programme 2027 : porter immédiatement le SMIC à 1 700 euros net mensuels.",
      "src": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Augmenter immédiatement le SMIC à 1 700 euros net mensuel et les minima sociaux"
     },
     "q3": {
      "v": 2,
      "note": "Programme 2027 : rétablir et renforcer l'ISF avec un volet climatique ; garantie d'impôt de 2 % sur les centimillionnaires (« taxe Zucman »).",
      "src": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Rétablir et renforcer l’impôt de solidarité sur la fortune (ISF) incluant un volet climatique visant à taxer les gros pollueurs"
     },
     "q4": {
      "v": -2,
@@ -7141,7 +7229,8 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Programme 2027 : rétablir immédiatement la durée légale à 35 heures et passer aux 32 heures dans les métiers pénibles ou de nuit.",
      "src": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Rétablir immédiatement la durée légale hebdomadaire du temps de travail à 35 heures (en majorant les heures supplémentaires, cotisations incluses, à 25 % pour les quatre premières et 50 % au-delà), passer aux 32 heures dans les métiers pénibles ou de nuit"
     },
     "q6": {
      "v": -1,
@@ -7153,7 +7242,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme 2027 : bloquer et encadrer les prix des produits de première nécessité (alimentation, énergie, carburant).",
      "src": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Bloquer et encadrer les prix des produits de première nécessité (alimentation, énergie, carburant)"
     },
     "q8": {
      "v": -2,
@@ -7165,7 +7255,8 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Programme 2027 : garantir l'accès à l'AME, l'intégrer au régime général et abroger les restrictions d'accès instaurées en 2026.",
      "src": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Garantir l’accès à l’aide médicale d’État (AME) et assurer un accès effectif au soutien psychosocial pour les demandeurs d’asile"
     },
     "q10": {
      "v": null,
@@ -7177,31 +7268,36 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme 2027 : régulariser les travailleurs, étudiants et parents d'enfants scolarisés sans papiers.",
      "src": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Régulariser les travailleurs, étudiants, parents d’enfants scolarisés sans papiers"
     },
     "q12": {
      "v": -2,
      "note": "Le groupe LFI se dit « fermement opposé au principe des peines planchers » (amendement à la PPL n° 1586, juin 2025). Position du groupe parlementaire.",
-     "src": "https://www.assemblee-nationale.fr/dyn/17/amendements/1586/AN/26.pdf",
-     "date": "2025-06"
+     "src": "https://www.assemblee-nationale.fr/dyn/17/amendements/1586/AN/26",
+     "date": "2025-06",
+     "cite": "La France insoumise est fermement opposée au principe des peines planchers, qui n'a pas de sens pour empêcher les comportements délictueux, la récidive, et est au contraire criminogène."
     },
     "q13": {
      "v": 2,
      "note": "Programme 2027 : légaliser et encadrer par un monopole d'État la consommation, la production et la vente de cannabis.",
      "src": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Légaliser et encadrer par un monopole d’État la consommation, la production et la vente de cannabis à des fins médicales et récréatives"
     },
     "q14": {
      "v": -2,
      "note": "Programme 2027 : fermeture progressive des centrales, pas de prolongation au-delà de 60 ans, arrêt du programme EPR2.",
      "src": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Planifier la fermeture progressive des centrales nucléaires existantes en ne prolongeant pas au-delà de 60 ans leur durée de vie et arrêter le programme de nouveau nucléaire (EPR2)"
     },
     "q15": {
      "v": 2,
      "note": "Programme 2027 : planifier le passage à 100 % d'énergies renouvelables au plus tard en 2060 (2050 dans le programme 2022).",
      "src": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Atteindre le 100 % d’énergies renouvelables au plus tard en 2060, en commençant par organiser la sortie des énergies fossiles avant 2050 par la montée en puissance des énergies renouvelables"
     },
     "q16": {
      "v": 2,
@@ -7219,7 +7315,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme 2027 : se retirer immédiatement du commandement intégré de l'OTAN puis, par étapes, de l'organisation.",
      "src": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Se retirer immédiatement du commandement intégré de l’OTAN puis, par étapes, de l’organisation elle-même"
     },
     "q19": {
      "v": -1,
@@ -7237,19 +7334,22 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme 2027 : instaurer le RIC (proposer ou abroger une loi, modifier la Constitution, révoquer un élu).",
      "src": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Instaurer le référendum d’initiative citoyenne (RIC), par lequel les citoyens qui réunissent suffisamment de signatures peuvent révoquer des élus, proposer ou abroger une loi et modifier la Constitution"
     },
     "q22": {
      "v": 2,
      "note": "Programme 2027 : élire l'Assemblée nationale au scrutin proportionnel.",
      "src": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Élire l’Assemblée nationale au scrutin proportionnel"
     },
     "q23": {
      "v": 2,
      "note": "Programme 2027 : inscrire dans la Constitution le droit de mourir dans la dignité, « y compris avec assistance ».",
      "src": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Ajouter dans la Constitution le droit de mourir dans la dignité (y compris avec assistance) et l’accès garanti à des soins palliatifs"
     },
     "q24": {
      "v": -2,
@@ -8174,7 +8274,8 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Programme 2027 : départ à 65 ans et 45 ans de cotisation, départs précoces maintenus, part de capitalisation collective.",
      "src": "https://www.edouardphilippe.fr/programme/retraites",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Porter progressivement l’âge de départ à 65 ans et la durée de cotisation à 45 ans, en moins de dix ans."
     },
     "q2": {
      "v": null,
@@ -8192,19 +8293,22 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Près de 150 Md€ d'économies, déficit sous 2,5 % du PIB, 250 000 postes de fonctionnaires en moins sur le quinquennat (non-remplacement).",
      "src": "https://www.edouardphilippe.fr/programme/comptes-publics",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Réduire de 250 000 le nombre de postes de fonctionnaires sur le quinquennat, en ne remplaçant pas un fonctionnaire sur trois partant à la retraite dans les fonctions de bureau, grâce aux gains de productivité de l’IA."
     },
     "q5": {
      "v": 2,
      "note": "Veut que les 35 heures ne soient plus obligatoires : temps de travail fixé par accord d'entreprise, heures au-delà de 35 h exonérées.",
      "src": "https://www.edouardphilippe.fr/programme/travail",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Oui, il veut qu’elles ne soient plus obligatoires. Édouard Philippe veut permettre aux entreprises de fixer librement leur temps de travail, par accord d’entreprise, de la manière la plus adaptée à leur activité, pour sortir des 35 heures."
     },
     "q6": {
      "v": 2,
      "note": "Baisse de 50 Md€ des impôts de production, compensée par une baisse équivalente des aides publiques aux entreprises.",
      "src": "https://www.edouardphilippe.fr/programme/entreprises",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Oui. Édouard Philippe propose de baisser de 50 milliards d’euros les impôts de production, en supprimant autant d’aides publiques improductives."
     },
     "q7": {
      "v": null,
@@ -8216,7 +8320,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Propose de diviser par deux l'immigration légale, des quotas pour l'immigration de travail et un moratoire sur le regroupement familial.",
      "src": "https://www.edouardphilippe.fr/programme/immigration",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Diviser l’immigration légale par deux, pour la ramener au niveau d’il y a 15 ans."
     },
     "q9": {
      "v": null,
@@ -8240,7 +8345,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Propose le rétablissement des peines planchers, notamment pour les violences contre policiers, gendarmes, pompiers, enseignants.",
      "src": "https://www.edouardphilippe.fr/programme/justice",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Oui. Édouard Philippe veut des peines minimales et certaines pour les infractions les plus graves, en particulier les atteintes aux personnes dépositaires de l’autorité publique, comme les pompiers, les policiers et les gendarmes, et les professeurs."
     },
     "q13": {
      "v": -1,
@@ -8252,25 +8358,29 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Relance du nucléaire : 8 EPR supplémentaires en plus des 6 déjà prévus, soit 14 nouveaux réacteurs.",
      "src": "https://www.edouardphilippe.fr/programme/energie",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Édouard Philippe propose de lancer 8 EPR supplémentaires, en plus des 6 déjà prévus, soit 14 nouveaux réacteurs."
     },
     "q15": {
      "v": 0,
      "note": "Propose de développer les renouvelables « là où elles sont efficaces », aux côtés du nucléaire ; éolien et solaire non détaillés.",
      "src": "https://www.edouardphilippe.fr/programme/energie",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Relancer le nucléaire et développer les renouvelables là où elles sont efficaces."
     },
     "q16": {
      "v": -1,
      "note": "Se dit opposé à l'« écologie punitive », privilégie l'investissement aux contraintes ; zéro surtransposition des normes agricoles.",
      "src": "https://www.edouardphilippe.fr/programme/energie",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Il préfère investir dans le nucléaire, l’électrification, la rénovation et le fret plutôt que multiplier les contraintes. C’est l’innovation et non la norme qui sauvera la France des conséquences du réchauffement climatique."
     },
     "q17": {
      "v": 1,
      "note": "Propose un volet défense d'environ 100 Md€ dans le budget de l'UE 2028-2034, l'Union des marchés de capitaux ; rejette le fédéralisme.",
      "src": "https://legrandcontinent.eu/fr/2026/06/18/philippe-moment-gaullien/",
-     "date": "2026-06"
+     "date": "2026-06",
+     "cite": "Les négociations en cours sur le prochain cadre financier pluriannuel européen (2028-2034), constituent un moment décisif pour inciter l’Union à investir massivement dans la défense. La France plaidera pour un volet défense enfin ambitieux, de l’ordre de 100 milliards d’euros."
     },
     "q18": {
      "v": null,
@@ -8282,7 +8392,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "« Soutien inébranlable à l'Ukraine » : soutien financier et opérationnel, Ukraine ayant « vocation à intégrer l'OTAN ».",
      "src": "https://www.edouardphilippe.fr/programme/defense",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "La France prendra toute sa part dans le soutien financier et opérationnel à l’Ukraine, dont la résistance est un intérêt de sécurité majeur pour notre pays."
     },
     "q20": {
      "v": 1,
@@ -8294,7 +8405,8 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "En 2019, Premier ministre, s'est dit opposé au RIC tout en proposant d'assouplir le référendum d'initiative partagée.",
      "src": "https://www.publicsenat.fr/actualites/politique/grand-debat-pour-philippe-un-referendum-ne-peut-pas-etre-le-seul-point-de-sortie",
-     "date": "2019-04"
+     "date": "2019-04",
+     "cite": "Le Premier ministre s'est par ailleurs dit favorable à l'idée de faciliter le recours au référendum d'initiative partagée (RIP), en abaissant les seuils actuellement prévus dans la Constitution, tout en redisant son opposition au référendum d'initiative citoyenne (RIC)"
     },
     "q22": {
      "v": -2,
@@ -8312,13 +8424,15 @@ window.QUIZ_DATA = {
      "v": -1,
      "note": "Juge la proposition RN d'interdire le voile dans l'espace public « inconstitutionnelle » : « ça ne veut pas dire que je veux l'interdire ».",
      "src": "https://www.franceinfo.fr/societe/religion/sanctionner-le-port-du-voile-edouard-philippe-juge-la-proposition-du-rn-inconstitutionnelle-et-scandaleuse_8173319.html",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "Je peux ne pas être à l'aise avec le port du voile, mais ça ne veut pas dire que je veux l'interdire"
     },
     "q25": {
      "v": 1,
      "note": "Obligation pour tous les médecins d'1 semaine/an en zone sous-dotée ; installation en zone dense conditionnée si la négociation échoue.",
      "src": "https://www.edouardphilippe.fr/programme/sante",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "D’ici là, une obligation de solidarité : chaque médecin consacrera au moins une semaine par an à des consultations ou à des gardes dans les zones qui manquent de soignants, près de son lieu d’exercice."
     },
     "q26": {
      "v": null,
@@ -9253,37 +9367,43 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Propose un âge minimal de départ à 63 ans avec décote et un taux plein garanti à 65 ans (programme 2027).",
      "src": "https://lcp.fr/actualites/retraites-bruno-retailleau-veut-un-age-minimal-de-depart-a-63-ans-et-un-taux-plein-a-65",
-     "date": "2026-09"
+     "date": "2026-09",
+     "cite": "Il souhaite instaurer un âge de départ minimal à 63 ans, un départ à taux plein à 65 ans, et l'introduction d'une part de capitalisation \"pour les jeunes\"."
     },
     "q2": {
      "v": -2,
      "note": "Met en garde contre une hausse du Smic qui pourrait mettre en « faillite » les entreprises ; propose de « massivement baisser les charges » (AFP).",
      "src": "https://www.dhnet.be/dernieres-depeches/2026/11/09/sans-latitude-lecornu-tente-de-repondre-a-la-colere-sociale-KWCY3XBQXBFR3JX7E55UFVXLVQ/",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Le candidat Les Républicains Bruno Retailleau a, lui, mis en garde contre une hausse du Smic qui pourrait mettre en \"faillite\" les entreprises, pour lesquelles il propose de \"massivement baisser les charges\"."
     },
     "q3": {
      "v": -2,
      "note": "S'est prononcé contre la taxe Zucman. Son plan budgétaire 2027 ne prévoit pas de rétablir l'ISF.",
      "src": "https://www.publicsenat.fr/actualites/economie/50-nuances-de-taxe-zucman-quelles-autres-options-sont-sur-la-table-pour-taxer-les-ultra-riches",
-     "date": "2025-09"
+     "date": "2025-09",
+     "cite": "Gérard Larcher et Bruno Retailleau se sont tous les deux prononcés contre la taxe Zucman"
     },
     "q4": {
      "v": 2,
      "note": "Plan de 197 Md€ d'économies sur cinq ans, dont le non-remplacement de 400 000 agents partant à la retraite.",
      "src": "https://www.publicsenat.fr/actualites/economie/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu",
-     "date": "2026-10"
+     "date": "2026-10",
+     "cite": "Le candidat s’engage sur le non-remplacement à la retraite de 400 000 agents publics (sur les 5,9 millions que compte le pays), pour une économie de 25 milliards d’euros."
     },
     "q5": {
      "v": 2,
      "note": "Veut sortir des 35 heures par annualisation (seuil de 1 623 h/an) et exonérer de cotisations les heures au-delà.",
      "src": "https://www.publicsenat.fr/actualites/politique/la-fete-est-finie-bruno-retailleau-veut-supprimer-les-35-heures-inciter-a-la-reprise-dactivite-et-plafonner-les-aides-sociales-pour-relancer-lemploi",
-     "date": "2026-01"
+     "date": "2026-01",
+     "cite": "Sans surprise, Bruno Retailleau reprend l’un des vieux tubes de la droite : « Sortir des 35 heures ». Il propose d’annualiser le temps de travail, en passant de 1607 heures (les 35 heures hebdomadaires) à 1623 heures"
     },
     "q6": {
      "v": 2,
      "note": "Prévoit environ 30 Md€ d'allègements pour les entreprises, notamment par la suppression d'impôts de production.",
      "src": "https://www.publicsenat.fr/actualites/economie/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu",
-     "date": "2026-10"
+     "date": "2026-10",
+     "cite": "Les ménages bénéficieraient par exemple de l’exonération de cotisations sociales sur les heures supplémentaires, et les entreprises de la suppression d’impôts de production."
     },
     "q7": {
      "v": null,
@@ -9295,13 +9415,15 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Veut « réduire drastiquement l'immigration » par référendum ; programme : quotas fixés par la loi, immigration familiale « exceptionnelle ».",
      "src": "https://www.publicsenat.fr/actualites/politique/referendum-sur-limmigration-primaute-du-droit-national-le-projet-de-bruno-retailleau-est-il-faisable",
-     "date": "2026-02"
+     "date": "2026-02",
+     "cite": "Des consultations des Français pour « réduire drastiquement l’immigration, engager une véritable révolution de notre justice pénale, et redonner la primauté à notre droit national »."
     },
     "q9": {
      "v": 2,
      "note": "Programme 2027 : « supprimer l'AME ». En 2024, comme ministre, il proposait de la transformer en aide médicale d'urgence.",
      "src": "https://www.avecretailleau.fr/projet/mesure/reduire-les-aides-sociales-accessibles-aux-etrangers",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Mesures sur la condition de résidence, la carte Vitale biométrique fusionnée au titre de séjour, les certificats d'existence vérifiés biométriquement, la suppression de l'AME"
     },
     "q10": {
      "v": 1,
@@ -9313,7 +9435,8 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Programme : supprimer l'admission exceptionnelle au séjour et le mécanisme des métiers en tension ; interdire les régularisations automatiques.",
      "src": "https://www.avecretailleau.fr/projet/mesure/interdire-les-regularisations-automatiques",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Supprimer l'admission exceptionnelle au séjour et le mécanisme des métiers en tension, et faire de la régularisation une décision du seul ministre de l'Intérieur, qui devra la signer et en répondre"
     },
     "q12": {
      "v": 2,
@@ -9325,19 +9448,22 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Opposé à la légalisation du cannabis : « Cette voie-là, c'est la voie de l'échec » (position de ministre 2025).",
      "src": "https://www.publicsenat.fr/actualites/societe/consommateurs-de-drogue-bruno-retailleau-assume-une-campagne-de-culpabilisation",
-     "date": "2025-02"
+     "date": "2025-02",
+     "cite": "Alors que plusieurs élus à gauche plaident pour une légalisation du cannabis, une proposition de loi en ce sens du sénateur socialiste, Gilbert-Luc Devinaz a même été déposée l’année dernière, le ministre estime « qu’elle ne réglerait rien »."
     },
     "q14": {
      "v": 2,
      "note": "Programme : construire les EPR2, prolonger les centrales jusqu'à 80 ans, préparer les réacteurs de 4e génération.",
      "src": "https://www.avecretailleau.fr/projet/theme/electricite",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Parallèlement, nous continuerons à investir dans les nouveaux réacteurs EPR2, qui produisent de l'électricité à un coût inférieur aux énergies renouvelables subventionnées"
     },
     "q15": {
      "v": -2,
      "note": "Programme : cesser de subventionner les éoliennes, supprimer les avantages pour le nouveau photovoltaïque, abroger le volet électricité de la PPE 3.",
      "src": "https://www.avecretailleau.fr/projet/theme/electricite",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Nous abrogerons immédiatement le volet électricité de la PPE 3 et déclarerons infructueux les appels d'offres non encore attribués. Nous supprimerons les avantages fiscaux et tarifaires pour toute nouvelle installation photovoltaïque."
     },
     "q16": {
      "v": -2,
@@ -9361,13 +9487,15 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "« Notre vote est un vote de soutien à l'Ukraine » (accord de sécurité, Sénat 2024) ; appelle à fournir des munitions.",
      "src": "https://www.publicsenat.fr/actualites/international/direct-guerre-en-ukraine-suivez-le-debat-et-le-vote-au-senat-sur-laccord-de-securite",
-     "date": "2024-03"
+     "date": "2024-03",
+     "cite": "« Plutôt que de lointaines et incertaines promesses, plutôt que des déclarations guerrières, je pense qu’il faut donner dès aujourd’hui à l’Ukraine les moyens de se défendre"
     },
     "q20": {
      "v": 2,
      "note": "Au Sénat : « nous devons respecter le chiffre cible » de 3,5 % de la richesse produite consacrée à la défense.",
      "src": "https://www.senat.fr/seances/s202606/s20260602/s20260602021.html",
-     "date": "2026-06"
+     "date": "2026-06",
+     "cite": "La cohérence, nous la devons également à nos partenaires de l’Otan : nous devons respecter le chiffre cible selon lequel il nous faut consacrer 3,5 % de la richesse produite à la défense."
     },
     "q21": {
      "v": 0,
@@ -9385,13 +9513,15 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "« Notre société a besoin de soins palliatifs, pas d'une légalisation de l'euthanasie » ; s'oppose au texte sur l'aide à mourir.",
      "src": "https://www.franceinfo.fr/societe/euthanasie/aide-a-mourir-bruno-retailleau-s-oppose-au-texte-line-renaud-et-gabriel-attal-le-defendent_7240641.html",
-     "date": "2025-05"
+     "date": "2025-05",
+     "cite": "\"Je me battrai, parce que notre société a besoin de soins palliatifs, pas d'une légalisation de l'euthanasie.\" Bruno Retailleau a dénoncé, samedi 10 mai, le texte sur l'aide à mourir"
     },
     "q24": {
      "v": 2,
      "note": "Propose d'interdire le port de signes religieux lors des sorties scolaires, en étendant la loi de 2004 (position de ministre 2025).",
      "src": "https://www.publicsenat.fr/actualites/politique/interdire-le-port-du-voile-aux-accompagnatrices-scolaires-bruno-retailleau-reprend-les-propositions-de-la-droite-senatoriale",
-     "date": "2025-01"
+     "date": "2025-01",
+     "cite": "Bruno Retailleau propose d’élargir l’application de la loi de 2004 en interdisant le port du voile aux accompagnatrices scolaires."
     },
     "q25": {
      "v": 1,
@@ -10049,13 +10179,15 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Propose d'abroger la réforme de 2023 et de rétablir la retraite à 60 ans à taux plein.",
      "src": "https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Fabien Roussel demande l'abrogation totale de la réforme de 2023, qui a reporté l'âge légal à 64 ans, et le retour de la retraite à 60 ans à taux plein."
     },
     "q2": {
      "v": 2,
      "note": "Propose un SMIC à 2 200 € brut par mois (contre 1 867 € au 1er juin 2026) et l'indexation des salaires sur l'inflation.",
      "src": "https://www.fabienroussel2027.fr/pages/7HZjytpL7f7QxpXnHWl7xL/smic-a-2-200-eur-brut-par-mois",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Porter le SMIC à 2 200€ brut, contre 1 867€ depuis le 1 er juin 2026, représenterait une hausse d'environ 333€ par mois."
     },
     "q3": {
      "v": 2,
@@ -10073,13 +10205,15 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Programme PCF 2022 : passage à la semaine de 32 heures sans baisse de salaire. Pas de mention trouvée sur le site 2027.",
      "src": "https://www.pcf.fr/objectif_1",
-     "date": "2022"
+     "date": "2022",
+     "cite": "La semaine de travail passera à 32 heures, sans diminution de salaires"
     },
     "q6": {
      "v": -2,
      "note": "Propose de supprimer les exonérations de cotisations sociales et de taxer les revenus financiers des entreprises comme les salaires.",
      "src": "https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Pour la financer, il compte sur plus d'emplois et de meilleurs salaires pour toutes et tous, donc plus de cotisations, sur une contribution des revenus financiers des entreprises égale à celle des salaires et sur la fin des exonérations de cotisations"
     },
     "q7": {
      "v": 2,
@@ -10109,7 +10243,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme PCF 2022 : « Les travailleuses et travailleurs sans papiers en activité seront régularisés ». Rien de plus récent trouvé.",
      "src": "https://www.pcf.fr/objectif_6",
-     "date": "2022"
+     "date": "2022",
+     "cite": "Les travailleuses et travailleurs sans papiers en activité seront régularisés, car l’égalité de statut est une arme contre le travail clandestin et la mise en concurrence des salarié·e·s"
     },
     "q12": {
      "v": null,
@@ -10128,13 +10263,15 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Propose la construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050.",
      "src": "https://www.fabienroussel2027.fr/pages/3TcFZTwh09md7Y2CNQEMj2/doublement-de-la-production-d-electricite-decarbonee-d-ici-2050",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Le nucléaire public en serait un pilier, avec la construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050."
     },
     "q15": {
      "v": 1,
      "note": "Renouvelables et nucléaire présentés comme les deux piliers pour doubler l'électricité décarbonée d'ici 2050 ; pas d'objectif chiffré.",
      "src": "https://www.fabienroussel2027.fr/pages/3TcFZTwh09md7Y2CNQEMj2/doublement-de-la-production-d-electricite-decarbonee-d-ici-2050",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Fabien Roussel propose de doubler la production d'électricité stable et décarbonée d'ici 2050, en s'appuyant autant sur les énergies renouvelables que sur le nucléaire."
     },
     "q16": {
      "v": null,
@@ -10152,7 +10289,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Propose la sortie de la France de l'OTAN et une sécurité européenne indépendante.",
      "src": "https://www.fabienroussel2027.fr/pages/2nTpOs6CpWv9pXJo8U5Wg4/sortie-de-l-otan-et-arret-de-l-alignement-sur-les-etats-unis",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Il propose donc que la France sorte de l'OTAN, dont elle avait de nouveau rejoint le commandement militaire en 2009."
     },
     "q19": {
      "v": -1,
@@ -10164,19 +10302,22 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Propose le gel des budgets militaires et critique l'objectif OTAN de 5 % du PIB.",
      "src": "https://www.fabienroussel2027.fr/pages/1Ni5oujyvBwkMrkTRjSRVv/gel-des-budgets-militaires",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Alors que la loi qui fixe le budget des armées pour plusieurs années prévoit une forte hausse des dépenses de défense et que l'OTAN a fixé à ses membres un objectif de 5% du PIB, Fabien Roussel propose de geler les budgets militaires."
     },
     "q21": {
      "v": 2,
      "note": "Programme PCF 2022 : référendum déclenché par un million de citoyens, y compris sur la Constitution. Favorable au RIC dès 2019.",
      "src": "https://www.pcf.fr/moyen_2",
-     "date": "2022"
+     "date": "2022",
+     "cite": "Le référendum ne pourra plus être utilisé par l’exécutif à des fins plébiscitaires, mais son déclenchement reviendra à un million de citoyen·ne·s, réparti·e·s sur l’ensemble du territoire"
     },
     "q22": {
      "v": 2,
      "note": "Programme PCF 2022 : instaurer « la proportionnelle intégrale ». Rien de plus récent trouvé.",
      "src": "https://www.pcf.fr/moyen_2",
-     "date": "2022"
+     "date": "2022",
+     "cite": "Pour cela, la proportionnelle intégrale permettra la juste représentation des courants politiques, en fonction de leur influence électorale."
     },
     "q23": {
      "v": 1,
@@ -10319,31 +10460,36 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Projet d'accord LFI-Écologistes : abrogation de la réforme Borne, objectif retraite à 60 ans et 40 annuités. Programme de juillet 2026 : retour à 62 ans.",
      "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Nous avons l’ambition de revenir à la retraite à 60 ans avec 40 annuités, en commençant par l’abrogation de la réforme Borne."
     },
     "q2": {
      "v": 2,
      "note": "Projet d'accord LFI-Écologistes : SMIC porté à 1 700 € net, avec accompagnement des TPE/PME.",
      "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Nous augmenterons le SMIC à 1700 euros net en accompagnant particulièrement les TPE/PME."
     },
     "q3": {
      "v": 2,
      "note": "Projet d'accord : retour de l'ISF transformé en ISF climatique et impôt plancher sur les grandes fortunes. Programme 2026 : taxe Zucman de 2 %.",
      "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Cela passera aussi par le retour et le renforcement de l’ISF transformé en ISF climatique, l’abolition de la flat tax, l’assurance que les très gros patrimoines contribuent au moins autant que les autres grâce à un impôt plancher sur les grandes fortunes"
     },
     "q4": {
      "v": -2,
      "note": "Propose de créer 250 000 à 300 000 postes de fonctionnaires sur le quinquennat, dont environ 80 000 à l'hôpital (franceinfo).",
      "src": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "La candidate écologiste à la présidentielle souhaite aussi la création de 250 000 à 300 000 postes de fonctionnaires sur le quinquennat."
     },
     "q5": {
      "v": -2,
      "note": "Programme : « nouvelle étape pour la diminution du temps de travail », 32 heures sans perte de salaire dans les métiers pénibles ou de nuit.",
-     "src": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
-     "date": "2026-07"
+     "src": "https://www.linfodurable.fr/presidentielle-tondelier-presente-ses-mesures-pour-travailler-mieux-59648",
+     "date": "2026-07",
+     "cite": "Elle souhaite aussi réduire la durée légale du travail à 32 heures sans perte de salaire dans les métiers pénibles et de nuit, et \"expérimenter la semaine de 4 jours en 32 heures pendant 3 ans dans 200 entreprises volontaires\"."
     },
     "q6": {
      "v": -1,
@@ -10355,7 +10501,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Projet d'accord LFI-Écologistes : blocage des prix de l'énergie, du carburant et d'un panier de produits de première nécessité.",
      "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Nous bloquerons les prix de l’énergie, du carburant et d’un panier de produits de première nécessité."
     },
     "q8": {
      "v": -2,
@@ -10367,7 +10514,8 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Projet d'accord et programme : garantir l'accès à l'Aide médicale de l'État (programme : AME et PUMA, suppression des délais de carence).",
      "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Nous garantirons les droits fondamentaux des personnes exilées par la scolarisation de tous les enfants, l’accès à l’Aide Médicale de l’État"
     },
     "q10": {
      "v": null,
@@ -10379,7 +10527,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Projet d'accord et programme : régularisation des travailleurs, étudiants et parents d'enfants scolarisés sans papiers.",
      "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "nous régulariserons les travailleur·ses, les étudiant·es et les parents d’enfants scolarisés sans-papiers."
     },
     "q12": {
      "v": null,
@@ -10391,19 +10540,22 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Projet d'accord LFI-Écologistes : légaliser et encadrer la consommation, la production et la vente de cannabis.",
      "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Nous légaliserons et encadrerons la consommation, la production et la vente de cannabis"
     },
     "q14": {
      "v": -2,
      "note": "Projet d'accord : sortie planifiée du nucléaire, fin des programmes EPR-2 et des petits réacteurs modulaires (SMR).",
      "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Nous planifierons la sortie du nucléaire, avec l’arrêt progressif du parc constitué de centrales vieillissantes, et la fin des nouveaux programmes EPR-2 et des petits réacteurs modulaires (SMR)."
     },
     "q15": {
      "v": 2,
      "note": "Projet d'accord : 100 % renouvelables en 2060 via le soutien à l'éolien, au solaire et aux énergies marines.",
      "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "La bifurcation écologique nécessite de grands changements, dont l’un des principaux est le passage planifié au 100 % renouvelables en 2060, par le soutien aux filières de l’éolien, du solaire et des énergies marines."
     },
     "q16": {
      "v": 1,
@@ -10414,8 +10566,9 @@ window.QUIZ_DATA = {
     "q17": {
      "v": 2,
      "note": "Programme : « saut fédéral européen », partage de davantage de compétences avec l'UE, fin du veto national dans plusieurs domaines.",
-     "src": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
-     "date": "2026-07"
+     "src": "https://www.lagazettefrance.fr/article/2027-les-ecologistes-veulent-instaurer-la-premiere-republique-ecologique-et-citoyenne",
+     "date": "2026-07",
+     "cite": "Le parti poursuit dans sa tradition fédéraliste européenne. Il souhaite par exemple créer un haut conseil militaire intégré, rattaché au Conseil européen."
     },
     "q18": {
      "v": 1,
@@ -10427,37 +10580,43 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Projet d'accord : soutien à l'Ukraine par une aide financière et la livraison d'armes, tant que la guerre d'agression dure.",
      "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Tant que cette guerre d’agression ne s’arrêtera pas, la France continuera de soutenir l’Ukraine. Ce soutien se matérialisera par une aide financière, et la livraison des armes et du matériel civil nécessaires à sa défense"
     },
     "q20": {
      "v": 1,
      "note": "Dit partager l'objectif de hausse du budget de défense, sans cible (03/2025). Accord LFI (11/2026) : pas de « course vers l'économie d'armement ».",
      "src": "https://www.publicsenat.fr/actualites/politique/augmentation-du-budget-de-la-defense-quand-on-a-des-defis-pareils-cest-la-solidarite-nationale-qui-doit-jouer-affirme-marine-tondelier",
-     "date": "2025-03"
+     "date": "2025-03",
+     "cite": "la cheffe de file des écologistes affirme partager l’objectif du gouvernement d’augmenter le budget de la défense."
     },
     "q21": {
      "v": 2,
      "note": "Projet d'accord LFI-Écologistes : instauration du référendum d'initiative citoyenne, y compris révocatoire.",
      "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Nous commencerons par l’instauration du référendum d’initiative citoyenne"
     },
     "q22": {
      "v": 2,
      "note": "Projet d'accord LFI-Écologistes : proportionnelle aux élections législatives, dans le cadre d'une 6e République.",
      "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "la proportionnelle aux élections législatives, la fin des votes bloqués du Parlement, et le renforcement de son contrôle sur tous les aspects de la politique de l’exécutif."
     },
     "q23": {
      "v": 2,
      "note": "Salue l'adoption du droit à l'aide à mourir à l'Assemblée : « c'est enfin une bonne nouvelle » (franceinfo).",
      "src": "https://www.franceinfo.fr/replay-radio/19h20-politique/droit-a-l-aide-a-mourir-je-suis-tres-emue-c-est-enfin-une-bonne-nouvelle-reagit-marine-tondelier_7259172.html",
-     "date": "2025-05"
+     "date": "2025-05",
+     "cite": "Droit à l'aide à mourir : \"Je suis très émue, c'est enfin une bonne nouvelle\", réagit Marine Tondelier"
     },
     "q24": {
      "v": -2,
      "note": "Programme : la neutralité s'impose au service public et à ses agents, « pas à ses usagers » ; respecter les vêtements religieux.",
-     "src": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
-     "date": "2026-07"
+     "src": "https://www.lecourrierdelatlas.com/cinq-choses-a-savoir-marine-tondelier/",
+     "date": "2026-07",
+     "cite": "Elle est contre l’interdiction du voile dans l’espace public, dans le sport amateur ou pour les mères accompagnatrices lors des sorties scolaires."
     },
     "q25": {
      "v": 1,
@@ -10598,19 +10757,22 @@ window.QUIZ_DATA = {
      "v": 0,
      "note": "Juge les hausses du SMIC risquées ; propose +100 € net au SMIC via bascule de cotisations vers la CSG et confie le SMIC aux partenaires sociaux.",
      "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Les augmentations mécaniques ou volontaires du SMIC, aussi souhaitables qu’elles puissent être, font courir des risques d’effets indésirables."
     },
     "q3": {
      "v": 2,
      "note": "Propose de rétablir l'ISF selon un barème proche de 2016, dans un impôt unique sur le patrimoine visant les 1 % les plus riches.",
      "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Proposition 10. En rétablissant l’Impôt sur la Fortune, suivant un barème proche de celui de 2016 , dans le cadre d’un impôt unique sur le patrimoine qui visera à assurer la contribution des 1 % les plus riches"
     },
     "q4": {
      "v": -1,
      "note": "Vise un déficit sous 3 % en 2031 surtout via la fin des niches ; propose de « stabiliser strictement » le nombre de fonctionnaires, pas de le réduire.",
      "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Restructurer une fonction publique digne et efficace en stabilisant strictement le nombre de fonctionnaires des trois fonctions publiques et en réindexant le point d’indice sur l’inflation"
     },
     "q5": {
      "v": null,
@@ -10701,19 +10863,22 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Propose de pérenniser le soutien financier et de défense à l'Ukraine dans un cadre européen.",
      "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-11.html",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Proposition 98. Prendre l’initiative, dans le cadre du Conseil de sécurité européen , d’une pérennisation de l’effort de soutien financier et de défense à l’Ukraine"
     },
     "q20": {
      "v": 1,
      "note": "Veut pérenniser la LPM et viser 3,5 % du PIB pour la défense en 2031-2036, sous condition de croissance et de crédibilité des comptes.",
      "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "préparer la LPM 2031-2036 visant les 3,5 % du PIB consacrés à la défense, conditionné dans son déroulement dans le temps à l’évolution de la croissance et à la restauration de la crédibilité et de la sincérité des comptes publics."
     },
     "q21": {
      "v": 1,
      "note": "Propose un « référendum citoyen » déclenché par pétition, après un an de délibération, hors révision constitutionnelle.",
      "src": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
-     "date": "2026-11"
+     "date": "2026-11",
+     "cite": "Proposition 74. Créer le dispositif du référendum citoyen en permettant sur pétition d’une proportion significative d’électeurs validés par le Conseil Constitutionnel la tenue d’un référendum sur le périmètre de l’article 11 de la Constitution, hors révision de la Constitution."
     },
     "q22": {
      "v": null,
@@ -10876,7 +11041,8 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Propose « la fin des droits de succession et de l'impôt sur la fortune » ; a approuvé en 2025 l'exclusion de la taxe Zucman.",
      "src": "https://www.ericzemmour.fr/priorites",
-     "date": "2026"
+     "date": "2026",
+     "cite": "10 % de hausse de revenus pour tous les actifs avec la suppression de la CSG , 40 centimes de baisse de taxes sur les carburants, la fin des droits de succession et de l’impôt sur la fortune."
     },
     "q4": {
      "v": 2,
@@ -10895,7 +11061,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme 2022 : baisse de 30 Md€ supplémentaires des impôts de production ; en 2026, vise 140 Md€ de baisses d'impôts.",
      "src": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/baisser-les-impots-de-production-de-30-milliards-deuros-supplementaires",
-     "date": "2022"
+     "date": "2022",
+     "cite": "Réduire les impôts de production de 30 milliards d’euros supplémentaires"
     },
     "q7": {
      "v": null,
@@ -10907,31 +11074,36 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Propose d'« arrêter l'immigration légale et illégale » et de « remigrer » irréguliers, délinquants et chômeurs de longue durée.",
      "src": "https://www.ericzemmour.fr/priorites",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Arrêter l’immigration légale et illégale en reprenant le contrôle de nos frontières . Remigrer les étrangers en situation irrégulière, délinquants et chômeurs de longue durée."
     },
     "q9": {
      "v": 2,
      "note": "Propose de « supprimer l'AME ».",
      "src": "https://www.ericzemmour.fr/priorites",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Supprimer l’AME qui soigne les clandestins avec votre argent."
     },
     "q10": {
      "v": 2,
      "note": "Propose de réserver aides sociales non contributives, allocations familiales et logement social aux Français.",
      "src": "https://www.ericzemmour.fr/priorites",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Réserver les aides sociales non-contributives, les allocations familiales et le logement social aux Français."
     },
     "q11": {
      "v": -2,
      "note": "Tribune (12/2023) : la loi immigration « permet toujours plus de régularisations de travailleurs clandestins » ; 2026 : « remigrer » les irréguliers.",
      "src": "https://presseagence.fr/paris-eric-zemmour-la-loi-immigration-mieux-que-rien-non-helas-pire-que-rien/",
-     "date": "2023-12"
+     "date": "2023-12",
+     "cite": "Je dis que cette loi est encore pire que rien, car elle n’est pas seulement inutile, elle est également nuisible. Elle permet toujours plus de régularisations de travailleurs clandestins."
     },
     "q12": {
      "v": 2,
      "note": "Propose des « peines plancher » et une loi anti-casseurs, et la fin des aménagements de peine.",
      "src": "https://www.ericzemmour.fr/priorites",
-     "date": "2026"
+     "date": "2026",
+     "cite": "Peines plancher et loi anti-casseurs . Fin des aménagements de peine et de l’excuse de minorité ."
     },
     "q13": {
      "v": null,
@@ -10943,13 +11115,15 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme 2022 : construire 14 nouveaux EPR d'ici 2050 et prolonger le parc existant à 60 ans.",
      "src": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/investir-dans-le-nucleaire-en-construisant-14-nouveaux-epr-a-lhorizon-2050",
-     "date": "2022"
+     "date": "2022",
+     "cite": "Assurer le renouvellement de notre parc nucléaire et accompagner la hausse de la demande d’électricité en lançant un programme de construction d’au moins 14 nouveaux réacteurs nucléaires EPR2 à horizon 2050"
     },
     "q15": {
      "v": -2,
      "note": "Programme 2022 : interdire tout nouveau projet éolien et réorienter le soutien à l'éolien et au solaire vers d'autres filières.",
      "src": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/investir-dans-le-nucleaire-en-construisant-14-nouveaux-epr-a-lhorizon-2050",
-     "date": "2022"
+     "date": "2022",
+     "cite": "Le candidat indique, de plus, vouloir interdire tout nouveau projet éolien terrestre et maritime ( offshore )."
     },
     "q16": {
      "v": null,
@@ -10961,13 +11135,15 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "Programme 2022 : « Europe des nations » plutôt qu'une Europe fédérale, fin de l'élargissement, subsidiarité renforcée.",
      "src": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour",
-     "date": "2022"
+     "date": "2022",
+     "cite": "Remettre le principe de subsidiarité au coeur de la question européenne et stopper l'extension de compétences de la Commission"
     },
     "q18": {
      "v": 2,
      "note": "Programme 2022 : sortir du commandement intégré de l'OTAN. Rien de contraire trouvé depuis.",
      "src": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/sortir-la-france-de-lotan",
-     "date": "2022"
+     "date": "2022",
+     "cite": "Sortir du commandement intégré de l'OTAN"
     },
     "q19": {
      "v": -1,
@@ -10979,7 +11155,8 @@ window.QUIZ_DATA = {
      "v": 2,
      "note": "Programme 2022 : porter le budget de la défense à 70 Md€ en 2030. Rien de contraire trouvé depuis.",
      "src": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/augmenter-annuellement-le-budget-de-la-defense-jusqua-70-milliards-deuros-en-2030",
-     "date": "2022"
+     "date": "2022",
+     "cite": "Augmenter annuellement le budget de la défense jusqu’à 70 milliards d’euros en 2030"
     },
     "q21": {
      "v": null,
@@ -10997,13 +11174,15 @@ window.QUIZ_DATA = {
      "v": -2,
      "note": "S'engage à abroger la loi sur l'aide à mourir : « J'abrogerai cette loi qui met fin à tous les garde-fous ».",
      "src": "https://www.franceinfo.fr/societe/euthanasie/presidentielle-2027-les-candidats-hostiles-a-la-loi-sur-la-fin-de-vie-vont-ils-promettre-de-l-abroger_8108582.html",
-     "date": "2026-07"
+     "date": "2026-07",
+     "cite": "J'abrogerai cette loi qui met fin à tous les garde-fous pour investir dans le soin et le progrès médical"
     },
     "q24": {
      "v": 2,
      "note": "Programme 2022 : interdire le port du voile islamique dans l'espace public. Rien de contraire trouvé depuis.",
      "src": "https://www.institutmontaigne.org/presidentielle-2022/eric-zemmour/interdire-le-voile-dans-lespace-public",
-     "date": "2022"
+     "date": "2022",
+     "cite": "Imposer la discrétion. Interdire le port du voile islamique dans l’espace public"
     },
     "q25": {
      "v": null,
