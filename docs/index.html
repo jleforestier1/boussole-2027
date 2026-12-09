@@ -1411,6 +1411,10 @@ dialog.intro { border: 1px solid var(--line); border-radius: 20px; padding: 0; w
 #v-classe { max-width: 76rem; position: relative; }
 .clh { font-size: 1.15rem; margin: 22px 0 10px; }
 .cgset { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 32px; }
+.cgset .clh:first-child { margin-top: 10px; }
+.cgset > div { min-width: 0; }
+.cgset .filter { flex-wrap: wrap; overflow: visible; }
+.cgnames .search { min-width: 0; }
 .cgnames { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
 .cgnames .search { width: 100%; }
 .cgchk { display: flex; gap: 8px; align-items: center; margin-top: 12px; font-weight: 700; }
@@ -1421,14 +1425,7 @@ dialog.intro { border: 1px solid var(--line); border-radius: 20px; padding: 0; w
 .clbar .count { font-weight: 700; color: var(--graphite); font-variant-numeric: tabular-nums; }
 .cground { font-family: var(--display); font-weight: 700; font-size: 1.15rem; }
 .cltools { margin-left: auto; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
-.cghint { margin: 0 0 6px; }
 .clst { font-family: var(--display); font-weight: 700; font-size: clamp(1.7rem, 4.2vw, 3.4rem); line-height: 1.12; letter-spacing: -0.025em; margin: 8px 0 22px; max-width: none; }
-.cgquote { font-size: clamp(1.4rem, 3.3vw, 2.6rem); font-style: italic; }
-.cgctx { display: flex; gap: 8px; align-items: center; color: var(--graphite); font-weight: 700; margin: 0; max-width: none; }
-.cgctx .ico { color: var(--tc); flex: none; }
-.cgwho { display: flex; align-items: center; gap: 16px; margin: 6px 0 4px; }
-.cgwho b { display: block; font-family: var(--display); font-size: clamp(1.4rem, 3vw, 2.2rem); }
-.cgwho span { color: var(--graphite); }
 .cgtime { height: 8px; border-radius: 999px; background: var(--chip); overflow: hidden; margin: 0 0 16px; }
 .cgtime i { display: block; height: 100%; width: 100%; background: var(--ink); transition: width .1s linear; }
 .cgtime.end { outline: 2px solid var(--ink); }
@@ -1436,7 +1433,6 @@ dialog.intro { border: 1px solid var(--line); border-radius: 20px; padding: 0; w
 .cgopts li { display: flex; align-items: center; gap: 14px; background: var(--sheet); border: 2px solid var(--line); border-radius: 18px; padding: 14px 16px; font-size: clamp(1.05rem, 2.2vw, 1.6rem); font-weight: 700; min-height: 4.2rem; }
 .cgopts .cgl { flex: none; width: 2.4rem; height: 2.4rem; border-radius: 12px; display: grid; place-items: center; background: var(--ink); color: var(--paper); font-family: var(--display); }
 .cgopts .cgo { display: flex; align-items: center; gap: 12px; flex: 1; min-width: 0; }
-.cgopts .cgo .avatar { width: 46px; height: 46px; flex: none; }
 .cgopts.shown li.no { opacity: .38; }
 .cgopts.shown li.ok { border-color: var(--ink); border-width: 4px; box-shadow: var(--hard); }
 .cgok { font-size: 1.6rem; font-weight: 800; }
@@ -1452,10 +1448,14 @@ dialog.intro { border: 1px solid var(--line); border-radius: 20px; padding: 0; w
 .cgpod li { display: flex; justify-content: space-between; align-items: center; background: var(--sheet); border: 2px solid var(--line); border-radius: 16px; padding: 14px 18px; font-size: 1.2rem; }
 .cgpod li.win { border-color: var(--ink); border-width: 4px; box-shadow: var(--hard); }
 .cglearn { display: grid; gap: 8px; padding-left: 1.3rem; }
+.cglearn li { max-width: 62rem; }
+.cglh { font-size: 1rem; margin: 18px 0 6px; }
+.cgman { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.cgman small { display: block; margin-top: 4px; color: var(--graphite); font-size: .85rem; overflow-wrap: anywhere; }
 #v-classe .confetti { position: fixed; inset: 0; pointer-events: none; }
 body.clfs header.top, body.clfs footer, body.clfs #v-classe .back, body.clfs #aura { display: none !important; }
 body.clfs #v-classe { max-width: none; padding: 3vh 4vw; }
-@media (max-width: 720px) { .cgset { grid-template-columns: 1fr; } .cgopts { grid-template-columns: 1fr; } .cgwho .avatar.xl { width: 72px; height: 72px; } }
+@media (max-width: 720px) { .cgset { grid-template-columns: 1fr; } .cgopts { grid-template-columns: 1fr; } }
 @media print { header.top, footer, #aura, #v-classe .back, #v-classe .actions, #v-classe .confetti { display: none !important; } #v-classe { max-width: none; } }
 /* Pendant un débat */
 .dbguests summary, .dbfil summary { cursor: pointer; font-weight: 700; }
@@ -1684,7 +1684,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
       <button class="hcard" id="toClasse" style="--c:var(--c-instit)">
         <span class="pi" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4z"/><path d="M7 9v5c0 1.7 2.2 3 5 3s5-1.3 5-3V9M21 7v6"/></svg></span>
         <h2>Le grand quiz, en classe</h2>
-        <p>Pour les enseignants : un jeu par équipes au vidéoprojecteur. Les règles de l'élection, « Qui a dit ça ? », « Pour ou contre ? », et ce qu'il faut retenir, source à l'appui.</p>
+        <p>Pour les enseignants : un jeu par équipes au vidéoprojecteur, calé sur le programme d'EMC. Les institutions, le vote, s'informer pendant une campagne, chaque réponse sourcée.</p>
         <span class="hgo">Lancer une partie</span>
       </button>
 
@@ -4374,96 +4374,136 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
   }
   $("toMyst").onclick = openMyst;
   // ---------- En classe : le grand quiz de la présidentielle ----------
-  // Jeu par équipes pour la classe (vidéoprojecteur). Trois manches : les règles de l'élection, « Qui a dit ça ? », « Pour ou contre ? ».
-  // Chaque réponse est suivie d'un « À retenir » sourcé. Les scores restent à l'écran : rien n'est enregistré ni envoyé.
-  // Neutralité : candidats tirés au hasard, chacun au plus une fois par manche ; leurres choisis parmi ceux qui pensent autrement.
+  // Jeu par équipes pour la classe (vidéoprojecteur), calé sur le programme d'enseignement moral et civique
+  // (BO n° 24 du 13 juin 2024, en vigueur en 3e et en terminale depuis la rentrée 2026).
+  // Volontairement général : aucun candidat, aucune citation, aucune position. On y apprend les règles de l'élection,
+  // les institutions et la façon de s'informer pendant une campagne. Chaque réponse renvoie à un texte officiel.
+  // Les scores restent à l'écran : rien n'est enregistré ni envoyé.
   const CAL_INSC = ((D.calendrier && D.calendrier.etapes) || []).find(x => x.id === "inscription");
   const SRC_CONST = "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur";
-  const SRC_CAL = "calendrier/";
-  const REGLES = [
-    { q: "Pour combien de temps le président de la République est-il élu ?", o: ["4 ans", "5 ans", "6 ans", "7 ans"], a: 1,
-      r: "5 ans : c'est le quinquennat, appliqué depuis l'élection de 2002. Le mandat durait 7 ans auparavant.", s: SRC_CONST, sl: "Constitution, article 6" },
-    { q: "Combien de mandats de suite un président peut-il faire au maximum ?", o: ["Un seul", "Deux", "Trois", "Autant qu'il veut"], a: 1,
-      r: "Deux mandats consécutifs au plus, depuis la révision de la Constitution de 2008.", s: SRC_CONST, sl: "Constitution, article 6" },
-    { q: "Pour être élu dès le premier tour, un candidat doit obtenir…", o: ["Le plus de voix", "Plus d'un tiers des voix", "Plus de la moitié des suffrages exprimés", "500 parrainages"], a: 2,
-      r: "La majorité absolue des suffrages exprimés : plus de la moitié des voix, sans compter les votes blancs et nuls. Cela n'est jamais arrivé sous la Ve République.", s: SRC_CONST, sl: "Constitution, article 7" },
-    { q: "Combien de candidats participent au second tour ?", o: ["Deux", "Trois", "Quatre", "Tous ceux qui dépassent 10 %"], a: 0,
-      r: "Seuls les deux candidats arrivés en tête au premier tour peuvent se présenter au second, après d'éventuels retraits.", s: SRC_CONST, sl: "Constitution, article 7" },
-    { q: "Combien de temps sépare les deux tours ?", o: ["Trois jours", "Une semaine", "Deux semaines", "Un mois"], a: 2,
-      r: "Le second tour a lieu le quatorzième jour après le premier, donc deux semaines plus tard, un dimanche.", s: SRC_CONST, sl: "Constitution, article 7" },
-    { q: "Qui proclame officiellement les résultats de l'élection ?", o: ["Le ministère de l'Intérieur", "Le Conseil constitutionnel", "Le Premier ministre", "L'Assemblée nationale"], a: 1,
-      r: "Le soir du vote, le ministère de l'Intérieur publie des résultats provisoires. Le Conseil constitutionnel examine les réclamations et proclame les résultats officiels.", s: SRC_CONST, sl: "Constitution, article 58" },
-    { q: "Combien de signatures d'élus (les « parrainages ») faut-il pour être candidat ?", o: ["50", "100", "500", "10 000"], a: 2,
-      r: "Au moins 500 signatures d'élus (maires, parlementaires, conseillers départementaux ou régionaux…), transmises au Conseil constitutionnel.", s: SRC_CAL, sl: "Calendrier de l'élection" },
-    { q: "À partir de quel âge peut-on voter ?", o: ["16 ans", "18 ans", "21 ans", "25 ans"], a: 1,
-      r: "Il faut avoir au moins 18 ans la veille du jour de l'élection, être de nationalité française et jouir de ses droits civils et politiques.", s: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1367", sl: "service-public.gouv.fr" },
-    { q: "Vous avez fait votre recensement citoyen à 16 ans. À 18 ans, pour être inscrit sur les listes électorales…", o: ["Vous êtes inscrit automatiquement", "Vous devez aller en mairie", "Vous devez écrire au préfet", "Vous devez attendre deux ans"], a: 0,
-      r: "L'inscription est automatique à 18 ans si le recensement citoyen a été fait à partir de 16 ans. Il vaut quand même mieux vérifier son inscription en ligne.", s: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1961", sl: "service-public.gouv.fr" },
-    { q: "Qui peut voter à l'élection présidentielle ?", o: ["Toute personne vivant en France depuis 5 ans", "Les Français majeurs inscrits sur les listes électorales", "Tous les citoyens européens vivant en France", "Les personnes qui paient des impôts"], a: 1,
-      r: "Il faut être français, majeur et inscrit sur les listes électorales. Les citoyens européens qui vivent en France votent aux élections municipales et européennes, mais pas à la présidentielle.", s: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1367", sl: "service-public.gouv.fr" },
+  const SP = id => `https://www.service-public.gouv.fr/particuliers/vosdroits/${id}`;
+  const VP = p => `https://www.vie-publique.fr/${p}`;
+  // ord : options dans un ordre naturel (nombres, dates), jamais mélangées.
+  const MANCHES = [
+    { k: "regles", nom: "Les règles du jeu démocratique", prog: "3e : « Les règles du jeu démocratique » (Constitution, institutions, séparation des pouvoirs)", qs: [
+      { q: "Pour combien de temps le président de la République est-il élu ?", o: ["4 ans", "5 ans", "6 ans", "7 ans"], a: 1, ord: 1,
+        r: "5 ans : c'est le quinquennat, adopté par référendum le 24 septembre 2000 et appliqué depuis l'élection de 2002. Avant, le mandat durait 7 ans (le septennat).", s: VP("fiches/19427-comment-est-elu-le-president-de-la-republique-et-pour-combien-de-temps"), sl: "vie-publique.fr" },
+      { q: "Combien de mandats de suite un président peut-il exercer au maximum ?", o: ["Un seul", "Deux", "Trois", "Autant qu'il veut"], a: 1, ord: 1,
+        r: "Deux mandats consécutifs au plus : « Nul ne peut exercer plus de deux mandats consécutifs ». Cette limite date de la révision de la Constitution de 2008.", s: SRC_CONST, sl: "Constitution, article 6" },
+      { q: "Sous la Ve République, depuis quand le président est-il élu directement par les citoyens ?", o: ["1958", "1962", "1981", "2000"], a: 1, ord: 1,
+        r: "Depuis la révision de la Constitution adoptée par référendum en 1962 : c'est l'élection « au suffrage universel direct ». Elle a renforcé le rôle du président dans les institutions.", s: VP("fiches/19414-quel-est-le-role-du-president-de-la-republique-dans-les-institutions"), sl: "vie-publique.fr" },
+      { q: "Qui vote les lois ?", o: ["Le président de la République", "Le Gouvernement", "Le Parlement : l'Assemblée nationale et le Sénat", "Le Conseil constitutionnel"], a: 2,
+        r: "« Le Parlement vote la loi. Il contrôle l'action du Gouvernement. Il évalue les politiques publiques. » Il comprend l'Assemblée nationale (577 députés au plus) et le Sénat (348 sénateurs au plus). Le président, lui, promulgue les lois (article 10) : c'est la séparation des pouvoirs.", s: SRC_CONST, sl: "Constitution, article 24" },
+      { q: "Qui nomme le Premier ministre ?", o: ["Le président de la République", "L'Assemblée nationale", "Le Sénat", "Les électeurs, par un vote"], a: 0,
+        r: "Le président de la République nomme le Premier ministre, puis, sur sa proposition, les autres membres du Gouvernement.", s: SRC_CONST, sl: "Constitution, article 8" },
+      { q: "Lequel de ces pouvoirs appartient au président de la République ?", o: ["Dissoudre l'Assemblée nationale", "Dissoudre le Sénat", "Voter le budget", "Juger les procès"], a: 0,
+        r: "Après avoir consulté le Premier ministre et les présidents des deux assemblées, il peut dissoudre l'Assemblée nationale. De nouvelles élections législatives ont alors lieu dans les 20 à 40 jours. Il ne peut pas dissoudre de nouveau dans l'année qui suit.", s: SRC_CONST, sl: "Constitution, article 12" },
+      { q: "Qui est le chef des armées ?", o: ["Le ministre des Armées", "Le Premier ministre", "Le chef d'état-major des armées", "Le président de la République"], a: 3,
+        r: "« Le Président de la République est le chef des armées. » Il préside les conseils et comités supérieurs de la défense nationale.", s: SRC_CONST, sl: "Constitution, article 15" },
+      { q: "Si le président de la République démissionne ou meurt, qui assure ses fonctions en attendant une nouvelle élection ?", o: ["Le Premier ministre", "Le président du Sénat", "Le président de l'Assemblée nationale", "Le président du Conseil constitutionnel"], a: 1,
+        r: "Le président du Sénat exerce provisoirement les fonctions, sauf certaines (organiser un référendum, dissoudre l'Assemblée). Une nouvelle élection est alors organisée.", s: SRC_CONST, sl: "Constitution, article 7" },
+      { q: "Selon l'article 1er de la Constitution, la France est une République indivisible, laïque, démocratique et…", o: ["sociale", "fédérale", "présidentielle", "royale"], a: 0,
+        r: "« La France est une République indivisible, laïque, démocratique et sociale. » Elle assure l'égalité devant la loi de tous les citoyens « sans distinction d'origine, de race ou de religion » et « respecte toutes les croyances ».", s: SRC_CONST, sl: "Constitution, article 1er" },
+      { q: "Quel est le principe de la République, inscrit dans la Constitution ?", o: ["« Un pour tous, tous pour un »", "« Gouvernement du peuple, par le peuple et pour le peuple »", "« L'union fait la force »", "« Ordre et progrès »"], a: 1,
+        r: "« Gouvernement du peuple, par le peuple et pour le peuple. » Le même article fixe la langue (le français), l'emblème (le drapeau bleu, blanc, rouge), l'hymne (La Marseillaise) et la devise : « Liberté, Égalité, Fraternité ».", s: SRC_CONST, sl: "Constitution, article 2" },
+      { q: "Que dit la Constitution des partis politiques ?", o: ["Ils doivent être autorisés par le président", "Ils concourent à l'expression du suffrage et se forment librement", "Ils sont interdits pendant la campagne", "Il ne peut y en avoir que deux"], a: 1,
+        r: "Les partis « concourent à l'expression du suffrage » et « se forment et exercent leur activité librement ». La loi garantit « les expressions pluralistes des opinions » : c'est le pluralisme.", s: SRC_CONST, sl: "Constitution, article 4" },
+      { q: "Qui proclame officiellement les résultats de l'élection présidentielle ?", o: ["Le ministère de l'Intérieur", "Le Conseil constitutionnel", "Le Premier ministre", "L'Assemblée nationale"], a: 1,
+        r: "Le Conseil constitutionnel veille à la régularité de l'élection, examine les réclamations et proclame les résultats. Le soir du vote, le ministère de l'Intérieur publie des résultats provisoires.", s: SRC_CONST, sl: "Constitution, article 58" },
+    ] },
+    { k: "voter", nom: "Voter et élire", prog: "3e : « L'engagement collectif » (citoyenneté active, élections et référendum)", qs: [
+      { q: "À partir de quel âge peut-on voter ?", o: ["16 ans", "18 ans", "21 ans", "25 ans"], a: 1, ord: 1,
+        r: "18 ans, depuis la loi du 5 juillet 1974 (c'était 21 ans avant). Il faut aussi être de nationalité française, jouir de ses droits civils et politiques et être inscrit sur les listes électorales.", s: VP("fiches/23926-quelles-sont-les-conditions-pour-voter-en-france"), sl: "vie-publique.fr" },
+      { q: "En quelle année les Françaises ont-elles obtenu le droit de vote ?", o: ["1848", "1919", "1944", "1968"], a: 2, ord: 1,
+        r: "En 1944 : « les femmes sont électrices et éligibles dans les mêmes conditions que les hommes » (ordonnance du 21 avril 1944). Elles votent pour la première fois aux municipales d'avril-mai 1945. Le suffrage universel masculin datait de 1848.", s: VP("fiches/23925-grandes-etapes-de-la-conquete-du-droit-de-vote-des-femmes"), sl: "vie-publique.fr" },
+      { q: "En France, voter est-il obligatoire ?", o: ["Oui, sous peine d'amende", "Non, mais c'est un devoir civique", "Oui, seulement pour l'élection présidentielle", "Oui, à partir de 25 ans"], a: 1,
+        r: "Non. Voter est un droit, et aussi un devoir civique pour le bon fonctionnement de la démocratie, mais pas une obligation. Dans d'autres pays, comme la Belgique, la Grèce ou le Luxembourg, le vote est obligatoire.", s: VP("fiches/23909-le-vote-est-il-un-devoir-le-vote-est-il-obligatoire"), sl: "vie-publique.fr" },
+      { q: "Vous avez fait votre recensement citoyen à 16 ans. À 18 ans, pour être inscrit sur les listes électorales…", o: ["Vous êtes inscrit automatiquement", "Vous devez aller en mairie", "Vous devez écrire au préfet", "Vous devez attendre deux ans"], a: 0,
+        r: "L'inscription est automatique à 18 ans si le recensement citoyen a été fait à partir de 16 ans. Il vaut quand même mieux vérifier son inscription en ligne.", s: SP("F1961"), sl: "service-public.gouv.fr" },
+      { q: "Qui peut voter à l'élection présidentielle ?", o: ["Toute personne vivant en France depuis 5 ans", "Les Français majeurs inscrits sur les listes électorales", "Tous les citoyens européens vivant en France", "Seulement les personnes qui paient des impôts"], a: 1,
+        r: "Il faut être français, majeur et inscrit sur les listes électorales. Les citoyens d'un autre pays de l'Union européenne qui vivent en France votent aux élections municipales et européennes, mais pas à la présidentielle.", s: VP("fiches/23926-quelles-sont-les-conditions-pour-voter-en-france"), sl: "vie-publique.fr" },
+      { q: "Vous serez absent le jour du vote. Que pouvez-vous faire ?", o: ["Voter par internet", "Voter par courrier", "Donner procuration à un autre électeur", "Rien : on ne peut pas voter"], a: 2,
+        r: "Faire une procuration : un autre électeur vote à votre place, dans votre bureau de vote. La demande se fait en ligne (Maprocuration), puis au commissariat ou à la gendarmerie. Aucun justificatif d'absence n'est demandé. En France, on ne peut pas voter par internet.", s: SP("F1604"), sl: "service-public.gouv.fr" },
+      { q: "Au bureau de vote, pourquoi faut-il passer par l'isoloir ?", o: ["Pour vérifier son identité", "Pour garantir le secret du vote", "Pour compter les bulletins", "Pour signer la liste des votants"], a: 1,
+        r: "Le suffrage est « toujours universel, égal et secret » (Constitution, article 3). On prend au moins deux bulletins, on passe par l'isoloir, et on glisse soi-même l'enveloppe dans l'urne : personne ne peut savoir pour qui l'on vote.", s: SP("F16828"), sl: "service-public.gouv.fr" },
+      { q: "Un vote blanc (enveloppe vide ou bulletin vierge) compte-t-il dans les suffrages exprimés ?", o: ["Oui, comme une voix pour personne", "Non : il est compté à part, sans effet sur le résultat", "Oui, et s'il arrive en tête l'élection est annulée", "Non, il est jeté sans être compté"], a: 1,
+        r: "Depuis la loi du 21 février 2014, les votes blancs sont comptés et publiés dans les résultats, mais ils n'entrent pas dans les suffrages exprimés : ils ne changent pas le résultat. Un bulletin déchiré ou annoté est un vote nul.", s: VP("fiches/23931-vote-blanc-vote-nul-quelles-differences"), sl: "vie-publique.fr" },
+      { q: "Pour voter dans une commune de 1 000 habitants ou plus, que faut-il présenter ?", o: ["Rien", "Seulement sa carte électorale", "Une pièce d'identité", "Un justificatif de domicile"], a: 2,
+        r: "Une pièce d'identité, avec la carte électorale si on l'a : la pièce d'identité seule suffit. Dans les communes de moins de 1 000 habitants, la carte électorale seule peut suffire.", s: SP("F1962"), sl: "service-public.gouv.fr" },
+      { q: "Le jour de l'élection présidentielle, à quelle heure les bureaux de vote ouvrent-ils et ferment-ils ?", o: ["De 6 h à 22 h", "De 8 h à 19 h, jusqu'à 20 h dans certaines villes", "De 9 h à 17 h", "Toute la journée et toute la nuit"], a: 1,
+        r: "De 8 h à 19 h. Un arrêté du préfet peut avancer l'ouverture ou retarder la fermeture, sans dépasser 20 h. Le dépouillement commence dès la clôture, en public.", s: SP("F16828"), sl: "service-public.gouv.fr" },
+      { q: "À partir de quel âge peut-on être candidat à l'élection présidentielle ?", o: ["18 ans", "23 ans", "30 ans", "35 ans"], a: 0, ord: 1,
+        r: "18 ans, comme pour être député ; il faut 24 ans pour être sénateur. Il faut aussi être français, électeur, et réunir 500 parrainages d'élus.", s: VP("fiches/19428-quelles-conditions-pour-etre-candidat-lelection-presidentielle"), sl: "vie-publique.fr" },
+      { q: "Combien de signatures d'élus (les « parrainages ») faut-il pour être candidat ?", o: ["50", "100", "500", "10 000"], a: 2, ord: 1,
+        r: "500 signatures d'élus, venant d'au moins 30 départements ou collectivités d'outre-mer différents, sans que plus d'un dixième viennent du même. Elles sont envoyées au Conseil constitutionnel.", s: VP("fiches/19428-quelles-conditions-pour-etre-candidat-lelection-presidentielle"), sl: "vie-publique.fr" },
+      { q: "Pour combien de temps les conseillers municipaux (qui élisent ensuite le maire) sont-ils élus ?", o: ["4 ans", "5 ans", "6 ans", "7 ans"], a: 2, ord: 1,
+        r: "6 ans. Les députés sont élus pour 5 ans au suffrage universel direct, les sénateurs pour 6 ans au suffrage indirect. Chaque élection a son calendrier.", s: VP("fiches/20202-quelles-sont-les-principales-regles-des-elections-municipales"), sl: "vie-publique.fr" },
+      { q: "Pour être élu dès le premier tour, un candidat à la présidentielle doit obtenir…", o: ["Le plus de voix", "Plus d'un tiers des voix", "Plus de la moitié des suffrages exprimés", "500 parrainages"], a: 2,
+        r: "La majorité absolue des suffrages exprimés : plus de la moitié des voix, sans compter les votes blancs et nuls. Sinon, les deux candidats arrivés en tête s'affrontent au second tour, quatorze jours plus tard.", s: SRC_CONST, sl: "Constitution, article 7" },
+    ] },
+    { k: "info", nom: "S'informer pendant une campagne", prog: "3e : « L'opinion » (information, désinformation) ; terminale : opinion publique et sondages", qs: [
+      { q: "Laquelle de ces phrases est un fait vérifiable, et non une opinion ?", o: ["« Ce candidat est le meilleur »", "« Le premier tour de l'élection présidentielle aura lieu le 18 avril 2027 »", "« La campagne est ennuyeuse »", "« Les débats sont trop longs »"], a: 1,
+        r: "Un fait se vérifie avec une source : ici, la date est publiée par service-public.gouv.fr. Une opinion est un jugement personnel : elle se discute, mais ne se vérifie pas. Distinguer croyance, opinion et savoir est au programme d'EMC de 3e.", s: SP("F1940"), sl: "service-public.gouv.fr" },
+      { q: "Quand est-il interdit de publier un sondage sur l'élection présidentielle ?", o: ["Pendant toute la campagne", "La veille et le jour du vote", "Le mois précédant le vote", "Jamais"], a: 1,
+        r: "La veille et le jour de chaque tour, les sondages ne peuvent être ni publiés, ni diffusés, ni commentés. Avant 2002, l'interdiction durait une semaine. C'est la Commission des sondages qui contrôle le respect de la loi.", s: VP("eclairage/23927-presidentielle-quelles-regles-pour-les-sondages-dopinion"), sl: "vie-publique.fr" },
+      { q: "Quand un média publie un sondage, que doit-il obligatoirement indiquer ?", o: ["Le nom des personnes interrogées", "L'institut, le commanditaire et la marge d'erreur", "Le candidat qui va gagner", "L'avis du journaliste"], a: 1,
+        r: "Entre autres : l'organisme de sondage, qui l'a commandé, le nombre de personnes interrogées, les questions posées et la marge d'erreur. Un sondage mesure l'opinion d'un échantillon à un moment donné : ce n'est pas un résultat d'élection.", s: VP("eclairage/23927-presidentielle-quelles-regles-pour-les-sondages-dopinion"), sl: "vie-publique.fr" },
+      { q: "Pendant la campagne officielle (à partir du 5 avril 2027), comment est réparti le temps de parole des candidats à la radio et à la télévision ?", o: ["Il est égal pour tous les candidats", "Il dépend des sondages", "Il n'y a aucune règle", "Seuls les deux favoris passent à l'antenne"], a: 0,
+        r: "Égalité pendant la campagne officielle, et de nouveau entre les deux tours. Avant (du 4 janvier au 4 avril 2027), c'est l'équité : le temps est réparti selon la représentativité de chacun. L'Arcom veille au respect de ces règles.", s: VP("en-bref/305421-presidentielle-2027-recommandations-arcom-sur-le-temps-de-parole"), sl: "vie-publique.fr" },
+      { q: "Selon la loi de 2018 contre la manipulation de l'information, qu'est-ce qu'une « fausse information » ?", o: ["Une opinion avec laquelle on n'est pas d'accord", "Une affirmation sans éléments vérifiables qui la rendent vraisemblable", "Une blague ou une caricature", "Une information qui dérange un candidat"], a: 1,
+        r: "C'est « toute allégation ou imputation d'un fait dépourvu d'éléments vérifiables de nature à la rendre vraisemblable ». L'humour, la satire et les erreurs de bonne foi ne sont pas visés. Bon réflexe : remonter à la source d'origine (le discours complet, la vidéo entière, le texte officiel).", s: VP("eclairage/24108-fausses-nouvelles-manipulation-comment-lutter-contre-les-fake-news"), sl: "vie-publique.fr" },
+      { q: "Dans les trois mois avant une élection nationale, une fausse information se répand massivement en ligne. Que permet la loi ?", o: ["Saisir un juge, qui décide en 48 heures", "Fermer les réseaux sociaux", "Annuler l'élection", "Rien du tout"], a: 0,
+        r: "Un juge des référés peut être saisi pour faire cesser la diffusion. Il se prononce sous 48 heures si l'information est diffusée « de manière artificielle ou automatisée » et « massive » (loi du 22 décembre 2018).", s: VP("loi/21026-loi-manipulation-de-linformation-loi-fake-news"), sl: "vie-publique.fr" },
+      { q: "Une entreprise peut-elle financer la campagne d'un candidat ?", o: ["Oui, sans limite", "Oui, jusqu'à 4 600 €", "Non, c'est interdit", "Seulement si elle est française"], a: 2,
+        r: "Non : les dons des entreprises (et de toutes les personnes morales) sont interdits depuis la loi du 19 janvier 1995. Un particulier peut donner jusqu'à 4 600 €. Les dépenses de campagne sont plafonnées et l'État en rembourse une partie selon les résultats.", s: VP("fiches/19431-election-presidentielle-comment-est-financee-la-campagne-electorale"), sl: "vie-publique.fr" },
+      { q: "Qui contrôle les sondages publiés pendant une élection ?", o: ["Les candidats eux-mêmes", "La Commission des sondages", "Le président de la République", "Personne"], a: 1,
+        r: "La Commission des sondages, en application de la loi du 19 juillet 1977. Elle vérifie que les sondages respectent les règles de publication.", s: VP("eclairage/23927-presidentielle-quelles-regles-pour-les-sondages-dopinion"), sl: "vie-publique.fr" },
+    ] },
   ];
-  if (CAL_INSC) REGLES.push({ q: "Jusqu'à quand peut-on s'inscrire sur les listes électorales pour voter en avril 2027 ?", o: ["Jusqu'au jour du vote", `Jusqu'au ${fmtDate(CAL_INSC.date)}`, "Jusqu'au 31 décembre 2026", "Il est trop tard"], a: 1,
-    r: `Jusqu'au ${fmtDate(CAL_INSC.date)}, en ligne ou en mairie. Après cette date, on ne pourra pas voter à la présidentielle.`, s: SRC_CAL, sl: "Calendrier de l'élection" });
+  if (CAL_INSC) MANCHES[1].qs.push({ q: "Jusqu'à quand peut-on s'inscrire sur les listes électorales pour voter à l'élection présidentielle de 2027 ?", o: ["Jusqu'au jour du vote", `Jusqu'au ${fmtDate(CAL_INSC.date)}`, "Jusqu'au 31 décembre 2026", "Il est trop tard"], a: 1,
+    r: `Jusqu'au ${fmtDate(CAL_INSC.date)}, en ligne ou en mairie. Après cette date, on ne pourra pas voter à la présidentielle, sauf situations particulières.`, s: "calendrier/", sl: "Calendrier de l'élection" });
 
-  // Une citation n'est jouable que si elle ne trahit pas son auteur (nom, parti) et n'est pas un simple titre de scrutin.
-  const lastNameOf = nom => nom.replace(/^(de|du|le|la)\s+/i, "").split(/\s+/).slice(-1)[0];
-  const giveaway = CANDS.flatMap(c => [lastNameOf(c.nom), c.nom.split(/\s+/)[0], ...String(c.parti || "").split(/[\s()«»,'’-]+/).filter(w => w.length > 3)])
-    .concat(["candidat", "candidate", "Rassemblement", "insoumis", "insoumise", "communiste", "socialiste", "écologiste", "Reconquête", "Renaissance", "Républicains", "Horizons", "macroniste", "lepéniste", "mélenchoniste", "RN", "LFI", "PCF", "PS", "LR"]);
-  const leaks = txt => giveaway.some(w => w && new RegExp(`(^|[^\\p{L}])${w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}([^\\p{L}]|$)`, "iu").test(txt));
-  const playable = (c, q) => {
-    const p = c.positions[q.id];
-    return p && isNum(p.v) && p.cite && p.cite.length >= 40 && p.cite.length <= 240 && !/scrutins\//.test(p.src || "") && !leaks(p.cite);
-  };
-  // Candidats jouables : au moins 12 positions sourcées (même règle mécanique que le candidat mystère), pour qu'on puisse raisonner.
-  const CG_POOL = () => CANDS.filter(c => Q.filter(q => known(c, q.id)).length >= MYST_MIN);
+  // Espaces insécables de la typographie française (jamais un « : » ou un « ? » seul en début de ligne au tableau).
+  const nb = t => esc(t).replace(/ ([:;?!»])/g, "&nbsp;$1").replace(/« /g, "«&nbsp;");
   let cg = null;
-  const cgSetup = { teams: 2, len: 3, timer: true, names: ["Équipe A", "Équipe B", "Équipe C", "Équipe D"] };
+  const cgSetup = { teams: 2, len: 3, timer: true, names: ["Équipe A", "Équipe B", "Équipe C", "Équipe D"], on: MANCHES.map(m => m.k) };
   function cgBuild() {
-    const n = cgSetup.len, rounds = [];
-    shuffle(REGLES.slice()).slice(0, n).forEach(x => rounds.push({ k: "regle", ...x }));
-    // « Qui a dit ça ? » : un candidat par question, jamais deux fois.
-    const used = new Set();
-    const pool = CG_POOL();
-    for (const c of shuffle(pool)) {
-      if (rounds.filter(r => r.k === "qui").length >= n) break;
-      const qs = shuffle(Q.filter(q => playable(c, q)));
-      if (!qs.length) continue;
-      const q = qs[0], v = c.positions[q.id].v;
-      let others = pool.filter(o => o !== c && known(o, q.id) && Math.abs(o.positions[q.id].v - v) >= 2);
-      if (others.length < 3) others = others.concat(pool.filter(o => o !== c && !others.includes(o) && known(o, q.id)));
-      if (others.length < 3) others = others.concat(pool.filter(o => o !== c && !others.includes(o)));
-      const opts = shuffle([c, ...shuffle(others).slice(0, 3)]);
-      used.add(c.id);
-      rounds.push({ k: "qui", c, q, opts, a: opts.indexOf(c) });
-    }
-    // « Pour ou contre ? » : d'autres candidats, positions nettes (jamais « nuancée »).
-    for (const c of shuffle(pool.filter(x => !used.has(x.id)))) {
-      if (rounds.filter(r => r.k === "pour").length >= n) break;
-      const qs = shuffle(Q.filter(q => known(c, q.id) && c.positions[q.id].v !== 0 && c.positions[q.id].cite));
-      if (!qs.length) continue;
-      const q = qs[0];
-      rounds.push({ k: "pour", c, q, a: c.positions[q.id].v > 0 ? 0 : 1 });
-    }
-    return { rounds, i: 0, shown: false, score: Array(cgSetup.teams).fill(0), got: {}, t0: 0 };
+    const rounds = [];
+    MANCHES.filter(m => cgSetup.on.includes(m.k)).forEach(m => shuffle(m.qs.slice()).slice(0, cgSetup.len).forEach(x => {
+      // Les réponses sont mélangées à chaque partie (sauf les nombres et les dates, laissés dans l'ordre).
+      const idx = x.ord ? x.o.map((_, i) => i) : shuffle(x.o.map((_, i) => i));
+      rounds.push({ ...x, m, o: idx.map(i => x.o[i]), a: idx.indexOf(x.a) });
+    }));
+    return { rounds, i: 0, shown: false, score: Array(cgSetup.teams).fill(0), got: {} };
   }
-  const ROUND_LAB = { regle: "Les règles de l'élection", qui: "Qui a dit ça ?", pour: "Pour ou contre ?" };
   let cgTimer = 0;
   function renderClasse() {
     const st = $("clStage");
     clearInterval(cgTimer);
+    $("v-classe").style.setProperty("--tc", "var(--bleu)");
     if (!cg) {
+      const nQ = cgSetup.on.length * cgSetup.len;
       st.innerHTML = `<h1 id="t-classe">Le grand quiz de la présidentielle</h1>
-        <p class="lead">Un jeu par équipes pour la classe, au vidéoprojecteur. Trois manches : les règles de l'élection, « Qui a dit ça ? » avec de vraies citations, et « Pour ou contre ? ». Après chaque question, la réponse et ce qu'il faut retenir, source à l'appui.</p>
+        <p class="lead">Un jeu par équipes, au vidéoprojecteur, pour comprendre comment on élit le président de la République. Il suit le programme d'enseignement moral et civique de 3e et de terminale. Aucun candidat, aucune opinion&nbsp;: des règles, des institutions et des réflexes pour s'informer. Chaque réponse est expliquée, texte officiel à l'appui.</p>
         <div class="cgset">
+          <div><h2 class="clh">Les manches</h2>
+            <ul class="cgman">${MANCHES.map(m => `<li><button class="chip" data-man="${m.k}" aria-pressed="${cgSetup.on.includes(m.k)}">${nb(m.nom)}</button><small>${nb(m.prog)}</small></li>`).join("")}</ul></div>
           <div><h2 class="clh">Les équipes</h2>
             <div class="filter" role="group" aria-label="Nombre d'équipes">${[2, 3, 4].map(n => `<button class="chip" data-teams="${n}" aria-pressed="${cgSetup.teams === n}">${n} équipes</button>`).join("")}</div>
-            <div class="cgnames">${cgSetup.names.slice(0, cgSetup.teams).map((nm, i) => `<input class="search" data-name="${i}" value="${esc(nm)}" maxlength="24" aria-label="Nom de l'équipe ${i + 1}">`).join("")}</div></div>
-          <div><h2 class="clh">La durée</h2>
-            <div class="filter" role="group" aria-label="Durée">${[[3, "Courte : 9 questions"], [5, "Longue : 15 questions"]].map(([n, l]) => `<button class="chip" data-len="${n}" aria-pressed="${cgSetup.len === n}">${l}</button>`).join("")}</div>
+            <div class="cgnames">${cgSetup.names.slice(0, cgSetup.teams).map((nm, i) => `<input class="search" data-name="${i}" value="${esc(nm)}" maxlength="24" aria-label="Nom de l'équipe ${i + 1}">`).join("")}</div>
+            <h2 class="clh">La durée</h2>
+            <div class="filter" role="group" aria-label="Durée">${[[3, "Courte : 3 questions par manche"], [5, "Longue : 5 par manche"]].map(([n, l]) => `<button class="chip" data-len="${n}" aria-pressed="${cgSetup.len === n}">${l}</button>`).join("")}</div>
             <label class="cgchk"><input type="checkbox" id="cgTimer"${cgSetup.timer ? " checked" : ""}> Compte à rebours de 20 secondes</label></div>
         </div>
-        <div class="actions"><button class="btn big" id="cgGo">Lancer la partie</button><a class="btn ghost" href="enseignants/">Guide pour l'enseignant</a></div>
-        <p class="small">Chaque équipe note sa réponse (ardoise, papier, doigts levés : A, B, C ou D). Vous révélez la réponse, puis vous touchez les équipes qui ont trouvé. Au clavier : flèche droite pour avancer, F pour le plein écran.</p>`;
+        <div class="actions"><button class="btn big" id="cgGo">Lancer la partie (${nQ} questions)</button><a class="btn ghost" href="enseignants/">Guide pour l'enseignant</a></div>
+        <p class="small">Chaque équipe note sa réponse (ardoise, papier, doigts levés&nbsp;: A, B, C ou D). Vous révélez la réponse, puis vous touchez les équipes qui ont trouvé. Au clavier&nbsp;: flèche droite pour avancer, F pour le plein écran, 1 à 4 pour donner un point.</p>`;
+      st.querySelectorAll("[data-man]").forEach(b => b.onclick = () => {
+        const k = b.dataset.man, on = cgSetup.on;
+        if (on.includes(k)) { if (on.length > 1) on.splice(on.indexOf(k), 1); else { toast("Gardez au moins une manche."); return; } }
+        else on.push(k);
+        cgSetup.on = MANCHES.map(m => m.k).filter(x => on.includes(x));
+        renderClasse();
+      });
       st.querySelectorAll("[data-teams]").forEach(b => b.onclick = () => { cgSetup.teams = Number(b.dataset.teams); renderClasse(); });
       st.querySelectorAll("[data-len]").forEach(b => b.onclick = () => { cgSetup.len = Number(b.dataset.len); renderClasse(); });
       st.querySelectorAll("[data-name]").forEach(inp => inp.oninput = () => { cgSetup.names[Number(inp.dataset.name)] = inp.value.trim() || `Équipe ${"ABCD"[Number(inp.dataset.name)]}`; });
@@ -4476,10 +4516,11 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     if (cg.i >= cg.rounds.length) {
       const order = names.map((nm, i) => ({ nm, s: cg.score[i] })).sort((a, b) => b.s - a.s);
       const top = order[0].s, winners = order.filter(x => x.s === top);
-      st.innerHTML = `<h1 id="t-classe">${winners.length > 1 ? "Égalité !" : `Victoire de ${esc(winners[0].nm)} !`}</h1>
+      const byM = MANCHES.map(m => ({ m, rs: cg.rounds.filter(r => r.m === m) })).filter(x => x.rs.length);
+      st.innerHTML = `<h1 id="t-classe">${winners.length > 1 ? "Égalité&nbsp;!" : `Bravo, ${esc(winners[0].nm)}&nbsp;!`}</h1>
         <ol class="cgpod">${order.map(x => `<li${x.s === top ? ' class="win"' : ""}><b>${esc(x.nm)}</b><span>${x.s} point${x.s > 1 ? "s" : ""}</span></li>`).join("")}</ol>
         <h2 class="clh">Ce que la classe a appris</h2>
-        <ol class="cglearn">${cg.rounds.map(r => `<li>${cgLearn(r)}</li>`).join("")}</ol>
+        ${byM.map(x => `<h3 class="cglh">${nb(x.m.nom)}</h3><ol class="cglearn">${x.rs.map(r => `<li><b>${nb(r.q)}</b> ${nb(r.r)} <span class="small">(${esc(r.sl)})</span></li>`).join("")}</ol>`).join("")}
         <div class="actions"><button class="btn" id="cgAgain">Nouvelle partie</button><button class="btn ghost" id="cgPrint">Imprimer le récapitulatif</button></div>`;
       $("cgAgain").onclick = () => { cg = null; renderClasse(); };
       $("cgPrint").onclick = () => window.print();
@@ -4487,28 +4528,17 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
       return;
     }
     const r = cg.rounds[cg.i], shown = cg.shown;
-    const first = cg.i === 0 || cg.rounds[cg.i - 1].k !== r.k;
-    const nOfKind = cg.rounds.filter(x => x.k === r.k).length, idxOfKind = cg.rounds.slice(0, cg.i + 1).filter(x => x.k === r.k).length;
-    $("v-classe").style.setProperty("--tc", r.q && r.q.theme ? tColor(r.q.theme) : "var(--bleu)");
-    let prompt = "", opts = [];
-    if (r.k === "regle") { prompt = `<h1 class="clst" id="t-classe">${esc(r.q)}</h1>`; opts = r.o.map(esc); }
-    else if (r.k === "qui") {
-      prompt = `<p class="cgctx">${tIcon(r.q.theme)} À propos de : ${esc(r.q.texte)}</p><h1 class="clst cgquote" id="t-classe">« ${esc(r.c.positions[r.q.id].cite)} »</h1>`;
-      opts = r.opts.map(c => `${avatar(c)}<span>${esc(c.nom)}</span>`);
-    } else {
-      prompt = `<div class="cgwho">${avatar(r.c, "xl")}<div><b>${esc(r.c.nom)}</b><span>${esc(r.c.parti)}</span></div></div><h1 class="clst" id="t-classe">${esc(easyText(r.q))}</h1>`;
-      opts = ["D'accord", "Pas d'accord"];
-    }
+    const same = cg.rounds.filter(x => x.m === r.m), idx = same.indexOf(r) + 1;
+    const src = /^https?:/.test(r.s) ? `<a href="${esc(r.s)}" target="_blank" rel="noopener noreferrer">${esc(r.sl)}</a>` : `<a href="${esc(r.s)}">${esc(r.sl)}</a>`;
     st.innerHTML = `${board}
-      <div class="clbar"><span class="cground">${esc(ROUND_LAB[r.k])}</span><span class="count">${idxOfKind} / ${nOfKind}</span>
+      <div class="clbar"><span class="cground">${nb(r.m.nom)}</span><span class="count">${idx} / ${same.length}</span>
         <span class="cltools">${document.fullscreenEnabled ? `<button class="ctx-btn" id="clFs">${document.fullscreenElement ? "Quitter le plein écran" : "Plein écran"}</button>` : ""}<button class="linkbtn" id="clQuit">Terminer</button></span></div>
-      ${first && r.k === "pour" && !shown ? `<p class="small cghint">Le candidat est-il d'accord ou pas d'accord avec cette affirmation ?</p>` : ""}
-      ${prompt}
+      <h1 class="clst" id="t-classe">${nb(r.q)}</h1>
       ${cgSetup.timer && !shown ? `<div class="cgtime" aria-hidden="true"><i id="cgBar"></i></div>` : ""}
-      <ol class="cgopts${opts.length === 2 ? " two" : ""}${shown ? " shown" : ""}">${opts.map((o, i) => `<li class="${shown ? (i === r.a ? "ok" : "no") : ""}"><span class="cgl">${"ABCD"[i]}</span><span class="cgo">${o}</span>${shown && i === r.a ? `<span class="cgok" aria-label="Bonne réponse">✓</span>` : ""}</li>`).join("")}</ol>
+      <ol class="cgopts${shown ? " shown" : ""}">${r.o.map((o, i) => `<li class="${shown ? (i === r.a ? "ok" : "no") : ""}"><span class="cgl">${"ABCD"[i]}</span><span class="cgo">${nb(o)}</span>${shown && i === r.a ? `<span class="cgok" aria-label="Bonne réponse">✓</span>` : ""}</li>`).join("")}</ol>
       ${shown ? `<div class="cgres"><p class="cgq">Quelles équipes ont trouvé&nbsp;?</p><div class="cgteams">${names.map((nm, i) => `<button class="chip" data-team="${i}" aria-pressed="${!!(cg.got[cg.i] || [])[i]}">${esc(nm)}</button>`).join("")}</div></div>
-        <aside class="cgmemo"><h2>À retenir</h2>${cgMemo(r)}</aside>
-        <div class="actions"><button class="btn big" id="cgNext">${cg.i + 1 < cg.rounds.length ? "Question suivante" : "Voir le podium"}</button></div>`
+        <aside class="cgmemo"><h2>À retenir</h2><p>${nb(r.r)}</p><p class="small">Source : ${src}.</p></aside>
+        <div class="actions"><button class="btn big" id="cgNext">${cg.i + 1 < cg.rounds.length ? (cg.rounds[cg.i + 1].m !== r.m ? "Manche suivante" : "Question suivante") : "Voir le podium"}</button></div>`
       : `<div class="actions"><button class="btn big" id="cgShow">Révéler la réponse</button></div>`}`;
     if (cgSetup.timer && !shown) {
       const bar = $("cgBar"), t0 = Date.now(), dur = 20000;
@@ -4525,25 +4555,6 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     $("clQuit").onclick = () => { cg.i = cg.rounds.length; renderClasse(); window.scrollTo(0, 0); };
     if ($("clFs")) $("clFs").onclick = clFull;
   }
-  // « À retenir » : la réponse, le contexte du sujet et la source.
-  function cgMemo(r) {
-    if (r.k === "regle") return `<p>${esc(r.r)}</p><p class="small">Source : ${/^https?:/.test(r.s) ? `<a href="${esc(r.s)}" target="_blank" rel="noopener noreferrer">${esc(r.sl)}</a>` : `<a href="${esc(r.s)}">${esc(r.sl)}</a>`}.</p>`;
-    const p = r.c.positions[r.q.id], src = safeUrl(p.src);
-    return `<p><b>${esc(r.c.nom)}</b> (${esc(r.c.parti)}) : <b>${esc(CAND_LABEL[p.v].toLowerCase())}</b> avec l'affirmation « ${esc(r.q.texte)} »</p>
-      ${r.k === "pour" && p.cite ? `<q class="cite">${esc(p.cite)}</q>` : ""}
-      ${r.q.aide ? `<p class="small"><b>Le sujet en bref</b> : ${esc(r.q.aide)}</p>` : ""}
-      <p class="small">${src ? `<a href="${esc(src)}" target="_blank" rel="noopener noreferrer">Source</a>` : "Source"}${p.date ? ` (${esc(p.date)})` : ""}. Les autres candidats sur ce sujet : <button class="linkbtn" data-qq="${esc(r.q.id)}">qui pense quoi&nbsp;?</button></p>`;
-  }
-  function cgLearn(r) {
-    if (r.k === "regle") return esc(r.r);
-    const p = r.c.positions[r.q.id];
-    return `${esc(r.c.nom)} : ${esc(CAND_LABEL[p.v].toLowerCase())} avec « ${esc(r.q.texte)} »`;
-  }
-  document.addEventListener("click", e => {
-    const b = e.target.closest("[data-qq]");
-    if (!b) return;
-    const i = qqOrder().indexOf(b.dataset.qq); renderQQ(i); show("v-qq", { qi: i });
-  });
   function clFull() {
     try { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen(); } catch (e) {}
   }

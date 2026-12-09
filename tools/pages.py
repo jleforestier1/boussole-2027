@@ -270,7 +270,7 @@ def presse_page(data: dict, fil: list, docs, contact: str) -> list[str]:
 <p>Un petit encart qui change chaque jour : une affirmation du questionnaire, à laquelle on répond d'un geste avant de poursuivre le test sur le site. Sans cookie ni mesure d'audience. <a href="../widget/">Voir l'encart</a>.</p>
 <pre class="code">{e(widget_embed)}</pre>
 <h2>Enseignants</h2>
-<p>Un <a href="../enseignants/">grand quiz par équipes</a> pour la classe, au vidéoprojecteur : les règles de l'élection, « Qui a dit ça ? », « Pour ou contre ? », avec ce qu'il faut retenir et les sources, et le déroulé d'une séance.</p>
+<p>Un <a href="../enseignants/">grand quiz par équipes</a> pour la classe, au vidéoprojecteur, calé sur le programme d'enseignement moral et civique : les institutions, le vote, s'informer pendant une campagne. Aucun candidat ni opinion, chaque réponse renvoie à un texte officiel.</p>
 <h2>Visuels à télécharger</h2>
 <ul>{visuels}</ul>
 <h2>Qui est derrière ?</h2>
@@ -289,45 +289,46 @@ def enseignants_page(data: dict, docs) -> list[str]:
     cal = data.get("calendrier") or {}
     insc = next((x for x in cal.get("etapes", []) if x.get("id") == "inscription"), None)
     insc_txt = f" (jusqu'au {date_fr(insc['date'])})" if insc else ""
+    bo = "https://www.education.gouv.fr/bo/2024/Hebdo24/MENE2413934A"
     body = f"""<h1>Enseignants : le grand quiz de la présidentielle</h1>
-<p class="lead">Un jeu par équipes, au vidéoprojecteur, pour apprendre comment on élit le président et ce que proposent les candidats, sources à l'appui. Gratuit, neutre, sans compte : aucune donnée n'est collectée.</p>
+<p class="lead">Un jeu par équipes, au vidéoprojecteur, pour comprendre comment on élit le président de la République. Il suit le programme d'enseignement moral et civique de 3e et de terminale. Volontairement général : aucun candidat, aucune citation, aucune opinion. Gratuit, sans compte, sans collecte de données.</p>
 <p><a class="btn" href="../#v=classe">Lancer une partie</a></p>
 <h2>Le jeu</h2>
-<p>De 2 à 4 équipes, 9 questions (environ 25 minutes) ou 15 questions (environ 40 minutes), en trois manches :</p>
+<p>De 2 à 4 équipes, trois manches, 3 ou 5 questions par manche (environ 25 ou 40 minutes). Vous pouvez ne garder qu'une ou deux manches.</p>
 <ul>
-<li><b>Les règles de l'élection</b> : durée du mandat, majorité absolue, second tour, parrainages, âge et inscription sur les listes électorales{insc_txt}. Chaque réponse cite son texte de référence (Constitution, service-public.gouv.fr).</li>
-<li><b>Qui a dit ça ?</b> : une vraie citation d'un candidat sur un sujet du débat, et quatre noms. Les autres propositions sont des candidats qui pensent autrement sur ce sujet : on peut donc raisonner à partir du contenu, pas seulement de la notoriété.</li>
-<li><b>Pour ou contre ?</b> : un candidat et une affirmation. Est-il d'accord ou non ?</li>
+<li><b>Les règles du jeu démocratique</b> : le mandat, la Constitution, qui vote les lois, qui nomme le Premier ministre, la dissolution, le chef des armées, l'intérim, les principes de la République, le rôle des partis, la proclamation des résultats.</li>
+<li><b>Voter et élire</b> : qui peut voter et à quel âge, l'inscription{insc_txt}, la procuration, l'isoloir et le secret du vote, le vote blanc, les parrainages, la durée des mandats, les grandes dates du droit de vote (1944, 1974).</li>
+<li><b>S'informer pendant une campagne</b> : distinguer un fait d'une opinion, les règles des sondages, le temps de parole dans les médias, ce que la loi appelle une « fausse information », le financement des campagnes.</li>
 </ul>
-<p>Après chaque question, l'encadré <b>« À retenir »</b> donne la réponse, le contexte du sujet (ce que dit la loi aujourd'hui) et le lien vers la source. À la fin, un podium et la liste de tout ce que la classe a appris, à imprimer.</p>
+<p>Après chaque question, l'encadré <b>« À retenir »</b> explique la réponse et renvoie au texte officiel : la Constitution (site du Conseil constitutionnel), service-public.gouv.fr ou vie-publique.fr. Les réponses sont mélangées à chaque partie. À la fin, un podium et le récapitulatif « Ce que la classe a appris », manche par manche, à imprimer.</p>
+<h2>Lien avec le programme</h2>
+<p>Le programme d'enseignement moral et civique publié au <a href="{bo}" rel="noopener">Bulletin officiel n° 24 du 13 juin 2024</a> s'applique en 3e et en terminale depuis la rentrée 2026, quelques mois avant l'élection.</p>
+<ul>
+<li><b>3e, « Faire vivre la démocratie »</b> : les règles du jeu démocratique (la Constitution et ses évolutions, comme l'élection du président au suffrage universel direct en 1962 et le quinquennat en 2000) ; l'opinion (information et désinformation, sondages, loi du 22 décembre 2018, distinction entre croyance, opinion et savoir) ; l'engagement collectif (campagnes électorales, élections et référendum, le vote n'étant pas obligatoire).</li>
+<li><b>Terminale, « La vie démocratique : débat, délibération et prise de décision »</b> : le rôle des partis et le pluralisme (article 4 de la Constitution), l'opinion publique et les sondages, la fiabilité des sources, la légitimité des élus.</li>
+</ul>
+<p>En choisissant les manches, le jeu sert aussi au cycle 3 (le vote, la démocratie, les symboles de la République) et en seconde ou en première pour une révision rapide.</p>
 <h2>Comment jouer</h2>
 <ol>
-<li>Formez les équipes et donnez-leur un nom à l'écran.</li>
+<li>Choisissez les manches, formez les équipes et donnez-leur un nom à l'écran.</li>
 <li>Chaque équipe écrit sa réponse (A, B, C ou D) sur une ardoise ou une feuille avant la fin du compte à rebours de 20 secondes.</li>
 <li>Révélez la réponse, touchez les équipes qui ont trouvé (ou tapez 1, 2, 3, 4), puis lisez ensemble l'encadré « À retenir ».</li>
-<li>Prolongez si vous le souhaitez : « qui pense quoi ? » montre la position de tous les candidats sur le même sujet.</li>
+<li>Au clavier : flèche droite pour avancer, F pour le plein écran.</li>
 </ol>
 <h2>Une séance de 55 minutes</h2>
 <ol>
-<li><b>5 minutes : la règle du jeu.</b> On joue sur des faits : ce que dit la Constitution, ce que disent les candidats. Personne n'a à donner son opinion.</li>
-<li><b>25 minutes : la partie courte</b> (9 questions).</li>
-<li><b>15 minutes : vérifier une source.</b> Par groupes, les élèves ouvrent la source d'une réponse et répondent : la citation figure-t-elle sur la page ? Est-ce un programme, une déclaration ou un vote ? De quand date-t-elle ?</li>
-<li><b>10 minutes : retour collectif.</b> Le récapitulatif « Ce que la classe a appris », puis, pour les élèves majeurs, l'inscription sur les listes électorales.</li>
+<li><b>5 minutes : la règle du jeu.</b> On joue sur des faits établis par des textes officiels. Personne n'a à donner son opinion.</li>
+<li><b>25 minutes : la partie courte</b> (9 questions, une manche après l'autre).</li>
+<li><b>15 minutes : remonter à la source.</b> Par groupes, les élèves ouvrent la source d'une réponse et répondent : qui publie ce texte ? Est-ce un texte de loi, une fiche d'information officielle ? De quand date-t-il ? Puis chaque groupe écrit une phrase qui est un fait et une phrase qui est une opinion sur l'élection.</li>
+<li><b>10 minutes : retour collectif.</b> Le récapitulatif « Ce que la classe a appris », puis, pour les élèves qui auront 18 ans, la vérification de l'inscription sur les listes électorales.</li>
 </ol>
-<h2>Objectifs</h2>
-<ul>
-<li>Connaître les règles de l'élection présidentielle et le calendrier : <a href="../calendrier/">le calendrier 2027</a>.</li>
-<li>Distinguer un fait (une position sourcée) d'une opinion.</li>
-<li>Vérifier une source : qui parle, quand, dans quel cadre.</li>
-<li>Comprendre le pluralisme : sur chaque sujet, des candidats différents défendent des positions différentes.</li>
-</ul>
 <h2>Neutralité</h2>
-<p>Les candidats sont tirés au hasard, chacun au plus une fois par manche, parmi ceux qui ont au moins 12 positions sourcées (même règle pour tous). Les citations qui donnent le nom du candidat ou de son parti sont écartées. Une position n'est indiquée que si une source publique l'établit. Les règles complètes sont dans la <a href="../#v=methode">méthode</a>, et chaque position peut être signalée si elle paraît inexacte.</p>
+<p>Le quiz ne mentionne aucun candidat ni aucun parti, et ne demande l'avis de personne. Il porte sur les règles communes à tous : les institutions, le vote, l'information. Chaque réponse cite son texte de référence. Si une réponse vous paraît inexacte ou datée, {f'<a href="mailto:{e(CONTACT)}">écrivez-nous</a>' if CONTACT else 'signalez-le'}.</p>
 <h2>Sans compte, sans collecte</h2>
 <p>Pas d'inscription, pas de cookie, pas de publicité. Les scores restent à l'écran et disparaissent quand on ferme la page. Après une première visite, le site fonctionne aussi sans connexion.</p>"""
     (docs / "enseignants" / "index.html").write_text(page(
         title="Enseignants : le grand quiz de la présidentielle 2027 en classe – A voté !", path="enseignants/", prefix="../",
-        desc="Un jeu par équipes gratuit et neutre pour la classe : les règles de l'élection, « Qui a dit ça ? », « Pour ou contre ? », avec ce qu'il faut retenir et les sources. Déroulé d'une séance d'EMC.",
+        desc="Un jeu par équipes gratuit et neutre pour la classe, calé sur le programme d'EMC de 3e et de terminale : les institutions, le vote, s'informer pendant une campagne. Sans candidat ni opinion, chaque réponse sourcée.",
         body=body, crumbs=[("A voté !", "../"), ("Enseignants", None)]), encoding="utf-8")
     return ["enseignants/"]
 
