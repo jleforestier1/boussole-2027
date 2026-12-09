@@ -4,6 +4,11 @@ window.QUIZ_DATA = {
  "journal": [
   {
    "date": "2026-12-09",
+   "texte": "Le fichier des positions sourcées est référencé sur data.gouv.fr, la plateforme publique des données ouvertes ; lien depuis la page Méthode et l'espace presse.",
+   "h": "9a238bc1834b8953ec231f4073d2f3db6bb58e68848930c57d1a423a474cd1cc"
+  },
+  {
+   "date": "2026-12-09",
    "texte": "Données ouvertes : toutes les positions sourcées sont téléchargeables en un fichier CSV (candidat, affirmation, position, citation, source et date), régénéré à chaque mise à jour, à l'adresse avote2027.fr/donnees/positions.csv. Lien depuis la page Méthode et l'espace presse.",
    "h": "83538f011891f2fc3244a33baef4f4097fa1c92062ba2aa1d209de4bbd827056"
   },
