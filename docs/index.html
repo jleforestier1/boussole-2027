@@ -2085,6 +2085,8 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     if (!ph || !ph.fichier) return `<span class="avatar ${cls}" aria-hidden="true">${esc(initials(c.nom))}</span>`;
     const pos = /^[\d.]+% [\d.]+%$/.test(ph.pos || "") ? ph.pos : "50% 28%";
     const z = Math.min(3, Math.max(1, Number(ph.zoom) || 1));
+    // Petits portraits (jusqu'à 76 px) : vignette légère, déjà recadrée. Grands portraits : photo complète.
+    if (ph.mini && !/\bx+l\b/.test(cls)) return `<span class="avatar ${cls}" aria-hidden="true"><img src="${esc(ph.mini)}" alt="" loading="lazy" decoding="async"></span>`;
     return `<span class="avatar ${cls}" aria-hidden="true"><img src="${esc(ph.fichier)}" alt="" loading="lazy" decoding="async" style="object-position:${pos};transform-origin:${pos};transform:scale(${z})"></span>`;
   };
   const gauge = (x, cls = "") => {

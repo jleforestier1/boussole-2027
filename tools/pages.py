@@ -62,6 +62,8 @@ def avatar(c: dict, prefix: str, cls: str = "") -> str:
         return f'<span class="av {cls}" aria-hidden="true">{e(initials(c["nom"]))}</span>'
     pos = ph.get("pos") if re.fullmatch(r"[\d.]+% [\d.]+%", ph.get("pos") or "") else "50% 28%"
     z = min(3, max(1, float(ph.get("zoom") or 1)))
+    if ph.get("mini") and "xl" not in cls.split():
+        return f'<span class="av {cls}" aria-hidden="true"><img src="{prefix}{e(ph["mini"])}" alt="" loading="lazy"></span>'
     return (f'<span class="av {cls}" aria-hidden="true"><img src="{prefix}{e(ph["fichier"])}" alt="" loading="lazy" '
             f'style="object-position:{pos};transform-origin:{pos};transform:scale({z:g})"></span>')
 

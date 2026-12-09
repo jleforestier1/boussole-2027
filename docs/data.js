@@ -3,6 +3,11 @@ window.QUIZ_DATA = {
  "maj": "2026-12-09",
  "journal": [
   {
+   "date": "2026-12-09",
+   "texte": "Vérification des 406 liens du site (sources des positions, fil de la campagne, calendrier) : un seul lien mort, le communiqué de Nathalie Arthaud sur la loi immigration (2023), remplacé par le même communiqué publié sur le site de Lutte ouvrière ; la citation y figure mot pour mot. Les autres liens répondent (certains sites refusent seulement les visites automatiques).",
+   "h": "cc03c2dc81aecf01f3338e6af14c85d767ce5516f7b3ffeb0fd07ffb4a001513"
+  },
+  {
    "date": "2026-12-08",
    "texte": "19 positions complétées pour les candidats qui ont publié un programme ou pris de nombreuses positions (au moins 19 positions sourcées), chacune avec citation exacte vérifiée et relue contre le test d'énoncé explicite : Xavier Bertrand (4), Gabriel Attal (3), Marine Le Pen (2), Marine Tondelier (2), Fabien Roussel (2), Édouard Philippe (2), Jean-Luc Mélenchon (1), Nicolas Dupont-Aignan (1), Bruno Retailleau (1), Nathalie Arthaud (1). 639 positions sourcées au total.",
    "h": "e4e1a31a6de9f28b2eb6650759e50c1d9c1b44bd243c459d328d6af32caf327b"
@@ -153,7 +158,7 @@ window.QUIZ_DATA = {
    "h": "95312576474d9ec290a9ec1ec83c690c2b19c100d970d9f22872f1d939b45e88"
   }
  ],
- "empreinte": "6950da906a83e53328d02b98d5b63b5d6bdee06f7e8aab468b0bc233d5a2d021",
+ "empreinte": "5dcb915301ec74d0ba11d96c3475237a37b7358e025fa0d05544bc686bcc84d2",
  "themes": [
   {
    "id": "eco",
@@ -539,7 +544,8 @@ window.QUIZ_DATA = {
     "licence": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Nathalie_Arthaud_(LO)_19-05-2024.jpg",
     "pos": "50% 30%",
-    "zoom": 1.1
+    "zoom": 1.1,
+    "mini": "img/s/arthaud.jpg"
    },
    "positions": {
     "q1": {
@@ -729,7 +735,7 @@ window.QUIZ_DATA = {
     "q30": {
      "v": -1,
      "note": "S'oppose à la restriction du droit du sol prévue par la loi immigration, qu'elle qualifie d'« attaque contre tous les travailleurs » (2023).",
-     "src": "https://nathalie-arthaud.info/communiques/loi-immigration-une-attaque-contre-tous-les-travailleurs-728294.html",
+     "src": "https://journal.lutte-ouvriere.org/portail/communiques/loi-immigration-une-attaque-contre-tous-les-travailleurs-728294.html",
      "date": "2023-12",
      "cite": "Avec cette loi, un jeune né sur le sol français de parents étrangers n’est plus automatiquement considéré comme Français."
     },
@@ -815,7 +821,8 @@ window.QUIZ_DATA = {
     "licence": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_ASSELINEAU.jpg",
     "pos": "50% 28%",
-    "zoom": 1.1
+    "zoom": 1.1,
+    "mini": "img/s/asselineau.jpg"
    },
    "positions": {
     "q1": {
@@ -1099,7 +1106,8 @@ window.QUIZ_DATA = {
     "licence": "CC BY 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Gabriel_Attal_2025_(close_crop).jpg",
     "pos": "50% 28%",
-    "zoom": 1.05
+    "zoom": 1.05,
+    "mini": "img/s/attal.jpg"
    },
    "positions": {
     "q1": {
@@ -1382,7 +1390,8 @@ window.QUIZ_DATA = {
     "licence": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Delphine_Batho_(cropped-2).png",
     "pos": "50% 30%",
-    "zoom": 1.05
+    "zoom": 1.05,
+    "mini": "img/s/batho.jpg"
    },
    "positions": {
     "q1": {
@@ -1653,7 +1662,8 @@ window.QUIZ_DATA = {
     "licence": "CC BY 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Olivier_Becht_2023_(cropped).jpg",
     "pos": "50% 26%",
-    "zoom": 1.25
+    "zoom": 1.25,
+    "mini": "img/s/becht.jpg"
    },
    "positions": {
     "q1": {
@@ -1929,7 +1939,8 @@ window.QUIZ_DATA = {
     "licence": "CC BY 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Xavier_Bertrand_-_2025_(cropped).jpg",
     "pos": "50% 28%",
-    "zoom": 1.1
+    "zoom": 1.1,
+    "mini": "img/s/bertrand.jpg"
    },
    "positions": {
     "q1": {
@@ -2727,7 +2738,8 @@ window.QUIZ_DATA = {
     "licence": "CC BY 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:2019_-_Centre_Stage_-_Day_2_VJR21625_(49024215596).jpg",
     "pos": "50% 30%",
-    "zoom": 1
+    "zoom": 1,
+    "mini": "img/s/branco.jpg"
    },
    "positions": {
     "q1": {
@@ -3012,7 +3024,8 @@ window.QUIZ_DATA = {
     "licence": "CC BY-SA 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Bernard_Cazeneuve,_(42399145362)_(cropped).jpg",
     "pos": "50% 28%",
-    "zoom": 1.05
+    "zoom": 1.05,
+    "mini": "img/s/cazeneuve.jpg"
    },
    "positions": {
     "q1": {
@@ -3801,7 +3814,8 @@ window.QUIZ_DATA = {
     "licence": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Nicolas_Dupont-Aignan,_homme_politique_fran%C3%A7ais.jpg",
     "pos": "50% 26%",
-    "zoom": 1.25
+    "zoom": 1.25,
+    "mini": "img/s/dupontaignan.jpg"
    },
    "positions": {
     "q1": {
@@ -4090,7 +4104,8 @@ window.QUIZ_DATA = {
     "licence": "CC BY 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Sylvain_Durif,_sur_une_aire_d%27autoroute,_en_2013.png",
     "pos": "48% 34%",
-    "zoom": 1.8
+    "zoom": 1.8,
+    "mini": "img/s/durif.jpg"
    },
    "positions": {
     "q1": {
@@ -4354,7 +4369,8 @@ window.QUIZ_DATA = {
     "licence": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Clara_Egger.jpg",
     "pos": "50% 28%",
-    "zoom": 1.1
+    "zoom": 1.1,
+    "mini": "img/s/egger.jpg"
    },
    "positions": {
     "q1": {
@@ -4618,7 +4634,8 @@ window.QUIZ_DATA = {
     "licence": "European Parliament",
     "source": "https://commons.wikimedia.org/wiki/File:1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg",
     "pos": "50% 18%",
-    "zoom": 1.4
+    "zoom": 1.4,
+    "mini": "img/s/glucksmann.jpg"
    },
    "positions": {
     "q1": {
@@ -5176,7 +5193,8 @@ window.QUIZ_DATA = {
     "licence": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Anasse_Kazib,_d%C3%A9cembre_2021.jpg",
     "pos": "50% 20%",
-    "zoom": 2.1
+    "zoom": 2.1,
+    "mini": "img/s/kazib.jpg"
    },
    "positions": {
     "q1": {
@@ -5719,7 +5737,8 @@ window.QUIZ_DATA = {
     "licence": "CC BY 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Lalanne_2021_(cropped).jpg",
     "pos": "50% 24%",
-    "zoom": 1.2
+    "zoom": 1.2,
+    "mini": "img/s/lalanne.jpg"
    },
    "positions": {
     "q1": {
@@ -6251,7 +6270,8 @@ window.QUIZ_DATA = {
     "licence": "CC0",
     "source": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_2025_(cropped).jpg",
     "pos": "50% 28%",
-    "zoom": 1.05
+    "zoom": 1.05,
+    "mini": "img/s/lepen.jpg"
    },
    "positions": {
     "q1": {
@@ -6539,7 +6559,8 @@ window.QUIZ_DATA = {
     "licence": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:David_Lisnard_en_2026.jpg",
     "pos": "50% 28%",
-    "zoom": 1.1
+    "zoom": 1.1,
+    "mini": "img/s/lisnard.jpg"
    },
    "positions": {
     "q1": {
@@ -7351,7 +7372,8 @@ window.QUIZ_DATA = {
     "licence": "CC BY 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Jean_Luc_M%C3%A9lenchon_en_mai_2026-_55261894422_(cropped).jpg",
     "pos": "50% 24%",
-    "zoom": 1.25
+    "zoom": 1.25,
+    "mini": "img/s/melenchon.jpg"
    },
    "positions": {
     "q1": {
@@ -8443,7 +8465,8 @@ window.QUIZ_DATA = {
     "licence": "CC0",
     "source": "https://commons.wikimedia.org/wiki/File:Edouard_Philippe_3x4_crop.jpg",
     "pos": "50% 22%",
-    "zoom": 1.25
+    "zoom": 1.25,
+    "mini": "img/s/philippe.jpg"
    },
    "positions": {
     "q1": {
@@ -8730,7 +8753,8 @@ window.QUIZ_DATA = {
     "licence": "CC BY 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:2022-04-16_16-49-26_MAM-Paris_02.jpg",
     "pos": "50% 22%",
-    "zoom": 1.45
+    "zoom": 1.45,
+    "mini": "img/s/philippot.jpg"
    },
    "positions": {
     "q1": {
@@ -9019,7 +9043,8 @@ window.QUIZ_DATA = {
     "licence": "CC0",
     "source": "https://commons.wikimedia.org/wiki/File:GPlatret.jpg",
     "pos": "44% 27%",
-    "zoom": 1.9
+    "zoom": 1.9,
+    "mini": "img/s/platret.jpg"
    },
    "positions": {
     "q1": {
@@ -9287,7 +9312,8 @@ window.QUIZ_DATA = {
     "licence": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Natacha_Polony_Cannes_2015.jpg",
     "pos": "50% 22%",
-    "zoom": 1.35
+    "zoom": 1.35,
+    "mini": "img/s/polony.jpg"
    },
    "positions": {
     "q1": {
@@ -9553,7 +9579,8 @@ window.QUIZ_DATA = {
     "licence": "CC BY 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Bruno_Retailleau_-_Ministre_de_l%27Int%C3%A9rieur_fran%C3%A7ais_(cropped).jpg",
     "pos": "50% 28%",
-    "zoom": 1.1
+    "zoom": 1.1,
+    "mini": "img/s/retailleau.jpg"
    },
    "positions": {
     "q1": {
@@ -9843,7 +9870,8 @@ window.QUIZ_DATA = {
     "licence": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Teddy_Riner_Cannes_2016.jpg",
     "pos": "50% 22%",
-    "zoom": 1.35
+    "zoom": 1.35,
+    "mini": "img/s/riner.jpg"
    },
    "positions": {
     "q1": {
@@ -10370,7 +10398,8 @@ window.QUIZ_DATA = {
     "licence": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Roussel_Fabien_1.jpg",
     "pos": "50% 28%",
-    "zoom": 1.1
+    "zoom": 1.1,
+    "mini": "img/s/roussel.jpg"
    },
    "positions": {
     "q1": {
@@ -10658,7 +10687,8 @@ window.QUIZ_DATA = {
     "licence": "CC BY 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Huma2023MarineTondelier_(cropped).jpg",
     "pos": "50% 24%",
-    "zoom": 1.35
+    "zoom": 1.35,
+    "mini": "img/s/tondelier.jpg"
    },
    "positions": {
     "q1": {
@@ -10951,7 +10981,8 @@ window.QUIZ_DATA = {
     "licence": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_2_cropped.jpg",
     "pos": "50% 28%",
-    "zoom": 1.1
+    "zoom": 1.1,
+    "mini": "img/s/villepin.jpg"
    },
    "positions": {
     "q1": {
@@ -11230,7 +11261,8 @@ window.QUIZ_DATA = {
     "licence": "CC0",
     "source": "https://commons.wikimedia.org/wiki/File:Portrait_d%27%C3%89ric_Zemmour,_avril_2022.jpg",
     "pos": "50% 20%",
-    "zoom": 1.65
+    "zoom": 1.65,
+    "mini": "img/s/zemmour.jpg"
    },
    "positions": {
     "q1": {

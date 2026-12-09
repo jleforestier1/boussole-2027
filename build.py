@@ -32,7 +32,12 @@ def photo_of(cid: str, ph: dict | None, errors: list) -> dict | None:
     for k in ("auteur", "licence", "source"):
         if not ph.get(k):
             errors.append(f"photos.json: {cid} crédit incomplet ({k})")
-    return {k: ph.get(k) for k in ("fichier", "auteur", "licence", "source", "pos", "zoom")}
+    out = {k: ph.get(k) for k in ("fichier", "auteur", "licence", "source", "pos", "zoom")}
+    # Vignette carrée 160 px déjà recadrée (pos et zoom appliqués), pour les petits portraits : img/s/<fichier>.
+    mini = re.sub(r"^img/", "img/s/", ph["fichier"])
+    if mini != ph["fichier"] and (ROOT / "docs" / mini).exists():
+        out["mini"] = mini
+    return out
 
 
 FIL = ROOT / "data" / "fil.json"
