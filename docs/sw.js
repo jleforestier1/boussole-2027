@@ -1,5 +1,5 @@
 /* Service worker « A voté ! » : le site reste utilisable sans réseau après une première visite.
-   - Pages et données (positions mises à jour 2 fois par jour) : réseau d'abord, copie locale seulement si le réseau ne répond pas.
+   - Pages et données (positions mises à jour 2 fois par jour, export CSV compris) : réseau d'abord, copie locale seulement si le réseau ne répond pas.
    - Polices, images, styles : copie locale d'abord, rafraîchie en arrière-plan.
    - Vidéos et requêtes vers d'autres sites : jamais interceptées.
    Rien d'autre n'est stocké : aucune réponse au questionnaire ne passe par ici (elles restent dans le navigateur). */
@@ -36,7 +36,7 @@ self.addEventListener("fetch", e => {
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
   if (/\.(webm|mp4)$/i.test(url.pathname) || req.headers.has("range")) return;
-  if (req.mode === "navigate" || /\.(html|js|json|ics|xml)$/i.test(url.pathname) || url.pathname.endsWith("/")) {
+  if (req.mode === "navigate" || /\.(html|js|json|ics|xml|csv)$/i.test(url.pathname) || url.pathname.endsWith("/")) {
     e.respondWith(networkFirst(req));
   } else {
     e.respondWith(staleWhileRevalidate(req));

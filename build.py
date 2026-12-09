@@ -4,7 +4,9 @@
 Usage : python3 build.py
 Vérifie au passage que chaque fiche candidat est complète et cohérente.
 """
+import csv
 import hashlib
+import io
 import json
 import re
 import pathlib
@@ -168,6 +170,34 @@ def don_url() -> str:
     return u if re.fullmatch(r"https://[^\s\"'<>]+", u) else ""
 
 
+CSV_OUT = ROOT / "docs" / "donnees" / "positions.csv"
+POSITION_LABELS = {2: "Tout à fait d'accord", 1: "Plutôt d'accord", 0: "Neutre",
+                   -1: "Plutôt pas d'accord", -2: "Pas du tout d'accord"}
+
+
+def export_csv(q: dict, candidats: list) -> int:
+    """Données ouvertes : une ligne par position sourcée (candidat × affirmation), sans date de génération,
+    pour que le fichier ne change que lorsque les données changent."""
+    themes = {t["id"]: t["nom"] for t in q["themes"]}
+    cols = ["candidat_id", "candidat", "parti", "affirmation_id", "theme", "affirmation", "position_code",
+            "position", "resume", "citation", "source_url", "date_source"]
+    rows = []
+    for c in sorted(candidats, key=lambda c: pages.last_name_key(c["nom"])):
+        for x in q["questions"]:
+            p = c["positions"].get(x["id"]) or {}
+            if p.get("v") is None or not p.get("src"):
+                continue
+            rows.append([c["id"], c["nom"], c["parti"], x["id"], themes[x["theme"]], x["texte"], p["v"],
+                         POSITION_LABELS[p["v"]], p.get("note", ""), p.get("cite", ""), p["src"], p.get("date", "")])
+    buf = io.StringIO()
+    w = csv.writer(buf, lineterminator="\n")
+    w.writerow(cols)
+    w.writerows(rows)
+    CSV_OUT.parent.mkdir(exist_ok=True)
+    CSV_OUT.write_text(buf.getvalue(), encoding="utf-8")
+    return len(rows)
+
+
 def main() -> int:
     q = json.loads(QUESTIONS.read_text(encoding="utf-8"))
     qids = [x["id"] for x in q["questions"]]
@@ -255,7 +285,9 @@ def main() -> int:
         encoding="utf-8",
     )
     published = pages.generate(data, ROOT / "docs", fil)
-    print(f"\n{len(candidats)} candidats -> {OUT.relative_to(ROOT)} ; {len(published)} pages publiques + sitemap.xml")
+    n_csv = export_csv(q, candidats)
+    print(f"\n{len(candidats)} candidats -> {OUT.relative_to(ROOT)} ; {len(published)} pages publiques + sitemap.xml"
+          f" ; {n_csv} positions -> {CSV_OUT.relative_to(ROOT)}")
     return 0
 
 

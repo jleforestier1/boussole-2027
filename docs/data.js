@@ -4,6 +4,11 @@ window.QUIZ_DATA = {
  "journal": [
   {
    "date": "2026-12-09",
+   "texte": "Données ouvertes : toutes les positions sourcées sont téléchargeables en un fichier CSV (candidat, affirmation, position, citation, source et date), régénéré à chaque mise à jour, à l'adresse avote2027.fr/donnees/positions.csv. Lien depuis la page Méthode et l'espace presse.",
+   "h": "83538f011891f2fc3244a33baef4f4097fa1c92062ba2aa1d209de4bbd827056"
+  },
+  {
+   "date": "2026-12-09",
    "texte": "Vérification des 406 liens du site (sources des positions, fil de la campagne, calendrier) : un seul lien mort, le communiqué de Nathalie Arthaud sur la loi immigration (2023), remplacé par le même communiqué publié sur le site de Lutte ouvrière ; la citation y figure mot pour mot. Les autres liens répondent (certains sites refusent seulement les visites automatiques).",
    "h": "cc03c2dc81aecf01f3338e6af14c85d767ce5516f7b3ffeb0fd07ffb4a001513"
   },

@@ -30,7 +30,7 @@ Ce fichier est le mode d'emploi de la routine qui met à jour « A voté ! ». I
    2. remplacer les sources secondaires (fiches de l'Institut Montaigne, sites d'information non référencés, reprises de dépêches) par une source primaire ou de presse de référence ;
    3. remplacer les sources antérieures à 2025 par des sources plus récentes quand elles existent.
    Limiter chaque passage à environ 70 recherches web au total, dont environ 26 pour le fil (voir « Le fil de la campagne ») ; ce qui n'est pas traité le sera au passage suivant.
-3. **Générer** : `python3 build.py` doit se terminer sans erreur. Il régénère `docs/data.js` et aussi les pages publiques `docs/candidats/`, `docs/sujets/`, `docs/sitemap.xml` : elles font partie du commit (`git add -A`).
+3. **Générer** : `python3 build.py` doit se terminer sans erreur. Il régénère `docs/data.js`, l'export en données ouvertes `docs/donnees/positions.csv` et les pages publiques `docs/candidats/`, `docs/sujets/`, `docs/sitemap.xml` : elles font partie du commit (`git add -A`).
 4. **Journal** : ajouter une entrée par changement significatif dans `data/journal.json`, au format `{"date": "AAAA-MM-JJ", "texte": "…"}`. Exemples : « Ajout de X (candidature annoncée le …) », « Retrait de Y », « Z : position mise à jour sur l'âge de la retraite (programme publié le …) », « 12 positions complétées pour W ». Pas d'entrée s'il n'y a rien de nouveau.
 5. **Publier** : un seul commit par mise à jour, message en français résumant les changements, puis push sur `main` (GitHub Pages republie automatiquement). Si rien n'a changé, ne rien committer.
 
