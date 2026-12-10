@@ -1,7 +1,12 @@
 // Fichier généré par build.py — ne pas modifier à la main.
 window.QUIZ_DATA = {
- "maj": "2026-12-09",
+ "maj": "2026-12-10",
  "journal": [
+  {
+   "date": "2026-12-10",
+   "texte": "Mesure d'audience anonyme activée (GoatCounter) : sans cookie ni identifiant, elle compte les visites et les écrans ouverts, jamais les réponses au questionnaire ; rien n'est compté si le navigateur demande à ne pas être suivi. La politique de confidentialité est mise à jour en conséquence.",
+   "h": "9b0dc9108b697b7dfb60e5193e973081300cdd0d42ac43e01b033bdbd05c93d8"
+  },
   {
    "date": "2026-12-09",
    "texte": "Le fichier des positions sourcées est référencé sur data.gouv.fr, la plateforme publique des données ouvertes ; lien depuis la page Méthode et l'espace presse.",
@@ -11823,7 +11828,7 @@ window.QUIZ_DATA = {
   "Bluesky": "https://bsky.app/profile/avote2027.bsky.social",
   "Mastodon": "https://mastodon.social/@avote2027"
  },
- "audience": "",
+ "audience": "avote2027",
  "contact": "contact@avote2027.fr",
  "calendrier": {
   "tours": [

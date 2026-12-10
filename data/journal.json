@@ -1,5 +1,9 @@
 [
   {
+    "date": "2026-12-10",
+    "texte": "Mesure d'audience anonyme activée (GoatCounter) : sans cookie ni identifiant, elle compte les visites et les écrans ouverts, jamais les réponses au questionnaire ; rien n'est compté si le navigateur demande à ne pas être suivi. La politique de confidentialité est mise à jour en conséquence."
+  },
+  {
     "date": "2026-12-09",
     "texte": "Le fichier des positions sourcées est référencé sur data.gouv.fr, la plateforme publique des données ouvertes ; lien depuis la page Méthode et l'espace presse."
   },

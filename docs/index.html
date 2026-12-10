@@ -1954,7 +1954,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     <p>Un candidat est présenté seul s'il dépasse 60 %, devance le suivant d'au moins 8 points, et si ses positions sont connues sur au moins 60 % de vos réponses. Sinon, les candidats à moins de 8 points du premier sont présentés ensemble : en dessous de cet écart, la différence ne veut pas dire grand-chose.</p>
 
     <h2>Vos données</h2>
-    <p>Aucune réponse n'est envoyée sur un serveur. Elles sont gardées dans votre navigateur pour vous permettre de reprendre plus tard ; « Recommencer à zéro » les efface. Le site ne contacte aucun autre serveur : les photos et les polices de caractères sont hébergées sur le site lui-même. Détails dans la <a href="#" data-goto="t-privacy">politique de confidentialité</a>.</p>
+    <p>Aucune réponse n'est envoyée sur un serveur. Elles sont gardées dans votre navigateur pour vous permettre de reprendre plus tard ; « Recommencer à zéro » les efface. <span id="vdServ">Le site ne contacte aucun autre serveur : les photos et les polices de caractères sont hébergées sur le site lui-même.</span> Détails dans la <a href="#" data-goto="t-privacy">politique de confidentialité</a>.</p>
 
     <h2>Intégrer le questionnaire</h2>
     <p>Médias, associations, enseignants : vous pouvez intégrer le questionnaire « A voté ! » gratuitement sur votre site, tel quel. Collez ce code dans votre page :</p>
@@ -2061,7 +2061,8 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
   const vuesComptees = new Set();
   if (AUD) {
     document.getElementById("privCollecte").innerHTML = "<b>Aucune donnée personnelle</b> : pas de compte, pas de cookie, pas de publicité, aucune revente de données. Une mesure d'audience anonyme (GoatCounter, sans cookie ni identifiant) compte les visites : elle reçoit l'adresse de la page sans ce qui suit le « # », son titre, le site d'où vous venez, la taille de l'écran et les écrans ouverts (questionnaire, résultat, duel…), jamais vos réponses. Elle ne compte rien si votre navigateur demande à ne pas être suivi.";
-    document.getElementById("privTiers").insertAdjacentHTML("beforeend", " Seule exception : le compteur de visites décrit ci-dessus.");
+    document.getElementById("privTiers").innerHTML = "<b>Un seul service tiers</b> : le compteur de visites décrit ci-dessus. Les polices de caractères et les photos sont hébergées sur le site. L'hébergeur (GitHub) peut conserver des journaux techniques de connexion pour la sécurité de son service.";
+    document.getElementById("vdServ").textContent = "Les photos et les polices de caractères sont hébergées sur le site lui-même ; seul un compteur de visites anonyme, sans cookie, est appelé, et il ne reçoit jamais vos réponses.";
   }
   const Q = D.questions;
   const QBY = Object.fromEntries(Q.map(q => [q.id, q]));
