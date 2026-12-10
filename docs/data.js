@@ -4,6 +4,11 @@ window.QUIZ_DATA = {
  "journal": [
   {
    "date": "2026-12-10",
+   "texte": "3 positions complétées pour Natacha Polony (projet officiel) : référendum d'initiative citoyenne, installation des médecins, encadrement des loyers.",
+   "h": "d5d99e9563651d9d39492e6f63315c67590c1bced8a7b6a643412b7db525756d"
+  },
+  {
+   "date": "2026-12-10",
    "texte": "Mesure d'audience anonyme activée (GoatCounter) : sans cookie ni identifiant, elle compte les visites et les écrans ouverts, jamais les réponses au questionnaire ; rien n'est compté si le navigateur demande à ne pas être suivi. La politique de confidentialité est mise à jour en conséquence.",
    "h": "9b0dc9108b697b7dfb60e5193e973081300cdd0d42ac43e01b033bdbd05c93d8"
   },
@@ -173,7 +178,7 @@ window.QUIZ_DATA = {
    "h": "95312576474d9ec290a9ec1ec83c690c2b19c100d970d9f22872f1d939b45e88"
   }
  ],
- "empreinte": "5dcb915301ec74d0ba11d96c3475237a37b7358e025fa0d05544bc686bcc84d2",
+ "empreinte": "bded617fe6fa0acc0d8052b101b24d2122e37a6b0459b3156107d1039f5af0ce",
  "themes": [
   {
    "id": "eco",
@@ -9452,10 +9457,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q21": {
-     "v": null,
-     "note": "Pas de position sur le RIC ; veut que « le peuple » soit « consulté régulièrement par voie référendaire ».",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "Propose d'instaurer le référendum d'initiative citoyenne (mesure 9 de son projet).",
+     "src": "https://www.npolony.fr/projet",
+     "date": "2026-12",
+     "cite": "Instaurer le référendum d’initiative citoyenne"
     },
     "q22": {
      "v": null,
@@ -9476,10 +9482,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q25": {
-     "v": null,
-     "note": "Aucune position publique vérifiable trouvée.",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "Propose 20 000 médecins dans les déserts médicaux via un service territorial obligatoire de trois ans.",
+     "src": "https://www.npolony.fr/projet",
+     "date": "2026-12",
+     "cite": "Déployer 20 000 médecins dans les déserts médicaux grâce à un service territorial obligatoire de trois ans"
     },
     "q26": {
      "v": null,
@@ -9501,10 +9508,11 @@ window.QUIZ_DATA = {
      "cite": "Quand, par exemple, l'Union Européenne essaye de nous expliquer qu'il faut privatiser notre énergie hydroélectrique, nos barrages, c'est non. Et on renationalise EDF"
     },
     "q29": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Propose d'encadrer les loyers et de geler les loyers plafonnés pendant cinq ans (mesure 4 de son projet).",
+     "src": "https://www.npolony.fr/projet",
+     "date": "2026-12",
+     "cite": "Encadrer les loyers et geler les loyers plafonnés pendant cinq ans"
     },
     "q30": {
      "v": null,
@@ -11559,6 +11567,28 @@ window.QUIZ_DATA = {
  ],
  "fil": [
   {
+   "date": "2026-12-09",
+   "type": "proposition",
+   "candidats": [
+    "polony"
+   ],
+   "theme": "eco",
+   "titre": "Natacha Polony propose d'encadrer les loyers et de geler les loyers plafonnés pendant cinq ans",
+   "cite": "Encadrer les loyers et geler les loyers plafonnés pendant cinq ans",
+   "src": "https://www.npolony.fr/projet"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "proposition",
+   "candidats": [
+    "polony"
+   ],
+   "theme": "societe",
+   "titre": "Natacha Polony propose un service territorial obligatoire de trois ans pour 20 000 médecins dans les déserts médicaux",
+   "cite": "Déployer 20 000 médecins dans les déserts médicaux grâce à un service territorial obligatoire de trois ans",
+   "src": "https://www.npolony.fr/projet"
+  },
+  {
    "date": "2026-12-08",
    "type": "proposition",
    "candidats": [
@@ -11623,29 +11653,29 @@ window.QUIZ_DATA = {
    "titre": "Fabien Roussel propose le remboursement de tous les soins à 100 % par la Sécurité sociale",
    "cite": "Il a proposé de porter le SMIC à 2 200 euros brut, d'indexer les salaires et les retraites sur l'inflation, de faire rembourser tous les soins à 100% par la Sécurité sociale et de nationaliser TotalEnergies.",
    "src": "https://www.fabienroussel2027.fr/posts"
-  },
-  {
-   "date": "2026-12-03",
-   "type": "retrait",
-   "candidats": [
-    "bouamrane"
-   ],
-   "titre": "Karim Bouamrane retire sa candidature",
-   "src": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et"
-  },
-  {
-   "date": "2026-12-03",
-   "type": "ralliement",
-   "candidats": [
-    "bouamrane",
-    "glucksmann"
-   ],
-   "titre": "Karim Bouamrane apporte son soutien à Raphaël Glucksmann",
-   "cite": "Aujourd'hui, force est de constater que le meilleur candidat pour incarner la social-démocratie, c'est [lui]",
-   "src": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et"
   }
  ],
  "filc": {
+  "polony": [
+   {
+    "date": "2026-12-09",
+    "type": "proposition",
+    "titre": "Natacha Polony propose d'encadrer les loyers et de geler les loyers plafonnés pendant cinq ans",
+    "a": "f-2026-12-09-0"
+   },
+   {
+    "date": "2026-12-09",
+    "type": "proposition",
+    "titre": "Natacha Polony propose un service territorial obligatoire de trois ans pour 20 000 médecins dans les déserts médicaux",
+    "a": "f-2026-12-09-1"
+   },
+   {
+    "date": "2026-12-02",
+    "type": "programme",
+    "titre": "Natacha Polony publie son programme sur le handicap",
+    "a": "f-2026-12-02-2"
+   }
+  ],
   "lepen": [
    {
     "date": "2026-12-08",
@@ -11786,14 +11816,6 @@ window.QUIZ_DATA = {
     "type": "proposition",
     "titre": "Gabriel Attal propose de rendre obligatoire la vaccination contre les papillomavirus entre 11 et 14 ans",
     "a": "f-2026-11-24-0"
-   }
-  ],
-  "polony": [
-   {
-    "date": "2026-12-02",
-    "type": "programme",
-    "titre": "Natacha Polony publie son programme sur le handicap",
-    "a": "f-2026-12-02-2"
    }
   ],
   "tondelier": [

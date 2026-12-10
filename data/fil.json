@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-09",
+  "type": "proposition",
+  "candidats": [
+   "polony"
+  ],
+  "theme": "eco",
+  "titre": "Natacha Polony propose d'encadrer les loyers et de geler les loyers plafonnés pendant cinq ans",
+  "cite": "Encadrer les loyers et geler les loyers plafonnés pendant cinq ans",
+  "src": "https://www.npolony.fr/projet"
+ },
+ {
+  "date": "2026-12-09",
+  "type": "proposition",
+  "candidats": [
+   "polony"
+  ],
+  "theme": "societe",
+  "titre": "Natacha Polony propose un service territorial obligatoire de trois ans pour 20 000 médecins dans les déserts médicaux",
+  "cite": "Déployer 20 000 médecins dans les déserts médicaux grâce à un service territorial obligatoire de trois ans",
+  "src": "https://www.npolony.fr/projet"
+ },
+ {
   "date": "2026-12-08",
   "type": "proposition",
   "candidats": [
