@@ -11570,6 +11570,24 @@ window.QUIZ_DATA = {
    "date": "2026-12-09",
    "type": "proposition",
    "candidats": [
+    "philippe"
+   ],
+   "theme": "instit",
+   "titre": "Édouard Philippe propose des votations annuelles sur de grandes orientations",
+   "cite": "votations annuelles sur de grandes orientations",
+   "src": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "calendrier",
+   "candidats": [],
+   "titre": "Emmanuel Macron demande au gouvernement de nouvelles consultations sur les dates de l'élection présidentielle",
+   "src": "https://lcp.fr/actualites/emmanuel-macron-demande-de-nouvelles-consultations-sur-les-dates-de-l-election"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "proposition",
+   "candidats": [
     "polony"
    ],
    "theme": "eco",
@@ -11631,43 +11649,41 @@ window.QUIZ_DATA = {
    "titre": "Fabien Roussel propose de ramener la TVA sur le gaz et l'électricité de 20 % à 5,5 %",
    "cite": "Pour baisser de 30% les factures, il a proposé de ramener la TVA sur le gaz et l'électricité de 20% à 5,5%, de réduire les taxes sur l'essence et de créer un pôle public de l'énergie autour d'EDF, de TotalEnergies et d'Engie.",
    "src": "https://www.fabienroussel2027.fr/posts"
-  },
-  {
-   "date": "2026-12-06",
-   "type": "proposition",
-   "candidats": [
-    "glucksmann"
-   ],
-   "theme": "instit",
-   "titre": "Raphaël Glucksmann propose une motion de censure constructive et la suppression du 49.3",
-   "cite": "Nous pourrons alors supprimer le 49.3 sans le moindre risque d'instabilité",
-   "src": "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l"
-  },
-  {
-   "date": "2026-12-06",
-   "type": "proposition",
-   "candidats": [
-    "lepen"
-   ],
-   "theme": "monde",
-   "titre": "Marine Le Pen propose une alliance entre la France, l'Italie et l'Espagne pour réformer l'Union européenne",
-   "cite": "œuvreront de concert pour donner à l'Union européenne une nouvelle direction, une nouvelle impulsion",
-   "src": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-veut-realiser-une-grande-reforme-politique-de-l-union-europeenne-et-appelle-depuis-rome-a-une-alliance-entre-la-france-l-italie-et-espagne_8317323.html"
   }
  ],
  "filc": {
+  "philippe": [
+   {
+    "date": "2026-12-09",
+    "type": "proposition",
+    "titre": "Édouard Philippe propose des votations annuelles sur de grandes orientations",
+    "a": "f-2026-12-09-0"
+   },
+   {
+    "date": "2026-12-03",
+    "type": "proposition",
+    "titre": "Édouard Philippe propose que la Corse dispose d'un statut garantissant une forme d'autonomie importante",
+    "a": "f-2026-12-03-4"
+   },
+   {
+    "date": "2026-11-26",
+    "type": "programme",
+    "titre": "Édouard Philippe publie ses propositions sur la santé",
+    "a": "f-2026-11-26-0"
+   }
+  ],
   "polony": [
    {
     "date": "2026-12-09",
     "type": "proposition",
     "titre": "Natacha Polony propose d'encadrer les loyers et de geler les loyers plafonnés pendant cinq ans",
-    "a": "f-2026-12-09-0"
+    "a": "f-2026-12-09-2"
    },
    {
     "date": "2026-12-09",
     "type": "proposition",
     "titre": "Natacha Polony propose un service territorial obligatoire de trois ans pour 20 000 médecins dans les déserts médicaux",
-    "a": "f-2026-12-09-1"
+    "a": "f-2026-12-09-3"
    },
    {
     "date": "2026-12-02",
@@ -11762,26 +11778,6 @@ window.QUIZ_DATA = {
     "type": "ralliement",
     "titre": "Karim Bouamrane apporte son soutien à Raphaël Glucksmann",
     "a": "f-2026-12-03-1"
-   }
-  ],
-  "philippe": [
-   {
-    "date": "2026-12-03",
-    "type": "proposition",
-    "titre": "Édouard Philippe propose que la Corse dispose d'un statut garantissant une forme d'autonomie importante",
-    "a": "f-2026-12-03-4"
-   },
-   {
-    "date": "2026-11-26",
-    "type": "programme",
-    "titre": "Édouard Philippe publie ses propositions sur la santé",
-    "a": "f-2026-11-26-0"
-   },
-   {
-    "date": "2026-11-25",
-    "type": "proposition",
-    "titre": "Édouard Philippe propose de rendre obligatoire la vaccination contre les papillomavirus",
-    "a": "f-2026-11-25-0"
    }
   ],
   "lisnard": [

@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-09",
+  "type": "proposition",
+  "candidats": [
+   "philippe"
+  ],
+  "theme": "instit",
+  "titre": "Édouard Philippe propose des votations annuelles sur de grandes orientations",
+  "cite": "votations annuelles sur de grandes orientations",
+  "src": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les"
+ },
+ {
+  "date": "2026-12-09",
+  "type": "calendrier",
+  "candidats": [],
+  "titre": "Emmanuel Macron demande au gouvernement de nouvelles consultations sur les dates de l'élection présidentielle",
+  "src": "https://lcp.fr/actualites/emmanuel-macron-demande-de-nouvelles-consultations-sur-les-dates-de-l-election"
+ },
+ {
   "date": "2026-12-08",
   "type": "proposition",
   "candidats": [
