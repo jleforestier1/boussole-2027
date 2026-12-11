@@ -1,6 +1,6 @@
 // Fichier généré par build.py — ne pas modifier à la main.
 window.QUIZ_DATA = {
- "maj": "2026-12-10",
+ "maj": "2026-12-11",
  "journal": [
   {
    "date": "2026-12-10",
@@ -11592,6 +11592,17 @@ window.QUIZ_DATA = {
    "date": "2026-12-08",
    "type": "proposition",
    "candidats": [
+    "roussel"
+   ],
+   "theme": "eco",
+   "titre": "Fabien Roussel propose de construire deux millions de logements en cinq ans",
+   "cite": "deux millions de logements",
+   "src": "https://www.fabienroussel2027.fr/posts"
+  },
+  {
+   "date": "2026-12-08",
+   "type": "proposition",
+   "candidats": [
     "lepen"
    ],
    "theme": "eco",
@@ -11642,17 +11653,6 @@ window.QUIZ_DATA = {
    "titre": "Marine Le Pen propose une alliance entre la France, l'Italie et l'Espagne pour réformer l'Union européenne",
    "cite": "œuvreront de concert pour donner à l'Union européenne une nouvelle direction, une nouvelle impulsion",
    "src": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-veut-realiser-une-grande-reforme-politique-de-l-union-europeenne-et-appelle-depuis-rome-a-une-alliance-entre-la-france-l-italie-et-espagne_8317323.html"
-  },
-  {
-   "date": "2026-12-06",
-   "type": "proposition",
-   "candidats": [
-    "roussel"
-   ],
-   "theme": "societe",
-   "titre": "Fabien Roussel propose le remboursement de tous les soins à 100 % par la Sécurité sociale",
-   "cite": "Il a proposé de porter le SMIC à 2 200 euros brut, d'indexer les salaires et les retraites sur l'inflation, de faire rembourser tous les soins à 100% par la Sécurité sociale et de nationaliser TotalEnergies.",
-   "src": "https://www.fabienroussel2027.fr/posts"
   }
  ],
  "filc": {
@@ -11676,12 +11676,32 @@ window.QUIZ_DATA = {
     "a": "f-2026-12-02-2"
    }
   ],
+  "roussel": [
+   {
+    "date": "2026-12-08",
+    "type": "proposition",
+    "titre": "Fabien Roussel propose de construire deux millions de logements en cinq ans",
+    "a": "f-2026-12-08-0"
+   },
+   {
+    "date": "2026-12-07",
+    "type": "proposition",
+    "titre": "Fabien Roussel propose de ramener la TVA sur le gaz et l'électricité de 20 % à 5,5 %",
+    "a": "f-2026-12-07-1"
+   },
+   {
+    "date": "2026-12-06",
+    "type": "proposition",
+    "titre": "Fabien Roussel propose le remboursement de tous les soins à 100 % par la Sécurité sociale",
+    "a": "f-2026-12-06-2"
+   }
+  ],
   "lepen": [
    {
     "date": "2026-12-08",
     "type": "proposition",
     "titre": "Marine Le Pen propose d'interdire les frais bancaires abusifs et de rémunérer les comptes courants",
-    "a": "f-2026-12-08-0"
+    "a": "f-2026-12-08-1"
    },
    {
     "date": "2026-12-06",
@@ -11714,26 +11734,6 @@ window.QUIZ_DATA = {
     "type": "proposition",
     "titre": "Jean-Luc Mélenchon propose de rendre le Nutri-Score obligatoire et d'interdire la publicité des aliments les plus nocifs visant les enfants",
     "a": "f-2026-11-30-1"
-   }
-  ],
-  "roussel": [
-   {
-    "date": "2026-12-07",
-    "type": "proposition",
-    "titre": "Fabien Roussel propose de ramener la TVA sur le gaz et l'électricité de 20 % à 5,5 %",
-    "a": "f-2026-12-07-1"
-   },
-   {
-    "date": "2026-12-06",
-    "type": "proposition",
-    "titre": "Fabien Roussel propose le remboursement de tous les soins à 100 % par la Sécurité sociale",
-    "a": "f-2026-12-06-2"
-   },
-   {
-    "date": "2026-12-03",
-    "type": "proposition",
-    "titre": "Fabien Roussel propose de nationaliser TotalEnergies et de créer un pôle public de l'énergie avec EDF et Engie",
-    "a": "f-2026-12-03-3"
    }
   ],
   "glucksmann": [

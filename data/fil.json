@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-08",
+  "type": "proposition",
+  "candidats": [
+   "roussel"
+  ],
+  "theme": "eco",
+  "titre": "Fabien Roussel propose de construire deux millions de logements en cinq ans",
+  "cite": "deux millions de logements",
+  "src": "https://www.fabienroussel2027.fr/posts"
+ },
+ {
   "date": "2026-12-09",
   "type": "proposition",
   "candidats": [
