@@ -1,7 +1,12 @@
 // Fichier généré par build.py — ne pas modifier à la main.
 window.QUIZ_DATA = {
- "maj": "2026-12-11",
+ "maj": "2026-12-12",
  "journal": [
+  {
+   "date": "2026-12-12",
+   "texte": "Marine Le Pen : position sur le référendum d'initiative citoyenne mise à jour (seuil de deux millions de signatures, entretien du 9 décembre 2026).",
+   "h": "c3ddcba536ecd9409459977e53622a44c127ad12bc8c4f55d20c607521782cfb"
+  },
   {
    "date": "2026-12-10",
    "texte": "3 positions complétées pour Natacha Polony (projet officiel) : référendum d'initiative citoyenne, installation des médecins, encadrement des loyers.",
@@ -178,7 +183,7 @@ window.QUIZ_DATA = {
    "h": "95312576474d9ec290a9ec1ec83c690c2b19c100d970d9f22872f1d939b45e88"
   }
  ],
- "empreinte": "bded617fe6fa0acc0d8052b101b24d2122e37a6b0459b3156107d1039f5af0ce",
+ "empreinte": "00ed9c0a503be345bbacef95dc28967d2dcd6d983b5e36ca3703c2778758180d",
  "themes": [
   {
    "id": "eco",
@@ -6428,10 +6433,10 @@ window.QUIZ_DATA = {
     },
     "q21": {
      "v": 2,
-     "note": "Programme 2022 : RIC déclenché par 500 000 électeurs pour abroger ou proposer une loi.",
-     "src": "https://www.publicsenat.fr/actualites/politique/marine-le-pen-detaille-sa-revolution-referendaire-202358",
-     "date": "2022-04",
-     "cite": "Mais surtout, la mesure phare de cette « révolution référendaire » consiste à abaisser à 500 000 électeurs la barre de déclenchement d’un référendum d’initiative citoyenne (RIC), qui permettrait d’abroger une loi ou d’en proposer une nouvelle."
+     "note": "Maintient le RIC : « Deux millions de signatures » pour déclencher un référendum (500 000 en 2022) ; position mise à jour, Le Grand Continent.",
+     "src": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+     "date": "2026-12",
+     "cite": "Deux millions de signatures me paraissent un seuil acceptable pour déclencher un référendum."
     },
     "q22": {
      "v": 2,
@@ -11570,6 +11575,17 @@ window.QUIZ_DATA = {
    "date": "2026-12-09",
    "type": "proposition",
    "candidats": [
+    "lepen"
+   ],
+   "theme": "instit",
+   "titre": "Marine Le Pen propose un référendum d'initiative populaire déclenché par deux millions de signatures",
+   "cite": "Deux millions de signatures me paraissent un seuil acceptable pour déclencher un référendum.",
+   "src": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/"
+  },
+  {
+   "date": "2026-12-09",
+   "type": "proposition",
+   "candidats": [
     "philippe"
    ],
    "theme": "instit",
@@ -11638,26 +11654,35 @@ window.QUIZ_DATA = {
    "titre": "Jean-Luc Mélenchon propose de créer un conseil de déontologie de la presse permettant un recours",
    "cite": "Il faut qu'il y ait un vrai conseil de déontologie, qui permette un recours.",
    "src": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html"
-  },
-  {
-   "date": "2026-12-07",
-   "type": "proposition",
-   "candidats": [
-    "roussel"
-   ],
-   "theme": "eco",
-   "titre": "Fabien Roussel propose de ramener la TVA sur le gaz et l'électricité de 20 % à 5,5 %",
-   "cite": "Pour baisser de 30% les factures, il a proposé de ramener la TVA sur le gaz et l'électricité de 20% à 5,5%, de réduire les taxes sur l'essence et de créer un pôle public de l'énergie autour d'EDF, de TotalEnergies et d'Engie.",
-   "src": "https://www.fabienroussel2027.fr/posts"
   }
  ],
  "filc": {
+  "lepen": [
+   {
+    "date": "2026-12-09",
+    "type": "proposition",
+    "titre": "Marine Le Pen propose un référendum d'initiative populaire déclenché par deux millions de signatures",
+    "a": "f-2026-12-09-0"
+   },
+   {
+    "date": "2026-12-08",
+    "type": "proposition",
+    "titre": "Marine Le Pen propose d'interdire les frais bancaires abusifs et de rémunérer les comptes courants",
+    "a": "f-2026-12-08-1"
+   },
+   {
+    "date": "2026-12-06",
+    "type": "proposition",
+    "titre": "Marine Le Pen propose une alliance entre la France, l'Italie et l'Espagne pour réformer l'Union européenne",
+    "a": "f-2026-12-06-1"
+   }
+  ],
   "philippe": [
    {
     "date": "2026-12-09",
     "type": "proposition",
     "titre": "Édouard Philippe propose des votations annuelles sur de grandes orientations",
-    "a": "f-2026-12-09-0"
+    "a": "f-2026-12-09-1"
    },
    {
     "date": "2026-12-03",
@@ -11677,13 +11702,13 @@ window.QUIZ_DATA = {
     "date": "2026-12-09",
     "type": "proposition",
     "titre": "Natacha Polony propose d'encadrer les loyers et de geler les loyers plafonnés pendant cinq ans",
-    "a": "f-2026-12-09-2"
+    "a": "f-2026-12-09-3"
    },
    {
     "date": "2026-12-09",
     "type": "proposition",
     "titre": "Natacha Polony propose un service territorial obligatoire de trois ans pour 20 000 médecins dans les déserts médicaux",
-    "a": "f-2026-12-09-3"
+    "a": "f-2026-12-09-4"
    },
    {
     "date": "2026-12-02",
@@ -11710,26 +11735,6 @@ window.QUIZ_DATA = {
     "type": "proposition",
     "titre": "Fabien Roussel propose le remboursement de tous les soins à 100 % par la Sécurité sociale",
     "a": "f-2026-12-06-2"
-   }
-  ],
-  "lepen": [
-   {
-    "date": "2026-12-08",
-    "type": "proposition",
-    "titre": "Marine Le Pen propose d'interdire les frais bancaires abusifs et de rémunérer les comptes courants",
-    "a": "f-2026-12-08-1"
-   },
-   {
-    "date": "2026-12-06",
-    "type": "proposition",
-    "titre": "Marine Le Pen propose une alliance entre la France, l'Italie et l'Espagne pour réformer l'Union européenne",
-    "a": "f-2026-12-06-1"
-   },
-   {
-    "date": "2026-12-03",
-    "type": "proposition",
-    "titre": "Marine Le Pen propose de dénoncer la reconnaissance de l'État de Palestine par la France",
-    "a": "f-2026-12-03-2"
    }
   ],
   "melenchon": [

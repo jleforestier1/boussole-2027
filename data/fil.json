@@ -3,6 +3,17 @@
   "date": "2026-12-09",
   "type": "proposition",
   "candidats": [
+   "lepen"
+  ],
+  "theme": "instit",
+  "titre": "Marine Le Pen propose un référendum d'initiative populaire déclenché par deux millions de signatures",
+  "cite": "Deux millions de signatures me paraissent un seuil acceptable pour déclencher un référendum.",
+  "src": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/"
+ },
+ {
+  "date": "2026-12-09",
+  "type": "proposition",
+  "candidats": [
    "philippe"
   ],
   "theme": "instit",
