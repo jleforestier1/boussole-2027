@@ -3,6 +3,11 @@ window.QUIZ_DATA = {
  "maj": "2026-12-13",
  "journal": [
   {
+   "date": "2026-12-13",
+   "texte": "Retrait de Marine Tondelier : les adhérents des Écologistes approuvent à 67 % l'accord de soutien à Jean-Luc Mélenchon (vote clos le 13 décembre 2026).",
+   "h": "faa457d8920e0e66b55ff003a335ce76e88ae49cb04e8778e8e8e3ed98465cfd"
+  },
+  {
    "date": "2026-12-12",
    "texte": "Marine Le Pen : position sur le référendum d'initiative citoyenne mise à jour (seuil de deux millions de signatures, entretien du 9 décembre 2026).",
    "h": "c3ddcba536ecd9409459977e53622a44c127ad12bc8c4f55d20c607521782cfb"
@@ -183,7 +188,7 @@ window.QUIZ_DATA = {
    "h": "95312576474d9ec290a9ec1ec83c690c2b19c100d970d9f22872f1d939b45e88"
   }
  ],
- "empreinte": "00ed9c0a503be345bbacef95dc28967d2dcd6d983b5e36ca3703c2778758180d",
+ "empreinte": "852dbee365aef6922456bbd62e55e3977c842c17a26463c06e2748ebada17037",
  "themes": [
   {
    "id": "eco",
@@ -10704,300 +10709,6 @@ window.QUIZ_DATA = {
    "slug": "fabien-roussel"
   },
   {
-   "id": "tondelier",
-   "nom": "Marine Tondelier",
-   "parti": "Les Écologistes",
-   "programme_url": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-   "statut": "Candidature en suspens : les adhérents des Écologistes votent jusqu'au 13 décembre sur un accord de soutien à Jean-Luc Mélenchon",
-   "photo": {
-    "fichier": "img/tondelier.jpg",
-    "auteur": "Selbymay",
-    "licence": "CC BY 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Huma2023MarineTondelier_(cropped).jpg",
-    "pos": "50% 24%",
-    "zoom": 1.35,
-    "mini": "img/s/tondelier.jpg"
-   },
-   "positions": {
-    "q1": {
-     "v": 2,
-     "note": "Projet d'accord LFI-Écologistes : abrogation de la réforme Borne, objectif retraite à 60 ans et 40 annuités. Programme de juillet 2026 : retour à 62 ans.",
-     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11",
-     "cite": "Nous avons l’ambition de revenir à la retraite à 60 ans avec 40 annuités, en commençant par l’abrogation de la réforme Borne."
-    },
-    "q2": {
-     "v": 2,
-     "note": "Projet d'accord LFI-Écologistes : SMIC porté à 1 700 € net, avec accompagnement des TPE/PME.",
-     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11",
-     "cite": "Nous augmenterons le SMIC à 1700 euros net en accompagnant particulièrement les TPE/PME."
-    },
-    "q3": {
-     "v": 2,
-     "note": "Projet d'accord : retour de l'ISF transformé en ISF climatique et impôt plancher sur les grandes fortunes. Programme 2026 : taxe Zucman de 2 %.",
-     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11",
-     "cite": "Cela passera aussi par le retour et le renforcement de l’ISF transformé en ISF climatique, l’abolition de la flat tax, l’assurance que les très gros patrimoines contribuent au moins autant que les autres grâce à un impôt plancher sur les grandes fortunes"
-    },
-    "q4": {
-     "v": -2,
-     "note": "Propose de créer 250 000 à 300 000 postes de fonctionnaires sur le quinquennat, dont environ 80 000 à l'hôpital (franceinfo).",
-     "src": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html",
-     "date": "2026-11",
-     "cite": "La candidate écologiste à la présidentielle souhaite aussi la création de 250 000 à 300 000 postes de fonctionnaires sur le quinquennat."
-    },
-    "q5": {
-     "v": -2,
-     "note": "Programme : « nouvelle étape pour la diminution du temps de travail », 32 heures sans perte de salaire dans les métiers pénibles ou de nuit.",
-     "src": "https://www.linfodurable.fr/presidentielle-tondelier-presente-ses-mesures-pour-travailler-mieux-59648",
-     "date": "2026-07",
-     "cite": "Elle souhaite aussi réduire la durée légale du travail à 32 heures sans perte de salaire dans les métiers pénibles et de nuit, et \"expérimenter la semaine de 4 jours en 32 heures pendant 3 ans dans 200 entreprises volontaires\"."
-    },
-    "q6": {
-     "v": -1,
-     "note": "Programme : supprimer les exonérations de cotisations au-delà de 1,6 SMIC. Accord LFI : fin de la « politique de l'offre », moins d'impôt pour les petites.",
-     "src": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
-     "date": "2026-07"
-    },
-    "q7": {
-     "v": 2,
-     "note": "Projet d'accord LFI-Écologistes : blocage des prix de l'énergie, du carburant et d'un panier de produits de première nécessité.",
-     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11",
-     "cite": "Nous bloquerons les prix de l’énergie, du carburant et d’un panier de produits de première nécessité."
-    },
-    "q8": {
-     "v": -2,
-     "note": "Programme : « refaire de la France un pays attractif pour les migrant·es », abroger les lois asile et immigration adoptées depuis 2017.",
-     "src": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
-     "date": "2026-07"
-    },
-    "q9": {
-     "v": -2,
-     "note": "Projet d'accord et programme : garantir l'accès à l'Aide médicale de l'État (programme : AME et PUMA, suppression des délais de carence).",
-     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11",
-     "cite": "Nous garantirons les droits fondamentaux des personnes exilées par la scolarisation de tous les enfants, l’accès à l’Aide Médicale de l’État"
-    },
-    "q10": {
-     "v": null,
-     "note": "Aucune position publique explicite trouvée sur la « priorité nationale ».",
-     "src": null,
-     "date": null
-    },
-    "q11": {
-     "v": 2,
-     "note": "Projet d'accord et programme : régularisation des travailleurs, étudiants et parents d'enfants scolarisés sans papiers.",
-     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11",
-     "cite": "nous régulariserons les travailleur·ses, les étudiant·es et les parents d’enfants scolarisés sans-papiers."
-    },
-    "q12": {
-     "v": null,
-     "note": "Aucune position explicite trouvée sur les peines planchers ; le programme dit que la prison « doit rester l'exception ».",
-     "src": null,
-     "date": null
-    },
-    "q13": {
-     "v": 2,
-     "note": "Projet d'accord LFI-Écologistes : légaliser et encadrer la consommation, la production et la vente de cannabis.",
-     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11",
-     "cite": "Nous légaliserons et encadrerons la consommation, la production et la vente de cannabis"
-    },
-    "q14": {
-     "v": -2,
-     "note": "Projet d'accord : sortie planifiée du nucléaire, fin des programmes EPR-2 et des petits réacteurs modulaires (SMR).",
-     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11",
-     "cite": "Nous planifierons la sortie du nucléaire, avec l’arrêt progressif du parc constitué de centrales vieillissantes, et la fin des nouveaux programmes EPR-2 et des petits réacteurs modulaires (SMR)."
-    },
-    "q15": {
-     "v": 2,
-     "note": "Projet d'accord : 100 % renouvelables en 2060 via le soutien à l'éolien, au solaire et aux énergies marines.",
-     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11",
-     "cite": "La bifurcation écologique nécessite de grands changements, dont l’un des principaux est le passage planifié au 100 % renouvelables en 2060, par le soutien aux filières de l’éolien, du solaire et des énergies marines."
-    },
-    "q16": {
-     "v": 1,
-     "note": "Programme 2026 (AFP) : ISF climatique, TVA verte, hausse du prix des billets d'avion ; qualité de vie des classes moyennes et populaires à préserver.",
-     "src": "https://www.france24.com/fr/info-en-continu/20260713-2027-les-ecologistes-veulent-instaurer-la-premi%C3%A8re-r%C3%A9publique-%C3%A9cologique-et-citoyenne",
-     "date": "2026-07"
-    },
-    "q17": {
-     "v": 2,
-     "note": "Programme : « saut fédéral européen », partage de davantage de compétences avec l'UE, fin du veto national dans plusieurs domaines.",
-     "src": "https://www.lagazettefrance.fr/article/2027-les-ecologistes-veulent-instaurer-la-premiere-republique-ecologique-et-citoyenne",
-     "date": "2026-07",
-     "cite": "Le parti poursuit dans sa tradition fédéraliste européenne. Il souhaite par exemple créer un haut conseil militaire intégré, rattaché au Conseil européen."
-    },
-    "q18": {
-     "v": 1,
-     "note": "Accord LFI : sortie graduelle de l'OTAN, d'abord du commandement intégré, après vote de l'Assemblée. Programme de juillet : pas de retrait à court terme.",
-     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11"
-    },
-    "q19": {
-     "v": 2,
-     "note": "Projet d'accord : soutien à l'Ukraine par une aide financière et la livraison d'armes, tant que la guerre d'agression dure.",
-     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11",
-     "cite": "Tant que cette guerre d’agression ne s’arrêtera pas, la France continuera de soutenir l’Ukraine. Ce soutien se matérialisera par une aide financière, et la livraison des armes et du matériel civil nécessaires à sa défense"
-    },
-    "q20": {
-     "v": 1,
-     "note": "Dit partager l'objectif de hausse du budget de défense, sans cible (03/2025). Accord LFI (11/2026) : pas de « course vers l'économie d'armement ».",
-     "src": "https://www.publicsenat.fr/actualites/politique/augmentation-du-budget-de-la-defense-quand-on-a-des-defis-pareils-cest-la-solidarite-nationale-qui-doit-jouer-affirme-marine-tondelier",
-     "date": "2025-03",
-     "cite": "la cheffe de file des écologistes affirme partager l’objectif du gouvernement d’augmenter le budget de la défense."
-    },
-    "q21": {
-     "v": 2,
-     "note": "Projet d'accord LFI-Écologistes : instauration du référendum d'initiative citoyenne, y compris révocatoire.",
-     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11",
-     "cite": "Nous commencerons par l’instauration du référendum d’initiative citoyenne"
-    },
-    "q22": {
-     "v": 2,
-     "note": "Projet d'accord LFI-Écologistes : proportionnelle aux élections législatives, dans le cadre d'une 6e République.",
-     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11",
-     "cite": "la proportionnelle aux élections législatives, la fin des votes bloqués du Parlement, et le renforcement de son contrôle sur tous les aspects de la politique de l’exécutif."
-    },
-    "q23": {
-     "v": 2,
-     "note": "Salue l'adoption du droit à l'aide à mourir à l'Assemblée : « c'est enfin une bonne nouvelle » (franceinfo).",
-     "src": "https://www.franceinfo.fr/replay-radio/19h20-politique/droit-a-l-aide-a-mourir-je-suis-tres-emue-c-est-enfin-une-bonne-nouvelle-reagit-marine-tondelier_7259172.html",
-     "date": "2025-05",
-     "cite": "Droit à l'aide à mourir : \"Je suis très émue, c'est enfin une bonne nouvelle\", réagit Marine Tondelier"
-    },
-    "q24": {
-     "v": -2,
-     "note": "Programme : la neutralité s'impose au service public et à ses agents, « pas à ses usagers » ; respecter les vêtements religieux.",
-     "src": "https://www.lecourrierdelatlas.com/cinq-choses-a-savoir-marine-tondelier/",
-     "date": "2026-07",
-     "cite": "Elle est contre l’interdiction du voile dans l’espace public, dans le sport amateur ou pour les mères accompagnatrices lors des sorties scolaires."
-    },
-    "q25": {
-     "v": 1,
-     "note": "Propose d'encadrer l'installation : libre en zone sous-dotée, conditionnée à un départ en zone surdotée. Pas d'obligation d'exercer en zone sous-dotée.",
-     "src": "https://www.franceinfo.fr/elections/presidentielle/presidentielle-marine-tondelier-promet-l-ouverture-de-2-000-centres-de-sante-d-ici-2030-en-france_8279639.html",
-     "date": "2026-11"
-    },
-    "q26": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
-    },
-    "q27": {
-     "v": -2,
-     "note": "Dans son livret « travailler mieux », déplore la réduction des protections des travailleurs, dont l'assurance chômage (AFP).",
-     "src": "https://www.linfodurable.fr/presidentielle-tondelier-presente-ses-mesures-pour-travailler-mieux-59648",
-     "date": "2026-11",
-     "cite": "\"Au nom de la croissance et de l'emploi, on dérégule du côté des employeurs et on réduit les protections du côté des travailleurs : assurance chômage, sécurité sociale...\", déplore-t-elle"
-    },
-    "q28": {
-     "v": 2,
-     "note": "Programme des Écologistes (détaillé par Vert) : renationalisation progressive des autoroutes.",
-     "src": "https://vert.eco/politique/conge-climatique-interdiction-des-pesticides-sortie-du-nucleaire-ce-que-contient-le-programme-de-marine-tondelier-sur-lecologie/",
-     "date": "2026-11",
-     "cite": "Les autoroutes seront progressivement renationalisées et la vitesse maximale réduite à 110 kilomètres par heure."
-    },
-    "q29": {
-     "v": 2,
-     "note": "Projet d'accord LFI-Écologistes : gel des loyers le temps de déployer l'encadrement des loyers.",
-     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11",
-     "cite": "Nous gèlerons les loyers, dans le temps nécessaire au déploiement de l’encadrement des loyers"
-    },
-    "q30": {
-     "v": -2,
-     "note": "Projet d'accord LFI-Écologistes : « rétablirons le droit du sol ».",
-     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11",
-     "cite": "Nous garantirons le droit d’asile, rétablirons le droit du sol et nous régulariserons les travailleur·ses, les étudiant·es et les parents d’enfants scolarisés sans-papiers."
-    },
-    "q31": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
-    },
-    "q32": {
-     "v": 2,
-     "note": "Projet d'accord LFI-Écologistes : création d'un récépissé en cas de contrôle d'identité.",
-     "src": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
-     "date": "2026-11",
-     "cite": "la généralisation des campagnes de testing pouvant donner lieu à des sanctions ou la création d’un récépissé en cas de contrôle d’identité"
-    },
-    "q33": {
-     "v": 2,
-     "note": "Programme des Écologistes (détaillé par Vert) : maintien de la fin des ventes de véhicules thermiques neufs en 2035.",
-     "src": "https://vert.eco/politique/conge-climatique-interdiction-des-pesticides-sortie-du-nucleaire-ce-que-contient-le-programme-de-marine-tondelier-sur-lecologie/",
-     "date": "2026-11",
-     "cite": "La fin de la vente des véhicules thermiques neufs en 2035 sera maintenue, malgré l’abandon de cette ambition par la Commission européenne l’an dernier."
-    },
-    "q34": {
-     "v": 2,
-     "note": "Programme : interdiction immédiate des pesticides CMR et volatils, sortie progressive des pesticides de synthèse d'ici 2050.",
-     "src": "https://vert.eco/politique/conge-climatique-interdiction-des-pesticides-sortie-du-nucleaire-ce-que-contient-le-programme-de-marine-tondelier-sur-lecologie/",
-     "date": "2026-11",
-     "cite": "Les pesticides cancérigènes, mutagènes et toxiques (CMR) et les pesticides volatiles comme le prosulfocarbe seront quant à eux «immédiatement» interdits."
-    },
-    "q35": {
-     "v": -2,
-     "note": "Programme : abroger la loi Duplomb, jugée favorable aux mégabassines et à l'élevage intensif et affaiblissant l'OFB.",
-     "src": "https://vert.eco/politique/conge-climatique-interdiction-des-pesticides-sortie-du-nucleaire-ce-que-contient-le-programme-de-marine-tondelier-sur-lecologie/",
-     "date": "2026-11",
-     "cite": "Les Écologistes veulent abroger la loi Duplomb, adoptée l’été dernier malgré la mobilisation citoyenne. Ce texte favorise la construction de mégabassines, l’élevage intensif et affaiblit l’Office français de la biodiversité."
-    },
-    "q36": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
-    },
-    "q37": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
-    },
-    "q38": {
-     "v": 2,
-     "note": "Programme 2027 : créer une « Première République écologique et citoyenne » et mettre fin au présidentialisme (AFP).",
-     "src": "https://www.lagazettefrance.fr/article/2027-les-ecologistes-veulent-instaurer-la-premiere-republique-ecologique-et-citoyenne",
-     "date": "2026-07",
-     "cite": "Sur le plan institutionnel, la proposition de créer une \"Première République écologique et citoyenne\" a des points communs avec la VIe République voulue par La France Insoumise."
-    },
-    "q39": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
-    },
-    "q40": {
-     "v": -1,
-     "note": "Dossier de presse des Écologistes cosigné par M. Tondelier (août 2026) : oppose au projet d'uniforme au primaire et au collège « un autre choix ».",
-     "src": "https://marinetondelier.fr/s/dossierpresse-rentree.pdf",
-     "date": "2026-08",
-     "cite": "le RN propose d'établir l'autorité de l'institution scolaire par l'instauration d'un uniforme au primaire et au collège, nous faisons un autre choix : celui de l’émancipation, de la coopération, du commun et du vivant."
-    },
-    "q41": {
-     "v": 2,
-     "note": "Dossier de presse des Écologistes cosigné par M. Tondelier (août 2026) : réviser la loi Debré pour ramener à 50 % le financement public du privé.",
-     "src": "https://marinetondelier.fr/s/dossierpresse-rentree.pdf",
-     "date": "2026-08",
-     "cite": "Réviser la loi Debré de 1959 pour diminuer la part de financement public à 50%, et le conditionner à des obligations de mixité sociale et d’inclusion scolaire."
-    }
-   },
-   "slug": "marine-tondelier"
-  },
-  {
    "id": "villepin",
    "nom": "Dominique de Villepin",
    "parti": "La France humaniste",
@@ -11572,6 +11283,26 @@ window.QUIZ_DATA = {
  ],
  "fil": [
   {
+   "date": "2026-12-13",
+   "type": "retrait",
+   "candidats": [
+    "tondelier"
+   ],
+   "titre": "Marine Tondelier retire sa candidature",
+   "cite": "renonce à se présenter en 2027 au profit de Jean-Luc Mélenchon",
+   "src": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon"
+  },
+  {
+   "date": "2026-12-13",
+   "type": "ralliement",
+   "candidats": [
+    "tondelier",
+    "melenchon"
+   ],
+   "titre": "Marine Tondelier apporte son soutien à Jean-Luc Mélenchon",
+   "src": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon"
+  },
+  {
    "date": "2026-12-10",
    "type": "proposition",
    "candidats": [
@@ -11632,31 +11363,49 @@ window.QUIZ_DATA = {
    "titre": "Natacha Polony propose d'encadrer les loyers et de geler les loyers plafonnés pendant cinq ans",
    "cite": "Encadrer les loyers et geler les loyers plafonnés pendant cinq ans",
    "src": "https://www.npolony.fr/projet"
-  },
-  {
-   "date": "2026-12-09",
-   "type": "proposition",
-   "candidats": [
-    "polony"
-   ],
-   "theme": "societe",
-   "titre": "Natacha Polony propose un service territorial obligatoire de trois ans pour 20 000 médecins dans les déserts médicaux",
-   "cite": "Déployer 20 000 médecins dans les déserts médicaux grâce à un service territorial obligatoire de trois ans",
-   "src": "https://www.npolony.fr/projet"
-  },
-  {
-   "date": "2026-12-08",
-   "type": "proposition",
-   "candidats": [
-    "roussel"
-   ],
-   "theme": "eco",
-   "titre": "Fabien Roussel propose de construire deux millions de logements en cinq ans",
-   "cite": "deux millions de logements",
-   "src": "https://www.fabienroussel2027.fr/posts"
   }
  ],
  "filc": {
+  "tondelier": [
+   {
+    "date": "2026-12-13",
+    "type": "retrait",
+    "titre": "Marine Tondelier retire sa candidature",
+    "a": "f-2026-12-13-0"
+   },
+   {
+    "date": "2026-12-13",
+    "type": "ralliement",
+    "titre": "Marine Tondelier apporte son soutien à Jean-Luc Mélenchon",
+    "a": "f-2026-12-13-1"
+   },
+   {
+    "date": "2026-11-30",
+    "type": "ralliement",
+    "titre": "Marine Tondelier annonce un accord avec LFI pour soutenir Jean-Luc Mélenchon, soumis au vote des adhérents écologistes",
+    "a": "f-2026-11-30-0"
+   }
+  ],
+  "melenchon": [
+   {
+    "date": "2026-12-13",
+    "type": "ralliement",
+    "titre": "Marine Tondelier apporte son soutien à Jean-Luc Mélenchon",
+    "a": "f-2026-12-13-1"
+   },
+   {
+    "date": "2026-12-07",
+    "type": "proposition",
+    "titre": "Jean-Luc Mélenchon propose de créer un conseil de déontologie de la presse permettant un recours",
+    "a": "f-2026-12-07-0"
+   },
+   {
+    "date": "2026-11-30",
+    "type": "ralliement",
+    "titre": "Marine Tondelier annonce un accord avec LFI pour soutenir Jean-Luc Mélenchon, soumis au vote des adhérents écologistes",
+    "a": "f-2026-11-30-0"
+   }
+  ],
   "lisnard": [
    {
     "date": "2026-12-10",
@@ -11757,26 +11506,6 @@ window.QUIZ_DATA = {
     "a": "f-2026-12-06-2"
    }
   ],
-  "melenchon": [
-   {
-    "date": "2026-12-07",
-    "type": "proposition",
-    "titre": "Jean-Luc Mélenchon propose de créer un conseil de déontologie de la presse permettant un recours",
-    "a": "f-2026-12-07-0"
-   },
-   {
-    "date": "2026-11-30",
-    "type": "ralliement",
-    "titre": "Marine Tondelier annonce un accord avec LFI pour soutenir Jean-Luc Mélenchon, soumis au vote des adhérents écologistes",
-    "a": "f-2026-11-30-0"
-   },
-   {
-    "date": "2026-11-30",
-    "type": "proposition",
-    "titre": "Jean-Luc Mélenchon propose de rendre le Nutri-Score obligatoire et d'interdire la publicité des aliments les plus nocifs visant les enfants",
-    "a": "f-2026-11-30-1"
-   }
-  ],
   "glucksmann": [
    {
     "date": "2026-12-06",
@@ -11819,14 +11548,6 @@ window.QUIZ_DATA = {
     "a": "f-2026-11-24-0"
    }
   ],
-  "tondelier": [
-   {
-    "date": "2026-11-30",
-    "type": "ralliement",
-    "titre": "Marine Tondelier annonce un accord avec LFI pour soutenir Jean-Luc Mélenchon, soumis au vote des adhérents écologistes",
-    "a": "f-2026-11-30-0"
-   }
-  ],
   "becht": [
    {
     "date": "2026-11-23",
@@ -11843,6 +11564,13 @@ window.QUIZ_DATA = {
    "parti": "Parti socialiste",
    "exclu": "Retrait le 03/12/2026 : soutien à Raphaël Glucksmann",
    "src": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et"
+  },
+  {
+   "id": "tondelier",
+   "nom": "Marine Tondelier",
+   "parti": "Les Écologistes",
+   "exclu": "Retrait le 13/12/2026 : soutien à Jean-Luc Mélenchon",
+   "src": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon"
   }
  ],
  "don": "https://ko-fi.com/avote2027",

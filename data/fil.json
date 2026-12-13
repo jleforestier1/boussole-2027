@@ -1,5 +1,25 @@
 [
  {
+  "date": "2026-12-13",
+  "type": "retrait",
+  "candidats": [
+   "tondelier"
+  ],
+  "titre": "Marine Tondelier retire sa candidature",
+  "cite": "renonce à se présenter en 2027 au profit de Jean-Luc Mélenchon",
+  "src": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon"
+ },
+ {
+  "date": "2026-12-13",
+  "type": "ralliement",
+  "candidats": [
+   "tondelier",
+   "melenchon"
+  ],
+  "titre": "Marine Tondelier apporte son soutien à Jean-Luc Mélenchon",
+  "src": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon"
+ },
+ {
   "date": "2026-12-10",
   "type": "proposition",
   "candidats": [
