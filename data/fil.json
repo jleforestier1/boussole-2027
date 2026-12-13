@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-10",
+  "type": "proposition",
+  "candidats": [
+   "lisnard"
+  ],
+  "theme": "societe",
+  "titre": "David Lisnard propose de laisser chaque assuré choisir un assureur privé pour l'assurance maladie",
+  "cite": "dès le premier euro",
+  "src": "https://www.france24.com/fr/info-en-continu/20261210-s%C3%A9cu-ouverte-au-priv%C3%A9-contrat-de-travail-unique-plus-de-carte-scolaire-lisnard-pr%C3%A9cise-son-programme"
+ },
+ {
+  "date": "2026-12-10",
+  "type": "proposition",
+  "candidats": [
+   "lisnard"
+  ],
+  "theme": "eco",
+  "titre": "David Lisnard propose d'instaurer un contrat de travail unique issu de la fusion du CDI et du CDD",
+  "cite": "un contrat de travail unique",
+  "src": "https://www.franceinfo.fr/elections/le-code-du-travail-protege-surtout-le-chomage-estime-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324235.html"
+ },
+ {
   "date": "2026-12-09",
   "type": "proposition",
   "candidats": [

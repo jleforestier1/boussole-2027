@@ -1,6 +1,6 @@
 // Fichier généré par build.py — ne pas modifier à la main.
 window.QUIZ_DATA = {
- "maj": "2026-12-12",
+ "maj": "2026-12-13",
  "journal": [
   {
    "date": "2026-12-12",
@@ -11572,6 +11572,28 @@ window.QUIZ_DATA = {
  ],
  "fil": [
   {
+   "date": "2026-12-10",
+   "type": "proposition",
+   "candidats": [
+    "lisnard"
+   ],
+   "theme": "societe",
+   "titre": "David Lisnard propose de laisser chaque assuré choisir un assureur privé pour l'assurance maladie",
+   "cite": "dès le premier euro",
+   "src": "https://www.france24.com/fr/info-en-continu/20261210-s%C3%A9cu-ouverte-au-priv%C3%A9-contrat-de-travail-unique-plus-de-carte-scolaire-lisnard-pr%C3%A9cise-son-programme"
+  },
+  {
+   "date": "2026-12-10",
+   "type": "proposition",
+   "candidats": [
+    "lisnard"
+   ],
+   "theme": "eco",
+   "titre": "David Lisnard propose d'instaurer un contrat de travail unique issu de la fusion du CDI et du CDD",
+   "cite": "un contrat de travail unique",
+   "src": "https://www.franceinfo.fr/elections/le-code-du-travail-protege-surtout-le-chomage-estime-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324235.html"
+  },
+  {
    "date": "2026-12-09",
    "type": "proposition",
    "candidats": [
@@ -11632,31 +11654,29 @@ window.QUIZ_DATA = {
    "titre": "Fabien Roussel propose de construire deux millions de logements en cinq ans",
    "cite": "deux millions de logements",
    "src": "https://www.fabienroussel2027.fr/posts"
-  },
-  {
-   "date": "2026-12-08",
-   "type": "proposition",
-   "candidats": [
-    "lepen"
-   ],
-   "theme": "eco",
-   "titre": "Marine Le Pen propose d'interdire les frais bancaires abusifs et de rémunérer les comptes courants",
-   "cite": "Marine Le Pen propose d'\"interdire les frais abusifs\" et de \"rémunérer les comptes courants\"",
-   "src": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-il-faut-un-seul-candidat-de-la-droite-et-du-centre-plaide-de-nouveau-bruno-retailleau_8319501.html"
-  },
-  {
-   "date": "2026-12-07",
-   "type": "proposition",
-   "candidats": [
-    "melenchon"
-   ],
-   "theme": "societe",
-   "titre": "Jean-Luc Mélenchon propose de créer un conseil de déontologie de la presse permettant un recours",
-   "cite": "Il faut qu'il y ait un vrai conseil de déontologie, qui permette un recours.",
-   "src": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html"
   }
  ],
  "filc": {
+  "lisnard": [
+   {
+    "date": "2026-12-10",
+    "type": "proposition",
+    "titre": "David Lisnard propose de laisser chaque assuré choisir un assureur privé pour l'assurance maladie",
+    "a": "f-2026-12-10-0"
+   },
+   {
+    "date": "2026-12-10",
+    "type": "proposition",
+    "titre": "David Lisnard propose d'instaurer un contrat de travail unique issu de la fusion du CDI et du CDD",
+    "a": "f-2026-12-10-1"
+   },
+   {
+    "date": "2026-12-02",
+    "type": "proposition",
+    "titre": "David Lisnard propose de supprimer l'ADEME et les directions régionales de l'environnement (DREAL)",
+    "a": "f-2026-12-02-0"
+   }
+  ],
   "lepen": [
    {
     "date": "2026-12-09",
@@ -11783,26 +11803,6 @@ window.QUIZ_DATA = {
     "type": "ralliement",
     "titre": "Karim Bouamrane apporte son soutien à Raphaël Glucksmann",
     "a": "f-2026-12-03-1"
-   }
-  ],
-  "lisnard": [
-   {
-    "date": "2026-12-02",
-    "type": "proposition",
-    "titre": "David Lisnard propose de supprimer l'ADEME et les directions régionales de l'environnement (DREAL)",
-    "a": "f-2026-12-02-0"
-   },
-   {
-    "date": "2026-12-02",
-    "type": "proposition",
-    "titre": "David Lisnard propose de supprimer la contribution sociale de solidarité des sociétés (C3S)",
-    "a": "f-2026-12-02-3"
-   },
-   {
-    "date": "2026-12-01",
-    "type": "proposition",
-    "titre": "David Lisnard propose de remplacer, chaque fois que possible, les autorisations administratives préalables par un régime déclaratif",
-    "a": "f-2026-12-01-1"
    }
   ],
   "attal": [
