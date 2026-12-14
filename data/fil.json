@@ -1,6 +1,14 @@
 [
  {
   "date": "2026-12-13",
+  "type": "calendrier",
+  "candidats": [],
+  "titre": "Laurent Nuñez réunit les formations politiques le 15 décembre pour une consultation sur les dates du scrutin",
+  "cite": "réunira mardi 15 décembre les formations politiques pour une nouvelle consultation",
+  "src": "https://www.franceinfo.fr/elections/presidentielle-2027-laurent-nunez-reunira-mardi-les-partis-politiques-pour-une-nouvelle-consultation-sur-les-dates-du-scrutin_8328072.html"
+ },
+ {
+  "date": "2026-12-13",
   "type": "retrait",
   "candidats": [
    "tondelier"

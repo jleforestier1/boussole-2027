@@ -1,6 +1,6 @@
 // Fichier généré par build.py — ne pas modifier à la main.
 window.QUIZ_DATA = {
- "maj": "2026-12-13",
+ "maj": "2026-12-14",
  "journal": [
   {
    "date": "2026-12-13",
@@ -11284,6 +11284,14 @@ window.QUIZ_DATA = {
  "fil": [
   {
    "date": "2026-12-13",
+   "type": "calendrier",
+   "candidats": [],
+   "titre": "Laurent Nuñez réunit les formations politiques le 15 décembre pour une consultation sur les dates du scrutin",
+   "cite": "réunira mardi 15 décembre les formations politiques pour une nouvelle consultation",
+   "src": "https://www.franceinfo.fr/elections/presidentielle-2027-laurent-nunez-reunira-mardi-les-partis-politiques-pour-une-nouvelle-consultation-sur-les-dates-du-scrutin_8328072.html"
+  },
+  {
+   "date": "2026-12-13",
    "type": "retrait",
    "candidats": [
     "tondelier"
@@ -11352,17 +11360,6 @@ window.QUIZ_DATA = {
    "candidats": [],
    "titre": "Emmanuel Macron demande au gouvernement de nouvelles consultations sur les dates de l'élection présidentielle",
    "src": "https://lcp.fr/actualites/emmanuel-macron-demande-de-nouvelles-consultations-sur-les-dates-de-l-election"
-  },
-  {
-   "date": "2026-12-09",
-   "type": "proposition",
-   "candidats": [
-    "polony"
-   ],
-   "theme": "eco",
-   "titre": "Natacha Polony propose d'encadrer les loyers et de geler les loyers plafonnés pendant cinq ans",
-   "cite": "Encadrer les loyers et geler les loyers plafonnés pendant cinq ans",
-   "src": "https://www.npolony.fr/projet"
   }
  ],
  "filc": {
@@ -11371,13 +11368,13 @@ window.QUIZ_DATA = {
     "date": "2026-12-13",
     "type": "retrait",
     "titre": "Marine Tondelier retire sa candidature",
-    "a": "f-2026-12-13-0"
+    "a": "f-2026-12-13-1"
    },
    {
     "date": "2026-12-13",
     "type": "ralliement",
     "titre": "Marine Tondelier apporte son soutien à Jean-Luc Mélenchon",
-    "a": "f-2026-12-13-1"
+    "a": "f-2026-12-13-2"
    },
    {
     "date": "2026-11-30",
@@ -11391,7 +11388,7 @@ window.QUIZ_DATA = {
     "date": "2026-12-13",
     "type": "ralliement",
     "titre": "Marine Tondelier apporte son soutien à Jean-Luc Mélenchon",
-    "a": "f-2026-12-13-1"
+    "a": "f-2026-12-13-2"
    },
    {
     "date": "2026-12-07",
