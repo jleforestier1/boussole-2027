@@ -28,6 +28,28 @@
   "src": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon"
  },
  {
+  "date": "2026-12-13",
+  "type": "programme",
+  "candidats": [
+   "melenchon"
+  ],
+  "theme": "societe",
+  "titre": "Jean-Luc Mélenchon publie son plan pour le sport",
+  "cite": "Passer à 4h d’EPS par semaine et garantir l’apprentissage de la natation dès le plus jeune âge",
+  "src": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-defendre-un-sport-populaire/"
+ },
+ {
+  "date": "2026-12-11",
+  "type": "programme",
+  "candidats": [
+   "melenchon"
+  ],
+  "theme": "eco",
+  "titre": "Jean-Luc Mélenchon publie son plan pour les Outre-mer",
+  "cite": "Le blocage et l’encadrement des prix des produits de première nécessité",
+  "src": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-faire-des-dits-outre-mer-les-avant-postes-du-progres-humain/"
+ },
+ {
   "date": "2026-12-10",
   "type": "proposition",
   "candidats": [
@@ -48,6 +70,17 @@
   "titre": "David Lisnard propose d'instaurer un contrat de travail unique issu de la fusion du CDI et du CDD",
   "cite": "un contrat de travail unique",
   "src": "https://www.franceinfo.fr/elections/le-code-du-travail-protege-surtout-le-chomage-estime-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324235.html"
+ },
+ {
+  "date": "2026-12-10",
+  "type": "programme",
+  "candidats": [
+   "melenchon"
+  ],
+  "theme": "eco_logie",
+  "titre": "Jean-Luc Mélenchon publie son plan pour la condition animale",
+  "cite": "L’interdiction et la fermeture au plus vite des fermes-usines",
+  "src": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-en-finir-avec-la-maltraitance-animale/"
  },
  {
   "date": "2026-12-09",
@@ -77,6 +110,17 @@
   "candidats": [],
   "titre": "Emmanuel Macron demande au gouvernement de nouvelles consultations sur les dates de l'élection présidentielle",
   "src": "https://lcp.fr/actualites/emmanuel-macron-demande-de-nouvelles-consultations-sur-les-dates-de-l-election"
+ },
+ {
+  "date": "2026-12-09",
+  "type": "programme",
+  "candidats": [
+   "melenchon"
+  ],
+  "theme": "societe",
+  "titre": "Jean-Luc Mélenchon publie son plan pour la laïcité",
+  "cite": "Renforcer le contrôle et le pilotage public des établissements privés sous contrat",
+  "src": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-remettre-la-laicite-au-service-de-lemancipation/"
  },
  {
   "date": "2026-12-08",

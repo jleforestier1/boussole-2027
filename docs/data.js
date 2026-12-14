@@ -11311,6 +11311,28 @@ window.QUIZ_DATA = {
    "src": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon"
   },
   {
+   "date": "2026-12-13",
+   "type": "programme",
+   "candidats": [
+    "melenchon"
+   ],
+   "theme": "societe",
+   "titre": "Jean-Luc Mélenchon publie son plan pour le sport",
+   "cite": "Passer à 4h d’EPS par semaine et garantir l’apprentissage de la natation dès le plus jeune âge",
+   "src": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-defendre-un-sport-populaire/"
+  },
+  {
+   "date": "2026-12-11",
+   "type": "programme",
+   "candidats": [
+    "melenchon"
+   ],
+   "theme": "eco",
+   "titre": "Jean-Luc Mélenchon publie son plan pour les Outre-mer",
+   "cite": "Le blocage et l’encadrement des prix des produits de première nécessité",
+   "src": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-faire-des-dits-outre-mer-les-avant-postes-du-progres-humain/"
+  },
+  {
    "date": "2026-12-10",
    "type": "proposition",
    "candidats": [
@@ -11333,33 +11355,15 @@ window.QUIZ_DATA = {
    "src": "https://www.franceinfo.fr/elections/le-code-du-travail-protege-surtout-le-chomage-estime-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324235.html"
   },
   {
-   "date": "2026-12-09",
-   "type": "proposition",
+   "date": "2026-12-10",
+   "type": "programme",
    "candidats": [
-    "lepen"
+    "melenchon"
    ],
-   "theme": "instit",
-   "titre": "Marine Le Pen propose un référendum d'initiative populaire déclenché par deux millions de signatures",
-   "cite": "Deux millions de signatures me paraissent un seuil acceptable pour déclencher un référendum.",
-   "src": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/"
-  },
-  {
-   "date": "2026-12-09",
-   "type": "proposition",
-   "candidats": [
-    "philippe"
-   ],
-   "theme": "instit",
-   "titre": "Édouard Philippe propose des votations annuelles sur de grandes orientations",
-   "cite": "votations annuelles sur de grandes orientations",
-   "src": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les"
-  },
-  {
-   "date": "2026-12-09",
-   "type": "calendrier",
-   "candidats": [],
-   "titre": "Emmanuel Macron demande au gouvernement de nouvelles consultations sur les dates de l'élection présidentielle",
-   "src": "https://lcp.fr/actualites/emmanuel-macron-demande-de-nouvelles-consultations-sur-les-dates-de-l-election"
+   "theme": "eco_logie",
+   "titre": "Jean-Luc Mélenchon publie son plan pour la condition animale",
+   "cite": "L’interdiction et la fermeture au plus vite des fermes-usines",
+   "src": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-en-finir-avec-la-maltraitance-animale/"
   }
  ],
  "filc": {
@@ -11391,16 +11395,16 @@ window.QUIZ_DATA = {
     "a": "f-2026-12-13-2"
    },
    {
-    "date": "2026-12-07",
-    "type": "proposition",
-    "titre": "Jean-Luc Mélenchon propose de créer un conseil de déontologie de la presse permettant un recours",
-    "a": "f-2026-12-07-0"
+    "date": "2026-12-13",
+    "type": "programme",
+    "titre": "Jean-Luc Mélenchon publie son plan pour le sport",
+    "a": "f-2026-12-13-3"
    },
    {
-    "date": "2026-11-30",
-    "type": "ralliement",
-    "titre": "Marine Tondelier annonce un accord avec LFI pour soutenir Jean-Luc Mélenchon, soumis au vote des adhérents écologistes",
-    "a": "f-2026-11-30-0"
+    "date": "2026-12-11",
+    "type": "programme",
+    "titre": "Jean-Luc Mélenchon publie son plan pour les Outre-mer",
+    "a": "f-2026-12-11-0"
    }
   ],
   "lisnard": [
@@ -11468,13 +11472,13 @@ window.QUIZ_DATA = {
     "date": "2026-12-09",
     "type": "proposition",
     "titre": "Natacha Polony propose d'encadrer les loyers et de geler les loyers plafonnés pendant cinq ans",
-    "a": "f-2026-12-09-3"
+    "a": "f-2026-12-09-4"
    },
    {
     "date": "2026-12-09",
     "type": "proposition",
     "titre": "Natacha Polony propose un service territorial obligatoire de trois ans pour 20 000 médecins dans les déserts médicaux",
-    "a": "f-2026-12-09-4"
+    "a": "f-2026-12-09-5"
    },
    {
     "date": "2026-12-02",
