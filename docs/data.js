@@ -1,7 +1,12 @@
 // Fichier généré par build.py — ne pas modifier à la main.
 window.QUIZ_DATA = {
- "maj": "2026-12-14",
+ "maj": "2026-12-15",
  "journal": [
+  {
+   "date": "2026-12-15",
+   "texte": "Natacha Polony : position sur les peines planchers ajoutée (projet officiel).",
+   "h": "c85b5153b9d5650bd8f1842539f3f92b6685487b12f4506b5926dbb0c1a9abd7"
+  },
   {
    "date": "2026-12-13",
    "texte": "Retrait de Marine Tondelier : les adhérents des Écologistes approuvent à 67 % l'accord de soutien à Jean-Luc Mélenchon (vote clos le 13 décembre 2026).",
@@ -188,7 +193,7 @@ window.QUIZ_DATA = {
    "h": "95312576474d9ec290a9ec1ec83c690c2b19c100d970d9f22872f1d939b45e88"
   }
  ],
- "empreinte": "852dbee365aef6922456bbd62e55e3977c842c17a26463c06e2748ebada17037",
+ "empreinte": "7e2dc52060458b01175f918fd053ae21bd4835a1d2cc2d2d68df1ed06d5515f9",
  "themes": [
   {
    "id": "eco",
@@ -9413,10 +9418,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q12": {
-     "v": null,
-     "note": "Aucune position publique vérifiable trouvée.",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "Projet officiel : « Des peines planchers de prison ferme, courtes, immédiates et incompressibles ».",
+     "src": "https://www.npolony.fr/projet",
+     "date": "2026-12",
+     "cite": "Des peines planchers de prison ferme, courtes, immédiates et incompressibles"
     },
     "q13": {
      "v": null,
@@ -11322,6 +11328,28 @@ window.QUIZ_DATA = {
    "src": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-defendre-un-sport-populaire/"
   },
   {
+   "date": "2026-12-12",
+   "type": "proposition",
+   "candidats": [
+    "attal"
+   ],
+   "theme": "eco",
+   "titre": "Gabriel Attal propose d'ouvrir à chaque enfant né en France un compte abondé de 1 000 € par l'État",
+   "cite": "Chaque enfant qui naît en France aura un compte à son nom, abondé de 1 000 € par l'État.",
+   "src": "https://attalpresident.fr/actualites/gabriel-attal-1000-euros-chaque-bebe"
+  },
+  {
+   "date": "2026-12-11",
+   "type": "proposition",
+   "candidats": [
+    "attal"
+   ],
+   "theme": "societe",
+   "titre": "Gabriel Attal propose de créer un parquet national contre la pédocriminalité",
+   "cite": "parquet national contre la pédocriminalité",
+   "src": "https://attalpresident.fr/actualites/gabriel-attal-justice-violences-sexuelles-enfants"
+  },
+  {
    "date": "2026-12-11",
    "type": "programme",
    "candidats": [
@@ -11342,28 +11370,6 @@ window.QUIZ_DATA = {
    "titre": "David Lisnard propose de laisser chaque assuré choisir un assureur privé pour l'assurance maladie",
    "cite": "dès le premier euro",
    "src": "https://www.france24.com/fr/info-en-continu/20261210-s%C3%A9cu-ouverte-au-priv%C3%A9-contrat-de-travail-unique-plus-de-carte-scolaire-lisnard-pr%C3%A9cise-son-programme"
-  },
-  {
-   "date": "2026-12-10",
-   "type": "proposition",
-   "candidats": [
-    "lisnard"
-   ],
-   "theme": "eco",
-   "titre": "David Lisnard propose d'instaurer un contrat de travail unique issu de la fusion du CDI et du CDD",
-   "cite": "un contrat de travail unique",
-   "src": "https://www.franceinfo.fr/elections/le-code-du-travail-protege-surtout-le-chomage-estime-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324235.html"
-  },
-  {
-   "date": "2026-12-10",
-   "type": "programme",
-   "candidats": [
-    "melenchon"
-   ],
-   "theme": "eco_logie",
-   "titre": "Jean-Luc Mélenchon publie son plan pour la condition animale",
-   "cite": "L’interdiction et la fermeture au plus vite des fermes-usines",
-   "src": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-en-finir-avec-la-maltraitance-animale/"
   }
  ],
  "filc": {
@@ -11404,7 +11410,27 @@ window.QUIZ_DATA = {
     "date": "2026-12-11",
     "type": "programme",
     "titre": "Jean-Luc Mélenchon publie son plan pour les Outre-mer",
+    "a": "f-2026-12-11-1"
+   }
+  ],
+  "attal": [
+   {
+    "date": "2026-12-12",
+    "type": "proposition",
+    "titre": "Gabriel Attal propose d'ouvrir à chaque enfant né en France un compte abondé de 1 000 € par l'État",
+    "a": "f-2026-12-12-0"
+   },
+   {
+    "date": "2026-12-11",
+    "type": "proposition",
+    "titre": "Gabriel Attal propose de créer un parquet national contre la pédocriminalité",
     "a": "f-2026-12-11-0"
+   },
+   {
+    "date": "2026-12-02",
+    "type": "programme",
+    "titre": "Gabriel Attal présente ses 74 engagements dans un livret programmatique",
+    "a": "f-2026-12-02-1"
    }
   ],
   "lisnard": [
@@ -11533,20 +11559,6 @@ window.QUIZ_DATA = {
     "type": "ralliement",
     "titre": "Karim Bouamrane apporte son soutien à Raphaël Glucksmann",
     "a": "f-2026-12-03-1"
-   }
-  ],
-  "attal": [
-   {
-    "date": "2026-12-02",
-    "type": "programme",
-    "titre": "Gabriel Attal présente ses 74 engagements dans un livret programmatique",
-    "a": "f-2026-12-02-1"
-   },
-   {
-    "date": "2026-11-24",
-    "type": "proposition",
-    "titre": "Gabriel Attal propose de rendre obligatoire la vaccination contre les papillomavirus entre 11 et 14 ans",
-    "a": "f-2026-11-24-0"
    }
   ],
   "becht": [

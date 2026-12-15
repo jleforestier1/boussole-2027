@@ -39,6 +39,28 @@
   "src": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-defendre-un-sport-populaire/"
  },
  {
+  "date": "2026-12-12",
+  "type": "proposition",
+  "candidats": [
+   "attal"
+  ],
+  "theme": "eco",
+  "titre": "Gabriel Attal propose d'ouvrir à chaque enfant né en France un compte abondé de 1 000 € par l'État",
+  "cite": "Chaque enfant qui naît en France aura un compte à son nom, abondé de 1 000 € par l'État.",
+  "src": "https://attalpresident.fr/actualites/gabriel-attal-1000-euros-chaque-bebe"
+ },
+ {
+  "date": "2026-12-11",
+  "type": "proposition",
+  "candidats": [
+   "attal"
+  ],
+  "theme": "societe",
+  "titre": "Gabriel Attal propose de créer un parquet national contre la pédocriminalité",
+  "cite": "parquet national contre la pédocriminalité",
+  "src": "https://attalpresident.fr/actualites/gabriel-attal-justice-violences-sexuelles-enfants"
+ },
+ {
   "date": "2026-12-11",
   "type": "programme",
   "candidats": [
