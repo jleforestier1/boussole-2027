@@ -4,6 +4,11 @@ window.QUIZ_DATA = {
  "journal": [
   {
    "date": "2026-12-16",
+   "texte": "2 positions complétées, avec source et citation exacte vérifiée sur la page : Nathalie Arthaud sur la reprise d'entreprises stratégiques (éditorial de Lutte ouvrière, avril 2026) et Florian Philippot sur la hausse du SMIC (Public Sénat, 2018, source ancienne signalée dans la note). Une recherche par thème sur 15 affirmations peu renseignées n'a pas trouvé d'autre déclaration explicite des candidats.",
+   "h": "3fe2f8701e23915dee27d667521fd585c83394e3f46104e8a0dd4240f92a5694"
+  },
+  {
+   "date": "2026-12-16",
    "texte": "Calendrier : les dates du 18 avril et du 2 mai sont désormais présentées comme prévues, avec un avertissement sourcé. Le gouvernement consulte les partis sur un avancement aux 11 et 25 avril ; la décision est attendue début février au plus tard.",
    "h": "c5c3f0b628d395065192b1f80ca7b79fef5d66bd878b023e96e71d0982937c79"
   },
@@ -213,7 +218,7 @@ window.QUIZ_DATA = {
    "h": "95312576474d9ec290a9ec1ec83c690c2b19c100d970d9f22872f1d939b45e88"
   }
  ],
- "empreinte": "cc8923d39ace9d8090123aa055b42f3c56ca7ce7e46200f43f986c9df8384123",
+ "empreinte": "187a7dd48a9e05078c4967f7d35d16f3818939a5691b9384aa8f387cba26a91e",
  "themes": [
   {
    "id": "eco",
@@ -776,10 +781,11 @@ window.QUIZ_DATA = {
      "cite": "Les grands patrons et le gouvernement fabriquent le chômage et en plus ils osent dénigrer les chômeurs pour réduire leurs droits."
     },
     "q28": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Appelle à revendiquer l'expropriation de TotalEnergies, Exxon, BP et Shell, sans préciser le rôle de l'État (éditorial de Lutte ouvrière, avril 2026).",
+     "src": "https://lutte-ouvriere.org/medias/journalnumero/fichiers/2026/04/3010-web.pdf",
+     "date": "2026-04-10",
+     "cite": "Il faut confisquer les bénéfices des profiteurs de guerre pour les besoins de la population laborieuse et revendiquer l’expropriation de TotalEnergies, Exxon, BP ou Shell"
     },
     "q29": {
      "v": null,
@@ -8835,10 +8841,11 @@ window.QUIZ_DATA = {
      "cite": "Baisser l’âge de départ à la retraite. Délivrée de la menace bruxelloise, la France pourra souverainement déterminer les conditions d’accession à la retraite et baisser l’âge de départ si les Français le désirent."
     },
     "q2": {
-     "v": null,
-     "note": "Aucune mesure sur le SMIC ; le programme 2022 visait une « augmentation générale des salaires » par la relance.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Se dit favorable à une hausse du Smic de 15 % en cinq ans (Public Sénat, juin 2018 ; aucune source plus récente trouvée, programme 2026 muet).",
+     "src": "https://www.publicsenat.fr/actualites/politique/pecresse-lr-en-faveur-d-une-augmentation-du-smic-net-de-20-87354",
+     "date": "2018-06",
+     "cite": "\"Nous sommes favorables à 15% d'augmentation du Smic en 5 ans\", a confié le député européen sur Public Sénat."
     },
     "q3": {
      "v": 2,
