@@ -1,7 +1,12 @@
 // Fichier généré par build.py — ne pas modifier à la main.
 window.QUIZ_DATA = {
- "maj": "2026-12-15",
+ "maj": "2026-12-16",
  "journal": [
+  {
+   "date": "2026-12-16",
+   "texte": "Jean-Luc Mélenchon : 1 position complétée (plan automobile officiel), avec citation exacte et source.",
+   "h": "44609ff6e3d9f9093775c2e786018fe95bb41bc0c5a1c14d5d0df9f633964676"
+  },
   {
    "date": "2026-12-15",
    "texte": "Natacha Polony : position sur les peines planchers ajoutée (projet officiel).",
@@ -193,7 +198,7 @@ window.QUIZ_DATA = {
    "h": "95312576474d9ec290a9ec1ec83c690c2b19c100d970d9f22872f1d939b45e88"
   }
  ],
- "empreinte": "7e2dc52060458b01175f918fd053ae21bd4835a1d2cc2d2d68df1ed06d5515f9",
+ "empreinte": "2f273691643494e3a0a10bfc8608e1b87cce13d63d2587af2866066990db6933",
  "themes": [
   {
    "id": "eco",
@@ -7626,10 +7631,11 @@ window.QUIZ_DATA = {
      "cite": "Mettre en place le récépissé de contrôle d’identité par les agents de police et la gendarmerie pour lutter contre le contrôle au faciès"
     },
     "q33": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Plan automobile LFI : veut anticiper l'interdiction à la vente des véhicules thermiques neufs prévue pour 2035.",
+     "src": "https://melenchon2027.fr/programme/plans-investissement/automobile/",
+     "date": "2026-12",
+     "cite": "Cette politique volontariste permettra d’anticiper l’interdiction à la vente des véhicules thermiques neufs prévue pour 2035 par l’Union européenne"
     },
     "q34": {
      "v": 2,
@@ -11290,6 +11296,28 @@ window.QUIZ_DATA = {
  "fil": [
   {
    "date": "2026-12-13",
+   "type": "proposition",
+   "candidats": [
+    "lisnard"
+   ],
+   "theme": "eco",
+   "titre": "David Lisnard propose un étage de capitalisation obligatoire et individuel dans le système de retraites",
+   "cite": "un étage de capitalisation obligatoire et individuel",
+   "src": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel"
+  },
+  {
+   "date": "2026-12-13",
+   "type": "proposition",
+   "candidats": [
+    "lisnard"
+   ],
+   "theme": "instit",
+   "titre": "David Lisnard propose d'inscrire la subsidiarité dans la Constitution",
+   "cite": "Nous inscrirons la subsidiarité dans la Constitution",
+   "src": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel"
+  },
+  {
+   "date": "2026-12-13",
    "type": "calendrier",
    "candidats": [],
    "titre": "Laurent Nuñez réunit les formations politiques le 15 décembre pour une consultation sur les dates du scrutin",
@@ -11348,43 +11376,41 @@ window.QUIZ_DATA = {
    "titre": "Gabriel Attal propose de créer un parquet national contre la pédocriminalité",
    "cite": "parquet national contre la pédocriminalité",
    "src": "https://attalpresident.fr/actualites/gabriel-attal-justice-violences-sexuelles-enfants"
-  },
-  {
-   "date": "2026-12-11",
-   "type": "programme",
-   "candidats": [
-    "melenchon"
-   ],
-   "theme": "eco",
-   "titre": "Jean-Luc Mélenchon publie son plan pour les Outre-mer",
-   "cite": "Le blocage et l’encadrement des prix des produits de première nécessité",
-   "src": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-faire-des-dits-outre-mer-les-avant-postes-du-progres-humain/"
-  },
-  {
-   "date": "2026-12-10",
-   "type": "proposition",
-   "candidats": [
-    "lisnard"
-   ],
-   "theme": "societe",
-   "titre": "David Lisnard propose de laisser chaque assuré choisir un assureur privé pour l'assurance maladie",
-   "cite": "dès le premier euro",
-   "src": "https://www.france24.com/fr/info-en-continu/20261210-s%C3%A9cu-ouverte-au-priv%C3%A9-contrat-de-travail-unique-plus-de-carte-scolaire-lisnard-pr%C3%A9cise-son-programme"
   }
  ],
  "filc": {
+  "lisnard": [
+   {
+    "date": "2026-12-13",
+    "type": "proposition",
+    "titre": "David Lisnard propose un étage de capitalisation obligatoire et individuel dans le système de retraites",
+    "a": "f-2026-12-13-0"
+   },
+   {
+    "date": "2026-12-13",
+    "type": "proposition",
+    "titre": "David Lisnard propose d'inscrire la subsidiarité dans la Constitution",
+    "a": "f-2026-12-13-1"
+   },
+   {
+    "date": "2026-12-10",
+    "type": "proposition",
+    "titre": "David Lisnard propose de laisser chaque assuré choisir un assureur privé pour l'assurance maladie",
+    "a": "f-2026-12-10-0"
+   }
+  ],
   "tondelier": [
    {
     "date": "2026-12-13",
     "type": "retrait",
     "titre": "Marine Tondelier retire sa candidature",
-    "a": "f-2026-12-13-1"
+    "a": "f-2026-12-13-3"
    },
    {
     "date": "2026-12-13",
     "type": "ralliement",
     "titre": "Marine Tondelier apporte son soutien à Jean-Luc Mélenchon",
-    "a": "f-2026-12-13-2"
+    "a": "f-2026-12-13-4"
    },
    {
     "date": "2026-11-30",
@@ -11398,13 +11424,13 @@ window.QUIZ_DATA = {
     "date": "2026-12-13",
     "type": "ralliement",
     "titre": "Marine Tondelier apporte son soutien à Jean-Luc Mélenchon",
-    "a": "f-2026-12-13-2"
+    "a": "f-2026-12-13-4"
    },
    {
     "date": "2026-12-13",
     "type": "programme",
     "titre": "Jean-Luc Mélenchon publie son plan pour le sport",
-    "a": "f-2026-12-13-3"
+    "a": "f-2026-12-13-5"
    },
    {
     "date": "2026-12-11",
@@ -11431,26 +11457,6 @@ window.QUIZ_DATA = {
     "type": "programme",
     "titre": "Gabriel Attal présente ses 74 engagements dans un livret programmatique",
     "a": "f-2026-12-02-1"
-   }
-  ],
-  "lisnard": [
-   {
-    "date": "2026-12-10",
-    "type": "proposition",
-    "titre": "David Lisnard propose de laisser chaque assuré choisir un assureur privé pour l'assurance maladie",
-    "a": "f-2026-12-10-0"
-   },
-   {
-    "date": "2026-12-10",
-    "type": "proposition",
-    "titre": "David Lisnard propose d'instaurer un contrat de travail unique issu de la fusion du CDI et du CDD",
-    "a": "f-2026-12-10-1"
-   },
-   {
-    "date": "2026-12-02",
-    "type": "proposition",
-    "titre": "David Lisnard propose de supprimer l'ADEME et les directions régionales de l'environnement (DREAL)",
-    "a": "f-2026-12-02-0"
    }
   ],
   "lepen": [

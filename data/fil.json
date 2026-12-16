@@ -1,6 +1,28 @@
 [
  {
   "date": "2026-12-13",
+  "type": "proposition",
+  "candidats": [
+   "lisnard"
+  ],
+  "theme": "eco",
+  "titre": "David Lisnard propose un étage de capitalisation obligatoire et individuel dans le système de retraites",
+  "cite": "un étage de capitalisation obligatoire et individuel",
+  "src": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel"
+ },
+ {
+  "date": "2026-12-13",
+  "type": "proposition",
+  "candidats": [
+   "lisnard"
+  ],
+  "theme": "instit",
+  "titre": "David Lisnard propose d'inscrire la subsidiarité dans la Constitution",
+  "cite": "Nous inscrirons la subsidiarité dans la Constitution",
+  "src": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel"
+ },
+ {
+  "date": "2026-12-13",
   "type": "calendrier",
   "candidats": [],
   "titre": "Laurent Nuñez réunit les formations politiques le 15 décembre pour une consultation sur les dates du scrutin",
