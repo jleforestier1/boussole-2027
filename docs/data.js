@@ -4,6 +4,11 @@ window.QUIZ_DATA = {
  "journal": [
   {
    "date": "2026-12-16",
+   "texte": "Service militaire obligatoire : positions ajoutées pour Marine Le Pen (service obligatoire de trois mois) et Bruno Retailleau (retour d'un service national obligatoire), d'après franceinfo (novembre 2026).",
+   "h": "7438694bc4970111a1d91998e64754b7c9fb96f122f203eb980006930790a383"
+  },
+  {
+   "date": "2026-12-16",
    "texte": "23 positions complétées pour 15 candidats, chacune avec sa source et la citation exacte, vérifiée mot pour mot sur la page : Natacha Polony (3), Jean-François Legendre (3), Mira Markovic (2), Teddy Riner (2), Xavier Bertrand (2), Éric Zemmour (2), et une pour Jean-Luc Mélenchon, Olivier Becht, Édouard Philippe, Florian Philippot, Fabien Roussel, Erwan Rohou, Antoine Mikolajczak, Anasse Kazib et François Asselineau. Les sources antérieures à 2025 sont signalées dans la note de la position.",
    "h": "57c9ccdda5594e8786672495e70b19db37d50874f46358bafbb7df01a4a349e9"
   },
@@ -203,7 +208,7 @@ window.QUIZ_DATA = {
    "h": "95312576474d9ec290a9ec1ec83c690c2b19c100d970d9f22872f1d939b45e88"
   }
  ],
- "empreinte": "b90702079fd9f2d5152b11a76fbe26f9283393d4014429478c867c11e4d4b503",
+ "empreinte": "cc8923d39ace9d8090123aa055b42f3c56ca7ce7e46200f43f986c9df8384123",
  "themes": [
   {
    "id": "eco",
@@ -6560,10 +6565,11 @@ window.QUIZ_DATA = {
      "cite": "Scrutin public no 2957 sur l’ensemble de la proposition de loi visant à lever les contraintes à l’exercice du métier d’agriculteur (texte de la commission mixte paritaire)."
     },
     "q36": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "Veut un service militaire obligatoire de trois mois (franceinfo, novembre 2026).",
+     "src": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/trente-ans-apres-sa-suppression-le-service-national-redevient-un-enjeu-politique-pour-la-presidentielle_8289488.html",
+     "date": "2026-11",
+     "cite": "Marine Le Pen veut un service militaire obligatoire de trois mois"
     },
     "q37": {
      "v": null,
@@ -9884,10 +9890,11 @@ window.QUIZ_DATA = {
      "cite": "Toute nouvelle règle agricole sera soumise à une évaluation préalable et opposable, avec compensation intégrale : un euro de coût pour l'agriculture devra être compensé par un euro de normes supprimé."
     },
     "q36": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Plaide pour le retour d'un service national obligatoire, sans en préciser la forme militaire (franceinfo, novembre 2026).",
+     "src": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/trente-ans-apres-sa-suppression-le-service-national-redevient-un-enjeu-politique-pour-la-presidentielle_8289488.html",
+     "date": "2026-11",
+     "cite": "Quant à Bruno Retailleau et David Lisnard, ils plaident, eux aussi, pour le retour d’un service national obligatoire."
     },
     "q37": {
      "v": 1,
