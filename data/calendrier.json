@@ -1,6 +1,7 @@
 {
- "note": "Grandes étapes officielles de l'élection présidentielle 2027 (page /calendrier/ et compte à rebours de l'accueil). Uniquement des dates fixées par les textes ou le gouvernement, avec leur source. « limite » : date au plus tard ; « prevu » : date attendue, non garantie. Quand le décret de convocation paraît au Journal officiel, remplacer l'étape « decret » par sa date réelle et sa source Légifrance.",
+ "note": "Grandes étapes officielles de l'élection présidentielle 2027 (page /calendrier/ et compte à rebours de l'accueil). Uniquement des dates fixées par les textes ou le gouvernement, avec leur source. « limite » : date au plus tard ; « prevu » : date attendue, non garantie. Quand le décret de convocation paraît au Journal officiel, remplacer l'étape « decret » par sa date réelle et sa source Légifrance. « alerte » (facultatif) : quand une date officielle est remise en discussion, un texte factuel (texte), une version très courte pour l'accueil (court) et sa source (src) ; supprimer le champ dès que la date est fixée.",
  "tours": ["2027-04-18", "2027-05-02"],
+ "alerte": {"texte": "Le gouvernement consulte les partis sur un éventuel avancement du scrutin aux 11 et 25 avril 2027, au lieu des 18 avril et 2 mai. Les dates définitives doivent être fixées début février au plus tard ; les autres échéances (inscription, parrainages) en dépendent.", "court": "Dates encore en discussion : décision attendue d'ici début février", "src": "https://www.franceinfo.fr/elections/presidentielle-2027-les-dates-de-l-election-font-encore-debat-au-sein-de-l-echiquier-politique_8330094.html"},
  "etapes": [
   {
    "id": "decret",

@@ -76,6 +76,7 @@ Les nouvelles entrées du fil (moins de 3 jours) sont publiées automatiquement 
 Grandes étapes officielles (page `/calendrier/`, fichier agenda et compte à rebours de l'accueil). À chaque passage, vérifier si l'une d'elles est devenue officielle ou a changé :
 - **Décret de convocation des électeurs** : dès sa publication au Journal officiel, remplacer la date de l'étape `decret` par la date réelle de publication, retirer `"statut": "limite"`, mettre la source Légifrance, et ajouter une entrée `calendrier` au fil.
 - **Liste officielle des candidats** (Conseil constitutionnel) : dès sa publication, mettre la date réelle, retirer `"statut": "prevu"`, source officielle, entrée `calendrier` au fil.
+- **Dates du scrutin en discussion** (champ `alerte`) : tant que le gouvernement n'a pas tranché entre les 18 avril / 2 mai et les 11 / 25 avril, garder `alerte`. Dès que les dates sont fixées (annonce officielle ou décret) : mettre à jour `tours`, les étapes `tour1`, `tour2`, `campagne`, `inscription`, `parrainages`, `liste` et `decret` selon la source officielle (service-public.gouv.fr, Légifrance ou ministère de l'Intérieur), supprimer `alerte`, entrée `calendrier` au fil et entrée au journal.
 - Ne jamais ajouter d'étape sans source officielle ou de presse nationale ; jamais de date de sondage, de débat télévisé ou de meeting.
 
 ## Soir du premier tour : mode second tour

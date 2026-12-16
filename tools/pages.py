@@ -5,6 +5,7 @@ JavaScript : moteurs de recherche, aperçus de liens sur les réseaux, lecteurs 
 Neutralité : ordre alphabétique du nom de famille partout, mêmes rubriques pour tous les candidats,
 couleurs réservées aux thèmes, photos en noir et blanc.
 """
+import hashlib
 import html
 import json
 import re
@@ -12,6 +13,9 @@ import shutil
 import unicodedata
 from urllib.parse import quote, urljoin
 from datetime import date
+
+# Version de la feuille de style (empreinte du fichier) : un changement de style est vu tout de suite, malgré les caches.
+CSS_V = hashlib.sha256((__import__("pathlib").Path(__file__).resolve().parent.parent / "docs" / "pages.css").read_bytes()).hexdigest()[:10]
 
 SITE = "https://avote2027.fr/"
 LABEL = {2: "Tout à fait d'accord", 1: "Plutôt d'accord", 0: "Position nuancée", -1: "Plutôt pas d'accord", -2: "Pas du tout d'accord"}
@@ -109,7 +113,7 @@ def page(*, title: str, desc: str, path: str, prefix: str, body: str, crumbs: li
 <script>try{{var t=localStorage.getItem("avote-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}}catch(e){{}}</script>
 <link rel="icon" href="{ICON}">
 {FONTS}
-<link rel="stylesheet" href="{prefix}pages.css">
+<link rel="stylesheet" href="{prefix}pages.css?v={CSS_V}">
 <script type="application/ld+json">{ld}</script>
 <script>if("serviceWorker" in navigator)addEventListener("load",function(){{navigator.serviceWorker.register("{prefix}sw.js").catch(function(){{}})}});</script>
 {compteur()}</head>
@@ -430,14 +434,15 @@ def calendrier_page(cal: dict, docs) -> list[str]:
 
     jours = (date.fromisoformat(t1) - date.today()).days
     body = f"""<h1>Le calendrier de la présidentielle 2027</h1>
-<div class="cal-j" data-t1="{t1}"><b id="calJ">{max(jours, 0)}</b><span>jours avant le premier tour, le {e(date_fr(t1))}</span></div>
+<div class="cal-j" data-t1="{t1}"><b id="calJ">{max(jours, 0)}</b><span>jours avant le premier tour, {"prévu " if cal.get("alerte") else ""}le {e(date_fr(t1))}</span></div>
 <p class="lead">Les grandes étapes officielles du scrutin, de la convocation des électeurs au second tour. Chaque date renvoie à sa source.</p>
+{f'<p class="cal-alerte" role="note"><b>Dates susceptibles de changer.</b> {e(cal["alerte"]["texte"])} <a href="{e(cal["alerte"]["src"])}" rel="noopener nofollow" target="_blank">Source : {e(host(cal["alerte"]["src"]))}</a></p>' if cal.get("alerte") else ""}
 <p class="cal-dl"><a class="btn" href="presidentielle-2027.ics" download>Ajouter ces dates à mon agenda</a></p>
 <ol class="cal">{"".join(li(x) for x in cal["etapes"])}</ol>
 {cta("../", "En attendant le premier tour, comparez vos idées à celles des candidats.")}
 <script>(function(){{var t=new Date().toISOString().slice(0,10),n=null;document.querySelectorAll(".cal-e").forEach(function(l){{var d=l.getAttribute("data-d");l.classList.remove("next");l.classList.toggle("passe",d<t);if(!n&&d>=t){{n=l;l.classList.add("next")}}}});var j=document.querySelector(".cal-j"),k=Math.round((new Date(j.getAttribute("data-t1")+"T12:00:00")-new Date(t+"T12:00:00"))/864e5);document.getElementById("calJ").textContent=Math.max(k,0)}})();</script>"""
     (docs / "calendrier/index.html").write_text(page(title="Présidentielle 2027 : le calendrier officiel (dates des tours, inscription, parrainages)", path="calendrier/", prefix="../",
-        desc="Premier tour le 18 avril 2027, second tour le 2 mai : toutes les dates clés de la présidentielle, avec leurs sources, et un fichier pour votre agenda.",
+        desc="Premier tour prévu le 18 avril 2027, second tour le 2 mai : toutes les dates clés de la présidentielle, avec leurs sources, et un fichier pour votre agenda.",
         body=body, crumbs=[("A voté !", "../"), ("Calendrier", None)]), encoding="utf-8")
     return ["calendrier/"]
 

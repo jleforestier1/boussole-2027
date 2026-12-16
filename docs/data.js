@@ -4,6 +4,11 @@ window.QUIZ_DATA = {
  "journal": [
   {
    "date": "2026-12-16",
+   "texte": "Calendrier : les dates du 18 avril et du 2 mai sont désormais présentées comme prévues, avec un avertissement sourcé. Le gouvernement consulte les partis sur un avancement aux 11 et 25 avril ; la décision est attendue début février au plus tard.",
+   "h": "c5c3f0b628d395065192b1f80ca7b79fef5d66bd878b023e96e71d0982937c79"
+  },
+  {
+   "date": "2026-12-16",
    "texte": "Service militaire obligatoire : positions ajoutées pour Marine Le Pen (service obligatoire de trois mois) et Bruno Retailleau (retour d'un service national obligatoire), d'après franceinfo (novembre 2026).",
    "h": "7438694bc4970111a1d91998e64754b7c9fb96f122f203eb980006930790a383"
   },
@@ -11701,7 +11706,12 @@ window.QUIZ_DATA = {
     "detail": "Le samedi 1er mai dans plusieurs territoires d'outre-mer.",
     "src": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/"
    }
-  ]
+  ],
+  "alerte": {
+   "texte": "Le gouvernement consulte les partis sur un éventuel avancement du scrutin aux 11 et 25 avril 2027, au lieu des 18 avril et 2 mai. Les dates définitives doivent être fixées début février au plus tard ; les autres échéances (inscription, parrainages) en dépendent.",
+   "court": "Dates encore en discussion : décision attendue d'ici début février",
+   "src": "https://www.franceinfo.fr/elections/presidentielle-2027-les-dates-de-l-election-font-encore-debat-au-sein-de-l-echiquier-politique_8330094.html"
+  }
  },
  "second_tour": null
 };

@@ -117,7 +117,14 @@ def load_calendrier(errors: list) -> dict:
             continue
         etapes.append({k: x[k] for k in ("id", "date", "heure", "statut", "titre", "detail", "src", "action", "action2") if x.get(k)})
     tours = [t for t in cal.get("tours", []) if re.fullmatch(r"\d{4}-\d{2}-\d{2}", t)]
-    return {"tours": tours, "etapes": sorted(etapes, key=lambda x: x["date"])}
+    out = {"tours": tours, "etapes": sorted(etapes, key=lambda x: x["date"])}
+    al = cal.get("alerte")
+    if al:  # dates officielles encore susceptibles de changer : texte court, factuel, sourcé
+        if al.get("texte") and al.get("court") and re.fullmatch(r"https://[^\s\"'<>]+", al.get("src") or ""):
+            out["alerte"] = {k: al[k] for k in ("texte", "court", "src")}
+        else:
+            errors.append("calendrier.json: alerte incomplète (texte, court et src https requis)")
+    return out
 
 
 def site_cfg() -> dict:

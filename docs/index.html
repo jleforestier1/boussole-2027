@@ -3876,8 +3876,11 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     const court = d => new Date(d + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long" });
     const b = document.createElement("b"), sp = document.createElement("span"), sm = document.createElement("small");
     b.textContent = jours === 0 ? "J" : jours;
-    sp.textContent = jours === 0 ? "Premier tour aujourd'hui" : `jour${jours > 1 ? "s" : ""} avant le premier tour, le ${court(t1)}`;
-    if (jours > 0 && (insc || next)) {
+    sp.textContent = jours === 0 ? "Premier tour aujourd'hui" : `jour${jours > 1 ? "s" : ""} avant le premier tour, ${cal.alerte ? "prévu " : ""}le ${court(t1)}`;
+    if (jours > 0 && cal.alerte && cal.alerte.court) {
+      sm.textContent = cal.alerte.court;
+      sp.appendChild(sm);
+    } else if (jours > 0 && (insc || next)) {
       sm.textContent = insc ? `Inscription sur les listes électorales : jusqu'au ${court(insc.date)}`
         : `Prochaine étape : ${next.titre.charAt(0).toLowerCase() + next.titre.slice(1)}, le ${court(next.date)}`;
       sp.appendChild(sm);
