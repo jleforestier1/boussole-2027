@@ -1,0 +1,34 @@
+# Signale aux moteurs de recherche (IndexNow : Bing, DuckDuckGo, Qwant, Ecosia, Yandex…) les pages publiques
+# modifiées à chaque mise à jour du site. Aucun compte ni secret : la clé publique est docs/<clé>.txt.
+name: Signaler les pages aux moteurs
+
+on:
+  push:
+    branches: [main]
+    paths: ["docs/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  signaler:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Attendre la mise en ligne par GitHub Pages
+        run: sleep 120
+      - name: Envoyer les pages modifiées
+        run: |
+          BEFORE="${{ github.event.before }}"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ -z "$BEFORE" ] || ! git cat-file -e "$BEFORE" 2>/dev/null; then
+            python3 tools/indexnow.py --all
+          else
+            python3 tools/indexnow.py --since "$BEFORE"
+          fi
