@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A voté ! Quel candidat partage vos idées ? Présidentielle 2027</title>
+<title>Test présidentielle 2027 : quel candidat partage vos idées ? – A voté !</title>
 <meta name="description" content="Questionnaire gratuit et indépendant : comparez vos idées aux positions des candidats à l'élection présidentielle 2027. 25 affirmations, 5 minutes, aucune donnée personnelle collectée.">
 <meta property="og:title" content="A voté ! Quel candidat partage vos idées ? Présidentielle 2027">
 <meta property="og:description" content="25 affirmations, 5 minutes. Gratuit, indépendant, sans inscription.">
@@ -2177,7 +2177,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     hdrSync(id);
     // Accessibilité : titre de l'onglet et focus sur le titre de l'écran (lecteurs d'écran, clavier).
     const h = document.querySelector(`#${id} h1`);
-    document.title = h && id !== "v-intro" ? `${h.textContent.trim()} – A voté !` : "A voté ! Quel candidat partage vos idées ? Présidentielle 2027";
+    document.title = h && id !== "v-intro" ? `${h.textContent.trim()} – A voté !` : "Test présidentielle 2027 : quel candidat partage vos idées ? – A voté !";
     if (h) { h.tabIndex = -1; try { h.focus({ preventScroll: true }); } catch (e) {} }
     if (!fromHistory) {
       const d = ((history.state && history.state.d) || 0) + 1;

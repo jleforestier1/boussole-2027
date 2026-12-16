@@ -565,10 +565,10 @@ def generate(data: dict, docs, fil: list = ()) -> list[str]:
 {f'<p class="credit">Photo : {e(ph["auteur"])}, {e(ph["licence"])}, <a href="{e(ph["source"])}" rel="noopener nofollow" target="_blank">Wikimedia Commons</a>.</p>' if ph else ""}
 {f'<section class="others"><h2>Face-à-face</h2><ul class="links">' + "".join(f'<li><a href="../face-a-face/{s_}.html">{e(c["nom"])} ou {e(o["nom"])}</a></li>' for o, s_ in faf.get(c["id"], [])) + '</ul></section>' if faf.get(c["id"]) else ""}
 <section class="others"><h2>Les autres candidats</h2><ul class="links">{others}</ul></section>"""
-        desc = (f"Retraites, salaires, immigration, énergie, Europe… Les positions de {c['nom']} ({c['parti']}) pour la présidentielle 2027, "
-                f"sources à l'appui, et votre accord avec ce candidat en 5 minutes.")
+        desc = (f"Le programme de {c['nom']} ({c['parti']}) pour la présidentielle 2027, position par position : retraites, salaires, "
+                f"immigration, énergie, Europe… Sources à l'appui, et votre accord avec ce candidat en 5 minutes.")
         path = f"candidats/{c['slug']}.html"
-        (docs / path).write_text(page(title=f"{c['nom']} : ses positions pour la présidentielle 2027", desc=desc, path=path, prefix="../",
+        (docs / path).write_text(page(title=f"{c['nom']} : programme et positions, présidentielle 2027", desc=desc, path=path, prefix="../",
                                       body=body, crumbs=[("A voté !", "../"), ("Candidats", "./"), (c["nom"], None)]), encoding="utf-8")
         paths.append(path)
 
@@ -611,7 +611,7 @@ def generate(data: dict, docs, fil: list = ()) -> list[str]:
 {cta("../", "Comparez vos idées à celles de chaque candidat en 25 affirmations.", "#v=candidats")}
 <ul class="cards">{cards}</ul>
 {retraits_html(data.get("retraits", []))}"""
-    (docs / "candidats/index.html").write_text(page(title="Candidats à la présidentielle 2027 : leurs positions sourcées", path="candidats/", prefix="../",
+    (docs / "candidats/index.html").write_text(page(title="Candidats à la présidentielle 2027 : programmes et positions sourcées", path="candidats/", prefix="../",
         desc=f"Les {len(cands)} candidats déclarés à la présidentielle 2027 et leurs positions sur {len(qs)} sujets, avec les sources.",
         body=body, crumbs=[("A voté !", "../"), ("Candidats", None)]), encoding="utf-8")
     paths.append("candidats/")
