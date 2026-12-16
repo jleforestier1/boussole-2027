@@ -4,6 +4,11 @@ window.QUIZ_DATA = {
  "journal": [
   {
    "date": "2026-12-16",
+   "texte": "Deux nouveautés. « Mon programme pour 2027 » : vos réponses deviennent une affiche à partager en story, avec les mesures que vous soutenez et celles que vous rejetez, sans aucun candidat dessus. « Accords inattendus » : des paires de candidats rarement d'accord qui ont pourtant la même position sur une affirmation, avec leurs citations et leurs sources ; la liste est calculée automatiquement selon une règle publiée sur la page, la même pour tous.",
+   "h": "7c58524e694758d65ea8f8a190a1a001d4174458d697c95a890adfda71c8d50a"
+  },
+  {
+   "date": "2026-12-16",
    "texte": "2 positions complétées, avec source et citation exacte vérifiée sur la page : Nathalie Arthaud sur la reprise d'entreprises stratégiques (éditorial de Lutte ouvrière, avril 2026) et Florian Philippot sur la hausse du SMIC (Public Sénat, 2018, source ancienne signalée dans la note). Une recherche par thème sur 15 affirmations peu renseignées n'a pas trouvé d'autre déclaration explicite des candidats.",
    "h": "3fe2f8701e23915dee27d667521fd585c83394e3f46104e8a0dd4240f92a5694"
   },

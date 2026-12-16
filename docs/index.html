@@ -676,6 +676,7 @@ h1[tabindex="-1"]:focus { outline: none; }
 /* Accueil : candidat de cœur et duel */
 .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; max-width: 40rem; }
 .duo > .heart { grid-column: 1 / -1; }
+.duo > #toClasse { grid-column: 1 / -1; }
 @media (max-width: 620px) { .duo { grid-template-columns: 1fr; } }
 .hcard { text-align: left; background: color-mix(in srgb, var(--c) 9%, var(--sheet)); border: 0; border-radius: 22px; box-shadow: var(--shadow); padding: 18px; display: flex; flex-direction: column; gap: 6px; animation: rise .5s cubic-bezier(.2,.8,.2,1) both .25s; }
 button.hcard { transition: transform .15s ease; }
@@ -1611,6 +1612,35 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
 .mname { margin: 2px 0; font-family: var(--display); font-weight: 800; font-size: clamp(1.6rem, 5vw, 2.3rem); line-height: 1.05; letter-spacing: -0.02em; }
 .mstreak { margin: 14px 0 0; }
 @media (max-width: 520px) { .mg { grid-template-columns: auto minmax(0, 1fr); } .mbar { grid-column: 2; } }
+/* Accords inattendus */
+.acclist { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 18px; }
+.acclist > li { background: var(--sheet); border-radius: 26px; box-shadow: var(--shadow); overflow: hidden; }
+.acclist .accq { font-family: var(--display); font-size: clamp(1.15rem, 3.2vw, 1.5rem); line-height: 1.2; letter-spacing: -0.02em; font-weight: 700; margin: 0; padding: 18px 22px 4px; max-width: none; }
+.acclist .accv { margin: 0; padding: 0 22px 14px; color: var(--graphite); }
+.accg { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border-top: 1px solid var(--rule); }
+.accg > div { padding: 14px 22px 18px; }
+.accg > div + div { border-left: 1px solid var(--rule); }
+.accg .pchip { font-size: .95rem; }
+.accg .pp { display: block; color: var(--graphite); font-size: .85rem; margin: 4px 0 0; }
+.accg .cite { font-size: .88rem; }
+.accg .src { font-size: .85rem; margin: 6px 0 0; color: var(--graphite); }
+.accm { margin: 0; padding: 12px 22px; background: var(--paper); color: var(--graphite); font-size: .9rem; max-width: none; }
+@media (max-width: 640px) { .accg { grid-template-columns: 1fr; } .accg > div + div { border-left: 0; border-top: 1px solid var(--rule); } }
+/* Mon programme */
+.prog { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 28px; align-items: start; margin-top: 18px; }
+.prog .pview { position: sticky; top: 86px; }
+.prog .pview img { width: 100%; height: auto; border-radius: 22px; box-shadow: var(--shadow-lg); display: block; background: #13204A; aspect-ratio: 9 / 16; }
+.prog .pview .share { justify-content: center; }
+.prog .pname { display: grid; gap: 6px; margin: 0 0 16px; font-weight: 700; }
+.prog .pname input { font: inherit; font-weight: 400; padding: 10px 14px; border-radius: 12px; border: 2px solid var(--rule); background: var(--sheet); color: var(--ink); max-width: 280px; }
+.plist { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.plist button { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center; width: 100%; text-align: left; background: var(--sheet); color: var(--ink); border: 2px solid var(--rule); border-radius: 16px; padding: 10px 14px; font: inherit; cursor: pointer; }
+.plist button[aria-pressed="true"] { border-color: var(--tc); background: color-mix(in srgb, var(--tc) 10%, var(--sheet)); }
+.plist .pk { width: 26px; height: 26px; border-radius: 8px; border: 2px solid var(--rule); display: grid; place-items: center; font-weight: 800; color: #fff; }
+.plist button[aria-pressed="true"] .pk { background: var(--tc); border-color: var(--tc); }
+.plist .ps { font-size: .8rem; font-weight: 700; color: var(--graphite); white-space: nowrap; }
+.prog h2 { margin-top: 22px; }
+@media (max-width: 760px) { .prog { grid-template-columns: 1fr; } .prog .pview { position: static; order: -1; width: min(240px, 70vw); margin: 0 auto; } }
 </style>
 </head>
 <body>
@@ -1682,6 +1712,12 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
         <h2>Un débat à la télé&nbsp;?</h2>
         <p>Choisissez les invités : leurs positions sur chaque sujet abordé, avec la citation et la source, en un geste.</p>
         <span class="hgo">Suivre le débat</span>
+      </button>
+      <button class="hcard" id="toAcc" style="--c:var(--c-societe)">
+        <span class="pi" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M8 12.5l2.5 2.5c.8.8 2 .8 2.8 0L19 9.3"/><path d="M3 11l4-4 3 1 2-2 3 1M21 11l-4-4"/><path d="M5 13l4 4M9 17l1 1"/></svg></span>
+        <h2>Accords inattendus</h2>
+        <p>Deux candidats que presque tout oppose, mais d'accord sur un sujet précis. Les citations à l'appui.</p>
+        <span class="hgo">Découvrir</span>
       </button>
       <button class="hcard" id="toClasse" style="--c:var(--c-instit)">
         <span class="pi" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4z"/><path d="M7 9v5c0 1.7 2.2 3 5 3s5-1.3 5-3V9M21 7v6"/></svg></span>
@@ -1799,6 +1835,8 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     <div class="explore">
       <button class="xcard" id="toBattle2" style="--c:var(--c-eco)"><span class="pi"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 17.5 3 6V3h3l11.5 11.5M13 19l6-6M16 16l4 4M19 21l2-2"/><path d="M9.5 17.5 21 6V3h-3L6.5 14.5M11 19l-6-6M8 16l-4 4M5 21l-2-2"/></svg></span><span><b>Le duel</b><span class="t">Une affirmation, deux candidats : devinez lequel est d'accord. Dix manches, réponses sourcées.</span></span></button>
       <button class="xcard" id="toQQ2" style="--c:var(--c-monde)"><span class="pi"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><circle cx="8" cy="6" r="2" fill="currentColor"/><circle cx="15" cy="12" r="2" fill="currentColor"/><circle cx="10" cy="18" r="2" fill="currentColor"/></svg></span><span><b>Qui pense quoi ?</b><span class="t">Affirmation par affirmation, où se place chaque candidat par rapport à vous.</span></span></button>
+      <button class="xcard" id="toProg2" style="--c:var(--c-eco_logie)"><span class="pi"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12l1.5 1.5L13 11M9 16h4"/></svg></span><span><b>Mon programme en affiche</b><span class="t">Vos idées fortes sur une affiche de campagne à partager, sans aucun candidat dessus.</span></span></button>
+      <button class="xcard" id="toAcc2" style="--c:var(--c-instit)"><span class="pi"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12.5l2.5 2.5c.8.8 2 .8 2.8 0L19 9.3"/><path d="M3 11l4-4 3 1 2-2 3 1M21 11l-4-4"/></svg></span><span><b>Accords inattendus</b><span class="t">Deux candidats rarement d'accord, mais sur la même ligne sur un sujet.</span></span></button>
       <button class="xcard" id="toCands2" style="--c:var(--c-societe)"><span class="pi"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17" cy="9" r="2.6"/><path d="M17 14.5c2.4 0 4 1.5 4.6 4"/></svg></span><span><b>Fiches et face-à-face</b><span class="t">Toutes les positions sourcées de chaque candidat, et deux candidats comparés côte à côte.</span></span></button>
     </div>
 
@@ -1816,6 +1854,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
       <button class="btn sm" id="copyLink">Copier le lien à partager</button>
       <button class="btn sm ghost" id="dlImg">Télécharger l'image du résultat</button>
       <button class="btn sm ghost" id="storyBtn">Partager en story</button>
+      <button class="btn sm ghost" id="toProg3">Mon programme en affiche</button>
     </div>
 
     <div class="actions">
@@ -1831,6 +1870,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     <div class="ctools">
       <input class="search" id="cSearch" type="search" placeholder="Rechercher un nom ou un parti" aria-label="Rechercher un candidat">
       <button class="btn sm ghost" id="toQQ">Qui pense quoi ?</button>
+      <button class="btn sm ghost" id="toAcc3">Accords inattendus</button>
     </div>
     <ul class="cgrid" id="cGrid"></ul>
     <p class="small" style="margin-top:18px">Par ordre alphabétique du nom de famille. Photos : image de l'article Wikipédia de chaque candidat, sous licence libre ; à défaut, ses initiales.</p>
@@ -1895,6 +1935,31 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
   <section class="view" id="v-debat" aria-labelledby="t-debat">
     <a class="back" href="#" data-back>‹ Retour</a>
     <div id="dbStage"><h1 id="t-debat" class="sr">Pendant un débat</h1></div>
+  </section>
+
+  <section class="view" id="v-acc" aria-labelledby="t-acc">
+    <a class="back" href="#" data-back>‹ Retour</a>
+    <h1 id="t-acc">Accords inattendus</h1>
+    <p class="lead">Deux candidats rarement d'accord… qui défendent pourtant la même position sur un sujet. Chaque position avec sa citation et sa source.</p>
+    <details class="small"><summary>Comment cette liste est établie</summary><p id="accHow"></p></details>
+    <ol class="acclist" id="accList"></ol>
+  </section>
+
+  <section class="view" id="v-prog" aria-labelledby="t-prog">
+    <a class="back" href="#" data-back>‹ Retour</a>
+    <h1 id="t-prog">Mon programme pour 2027</h1>
+    <p class="lead">Vos réponses deviennent une affiche de campagne à partager. Aucun candidat n'y apparaît : seulement vos idées.</p>
+    <div class="prog">
+      <div>
+        <label class="pname">Votre prénom sur l'affiche <small class="small">facultatif</small><input id="progName" maxlength="20" autocomplete="given-name" spellcheck="false"></label>
+        <p class="small" id="progHint"></p>
+        <div id="progLists"></div>
+      </div>
+      <div class="pview">
+        <img id="progImg" alt="Aperçu de l'affiche" width="1080" height="1920">
+        <div class="share"><button class="btn sm" id="progShare">Partager en story</button><button class="btn sm ghost" id="progDl">Télécharger</button></div>
+      </div>
+    </div>
   </section>
 
   <section class="view method" id="v-method" aria-labelledby="t-method">
@@ -2059,7 +2124,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
   };
   compter(location.pathname);
   // Écrans de l'application comptés comme des événements (aucune information sur les réponses ni sur les candidats consultés).
-  const VUES = { "v-themes": "questionnaire", "v-res": "resultat", "v-battle": "duel", "v-defi": "defi", "v-cands": "candidats", "v-myst": "mystere", "v-classe": "classe", "v-debat": "debat", "v-t2": "second-tour", "v-cand": "fiche-candidat", "v-qq": "qui-pense-quoi", "v-method": "methode" };
+  const VUES = { "v-themes": "questionnaire", "v-res": "resultat", "v-battle": "duel", "v-defi": "defi", "v-cands": "candidats", "v-myst": "mystere", "v-classe": "classe", "v-debat": "debat", "v-t2": "second-tour", "v-cand": "fiche-candidat", "v-qq": "qui-pense-quoi", "v-method": "methode", "v-acc": "accords", "v-prog": "programme" };
   const vuesComptees = new Set();
   if (AUD) {
     document.getElementById("privCollecte").innerHTML = "<b>Aucune donnée personnelle</b> : pas de compte, pas de cookie, pas de publicité, aucune revente de données. Une mesure d'audience anonyme (GoatCounter, sans cookie ni identifiant) compte les visites : elle reçoit l'adresse de la page sans ce qui suit le « # », son titre, le site d'où vous venez, la taille de l'écran et les écrans ouverts (questionnaire, résultat, duel…), jamais vos réponses. Elle ne compte rien si votre navigateur demande à ne pas être suivi.";
@@ -2189,7 +2254,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
   }
   // En-tête : rubrique active, ombre et jauge de lecture au défilement, bouton « Faire le test ».
   function hdrSync(id) {
-    const map = { "v-cands": "toCands", "v-cand": "toCands", "v-qq": "toCands", "v-battle": "toBattleNav", "v-method": "toMethod" };
+    const map = { "v-cands": "toCands", "v-cand": "toCands", "v-qq": "toCands", "v-acc": "toCands", "v-battle": "toBattleNav", "v-method": "toMethod" };
     ["toCands", "toBattleNav", "toMethod"].forEach(b => $(b).setAttribute("aria-current", map[id] === b ? "page" : "false"));
     hdrScroll();
   }
@@ -2221,6 +2286,8 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     else if (s.v === "v-myst") renderMyst();
     else if (s.v === "v-classe") renderClasse();
     else if (s.v === "v-debat") renderDebat();
+    else if (s.v === "v-acc") renderAcc();
+    else if (s.v === "v-prog") { if (!progPool().length) s = { v: "v-intro" }; else renderProg(); }
     else if (s.v === "v-t2") { if (!T2_ON) s = { v: "v-intro" }; else renderT2(); }
     show(s.v, {}, true);
   }
@@ -4281,6 +4348,153 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     sync();
   })();
 
+
+  // ---------- Accords inattendus ----------
+  // Calcul mécanique, identique pour tous : paires de candidats ayant au moins ACC_MIN positions connues en commun
+  // et un accord moyen inférieur à ACC_MAX, qui ont exactement la même position (d'accord ou pas d'accord) sur une
+  // affirmation. Tri par accord moyen croissant, puis par nom ; chaque candidat et chaque affirmation au plus deux fois.
+  const ACC_MIN = 12, ACC_MAX = 0.5, ACC_N = 12, ACC_REP = 2;
+  let ACC = null;
+  function accords() {
+    if (ACC) return ACC;
+    const pairs = [];
+    for (let i = 0; i < BY_NAME.length; i++) for (let j = i + 1; j < BY_NAME.length; j++) {
+      const a = BY_NAME[i], b = BY_NAME[j];
+      const com = Q.filter(q => known(a, q.id) && known(b, q.id));
+      if (com.length < ACC_MIN) continue;
+      const ag = com.reduce((t, q) => t + 1 - Math.abs(a.positions[q.id].v - b.positions[q.id].v) / 4, 0) / com.length;
+      if (ag >= ACC_MAX) continue;
+      const same = com.filter(q => a.positions[q.id].v === b.positions[q.id].v && a.positions[q.id].v !== 0);
+      if (same.length) pairs.push({ a, b, ag, n: com.length, same });
+    }
+    pairs.sort((p, r) => p.ag - r.ag || lastName(p.a.nom).localeCompare(lastName(r.a.nom), "fr") || lastName(p.b.nom).localeCompare(lastName(r.b.nom), "fr"));
+    // Choix de l'affirmation : deux citations disponibles, puis la plus tranchée, puis la plus rare.
+    const nSame = (q, v) => CANDS.filter(c => known(c, q.id) && c.positions[q.id].v === v).length;
+    const used = {}, qUsed = {}, out = [];
+    for (const p of pairs) {
+      if ((used[p.a.id] || 0) >= ACC_REP || (used[p.b.id] || 0) >= ACC_REP) continue;
+      const opts = p.same.filter(q => (qUsed[q.id] || 0) < ACC_REP).sort((q1, q2) => {
+        const v1 = p.a.positions[q1.id].v, v2 = p.a.positions[q2.id].v;
+        const ct = q => (p.a.positions[q.id].cite && p.b.positions[q.id].cite ? 0 : 1);
+        return ct(q1) - ct(q2) || Math.abs(v2) - Math.abs(v1) || nSame(q1, v1) - nSame(q2, v2) || Q.indexOf(q1) - Q.indexOf(q2);
+      });
+      if (!opts.length) continue;
+      const q = opts[0];
+      out.push({ ...p, q });
+      used[p.a.id] = (used[p.a.id] || 0) + 1; used[p.b.id] = (used[p.b.id] || 0) + 1; qUsed[q.id] = (qUsed[q.id] || 0) + 1;
+      if (out.length >= ACC_N) break;
+    }
+    return (ACC = out);
+  }
+  function renderAcc() {
+    $("accHow").textContent = `Calcul automatique à partir des positions sourcées, mis à jour avec elles. Sont retenues les paires de candidats dont on connaît au moins ${ACC_MIN} positions en commun et qui sont d'accord à moins de ${Math.round(ACC_MAX * 100)} % en moyenne, et qui ont exactement la même position sur une affirmation. Elles sont classées de la moins d'accord à la plus d'accord, puis par ordre alphabétique. Pour varier, chaque candidat et chaque affirmation apparaissent au plus ${ACC_REP} fois, et l'affirmation retenue est d'abord celle où les deux positions ont une citation, puis la plus tranchée, puis celle que le moins de candidats partagent.`;
+    const L = accords();
+    const col = (c, q) => {
+      const p = c.positions[q.id], src = /^https?:\/\//.test(p.src || "") ? p.src : "";
+      return `<div><button class="pchip" data-cand="${esc(c.id)}">${avatar(c)}${esc(c.nom)}</button><span class="pp">${esc(c.parti)}</span>
+        ${p.cite ? `<q class="cite">${esc(p.cite)}</q>` : p.note ? `<p>${esc(p.note)}</p>` : ""}
+        <p class="src">${src ? `<a href="${esc(src)}" target="_blank" rel="noopener noreferrer">Source</a>` : ""}${p.date ? ` (${esc(p.date)})` : ""}</p></div>`;
+    };
+    $("accList").innerHTML = L.length ? L.map(r => `<li style="--tc:${tColor(r.q.theme)}">
+      <div class="band"><span class="tn">${tIcon(r.q.theme)}<span>${esc(THEMES[r.q.theme].nom)}</span></span></div>
+      <p class="accq">${esc(r.q.texte)}</p>
+      <p class="accv">Tous les deux : <b>${esc(CAND_LABEL[r.a.positions[r.q.id].v])}</b></p>
+      <div class="accg">${col(r.a, r.q)}${col(r.b, r.q)}</div>
+      <p class="accm">Sur les ${r.n} sujets où l'on connaît leurs deux positions, ils sont d'accord à ${pct(r.ag)} % en moyenne.</p></li>`).join("")
+      : `<li><p class="accm">Aucun accord de ce type pour l'instant. La liste se remplira avec les nouvelles positions sourcées.</p></li>`;
+  }
+  const openAcc = () => { renderAcc(); show("v-acc"); };
+  $("toAcc").onclick = openAcc; $("toAcc2").onclick = openAcc; $("toAcc3").onclick = openAcc;
+
+  // ---------- Mon programme (affiche à partager) ----------
+  // Uniquement les réponses de l'utilisateur, aucun candidat. 6 mesures au plus : « pour » si d'accord, « contre » sinon.
+  const PROG_MAX = 6;
+  let progSel = null;
+  const progPool = () => Q.filter(q => isNum(state.answers[q.id]) && state.answers[q.id] !== 0);
+  function progDefault() {
+    const pool = progPool(), pri = q => (state.themes.includes(q.theme) ? 0 : 1);
+    const rank = arr => arr.sort((a, b) => Math.abs(state.answers[b.id]) - Math.abs(state.answers[a.id]) || pri(a) - pri(b) || Q.indexOf(a) - Q.indexOf(b));
+    const pick = (arr, n) => { const out = [], th = new Set(); for (const q of arr) if (out.length < n && !th.has(q.theme)) { out.push(q); th.add(q.theme); } for (const q of arr) if (out.length < n && !out.includes(q)) out.push(q); return out; };
+    const pour = pick(rank(pool.filter(q => state.answers[q.id] > 0)), 3), contre = pick(rank(pool.filter(q => state.answers[q.id] < 0)), 3);
+    const sel = [...pour, ...contre];
+    // Si un côté manque, l'autre complète jusqu'à 6.
+    for (const q of rank(pool.slice())) if (sel.length < PROG_MAX && !sel.includes(q)) sel.push(q);
+    return sel.map(q => q.id);
+  }
+  const hexVar = id => (getComputedStyle(document.documentElement).getPropertyValue("--c-" + id).trim() || "#8A93B6");
+  async function progCanvas() {
+    await fontsReady();
+    const { cv, x, W } = storyBase("Présidentielle 2027");
+    const sel = progSel.map(id => QBY[id]);
+    const pour = sel.filter(q => state.answers[q.id] > 0), contre = sel.filter(q => state.answers[q.id] < 0);
+    const nm = cleanName($("progName").value);
+    x.fillStyle = "#FFFFFF";
+    const title = nm ? `Le programme de ${nm}` : "Mon programme";
+    let ts = 92; x.font = `800 ${ts}px "Bricolage Grotesque", system-ui, sans-serif`;
+    while (x.measureText(title).width > W - 160 && ts > 56) { ts -= 4; x.font = `800 ${ts}px "Bricolage Grotesque", system-ui, sans-serif`; }
+    x.fillText(title, 80, 390);
+    // Taille du texte ajustée pour que tout tienne entre 470 et 1440 px.
+    const top = 470, bottom = 1440, tw = W - 80 - 160;
+    const layout = fs => {
+      x.font = `400 ${fs}px "Atkinson Hyperlegible Next", system-ui, sans-serif`;
+      const lh = Math.round(fs * 1.22), hh = Math.round(fs * 1.9);
+      let h = 0; const items = [];
+      for (const [lab, arr] of [["Je suis pour", pour], ["Je suis contre", contre]]) {
+        if (!arr.length) continue;
+        items.push({ head: lab }); h += hh;
+        for (const q of arr) { const lines = wrapLines(x, q.texte, tw); items.push({ q, lines }); h += lines.length * lh + Math.round(fs * .75); }
+        h += Math.round(fs * .5);
+      }
+      return { h, items, lh, hh };
+    };
+    let fs = 56, L = layout(fs);
+    while (L.h > bottom - top && fs > 26) { fs -= 2; L = layout(fs); }
+    let y = top;
+    for (const it of L.items) {
+      if (it.head) {
+        x.fillStyle = "#D4E1FF"; x.font = `700 ${Math.round(fs * .95)}px "Atkinson Hyperlegible Next", system-ui, sans-serif`;
+        x.fillText(it.head, 80, y + Math.round(fs * 1.1)); y += L.hh; continue;
+      }
+      const yes = state.answers[it.q.id] > 0, c = hexVar(it.q.theme), bs = Math.round(fs * .95), by = y + Math.round(fs * .12);
+      x.fillStyle = c; x.beginPath(); x.roundRect(80, by, bs, bs, Math.round(bs * .28)); x.fill();
+      x.strokeStyle = "#FFFFFF"; x.lineWidth = Math.max(4, Math.round(fs * .12)); x.lineCap = "round"; x.lineJoin = "round"; x.beginPath();
+      if (yes) { x.moveTo(80 + bs * .25, by + bs * .52); x.lineTo(80 + bs * .43, by + bs * .7); x.lineTo(80 + bs * .76, by + bs * .32); }
+      else { x.moveTo(80 + bs * .3, by + bs * .3); x.lineTo(80 + bs * .7, by + bs * .7); x.moveTo(80 + bs * .7, by + bs * .3); x.lineTo(80 + bs * .3, by + bs * .7); }
+      x.stroke();
+      x.fillStyle = "#FFFFFF"; x.font = `400 ${fs}px "Atkinson Hyperlegible Next", system-ui, sans-serif`;
+      it.lines.forEach((l, k) => x.fillText(l, 80 + bs + 30, y + fs + k * L.lh));
+      y += it.lines.length * L.lh + Math.round(fs * .75);
+    }
+    storyCta(x, W, "Et vous, quel serait votre programme ?", "Faites le test sur " + SITE_HOST);
+    return cv;
+  }
+  let progT = 0;
+  const progPreview = () => { clearTimeout(progT); progT = setTimeout(async () => { try { $("progImg").src = (await progCanvas()).toDataURL("image/png"); } catch (e) {} }, 120); };
+  function renderProg() {
+    const pool = progPool();
+    if (!progSel || progSel.some(id => !pool.some(q => q.id === id))) progSel = progDefault();
+    if (!$("progName").value) $("progName").value = myName();
+    $("progHint").textContent = `Touchez une affirmation pour l'ajouter ou la retirer (${PROG_MAX} au plus). Celles avec lesquelles vous êtes d'accord vont dans « Je suis pour », les autres dans « Je suis contre ».`;
+    const groups = [[2, "Tout à fait d'accord"], [1, "Plutôt d'accord"], [-1, "Plutôt pas d'accord"], [-2, "Pas du tout d'accord"]];
+    $("progLists").innerHTML = groups.map(([v, lab]) => {
+      const qs = pool.filter(q => state.answers[q.id] === v);
+      return qs.length ? `<h2>${esc(lab)}</h2><ul class="plist">${qs.map(q => `<li><button data-pq="${esc(q.id)}" aria-pressed="${progSel.includes(q.id)}" style="--tc:${tColor(q.theme)}"><span class="pk" aria-hidden="true">✓</span><span>${esc(q.texte)}</span><span class="ps">${v > 0 ? "Pour" : "Contre"}</span></button></li>`).join("")}</ul>` : "";
+    }).join("");
+    $("progLists").querySelectorAll("[data-pq]").forEach(b => b.onclick = () => {
+      const id = b.dataset.pq, on = progSel.includes(id);
+      if (on) progSel = progSel.filter(x => x !== id);
+      else if (progSel.length >= PROG_MAX) { toast(`${PROG_MAX} mesures au plus : retirez-en une d'abord.`); return; }
+      else progSel = Q.filter(q => q.id === id || progSel.includes(q.id)).map(q => q.id);
+      b.setAttribute("aria-pressed", String(!on));
+      progPreview();
+    });
+    progPreview();
+  }
+  $("progName").addEventListener("input", () => { setMyName($("progName").value); progPreview(); });
+  $("progShare").onclick = async () => { if (!progSel.length) { toast("Choisissez au moins une mesure."); return; } try { await shareCanvas(await progCanvas(), "mon-programme-2027.png"); } catch (e) { toast("L'image n'a pas pu être créée."); } };
+  $("progDl").onclick = async () => { if (!progSel.length) { toast("Choisissez au moins une mesure."); return; } const a = document.createElement("a"); a.download = "mon-programme-2027.png"; a.href = (await progCanvas()).toDataURL("image/png"); a.click(); };
+  const openProg = () => { if (!progPool().length) { toast("Répondez d'abord à quelques affirmations."); return; } renderProg(); show("v-prog"); };
+  $("toProg2").onclick = openProg; $("toProg3").onclick = openProg;
 
   // ---------- Le candidat mystère (jeu quotidien) ----------
   // Tirage mécanique : parmi les candidats ayant au moins MYST_MIN positions sourcées (même règle pour tous),
