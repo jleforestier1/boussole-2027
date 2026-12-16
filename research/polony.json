@@ -6,10 +6,10 @@
   "positions": {
     "q1": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
     "q2": {"v": null, "note": "Pas de position sur le SMIC ; propose d'« augmenter les salaires de 20 à 30 % » sans préciser le mécanisme (LCP, 10/2026).", "src": null, "date": null},
-    "q3": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
-    "q4": {"v": null, "note": "Pas d'objectif chiffré ; juge certaines dépenses « illégitimes », vise le « millefeuille territorial » (Sud Radio, 09/2026).", "src": null, "date": null},
+    "q3": {"v": 1, "note": "Prévoit 5 Md€ de recettes supplémentaires par une réforme de la fiscalité des très hauts patrimoines et des gros héritages (15 mesures, décembre 2026).", "src": "https://www.npolony.fr/projet/mesures", "date": "2026-12", "cite": "5 milliards d’euros de recettes supplémentaires grâce à une réforme de la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d’euros, en préservant les actifs industriels et productifs"},
+    "q4": {"v": -1, "note": "Rejette la réduction du périmètre de l’État comme principal instrument du redressement économique (premier meeting, 12 décembre 2026).", "src": "https://www.npolony.fr/discours/premier-meeting", "date": "2026-12", "cite": "Ces politiques délétères consistent à faire de la réduction du périmètre de l’État le principal instrument du redressement économique."},
     "q5": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
-    "q6": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
+    "q6": {"v": 1, "note": "Propose de basculer des cotisations salariales et patronales vers la CSG pour moins taxer le travail et la production (15 mesures, décembre 2026).", "src": "https://www.npolony.fr/projet/mesures", "date": "2026-12", "cite": "L’objectif est de moins taxer le travail et la production et de faire davantage contribuer l’ensemble des revenus, notamment ceux du capital."},
     "q7": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},
     "q8": {"v": null, "note": "Aucun objectif de niveau ; estime que ceux qui « enfreignent les règles » et ne sont pas Français doivent quitter le territoire (Sud Radio).", "src": null, "date": null},
     "q9": {"v": null, "note": "Aucune position publique vérifiable trouvée.", "src": null, "date": null},

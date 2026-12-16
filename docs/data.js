@@ -4,6 +4,11 @@ window.QUIZ_DATA = {
  "journal": [
   {
    "date": "2026-12-16",
+   "texte": "23 positions complétées pour 15 candidats, chacune avec sa source et la citation exacte, vérifiée mot pour mot sur la page : Natacha Polony (3), Jean-François Legendre (3), Mira Markovic (2), Teddy Riner (2), Xavier Bertrand (2), Éric Zemmour (2), et une pour Jean-Luc Mélenchon, Olivier Becht, Édouard Philippe, Florian Philippot, Fabien Roussel, Erwan Rohou, Antoine Mikolajczak, Anasse Kazib et François Asselineau. Les sources antérieures à 2025 sont signalées dans la note de la position.",
+   "h": "57c9ccdda5594e8786672495e70b19db37d50874f46358bafbb7df01a4a349e9"
+  },
+  {
+   "date": "2026-12-16",
    "texte": "Jean-Luc Mélenchon : 1 position complétée (plan automobile officiel), avec citation exacte et source.",
    "h": "44609ff6e3d9f9093775c2e786018fe95bb41bc0c5a1c14d5d0df9f633964676"
   },
@@ -198,7 +203,7 @@ window.QUIZ_DATA = {
    "h": "95312576474d9ec290a9ec1ec83c690c2b19c100d970d9f22872f1d939b45e88"
   }
  ],
- "empreinte": "2f273691643494e3a0a10bfc8608e1b87cce13d63d2587af2866066990db6933",
+ "empreinte": "b90702079fd9f2d5152b11a76fbe26f9283393d4014429478c867c11e4d4b503",
  "themes": [
   {
    "id": "eco",
@@ -963,10 +968,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q16": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "Programme 2022 (celui de 2027 n'est pas publié) : juge la sortie de la mondialisation plus efficace que toute mesure d'« écologie punitive ».",
+     "src": "https://upr.fr/notre-programme/programme-2022",
+     "date": "2022-01",
+     "cite": "La mondialisation sauvage est la première responsable du dérèglement climatique. En sortir sera bien plus efficace que n’importe quelle mesure d’écologie punitive."
     },
     "q17": {
      "v": -2,
@@ -1790,10 +1796,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q14": {
-     "v": null,
-     "note": "Veut une énergie « 100 % produite en France et 100 % décarbonée » sans nommer le nucléaire (ICI Alsace, 11/2026).",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Prévoit sur 20 ans un développement massif de la production électrique, nucléaire et renouvelable (programme « Refonder ou périr », 2026).",
+     "src": "https://becht2027.fr/chapitre/partie-4/",
+     "date": "2026-09",
+     "cite": "C’est un effort colossal, qui mobilisera la Nation pendant 20 ans, près de 150 milliards d’investissement et un développement massif de notre production électrique, nucléaire et renouvelable."
     },
     "q15": {
      "v": 1,
@@ -2155,10 +2162,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q27": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Propose une baisse des indemnités chômage après deux refus d'offre d'emploi ou de formation (franceinfo, oct. 2021, campagne 2022 ; rien de plus récent trouvé).",
+     "src": "https://www.franceinfo.fr/politique/xavier-bertrand/impots-retraites-nucleaire-international-ce-qu-il-faut-retenir-de-l-interview-de-xavier-bertrand-sur-franceinfo_4794399.html",
+     "date": "2021-10",
+     "cite": "Il faut proposer aux demandeurs d'emploi une formation ou un emploi digne de ce nom et, en cas de refus, à partir de la deuxième fois, il y aura une baisse des indemnités."
     },
     "q28": {
      "v": 1,
@@ -2174,10 +2182,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q30": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "Propose de remplacer le droit du sol automatique par une démarche volontaire entre 16 et 21 ans (message sur son compte X officiel, février 2025).",
+     "src": "https://x.com/xavierbertrand/status/1889600660859142467",
+     "date": "2025-02",
+     "cite": "Je veux remplacer le droit du sol par le droit de la volonté, comme l’avait fait Charles Pasqua. En mettant fin à l’automaticité du droit du sol"
     },
     "q31": {
      "v": null,
@@ -5324,10 +5333,11 @@ window.QUIZ_DATA = {
      "cite": "il faut légaliser, sous contrôle de l’État et avec un suivi médical, lorsque cela l’exige, l’ensemble des substances stupéfiantes et addictives, à commencer par le cannabis"
     },
     "q14": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "Programme 2022, renvoyé par le site de campagne 2027 en attendant le nouveau : prône une transition pour sortir du nucléaire.",
+     "src": "https://anasse2027.fr/programme/programme-2022.pdf",
+     "date": "2021-11",
+     "cite": "Une transition pour sortir du nucléaire ne saurait se faire sans s’attaquer aux patrons du secteur"
     },
     "q15": {
      "v": null,
@@ -6206,10 +6216,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q27": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Le manifeste prévoit, pour rééquilibrer le budget, une baisse des versements de l'État, dont les prestations chômage (manifeste, 2026).",
+     "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+     "date": "2026",
+     "cite": "Donc moins de remboursements pour les actes médicaux et les médicaments, moins de prestations chômage, moins de prestations sociales"
     },
     "q28": {
      "v": null,
@@ -6224,10 +6235,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q30": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Le manifeste prévoit que les enfants nés en France de migrants accueillis à titre humanitaire ne deviendront pas français (manifeste, 2026).",
+     "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+     "date": "2026",
+     "cite": "Il ne sera pas possible pour ces personnes d'obtenir la nationalité française et leurs enfants nés en France ne seront pas naturalisés Français"
     },
     "q31": {
      "v": null,
@@ -6248,10 +6260,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q34": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Le manifeste veut faire de la France un exemple dans la réduction de l'usage des produits phytosanitaires (manifeste, 2026).",
+     "src": "https://docs.google.com/document/d/1G4dUZaI20umZghEgSgRGCQeiWDJ2fiwhLZvtUK7hofc/edit?usp=sharing",
+     "date": "2026",
+     "cite": "Nous voulons faire de la France l'exemple à suivre dans la réduction de l'utilisation des produits phytosanitaires"
     },
     "q35": {
      "v": null,
@@ -6981,16 +6994,18 @@ window.QUIZ_DATA = {
      "date": "2022"
     },
     "q16": {
-     "v": null,
-     "note": "Le programme du parti prévoit la fin de l'élevage intensif et des aides agricoles sans pesticides, au nom des animaux et non du climat.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Le programme du parti propose d'inscrire une réduction de 50 % du cheptel dans la politique climatique de l'UE (programme européen 2024 du parti).",
+     "src": "https://parti-animaliste.fr/pour-une-agriculture-davenir",
+     "date": "2024-05",
+     "cite": "Inscrire une réduction nette de 50 % du cheptel par exploitation dans le plan de la politique de l’Union européenne contre le changement climatique à horizon 2035."
     },
     "q17": {
-     "v": null,
-     "note": "Aucune position publique trouvée.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Le programme du parti propose de donner à l'UE une compétence explicite en matière de protection animale (programme européen 2024 du parti).",
+     "src": "https://parti-animaliste.fr/pour-une-europe-plus-democratique",
+     "date": "2024-05",
+     "cite": "Donner à l’Union européenne une compétence explicite en matière de protection animale."
     },
     "q18": {
      "v": null,
@@ -7645,10 +7660,11 @@ window.QUIZ_DATA = {
      "cite": "Planifier la réduction progressive des doses d’engrais et de pesticides, interdire immédiatement les plus dangereux (glyphosate, néonicotinoïdes)"
     },
     "q35": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "Propose de revenir sur l'affaiblissement des normes environnementales décidé lors du précédent quinquennat (programme, novembre 2026).",
+     "src": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre1",
+     "date": "2026-11",
+     "cite": "Revenir sur l’affaiblissement des normes environnementales et des mécanismes de participation publique décidés lors du précédent quinquennat"
     },
     "q36": {
      "v": 0,
@@ -7938,10 +7954,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q38": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Propose de sortir du présidentialisme : président recentré sur la représentation, proportionnelle, Sénat tiré au sort (programme 2027).",
+     "src": "https://parti-equinoxe.fr/programme-2027/",
+     "date": "2026-11",
+     "cite": "Sortir du présidentialisme : députés élus à la proportionnelle, un Sénat tiré au sort parmi les élus locaux, un vote blanc qui compte."
     },
     "q39": {
      "v": null,
@@ -8676,10 +8693,11 @@ window.QUIZ_DATA = {
      "cite": "D’ici là, une obligation de solidarité : chaque médecin consacrera au moins une semaine par an à des consultations ou à des gardes dans les zones qui manquent de soignants, près de son lieu d’exercice."
     },
     "q26": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Propose d'augmenter massivement les donations possibles du vivant aux enfants et petits-enfants (AFP via LCP, août 2026).",
+     "src": "https://lcp.fr/actualites/heritages-et-droits-de-succession-que-proposent-les-candidats-a-l-election",
+     "date": "2026-08",
+     "cite": "augmenter massivement la capacité d'effectuer, du vivant des personnes, les donations aux enfants, aux petits-enfants et peut-être même plus largement qu'aux petits-enfants"
     },
     "q27": {
      "v": 2,
@@ -8993,10 +9011,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q30": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 2,
+     "note": "La charte des Patriotes prévoit une citoyenneté acquise par filiation ou par naturalisation au mérite (charte de 2017, toujours en ligne).",
+     "src": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+     "date": "2017-11",
+     "cite": "La citoyenneté s’acquiert par filiation ou par naturalisation au mérite."
     },
     "q31": {
      "v": 2,
@@ -9370,16 +9389,18 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q3": {
-     "v": null,
-     "note": "Aucune position publique vérifiable trouvée.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Prévoit 5 Md€ de recettes supplémentaires par une réforme de la fiscalité des très hauts patrimoines et des gros héritages (15 mesures, décembre 2026).",
+     "src": "https://www.npolony.fr/projet/mesures",
+     "date": "2026-12",
+     "cite": "5 milliards d’euros de recettes supplémentaires grâce à une réforme de la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d’euros, en préservant les actifs industriels et productifs"
     },
     "q4": {
-     "v": null,
-     "note": "Pas d'objectif chiffré ; juge certaines dépenses « illégitimes », vise le « millefeuille territorial » (Sud Radio, 09/2026).",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "Rejette la réduction du périmètre de l’État comme principal instrument du redressement économique (premier meeting, 12 décembre 2026).",
+     "src": "https://www.npolony.fr/discours/premier-meeting",
+     "date": "2026-12",
+     "cite": "Ces politiques délétères consistent à faire de la réduction du périmètre de l’État le principal instrument du redressement économique."
     },
     "q5": {
      "v": null,
@@ -9388,10 +9409,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q6": {
-     "v": null,
-     "note": "Aucune position publique vérifiable trouvée.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Propose de basculer des cotisations salariales et patronales vers la CSG pour moins taxer le travail et la production (15 mesures, décembre 2026).",
+     "src": "https://www.npolony.fr/projet/mesures",
+     "date": "2026-12",
+     "cite": "L’objectif est de moins taxer le travail et la production et de faire davantage contribuer l’ensemble des revenus, notamment ceux du capital."
     },
     "q7": {
      "v": null,
@@ -9938,10 +9960,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q4": {
-     "v": null,
-     "note": "Veut « savoir dépenser moins et réinjecter mieux » face à la dette, sans mesure précise ni position sur les effectifs publics.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Propose de stabiliser puis réduire la dette en dépensant moins ; ne mentionne pas les effectifs de fonctionnaires (site de campagne, novembre 2026).",
+     "src": "https://www.riner2027.fr/",
+     "date": "2026-11",
+     "cite": "Stabiliser puis réduire la dette en dépensant moins et en investissant mieux, simplifier et rendre efficace l’action administrative."
     },
     "q5": {
      "v": 1,
@@ -10059,10 +10082,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q24": {
-     "v": null,
-     "note": "Aucune position explicite trouvée sur l'extension de l'interdiction du voile.",
-     "src": null,
-     "date": null
+     "v": -1,
+     "note": "Interrogé sur le voile dans le sport, juge que ce débat fait perdre du temps et appelle à ne pas « s'acharner » sur une religion (RMC, 2025, cité par LCP).",
+     "src": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+     "date": "2025",
+     "cite": "Je crois qu'en France, on perd notre temps sur des choses et surtout on se sert de certaines choses pour mettre la lumière là où il ne faut pas. Pensons plus à l'égalité que s'acharner sur une seule et même religion"
     },
     "q25": {
      "v": null,
@@ -10270,10 +10294,11 @@ window.QUIZ_DATA = {
      "date": "2026-09"
     },
     "q16": {
-     "v": null,
-     "note": "Aucune position publique vérifiable trouvée.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Le programme du MEI prévoit une norme de performance énergétique obligatoire pour toute construction neuve et l'arrêt des nouveaux projets routiers.",
+     "src": "https://les-ecologistes-mei.org/programme-du-mei/",
+     "date": "2026-11",
+     "cite": "La réglementation fixera le niveau de performance énergétique que devront atteindre toutes les nouvelles constructions."
     },
     "q17": {
      "v": 1,
@@ -10616,10 +10641,11 @@ window.QUIZ_DATA = {
      "date": "2022"
     },
     "q26": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Proposait de porter l'abattement sur les successions à 118 000 euros (campagne 2022, source ancienne faute de plus récent).",
+     "src": "https://www.publicsenat.fr/actualites/politique/donations-frais-de-succession-les-candidats-a-la-presidentielle-rivalisent-d-idees",
+     "date": "2022-01",
+     "cite": "Quant au communiste Fabien Roussel, il veut aussi supprimer des niches fiscales et compte porter l’abattement à 118.000 euros, montant moyen de l’héritage dans le pays."
     },
     "q27": {
      "v": -2,
@@ -11234,16 +11260,18 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q33": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "Le programme de Reconquête propose de supprimer l'interdiction de vente des véhicules thermiques en 2035 (programme européennes, mai 2024).",
+     "src": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+     "date": "2024-05",
+     "cite": "Supprimer l’interdiction de la vente de véhicules thermiques à l’horizon 2035"
     },
     "q34": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": -2,
+     "note": "Propose de stopper les interdictions de phytosanitaires sans alternative et de supprimer le plan Ecophyto (programme européennes, mai 2024).",
+     "src": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+     "date": "2024-05",
+     "cite": "Stopper les décisions d’interdiction des produits phytosanitaires sans études d’impact économique et sans alternative fiable et supprimer le plan Ecophyto."
     },
     "q35": {
      "v": 2,
