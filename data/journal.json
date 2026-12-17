@@ -1,6 +1,10 @@
 [
   {
     "date": "2026-12-17",
+    "texte": "Données ouvertes : nouveau fichier des taux d'accord entre candidats (une ligne par paire comparée, mêmes paires et même calcul que les pages face-à-face), mis à jour à chaque mise à jour du site."
+  },
+  {
+    "date": "2026-12-17",
     "texte": "Transparence : les statistiques de visite du site (compteur anonyme, sans cookie) sont désormais publiques, avec un lien depuis l'espace presse."
   },
   {

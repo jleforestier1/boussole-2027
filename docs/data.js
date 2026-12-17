@@ -4,6 +4,11 @@ window.QUIZ_DATA = {
  "journal": [
   {
    "date": "2026-12-17",
+   "texte": "Données ouvertes : nouveau fichier des taux d'accord entre candidats (une ligne par paire comparée, mêmes paires et même calcul que les pages face-à-face), mis à jour à chaque mise à jour du site.",
+   "h": "fe1774b144a8354669db0aa671496a217c6cf41a03195b4feba7967c03b6d9bc"
+  },
+  {
+   "date": "2026-12-17",
    "texte": "Transparence : les statistiques de visite du site (compteur anonyme, sans cookie) sont désormais publiques, avec un lien depuis l'espace presse.",
    "h": "05a2fd4192cc8507eedd1815fda15c921f15521558206cdc992ad2a235568821"
   },
