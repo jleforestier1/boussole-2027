@@ -172,7 +172,7 @@ def face_a_face(cands: list, qs: list, docs, known) -> tuple[list[str], dict]:
     shutil.rmtree(docs / "face-a-face", ignore_errors=True)
     (docs / "face-a-face").mkdir(parents=True)
     elig = [c for c in cands if sum(known(c, q["id"]) for q in qs) * 2 >= len(qs)]
-    paths, par_cand, rows_idx = [], {}, []
+    paths, par_cand, rows_idx, csv_rows = [], {}, [], []
     lab = lambda c, q: LABEL[c["positions"][q["id"]]["v"]]
 
     def src(c, q):
@@ -211,16 +211,26 @@ def face_a_face(cands: list, qs: list, docs, known) -> tuple[list[str], dict]:
             for x, y in ((a, b), (b, a)):
                 par_cand.setdefault(x["id"], []).append((y, slug))
             rows_idx.append((a, b, slug, acc))
+            csv_rows.append([a["id"], a["nom"], b["id"], b["nom"], len(both), acc, same, opp, f"https://avote2027.fr/{path}"])
     secs = "".join(
         f'<section class="theme"><h2>{e(c["nom"])}</h2><ul class="links">' + "".join(f'<li><a href="{s_}.html">{e(c["nom"])} ou {e(o["nom"])}</a></li>' for o, s_ in par_cand.get(c["id"], [])) + "</ul></section>"
         for c in elig if par_cand.get(c["id"]))
     body = f"""<h1>Face-à-face : les candidats à la présidentielle 2027 comparés deux à deux</h1>
 <p class="lead">Pour chaque paire de candidats dont au moins la moitié des positions sont connues, les sujets où ils s'opposent et ceux où ils se rejoignent, avec les sources. Cette règle est la même pour tous ; la liste s'allonge à mesure que les positions sont complétées.</p>
+<p>Les taux d'accord de toutes ces paires sont téléchargeables en données ouvertes : <a href="../donnees/accords-entre-candidats.csv" download>fichier CSV</a>.</p>
 {cta("../", "Et vous, de quels candidats êtes-vous le plus proche ?")}
 {secs}"""
     (docs / "face-a-face/index.html").write_text(page(title="Face-à-face des candidats à la présidentielle 2027", path="face-a-face/", prefix="../",
         desc="Les candidats à la présidentielle 2027 comparés deux à deux : leurs points d'accord et de désaccord, sources à l'appui.",
         body=body, crumbs=[("A voté !", "../"), ("Face-à-face", None)]), encoding="utf-8")
+    # Données ouvertes : taux d'accord entre chaque paire de candidats comparés (mêmes paires que les pages face-à-face).
+    import csv as _csv, io as _io
+    buf = _io.StringIO(); w = _csv.writer(buf, lineterminator="\n")
+    w.writerow(["candidat_a_id", "candidat_a", "candidat_b_id", "candidat_b", "affirmations_communes", "taux_accord",
+                "positions_identiques", "positions_opposees", "page_face_a_face"])
+    w.writerows(csv_rows)
+    (docs / "donnees").mkdir(exist_ok=True)
+    (docs / "donnees/accords-entre-candidats.csv").write_text(buf.getvalue(), encoding="utf-8")
     return paths + ["face-a-face/"], par_cand
 
 
@@ -260,7 +270,7 @@ def presse_page(data: dict, fil: list, docs, contact: str) -> list[str]:
 <li><b>Vivant</b> : un <a href="../fil/">fil de la campagne</a> mis à jour matin et soir, relié au questionnaire. Chaque proposition sourcée met à jour la position du candidat, et le résultat de chacun signale ce qui a changé depuis sa dernière visite. Un journal public, chaîné et vérifiable, garde la trace de chaque modification.</li>
 <li><b>Ludique</b> : un duel « qui est d'accord avec quoi ? » avec un niveau difficile qui oppose des candidats proches, un défi entre amis où l'on devine les réponses des autres, un candidat mystère à deviner chaque jour, des « accords inattendus » entre candidats que tout oppose, et une affiche « Mon programme » à partager, sans aucun candidat dessus.</li>
 <li><b>Respectueux</b> : pas de compte, pas de cookie, pas de traceur ; les réponses restent dans le navigateur.</li>
-<li><b>Transparent</b> : le code et toutes les données sont publics sur <a href="https://github.com/jleforestier1/boussole-2027" rel="noopener" target="_blank">GitHub</a>, et les positions sourcées sont téléchargeables en <a href="../donnees/positions.csv" download>fichier CSV</a>, aussi référencé sur <a href="https://www.data.gouv.fr/datasets/positions-sourcees-des-candidats-a-lelection-presidentielle-2027-a-vote" rel="noopener" target="_blank">data.gouv.fr</a>.{f' La fréquentation est publique elle aussi : <a href="https://{AUD}.goatcounter.com/" rel="noopener" target="_blank">statistiques de visite</a> (compteur anonyme, sans cookie, mis à jour chaque heure).' if AUD else ''}</li>
+<li><b>Transparent</b> : le code et toutes les données sont publics sur <a href="https://github.com/jleforestier1/boussole-2027" rel="noopener" target="_blank">GitHub</a>, et les positions sourcées sont téléchargeables en <a href="../donnees/positions.csv" download>fichier CSV</a>, comme les <a href="../donnees/accords-entre-candidats.csv" download>taux d'accord entre candidats</a>, aussi référencé sur <a href="https://www.data.gouv.fr/datasets/positions-sourcees-des-candidats-a-lelection-presidentielle-2027-a-vote" rel="noopener" target="_blank">data.gouv.fr</a>.{f' La fréquentation est publique elle aussi : <a href="https://{AUD}.goatcounter.com/" rel="noopener" target="_blank">statistiques de visite</a> (compteur anonyme, sans cookie, mis à jour chaque heure).' if AUD else ''}</li>
 </ul>
 <h2>Pour explorer</h2>
 <ul>
