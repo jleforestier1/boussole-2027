@@ -4,6 +4,11 @@ window.QUIZ_DATA = {
  "journal": [
   {
    "date": "2026-12-17",
+   "texte": "Nouvelle page publique « Accords inattendus » (avote2027.fr/accords/) : des candidats que presque tout oppose mais d'accord sur un point précis, avec citations et sources. Même calcul mécanique que dans l'application, règle publiée sur la page ; liens depuis les face-à-face et l'espace presse.",
+   "h": "e481c69ca414a6e56c5e94ce69a40d29361f9aa8e7baa0564111cb2c8a9d9d22"
+  },
+  {
+   "date": "2026-12-17",
    "texte": "Données ouvertes : nouveau fichier des taux d'accord entre candidats (une ligne par paire comparée, mêmes paires et même calcul que les pages face-à-face), mis à jour à chaque mise à jour du site.",
    "h": "fe1774b144a8354669db0aa671496a217c6cf41a03195b4feba7967c03b6d9bc"
   },

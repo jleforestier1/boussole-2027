@@ -217,7 +217,7 @@ def face_a_face(cands: list, qs: list, docs, known) -> tuple[list[str], dict]:
         for c in elig if par_cand.get(c["id"]))
     body = f"""<h1>Face-à-face : les candidats à la présidentielle 2027 comparés deux à deux</h1>
 <p class="lead">Pour chaque paire de candidats dont au moins la moitié des positions sont connues, les sujets où ils s'opposent et ceux où ils se rejoignent, avec les sources. Cette règle est la même pour tous ; la liste s'allonge à mesure que les positions sont complétées.</p>
-<p>Les taux d'accord de toutes ces paires sont téléchargeables en données ouvertes : <a href="../donnees/accords-entre-candidats.csv" download>fichier CSV</a>.</p>
+<p>Les taux d'accord de toutes ces paires sont téléchargeables en données ouvertes : <a href="../donnees/accords-entre-candidats.csv" download>fichier CSV</a>. Voir aussi les <a href="../accords/">accords inattendus</a> : des candidats que presque tout oppose, mais d'accord sur un point précis.</p>
 {cta("../", "Et vous, de quels candidats êtes-vous le plus proche ?")}
 {secs}"""
     (docs / "face-a-face/index.html").write_text(page(title="Face-à-face des candidats à la présidentielle 2027", path="face-a-face/", prefix="../",
@@ -232,6 +232,89 @@ def face_a_face(cands: list, qs: list, docs, known) -> tuple[list[str], dict]:
     (docs / "donnees").mkdir(exist_ok=True)
     (docs / "donnees/accords-entre-candidats.csv").write_text(buf.getvalue(), encoding="utf-8")
     return paths + ["face-a-face/"], par_cand
+
+
+
+def accords_page(cands: list, qs: list, themes: dict, docs, known) -> list[str]:
+    """Page « Accords inattendus » : même calcul mécanique que l'application (docs/index.html, accords()).
+    Paires ayant au moins 12 positions connues en commun et un accord moyen inférieur à 50 %, qui ont exactement
+    la même position (hors « nuancé ») sur une affirmation. Tri par accord croissant puis par nom ; chaque candidat
+    et chaque affirmation au plus deux fois ; 12 paires au plus. Affirmation retenue : deux citations disponibles,
+    puis la plus tranchée, puis la plus rare."""
+    ACC_MIN, ACC_MAX, ACC_N, ACC_REP = 12, 0.5, 12, 2
+
+    def v(c, q):
+        return c["positions"][q["id"]]["v"]
+
+    pairs = []
+    for i, a in enumerate(cands):
+        for b in cands[i + 1:]:
+            com = [q for q in qs if known(a, q["id"]) and known(b, q["id"])]
+            if len(com) < ACC_MIN:
+                continue
+            ag = sum(1 - abs(v(a, q) - v(b, q)) / 4 for q in com) / len(com)
+            if ag >= ACC_MAX:
+                continue
+            same = [q for q in com if v(a, q) == v(b, q) and v(a, q) != 0]
+            if same:
+                pairs.append((ag, a, b, len(com), same))
+    pairs.sort(key=lambda t: (t[0], last_name_key(t[1]["nom"]), last_name_key(t[2]["nom"])))
+    qidx = {q["id"]: k for k, q in enumerate(qs)}
+
+    def n_same(q, val):
+        return sum(1 for c in cands if known(c, q["id"]) and v(c, q) == val)
+
+    used, qused, out = {}, {}, []
+    for ag, a, b, n, same in pairs:
+        if used.get(a["id"], 0) >= ACC_REP or used.get(b["id"], 0) >= ACC_REP:
+            continue
+        opts = [q for q in same if qused.get(q["id"], 0) < ACC_REP]
+        if not opts:
+            continue
+
+        def rank(q, a=a, b=b):
+            both = a["positions"][q["id"]].get("cite") and b["positions"][q["id"]].get("cite")
+            return (0 if both else 1, -abs(v(a, q)), n_same(q, v(a, q)), qidx[q["id"]])
+
+        q = sorted(opts, key=rank)[0]
+        out.append((ag, a, b, n, q))
+        used[a["id"]] = used.get(a["id"], 0) + 1
+        used[b["id"]] = used.get(b["id"], 0) + 1
+        qused[q["id"]] = qused.get(q["id"], 0) + 1
+        if len(out) >= ACC_N:
+            break
+
+    def col(c, q):
+        p = c["positions"][q["id"]]
+        src = p.get("src") if re.match(r"^https?://", p.get("src") or "") else None
+        text = f'<q class="cite">{e(p["cite"])}</q>' if p.get("cite") else f'<p>{e(p.get("note", ""))}</p>'
+        meta = (f'<a href="{e(src)}" rel="noopener nofollow" target="_blank">Source</a>' if src else "") + (f' ({e(p["date"])})' if p.get("date") else "")
+        return (f'<div class="accc"><p class="accn">{avatar(c, "../")}<span><a href="../candidats/{c["slug"]}.html"><b>{e(c["nom"])}</b></a>'
+                f'<span class="accp">{e(c["parti"])}</span></span></p>{text}<p class="pv">{meta}</p></div>')
+
+    items = []
+    for ag, a, b, n, q in out:
+        slug = f'{a["slug"]}-ou-{b["slug"]}'
+        faf = (docs / f"face-a-face/{slug}.html").exists()
+        lien = f' <a href="../face-a-face/{slug}.html">Voir leur face-à-face</a>' if faf else ""
+        items.append(
+            f'<li class="acc" style="--c:var(--c-{q["theme"]})"><p class="tag">{e(themes[q["theme"]]["nom"])}</p>'
+            f'<p class="st"><a href="../sujets/{q["slug"]}.html">{e(q["texte"])}</a></p>'
+            f'<p class="pv">Tous les deux : <b>{e(LABEL[v(a, q)])}</b></p>'
+            f'<div class="accg">{col(a, q)}{col(b, q)}</div>'
+            f'<p class="accm">Sur les {n} sujets où l\'on connaît leurs deux positions, ils sont d\'accord à {round(ag * 100)} % en moyenne.{lien}</p></li>')
+    liste = "".join(items) if items else "<li>Aucun accord de ce type pour l'instant.</li>"
+    body = f"""<h1>Accords inattendus : quand des candidats que tout oppose disent la même chose</h1>
+<p class="lead">Deux candidats à la présidentielle 2027 rarement d'accord… qui défendent pourtant la même position sur un sujet précis. Chaque position avec sa citation et sa source.</p>
+{cta("../", "Et vous, de quels candidats êtes-vous le plus proche ?", "#v=accords")}
+<ol class="acclist">{liste}</ol>
+<section class="method"><h2>Comment cette liste est établie</h2><p>Calcul automatique à partir des positions sourcées, mis à jour avec elles. Sont retenues les paires de candidats dont on connaît au moins {ACC_MIN} positions en commun, qui sont d'accord à moins de {round(ACC_MAX * 100)} % en moyenne (100 % pour des positions identiques, 25 points de moins par cran d'écart) et qui ont exactement la même position sur une affirmation. Elles sont classées de la moins d'accord à la plus d'accord, puis par ordre alphabétique. Pour varier, chaque candidat et chaque affirmation apparaissent au plus {ACC_REP} fois ; l'affirmation retenue est d'abord celle où les deux positions ont une citation, puis la plus tranchée, puis celle que le moins de candidats partagent. Les taux d'accord de toutes les paires sont en <a href="../donnees/accords-entre-candidats.csv" download>données ouvertes</a>.</p></section>
+<p><a href="../face-a-face/">Tous les face-à-face</a> · <a href="../sujets/">Tous les sujets</a> · <a href="../candidats/">Tous les candidats</a></p>"""
+    (docs / "accords").mkdir(exist_ok=True)
+    (docs / "accords/index.html").write_text(page(title="Accords inattendus entre candidats à la présidentielle 2027", path="accords/", prefix="../",
+        desc="Des candidats à la présidentielle 2027 que presque tout oppose, mais d'accord sur un point précis : retraite, nucléaire, RIC… Citations et sources à l'appui.",
+        body=body, crumbs=[("A voté !", "../"), ("Accords inattendus", None)]), encoding="utf-8")
+    return ["accords/"]
 
 
 def presse_page(data: dict, fil: list, docs, contact: str) -> list[str]:
@@ -268,7 +351,7 @@ def presse_page(data: dict, fil: list, docs, contact: str) -> list[str]:
 <li><b>Tout est sourcé</b> : programme officiel, déclaration ou vote, et la citation exacte pour {round(100 * sum(1 for p in pos if p.get('cite')) / max(len(pos), 1))} % des positions (affichée sous chaque position). Sans source vérifiable, la position reste « inconnue », jamais déduite de l'étiquette politique.</li>
 <li><b>Strictement neutre</b> : les mêmes règles pour tous les candidats, publiées dans la <a href="../#v=methode">méthode</a> ; ordre alphabétique, photos en noir et blanc, couleurs réservées aux thèmes, réponses présentées de façon symétrique.</li>
 <li><b>Vivant</b> : un <a href="../fil/">fil de la campagne</a> mis à jour matin et soir, relié au questionnaire. Chaque proposition sourcée met à jour la position du candidat, et le résultat de chacun signale ce qui a changé depuis sa dernière visite. Un journal public, chaîné et vérifiable, garde la trace de chaque modification.</li>
-<li><b>Ludique</b> : un duel « qui est d'accord avec quoi ? » avec un niveau difficile qui oppose des candidats proches, un défi entre amis où l'on devine les réponses des autres, un candidat mystère à deviner chaque jour, des « accords inattendus » entre candidats que tout oppose, et une affiche « Mon programme » à partager, sans aucun candidat dessus.</li>
+<li><b>Ludique</b> : un duel « qui est d'accord avec quoi ? » avec un niveau difficile qui oppose des candidats proches, un défi entre amis où l'on devine les réponses des autres, un candidat mystère à deviner chaque jour, des <a href="../accords/">« accords inattendus »</a> entre candidats que tout oppose, et une affiche « Mon programme » à partager, sans aucun candidat dessus.</li>
 <li><b>Respectueux</b> : pas de compte, pas de cookie, pas de traceur ; les réponses restent dans le navigateur.</li>
 <li><b>Transparent</b> : le code et toutes les données sont publics sur <a href="https://github.com/jleforestier1/boussole-2027" rel="noopener" target="_blank">GitHub</a>, et les positions sourcées sont téléchargeables en <a href="../donnees/positions.csv" download>fichier CSV</a>, comme les <a href="../donnees/accords-entre-candidats.csv" download>taux d'accord entre candidats</a>, aussi référencé sur <a href="https://www.data.gouv.fr/datasets/positions-sourcees-des-candidats-a-lelection-presidentielle-2027-a-vote" rel="noopener" target="_blank">data.gouv.fr</a>.{f' La fréquentation est publique elle aussi : <a href="https://{AUD}.goatcounter.com/" rel="noopener" target="_blank">statistiques de visite</a> (compteur anonyme, sans cookie, mis à jour chaque heure).' if AUD else ''}</li>
 </ul>
@@ -660,6 +743,7 @@ def generate(data: dict, docs, fil: list = ()) -> list[str]:
     paths += presse_page(data, list(fil), docs, data.get("contact") or "")
     paths += calendrier_page(data.get("calendrier") or {}, docs)
     paths += enseignants_page(data, docs)
+    paths += accords_page(cands, qs, themes, docs, known)
     widget_page(data, docs)
 
     # Page d'erreur (adresse inexistante) : liens absolus, car GitHub Pages la sert à n'importe quelle profondeur. Hors sitemap.
