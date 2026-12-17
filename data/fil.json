@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-14",
+  "type": "proposition",
+  "candidats": [
+   "lisnard"
+  ],
+  "theme": "immi",
+  "titre": "David Lisnard propose de rétablir les peines planchers pour les récidivistes et les agresseurs des forces de l'ordre",
+  "cite": "pour les récidivistes et les agresseurs des forces de l'ordre",
+  "src": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793"
+ },
+ {
+  "date": "2026-12-14",
+  "type": "proposition",
+  "candidats": [
+   "lisnard"
+  ],
+  "theme": "eco_logie",
+  "titre": "David Lisnard propose de mettre fin au Zéro artificialisation nette des sols (ZAN)",
+  "cite": "La fin du Zéro artificialisation nette des sols (ZAN)",
+  "src": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793"
+ },
+ {
   "date": "2026-12-13",
   "type": "proposition",
   "candidats": [

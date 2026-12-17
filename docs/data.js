@@ -11362,6 +11362,28 @@ window.QUIZ_DATA = {
  ],
  "fil": [
   {
+   "date": "2026-12-14",
+   "type": "proposition",
+   "candidats": [
+    "lisnard"
+   ],
+   "theme": "immi",
+   "titre": "David Lisnard propose de rétablir les peines planchers pour les récidivistes et les agresseurs des forces de l'ordre",
+   "cite": "pour les récidivistes et les agresseurs des forces de l'ordre",
+   "src": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793"
+  },
+  {
+   "date": "2026-12-14",
+   "type": "proposition",
+   "candidats": [
+    "lisnard"
+   ],
+   "theme": "eco_logie",
+   "titre": "David Lisnard propose de mettre fin au Zéro artificialisation nette des sols (ZAN)",
+   "cite": "La fin du Zéro artificialisation nette des sols (ZAN)",
+   "src": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793"
+  },
+  {
    "date": "2026-12-13",
    "type": "proposition",
    "candidats": [
@@ -11421,49 +11443,27 @@ window.QUIZ_DATA = {
    "titre": "Jean-Luc Mélenchon publie son plan pour le sport",
    "cite": "Passer à 4h d’EPS par semaine et garantir l’apprentissage de la natation dès le plus jeune âge",
    "src": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-defendre-un-sport-populaire/"
-  },
-  {
-   "date": "2026-12-12",
-   "type": "proposition",
-   "candidats": [
-    "attal"
-   ],
-   "theme": "eco",
-   "titre": "Gabriel Attal propose d'ouvrir à chaque enfant né en France un compte abondé de 1 000 € par l'État",
-   "cite": "Chaque enfant qui naît en France aura un compte à son nom, abondé de 1 000 € par l'État.",
-   "src": "https://attalpresident.fr/actualites/gabriel-attal-1000-euros-chaque-bebe"
-  },
-  {
-   "date": "2026-12-11",
-   "type": "proposition",
-   "candidats": [
-    "attal"
-   ],
-   "theme": "societe",
-   "titre": "Gabriel Attal propose de créer un parquet national contre la pédocriminalité",
-   "cite": "parquet national contre la pédocriminalité",
-   "src": "https://attalpresident.fr/actualites/gabriel-attal-justice-violences-sexuelles-enfants"
   }
  ],
  "filc": {
   "lisnard": [
    {
+    "date": "2026-12-14",
+    "type": "proposition",
+    "titre": "David Lisnard propose de rétablir les peines planchers pour les récidivistes et les agresseurs des forces de l'ordre",
+    "a": "f-2026-12-14-0"
+   },
+   {
+    "date": "2026-12-14",
+    "type": "proposition",
+    "titre": "David Lisnard propose de mettre fin au Zéro artificialisation nette des sols (ZAN)",
+    "a": "f-2026-12-14-1"
+   },
+   {
     "date": "2026-12-13",
     "type": "proposition",
     "titre": "David Lisnard propose un étage de capitalisation obligatoire et individuel dans le système de retraites",
     "a": "f-2026-12-13-0"
-   },
-   {
-    "date": "2026-12-13",
-    "type": "proposition",
-    "titre": "David Lisnard propose d'inscrire la subsidiarité dans la Constitution",
-    "a": "f-2026-12-13-1"
-   },
-   {
-    "date": "2026-12-10",
-    "type": "proposition",
-    "titre": "David Lisnard propose de laisser chaque assuré choisir un assureur privé pour l'assurance maladie",
-    "a": "f-2026-12-10-0"
    }
   ],
   "tondelier": [
