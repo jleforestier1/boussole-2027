@@ -4,6 +4,11 @@ window.QUIZ_DATA = {
  "journal": [
   {
    "date": "2026-12-17",
+   "texte": "Aperçus de partage : chaque page de candidat, de face-à-face et de sujet a désormais sa propre image (nom, parti, initiales ou affirmation) quand on la partage sur une messagerie ou un réseau, au lieu de l'image générale du site. Même gabarit pour tous, sans photo ni couleur propre à un candidat, sans chiffre.",
+   "h": "f9e090fb76673a1fdc25c2ed31f315626930d95482240cd78e009f2a9aea320b"
+  },
+  {
+   "date": "2026-12-17",
    "texte": "Nouvelle page publique « Accords inattendus » (avote2027.fr/accords/) : des candidats que presque tout oppose mais d'accord sur un point précis, avec citations et sources. Même calcul mécanique que dans l'application, règle publiée sur la page ; liens depuis les face-à-face et l'espace presse.",
    "h": "e481c69ca414a6e56c5e94ce69a40d29361f9aa8e7baa0564111cb2c8a9d9d22"
   },

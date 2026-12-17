@@ -15,6 +15,7 @@ from urllib.parse import quote, urljoin
 from datetime import date
 
 # Version de la feuille de style (empreinte du fichier) : un changement de style est vu tout de suite, malgré les caches.
+OG_DIR = __import__("pathlib").Path(__file__).resolve().parent.parent / "docs" / "og"
 CSS_V = hashlib.sha256((__import__("pathlib").Path(__file__).resolve().parent.parent / "docs" / "pages.css").read_bytes()).hexdigest()[:10]
 
 SITE = "https://avote2027.fr/"
@@ -88,6 +89,9 @@ def compteur() -> str:
 
 def page(*, title: str, desc: str, path: str, prefix: str, body: str, crumbs: list[tuple[str, str | None]]) -> str:
     url = SITE + path
+    # Image d'aperçu propre à la page si tools/og_pages.py l'a produite, sinon l'image générale.
+    og = "og/" + re.sub(r"\.html$", ".png", path)
+    og = og if path.endswith(".html") and (OG_DIR.parent / og).is_file() else "og.png"
     ld = json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "name": t, "item": urljoin(url, h) if h else url} for i, (t, h) in enumerate(crumbs)]},
         ensure_ascii=False).replace("</", "<\\/")
@@ -106,10 +110,12 @@ def page(*, title: str, desc: str, path: str, prefix: str, body: str, crumbs: li
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{e(url)}">
-<meta property="og:image" content="{SITE}og.png">
+<meta property="og:image" content="{SITE}{og}">
+<meta property="og:image:alt" content="{e(title)}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{SITE}{og}">
 <script>try{{var t=localStorage.getItem("avote-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}}catch(e){{}}</script>
 <link rel="icon" href="{ICON}">
 {FONTS}

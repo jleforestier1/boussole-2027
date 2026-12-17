@@ -22,3 +22,5 @@ CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
   --window-size=512,512 --screenshot="$PWD/docs/icon-512.png" "file://$PWD/tools/icon.html"
 sips -Z 192 docs/icon-512.png --out docs/icon-192.png >/dev/null
 sips -Z 180 docs/icon-512.png --out docs/icon-180.png >/dev/null
+# Aperçus propres à chaque page publique (candidats, face-à-face, sujets) : docs/og/
+python3 tools/og_pages.py
