@@ -1,7 +1,12 @@
 // Fichier généré par build.py — ne pas modifier à la main.
 window.QUIZ_DATA = {
- "maj": "2026-12-16",
+ "maj": "2026-12-17",
  "journal": [
+  {
+   "date": "2026-12-17",
+   "texte": "Transparence : les statistiques de visite du site (compteur anonyme, sans cookie) sont désormais publiques, avec un lien depuis l'espace presse.",
+   "h": "05a2fd4192cc8507eedd1815fda15c921f15521558206cdc992ad2a235568821"
+  },
   {
    "date": "2026-12-16",
    "texte": "Deux nouveautés. « Mon programme pour 2027 » : vos réponses deviennent une affiche à partager en story, avec les mesures que vous soutenez et celles que vous rejetez, sans aucun candidat dessus. « Accords inattendus » : des paires de candidats rarement d'accord qui ont pourtant la même position sur une affirmation, avec leurs citations et leurs sources ; la liste est calculée automatiquement selon une règle publiée sur la page, la même pour tous.",
