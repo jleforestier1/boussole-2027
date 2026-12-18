@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-18",
+  "type": "ralliement",
+  "candidats": [
+   "cazeneuve",
+   "glucksmann"
+  ],
+  "titre": "Bernard Cazeneuve apporte son soutien à Raphaël Glucksmann",
+  "cite": "Je suis en soutien, en aide d'un candidat qui est sur la bonne orientation",
+  "src": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html"
+ },
+ {
+  "date": "2026-12-16",
+  "type": "proposition",
+  "candidats": [
+   "lisnard"
+  ],
+  "theme": "immi",
+  "titre": "David Lisnard propose d'étendre la déchéance de nationalité à des actes criminels et délictuels répétitifs et graves",
+  "cite": "cet article 25 peut et doit être étendu à des actes criminels et délictuels répétitifs et graves",
+  "src": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-remet-la-question-de-la-decheance-de-nationalite-sur"
+ },
+ {
   "date": "2026-12-14",
   "type": "proposition",
   "candidats": [

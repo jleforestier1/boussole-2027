@@ -1,6 +1,6 @@
 // Fichier généré par build.py — ne pas modifier à la main.
 window.QUIZ_DATA = {
- "maj": "2026-12-17",
+ "maj": "2026-12-18",
  "journal": [
   {
    "date": "2026-12-17",
@@ -11367,6 +11367,28 @@ window.QUIZ_DATA = {
  ],
  "fil": [
   {
+   "date": "2026-12-18",
+   "type": "ralliement",
+   "candidats": [
+    "cazeneuve",
+    "glucksmann"
+   ],
+   "titre": "Bernard Cazeneuve apporte son soutien à Raphaël Glucksmann",
+   "cite": "Je suis en soutien, en aide d'un candidat qui est sur la bonne orientation",
+   "src": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html"
+  },
+  {
+   "date": "2026-12-16",
+   "type": "proposition",
+   "candidats": [
+    "lisnard"
+   ],
+   "theme": "immi",
+   "titre": "David Lisnard propose d'étendre la déchéance de nationalité à des actes criminels et délictuels répétitifs et graves",
+   "cite": "cet article 25 peut et doit être étendu à des actes criminels et délictuels répétitifs et graves",
+   "src": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-remet-la-question-de-la-decheance-de-nationalite-sur"
+  },
+  {
    "date": "2026-12-14",
    "type": "proposition",
    "candidats": [
@@ -11427,31 +11449,44 @@ window.QUIZ_DATA = {
    "titre": "Marine Tondelier retire sa candidature",
    "cite": "renonce à se présenter en 2027 au profit de Jean-Luc Mélenchon",
    "src": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon"
-  },
-  {
-   "date": "2026-12-13",
-   "type": "ralliement",
-   "candidats": [
-    "tondelier",
-    "melenchon"
-   ],
-   "titre": "Marine Tondelier apporte son soutien à Jean-Luc Mélenchon",
-   "src": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon"
-  },
-  {
-   "date": "2026-12-13",
-   "type": "programme",
-   "candidats": [
-    "melenchon"
-   ],
-   "theme": "societe",
-   "titre": "Jean-Luc Mélenchon publie son plan pour le sport",
-   "cite": "Passer à 4h d’EPS par semaine et garantir l’apprentissage de la natation dès le plus jeune âge",
-   "src": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-defendre-un-sport-populaire/"
   }
  ],
  "filc": {
+  "cazeneuve": [
+   {
+    "date": "2026-12-18",
+    "type": "ralliement",
+    "titre": "Bernard Cazeneuve apporte son soutien à Raphaël Glucksmann",
+    "a": "f-2026-12-18-0"
+   }
+  ],
+  "glucksmann": [
+   {
+    "date": "2026-12-18",
+    "type": "ralliement",
+    "titre": "Bernard Cazeneuve apporte son soutien à Raphaël Glucksmann",
+    "a": "f-2026-12-18-0"
+   },
+   {
+    "date": "2026-12-06",
+    "type": "proposition",
+    "titre": "Raphaël Glucksmann propose une motion de censure constructive et la suppression du 49.3",
+    "a": "f-2026-12-06-0"
+   },
+   {
+    "date": "2026-12-03",
+    "type": "ralliement",
+    "titre": "Karim Bouamrane apporte son soutien à Raphaël Glucksmann",
+    "a": "f-2026-12-03-1"
+   }
+  ],
   "lisnard": [
+   {
+    "date": "2026-12-16",
+    "type": "proposition",
+    "titre": "David Lisnard propose d'étendre la déchéance de nationalité à des actes criminels et délictuels répétitifs et graves",
+    "a": "f-2026-12-16-0"
+   },
    {
     "date": "2026-12-14",
     "type": "proposition",
@@ -11463,12 +11498,6 @@ window.QUIZ_DATA = {
     "type": "proposition",
     "titre": "David Lisnard propose de mettre fin au Zéro artificialisation nette des sols (ZAN)",
     "a": "f-2026-12-14-1"
-   },
-   {
-    "date": "2026-12-13",
-    "type": "proposition",
-    "titre": "David Lisnard propose un étage de capitalisation obligatoire et individuel dans le système de retraites",
-    "a": "f-2026-12-13-0"
    }
   ],
   "tondelier": [
@@ -11609,20 +11638,6 @@ window.QUIZ_DATA = {
     "type": "proposition",
     "titre": "Fabien Roussel propose le remboursement de tous les soins à 100 % par la Sécurité sociale",
     "a": "f-2026-12-06-2"
-   }
-  ],
-  "glucksmann": [
-   {
-    "date": "2026-12-06",
-    "type": "proposition",
-    "titre": "Raphaël Glucksmann propose une motion de censure constructive et la suppression du 49.3",
-    "a": "f-2026-12-06-0"
-   },
-   {
-    "date": "2026-12-03",
-    "type": "ralliement",
-    "titre": "Karim Bouamrane apporte son soutien à Raphaël Glucksmann",
-    "a": "f-2026-12-03-1"
    }
   ],
   "bouamrane": [
