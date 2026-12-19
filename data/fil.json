@@ -1,6 +1,28 @@
 [
  {
   "date": "2026-12-18",
+  "type": "proposition",
+  "candidats": [
+   "lisnard"
+  ],
+  "theme": "societe",
+  "titre": "David Lisnard propose d'instaurer un examen de passage en sixième",
+  "cite": "nous instaurerons un examen de passage en sixième",
+  "src": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/"
+ },
+ {
+  "date": "2026-12-18",
+  "type": "proposition",
+  "candidats": [
+   "lisnard"
+  ],
+  "theme": "societe",
+  "titre": "David Lisnard propose de revenir à la loi Claeys-Leonetti sur la fin de vie",
+  "cite": "Je pense donc qu’il faudrait revenir à cette loi.",
+  "src": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/"
+ },
+ {
+  "date": "2026-12-18",
   "type": "ralliement",
   "candidats": [
    "cazeneuve",

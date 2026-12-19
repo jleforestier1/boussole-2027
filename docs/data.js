@@ -1,6 +1,6 @@
 // Fichier généré par build.py — ne pas modifier à la main.
 window.QUIZ_DATA = {
- "maj": "2026-12-18",
+ "maj": "2026-12-19",
  "journal": [
   {
    "date": "2026-12-17",
@@ -11368,6 +11368,28 @@ window.QUIZ_DATA = {
  "fil": [
   {
    "date": "2026-12-18",
+   "type": "proposition",
+   "candidats": [
+    "lisnard"
+   ],
+   "theme": "societe",
+   "titre": "David Lisnard propose d'instaurer un examen de passage en sixième",
+   "cite": "nous instaurerons un examen de passage en sixième",
+   "src": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/"
+  },
+  {
+   "date": "2026-12-18",
+   "type": "proposition",
+   "candidats": [
+    "lisnard"
+   ],
+   "theme": "societe",
+   "titre": "David Lisnard propose de revenir à la loi Claeys-Leonetti sur la fin de vie",
+   "cite": "Je pense donc qu’il faudrait revenir à cette loi.",
+   "src": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/"
+  },
+  {
+   "date": "2026-12-18",
    "type": "ralliement",
    "candidats": [
     "cazeneuve",
@@ -11431,33 +11453,35 @@ window.QUIZ_DATA = {
    "titre": "David Lisnard propose d'inscrire la subsidiarité dans la Constitution",
    "cite": "Nous inscrirons la subsidiarité dans la Constitution",
    "src": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel"
-  },
-  {
-   "date": "2026-12-13",
-   "type": "calendrier",
-   "candidats": [],
-   "titre": "Laurent Nuñez réunit les formations politiques le 15 décembre pour une consultation sur les dates du scrutin",
-   "cite": "réunira mardi 15 décembre les formations politiques pour une nouvelle consultation",
-   "src": "https://www.franceinfo.fr/elections/presidentielle-2027-laurent-nunez-reunira-mardi-les-partis-politiques-pour-une-nouvelle-consultation-sur-les-dates-du-scrutin_8328072.html"
-  },
-  {
-   "date": "2026-12-13",
-   "type": "retrait",
-   "candidats": [
-    "tondelier"
-   ],
-   "titre": "Marine Tondelier retire sa candidature",
-   "cite": "renonce à se présenter en 2027 au profit de Jean-Luc Mélenchon",
-   "src": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon"
   }
  ],
  "filc": {
+  "lisnard": [
+   {
+    "date": "2026-12-18",
+    "type": "proposition",
+    "titre": "David Lisnard propose d'instaurer un examen de passage en sixième",
+    "a": "f-2026-12-18-0"
+   },
+   {
+    "date": "2026-12-18",
+    "type": "proposition",
+    "titre": "David Lisnard propose de revenir à la loi Claeys-Leonetti sur la fin de vie",
+    "a": "f-2026-12-18-1"
+   },
+   {
+    "date": "2026-12-16",
+    "type": "proposition",
+    "titre": "David Lisnard propose d'étendre la déchéance de nationalité à des actes criminels et délictuels répétitifs et graves",
+    "a": "f-2026-12-16-0"
+   }
+  ],
   "cazeneuve": [
    {
     "date": "2026-12-18",
     "type": "ralliement",
     "titre": "Bernard Cazeneuve apporte son soutien à Raphaël Glucksmann",
-    "a": "f-2026-12-18-0"
+    "a": "f-2026-12-18-2"
    }
   ],
   "glucksmann": [
@@ -11465,7 +11489,7 @@ window.QUIZ_DATA = {
     "date": "2026-12-18",
     "type": "ralliement",
     "titre": "Bernard Cazeneuve apporte son soutien à Raphaël Glucksmann",
-    "a": "f-2026-12-18-0"
+    "a": "f-2026-12-18-2"
    },
    {
     "date": "2026-12-06",
@@ -11478,26 +11502,6 @@ window.QUIZ_DATA = {
     "type": "ralliement",
     "titre": "Karim Bouamrane apporte son soutien à Raphaël Glucksmann",
     "a": "f-2026-12-03-1"
-   }
-  ],
-  "lisnard": [
-   {
-    "date": "2026-12-16",
-    "type": "proposition",
-    "titre": "David Lisnard propose d'étendre la déchéance de nationalité à des actes criminels et délictuels répétitifs et graves",
-    "a": "f-2026-12-16-0"
-   },
-   {
-    "date": "2026-12-14",
-    "type": "proposition",
-    "titre": "David Lisnard propose de rétablir les peines planchers pour les récidivistes et les agresseurs des forces de l'ordre",
-    "a": "f-2026-12-14-0"
-   },
-   {
-    "date": "2026-12-14",
-    "type": "proposition",
-    "titre": "David Lisnard propose de mettre fin au Zéro artificialisation nette des sols (ZAN)",
-    "a": "f-2026-12-14-1"
    }
   ],
   "tondelier": [
