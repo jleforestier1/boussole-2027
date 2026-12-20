@@ -1,6 +1,6 @@
 // Fichier généré par build.py — ne pas modifier à la main.
 window.QUIZ_DATA = {
- "maj": "2026-12-19",
+ "maj": "2026-12-20",
  "journal": [
   {
    "date": "2026-12-17",
@@ -11370,6 +11370,17 @@ window.QUIZ_DATA = {
    "date": "2026-12-18",
    "type": "proposition",
    "candidats": [
+    "polony"
+   ],
+   "theme": "societe",
+   "titre": "Natacha Polony propose d'instaurer des certifications nationales anonymes pour les élèves de la sixième à la terminale",
+   "cite": "Instaurer des certifications nationales anonymes pour mesurer objectivement le niveau de chaque élève",
+   "src": "https://www.npolony.fr/projet/mesures"
+  },
+  {
+   "date": "2026-12-18",
+   "type": "proposition",
+   "candidats": [
     "lisnard"
    ],
    "theme": "societe",
@@ -11442,32 +11453,41 @@ window.QUIZ_DATA = {
    "titre": "David Lisnard propose un étage de capitalisation obligatoire et individuel dans le système de retraites",
    "cite": "un étage de capitalisation obligatoire et individuel",
    "src": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel"
-  },
-  {
-   "date": "2026-12-13",
-   "type": "proposition",
-   "candidats": [
-    "lisnard"
-   ],
-   "theme": "instit",
-   "titre": "David Lisnard propose d'inscrire la subsidiarité dans la Constitution",
-   "cite": "Nous inscrirons la subsidiarité dans la Constitution",
-   "src": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel"
   }
  ],
  "filc": {
+  "polony": [
+   {
+    "date": "2026-12-18",
+    "type": "proposition",
+    "titre": "Natacha Polony propose d'instaurer des certifications nationales anonymes pour les élèves de la sixième à la terminale",
+    "a": "f-2026-12-18-0"
+   },
+   {
+    "date": "2026-12-09",
+    "type": "proposition",
+    "titre": "Natacha Polony propose d'encadrer les loyers et de geler les loyers plafonnés pendant cinq ans",
+    "a": "f-2026-12-09-4"
+   },
+   {
+    "date": "2026-12-09",
+    "type": "proposition",
+    "titre": "Natacha Polony propose un service territorial obligatoire de trois ans pour 20 000 médecins dans les déserts médicaux",
+    "a": "f-2026-12-09-5"
+   }
+  ],
   "lisnard": [
    {
     "date": "2026-12-18",
     "type": "proposition",
     "titre": "David Lisnard propose d'instaurer un examen de passage en sixième",
-    "a": "f-2026-12-18-0"
+    "a": "f-2026-12-18-1"
    },
    {
     "date": "2026-12-18",
     "type": "proposition",
     "titre": "David Lisnard propose de revenir à la loi Claeys-Leonetti sur la fin de vie",
-    "a": "f-2026-12-18-1"
+    "a": "f-2026-12-18-2"
    },
    {
     "date": "2026-12-16",
@@ -11481,7 +11501,7 @@ window.QUIZ_DATA = {
     "date": "2026-12-18",
     "type": "ralliement",
     "titre": "Bernard Cazeneuve apporte son soutien à Raphaël Glucksmann",
-    "a": "f-2026-12-18-2"
+    "a": "f-2026-12-18-3"
    }
   ],
   "glucksmann": [
@@ -11489,7 +11509,7 @@ window.QUIZ_DATA = {
     "date": "2026-12-18",
     "type": "ralliement",
     "titre": "Bernard Cazeneuve apporte son soutien à Raphaël Glucksmann",
-    "a": "f-2026-12-18-2"
+    "a": "f-2026-12-18-3"
    },
    {
     "date": "2026-12-06",
@@ -11602,26 +11622,6 @@ window.QUIZ_DATA = {
     "type": "programme",
     "titre": "Édouard Philippe publie ses propositions sur la santé",
     "a": "f-2026-11-26-0"
-   }
-  ],
-  "polony": [
-   {
-    "date": "2026-12-09",
-    "type": "proposition",
-    "titre": "Natacha Polony propose d'encadrer les loyers et de geler les loyers plafonnés pendant cinq ans",
-    "a": "f-2026-12-09-4"
-   },
-   {
-    "date": "2026-12-09",
-    "type": "proposition",
-    "titre": "Natacha Polony propose un service territorial obligatoire de trois ans pour 20 000 médecins dans les déserts médicaux",
-    "a": "f-2026-12-09-5"
-   },
-   {
-    "date": "2026-12-02",
-    "type": "programme",
-    "titre": "Natacha Polony publie son programme sur le handicap",
-    "a": "f-2026-12-02-2"
    }
   ],
   "roussel": [
