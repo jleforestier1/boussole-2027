@@ -1,6 +1,6 @@
 // Fichier généré par build.py — ne pas modifier à la main.
 window.QUIZ_DATA = {
- "maj": "2026-12-20",
+ "maj": "2026-12-22",
  "journal": [
   {
    "date": "2026-12-17",
@@ -11367,6 +11367,28 @@ window.QUIZ_DATA = {
  ],
  "fil": [
   {
+   "date": "2026-12-19",
+   "type": "proposition",
+   "candidats": [
+    "attal"
+   ],
+   "theme": "societe",
+   "titre": "Gabriel Attal propose un tuteur numérique gratuit et souverain pour chaque élève",
+   "cite": "chaque élève recevrait un tuteur numérique gratuit et souverain, validé par l'Éducation nationale, qui réexplique une notion mal comprise et repère les lacunes.",
+   "src": "https://attalpresident.fr/actualites/gabriel-attal-intelligence-artificielle-service-francais"
+  },
+  {
+   "date": "2026-12-19",
+   "type": "proposition",
+   "candidats": [
+    "attal"
+   ],
+   "theme": "societe",
+   "titre": "Gabriel Attal propose un assistant médical fondé sur l'intelligence artificielle pour chaque Français",
+   "cite": "Gabriel Attal propose un assistant médical IA pour chaque Français, en appui des médecins et sans les remplacer, pour obtenir un premier conseil et être mieux orienté.",
+   "src": "https://attalpresident.fr/actualites/gabriel-attal-intelligence-artificielle-service-francais"
+  },
+  {
    "date": "2026-12-18",
    "type": "proposition",
    "candidats": [
@@ -11431,31 +11453,29 @@ window.QUIZ_DATA = {
    "titre": "David Lisnard propose de rétablir les peines planchers pour les récidivistes et les agresseurs des forces de l'ordre",
    "cite": "pour les récidivistes et les agresseurs des forces de l'ordre",
    "src": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793"
-  },
-  {
-   "date": "2026-12-14",
-   "type": "proposition",
-   "candidats": [
-    "lisnard"
-   ],
-   "theme": "eco_logie",
-   "titre": "David Lisnard propose de mettre fin au Zéro artificialisation nette des sols (ZAN)",
-   "cite": "La fin du Zéro artificialisation nette des sols (ZAN)",
-   "src": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793"
-  },
-  {
-   "date": "2026-12-13",
-   "type": "proposition",
-   "candidats": [
-    "lisnard"
-   ],
-   "theme": "eco",
-   "titre": "David Lisnard propose un étage de capitalisation obligatoire et individuel dans le système de retraites",
-   "cite": "un étage de capitalisation obligatoire et individuel",
-   "src": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel"
   }
  ],
  "filc": {
+  "attal": [
+   {
+    "date": "2026-12-19",
+    "type": "proposition",
+    "titre": "Gabriel Attal propose un tuteur numérique gratuit et souverain pour chaque élève",
+    "a": "f-2026-12-19-0"
+   },
+   {
+    "date": "2026-12-19",
+    "type": "proposition",
+    "titre": "Gabriel Attal propose un assistant médical fondé sur l'intelligence artificielle pour chaque Français",
+    "a": "f-2026-12-19-1"
+   },
+   {
+    "date": "2026-12-12",
+    "type": "proposition",
+    "titre": "Gabriel Attal propose d'ouvrir à chaque enfant né en France un compte abondé de 1 000 € par l'État",
+    "a": "f-2026-12-12-0"
+   }
+  ],
   "polony": [
    {
     "date": "2026-12-18",
@@ -11562,26 +11582,6 @@ window.QUIZ_DATA = {
     "type": "programme",
     "titre": "Jean-Luc Mélenchon publie son plan pour les Outre-mer",
     "a": "f-2026-12-11-1"
-   }
-  ],
-  "attal": [
-   {
-    "date": "2026-12-12",
-    "type": "proposition",
-    "titre": "Gabriel Attal propose d'ouvrir à chaque enfant né en France un compte abondé de 1 000 € par l'État",
-    "a": "f-2026-12-12-0"
-   },
-   {
-    "date": "2026-12-11",
-    "type": "proposition",
-    "titre": "Gabriel Attal propose de créer un parquet national contre la pédocriminalité",
-    "a": "f-2026-12-11-0"
-   },
-   {
-    "date": "2026-12-02",
-    "type": "programme",
-    "titre": "Gabriel Attal présente ses 74 engagements dans un livret programmatique",
-    "a": "f-2026-12-02-1"
    }
   ],
   "lepen": [

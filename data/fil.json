@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-19",
+  "type": "proposition",
+  "candidats": [
+   "attal"
+  ],
+  "theme": "societe",
+  "titre": "Gabriel Attal propose un tuteur numérique gratuit et souverain pour chaque élève",
+  "cite": "chaque élève recevrait un tuteur numérique gratuit et souverain, validé par l'Éducation nationale, qui réexplique une notion mal comprise et repère les lacunes.",
+  "src": "https://attalpresident.fr/actualites/gabriel-attal-intelligence-artificielle-service-francais"
+ },
+ {
+  "date": "2026-12-19",
+  "type": "proposition",
+  "candidats": [
+   "attal"
+  ],
+  "theme": "societe",
+  "titre": "Gabriel Attal propose un assistant médical fondé sur l'intelligence artificielle pour chaque Français",
+  "cite": "Gabriel Attal propose un assistant médical IA pour chaque Français, en appui des médecins et sans les remplacer, pour obtenir un premier conseil et être mieux orienté.",
+  "src": "https://attalpresident.fr/actualites/gabriel-attal-intelligence-artificielle-service-francais"
+ },
+ {
   "date": "2026-12-18",
   "type": "proposition",
   "candidats": [
