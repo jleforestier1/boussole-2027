@@ -1,7 +1,12 @@
 // Fichier généré par build.py — ne pas modifier à la main.
 window.QUIZ_DATA = {
- "maj": "2026-12-22",
+ "maj": "2026-12-24",
  "journal": [
+  {
+   "date": "2026-12-24",
+   "texte": "Calendrier du scrutin mis à jour : premier tour le 11 avril 2027 et second tour le 25 avril (dates avancées d'une semaine, annonce de l'Élysée du 23 décembre) ; date limite des parrainages et des inscriptions sur les listes électorales : 5 mars.",
+   "h": "77c9950fa037333f947a07bfeea1ae4d0f0143497a3371c8046b886544e8dae1"
+  },
   {
    "date": "2026-12-17",
    "texte": "Aperçus de partage : chaque page de candidat, de face-à-face et de sujet a désormais sa propre image (nom, parti, initiales ou affirmation) quand on la partage sur une messagerie ou un réseau, au lieu de l'image générale du site. Même gabarit pour tous, sans photo ni couleur propre à un candidat, sans chiffre.",
@@ -11367,6 +11372,13 @@ window.QUIZ_DATA = {
  ],
  "fil": [
   {
+   "date": "2026-12-23",
+   "type": "calendrier",
+   "candidats": [],
+   "titre": "L'Élysée avance l'élection présidentielle aux 11 et 25 avril 2027, avec les parrainages au 5 mars",
+   "src": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html"
+  },
+  {
    "date": "2026-12-19",
    "type": "proposition",
    "candidats": [
@@ -11442,17 +11454,6 @@ window.QUIZ_DATA = {
    "titre": "David Lisnard propose d'étendre la déchéance de nationalité à des actes criminels et délictuels répétitifs et graves",
    "cite": "cet article 25 peut et doit être étendu à des actes criminels et délictuels répétitifs et graves",
    "src": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-remet-la-question-de-la-decheance-de-nationalite-sur"
-  },
-  {
-   "date": "2026-12-14",
-   "type": "proposition",
-   "candidats": [
-    "lisnard"
-   ],
-   "theme": "immi",
-   "titre": "David Lisnard propose de rétablir les peines planchers pour les récidivistes et les agresseurs des forces de l'ordre",
-   "cite": "pour les récidivistes et les agresseurs des forces de l'ordre",
-   "src": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793"
   }
  ],
  "filc": {
@@ -11693,24 +11694,24 @@ window.QUIZ_DATA = {
  "contact": "contact@avote2027.fr",
  "calendrier": {
   "tours": [
-   "2027-04-18",
-   "2027-05-02"
+   "2027-04-11",
+   "2027-04-25"
   ],
   "etapes": [
    {
     "id": "decret",
-    "date": "2027-02-07",
+    "date": "2027-01-31",
     "statut": "limite",
     "titre": "Publication du décret de convocation des électeurs",
     "detail": "Au plus tard dix semaines avant le premier tour. Sa publication ouvre la collecte des parrainages.",
-    "src": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/"
+    "src": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html"
    },
    {
     "id": "inscription",
-    "date": "2027-03-12",
+    "date": "2027-03-05",
     "titre": "Dernier jour pour s'inscrire sur les listes électorales",
     "detail": "Même date en ligne et en mairie. Certaines situations particulières permettent de s'inscrire jusqu'au dixième jour avant le scrutin.",
-    "src": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/",
+    "src": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html",
     "action": {
      "texte": "Vérifier mon inscription",
      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/services-en-ligne-et-formulaires/ISE"
@@ -11722,47 +11723,42 @@ window.QUIZ_DATA = {
    },
    {
     "id": "parrainages",
-    "date": "2027-03-12",
+    "date": "2027-03-05",
     "heure": "18 h",
     "titre": "Date limite de dépôt des parrainages",
     "detail": "Chaque candidat doit avoir réuni au moins 500 signatures d'élus, transmises au Conseil constitutionnel.",
-    "src": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/"
+    "src": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html"
    },
    {
     "id": "liste",
-    "date": "2027-03-16",
+    "date": "2027-03-09",
     "statut": "prevu",
     "titre": "Publication de la liste officielle des candidats",
-    "detail": "Par le Conseil constitutionnel, au Journal officiel. Au plus tard le vendredi 26 mars.",
-    "src": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/"
+    "detail": "Par le Conseil constitutionnel, au Journal officiel. Au plus tard le vendredi 19 mars.",
+    "src": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html"
    },
    {
     "id": "campagne",
-    "date": "2027-04-05",
+    "date": "2027-03-29",
     "titre": "Ouverture de la campagne officielle du premier tour",
-    "detail": "Elle s'achève le vendredi 16 avril à minuit.",
-    "src": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/"
+    "detail": "Elle s'achève le vendredi 9 avril à minuit.",
+    "src": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html"
    },
    {
     "id": "tour1",
-    "date": "2027-04-18",
+    "date": "2027-04-11",
     "titre": "Premier tour",
-    "detail": "Le samedi 17 avril dans plusieurs territoires d'outre-mer.",
-    "src": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/"
+    "detail": "Le samedi 10 avril dans plusieurs territoires d'outre-mer.",
+    "src": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html"
    },
    {
     "id": "tour2",
-    "date": "2027-05-02",
+    "date": "2027-04-25",
     "titre": "Second tour",
-    "detail": "Le samedi 1er mai dans plusieurs territoires d'outre-mer.",
-    "src": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/"
+    "detail": "Le samedi 24 avril dans plusieurs territoires d'outre-mer.",
+    "src": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html"
    }
-  ],
-  "alerte": {
-   "texte": "Le gouvernement consulte les partis sur un éventuel avancement du scrutin aux 11 et 25 avril 2027, au lieu des 18 avril et 2 mai. Les dates définitives doivent être fixées début février au plus tard ; les autres échéances (inscription, parrainages) en dépendent.",
-   "court": "Dates encore en discussion : décision attendue d'ici début février",
-   "src": "https://www.franceinfo.fr/elections/presidentielle-2027-les-dates-de-l-election-font-encore-debat-au-sein-de-l-echiquier-politique_8330094.html"
-  }
+  ]
  },
  "second_tour": null
 };
