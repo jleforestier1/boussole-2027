@@ -1,6 +1,6 @@
 // Fichier généré par build.py — ne pas modifier à la main.
 window.QUIZ_DATA = {
- "maj": "2026-12-24",
+ "maj": "2026-12-27",
  "journal": [
   {
    "date": "2026-12-24",
@@ -11372,6 +11372,17 @@ window.QUIZ_DATA = {
  ],
  "fil": [
   {
+   "date": "2026-12-25",
+   "type": "proposition",
+   "candidats": [
+    "attal"
+   ],
+   "theme": "eco_logie",
+   "titre": "Gabriel Attal propose une voiture électrique française vendue autour de 10 000 €",
+   "cite": "Gabriel Attal veut une voiture électrique française vendue autour de 10 000 €, développée avec les industriels.",
+   "src": "https://attalpresident.fr/actualites/gabriel-attal-voiture-electrique-carburants"
+  },
+  {
    "date": "2026-12-23",
    "type": "calendrier",
    "candidats": [],
@@ -11443,21 +11454,16 @@ window.QUIZ_DATA = {
    "titre": "Bernard Cazeneuve apporte son soutien à Raphaël Glucksmann",
    "cite": "Je suis en soutien, en aide d'un candidat qui est sur la bonne orientation",
    "src": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html"
-  },
-  {
-   "date": "2026-12-16",
-   "type": "proposition",
-   "candidats": [
-    "lisnard"
-   ],
-   "theme": "immi",
-   "titre": "David Lisnard propose d'étendre la déchéance de nationalité à des actes criminels et délictuels répétitifs et graves",
-   "cite": "cet article 25 peut et doit être étendu à des actes criminels et délictuels répétitifs et graves",
-   "src": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-remet-la-question-de-la-decheance-de-nationalite-sur"
   }
  ],
  "filc": {
   "attal": [
+   {
+    "date": "2026-12-25",
+    "type": "proposition",
+    "titre": "Gabriel Attal propose une voiture électrique française vendue autour de 10 000 €",
+    "a": "f-2026-12-25-0"
+   },
    {
     "date": "2026-12-19",
     "type": "proposition",
@@ -11469,12 +11475,6 @@ window.QUIZ_DATA = {
     "type": "proposition",
     "titre": "Gabriel Attal propose un assistant médical fondé sur l'intelligence artificielle pour chaque Français",
     "a": "f-2026-12-19-1"
-   },
-   {
-    "date": "2026-12-12",
-    "type": "proposition",
-    "titre": "Gabriel Attal propose d'ouvrir à chaque enfant né en France un compte abondé de 1 000 € par l'État",
-    "a": "f-2026-12-12-0"
    }
   ],
   "polony": [

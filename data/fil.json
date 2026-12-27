@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-25",
+  "type": "proposition",
+  "candidats": [
+   "attal"
+  ],
+  "theme": "eco_logie",
+  "titre": "Gabriel Attal propose une voiture électrique française vendue autour de 10 000 €",
+  "cite": "Gabriel Attal veut une voiture électrique française vendue autour de 10 000 €, développée avec les industriels.",
+  "src": "https://attalpresident.fr/actualites/gabriel-attal-voiture-electrique-carburants"
+ },
+ {
   "date": "2026-12-23",
   "type": "calendrier",
   "candidats": [],
