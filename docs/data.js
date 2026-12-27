@@ -3,6 +3,11 @@ window.QUIZ_DATA = {
  "maj": "2026-12-27",
  "journal": [
   {
+   "date": "2026-12-27",
+   "texte": "Ajout de Tristan Samis (sans étiquette, démarche « Une Autre Voix 2027 »), candidat déclaré : candidature vérifiée sur son site, même règle d'inclusion que pour tous. 3 positions sourcées (retraite à 62 ans, impôt sur les très hauts patrimoines, référendum d'initiative citoyenne) ; il renvoie la plupart des autres sujets à des conventions citoyennes.",
+   "h": "fa0e69bb5cdbb24bdb7c157a252052908bf3ba5c6c08c3339d6423ad7b86886a"
+  },
+  {
    "date": "2026-12-24",
    "texte": "Calendrier du scrutin mis à jour : premier tour le 11 avril 2027 et second tour le 25 avril (dates avancées d'une semaine, annonce de l'Élysée du 23 décembre) ; date limite des parrainages et des inscriptions sur les listes électorales : 5 mars.",
    "h": "77c9950fa037333f947a07bfeea1ae4d0f0143497a3371c8046b886544e8dae1"
@@ -248,7 +253,7 @@ window.QUIZ_DATA = {
    "h": "95312576474d9ec290a9ec1ec83c690c2b19c100d970d9f22872f1d939b45e88"
   }
  ],
- "empreinte": "187a7dd48a9e05078c4967f7d35d16f3818939a5691b9384aa8f387cba26a91e",
+ "empreinte": "1d3ae7b1de5b028a5bd5565201d4337d4a8c816a4f775c4835685fdec1e6eab7",
  "themes": [
   {
    "id": "eco",
@@ -10794,6 +10799,266 @@ window.QUIZ_DATA = {
     }
    },
    "slug": "fabien-roussel"
+  },
+  {
+   "id": "samis",
+   "nom": "Tristan Samis",
+   "parti": "Sans étiquette",
+   "programme_url": "https://uneautrevoix2027.fr/themes.html",
+   "statut": null,
+   "photo": null,
+   "positions": {
+    "q1": {
+     "v": 2,
+     "note": "Propose un départ à 62 ans avec 42 annuités, financé surtout par le capital ; proposition soumise à une convention citoyenne.",
+     "cite": "Ma proposition : revenir à un départ à 62 ans avec 42 années de cotisation, et financer ce retour jusqu'en 2035 en faisant contribuer davantage le capital",
+     "src": "https://uneautrevoix2027.fr/retraites.html",
+     "date": "2026-12-20"
+    },
+    "q2": {
+     "v": null,
+     "note": "Propose de supprimer la CSG et la CRDS jusqu'à 2 300 € nets par mois ; aucune position trouvée sur le montant du SMIC.",
+     "src": null,
+     "date": null
+    },
+    "q3": {
+     "v": 2,
+     "note": "Propose, pour financer les retraites, un impôt minimum sur les patrimoines de plus de 100 millions d'euros.",
+     "cite": "L’argent viendrait surtout du capital : davantage de CSG sur les dividendes et les placements ; un impôt minimum sur les patrimoines de plus de 100 millions d’euros",
+     "src": "https://uneautrevoix2027.fr/videos.html",
+     "date": "2026-12-26"
+    },
+    "q4": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q5": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q6": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q7": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q8": {
+     "v": null,
+     "note": "Aucune position : thème laissé « entièrement ouvert aux citoyens » sur son site.",
+     "src": null,
+     "date": null
+    },
+    "q9": {
+     "v": null,
+     "note": "Aucune position : thème laissé « entièrement ouvert aux citoyens » sur son site.",
+     "src": null,
+     "date": null
+    },
+    "q10": {
+     "v": null,
+     "note": "Aucune position : thème laissé « entièrement ouvert aux citoyens » sur son site.",
+     "src": null,
+     "date": null
+    },
+    "q11": {
+     "v": null,
+     "note": "Aucune position : thème laissé « entièrement ouvert aux citoyens » sur son site.",
+     "src": null,
+     "date": null
+    },
+    "q12": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q13": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q14": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q15": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q16": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q17": {
+     "v": null,
+     "note": "Juge qu'une Europe à deux vitesses est « une bonne chose » ; aucune position trouvée sur les compétences de l'Union.",
+     "src": null,
+     "date": null
+    },
+    "q18": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q19": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q20": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q21": {
+     "v": 2,
+     "note": "Demande un référendum d'initiative citoyenne « qu'on puisse vraiment déclencher », dont une convention citoyenne fixerait le seuil.",
+     "cite": "Il faut aussi un référendum d’initiative citoyenne qu’on puisse vraiment déclencher.",
+     "src": "https://uneautrevoix2027.fr/videos.html",
+     "date": "2026-12-26"
+    },
+    "q22": {
+     "v": null,
+     "note": "Aucune position : présente plusieurs modes de scrutin et renvoie le choix à une convention citoyenne.",
+     "src": null,
+     "date": null
+    },
+    "q23": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q24": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q25": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q26": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q27": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q28": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q29": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q30": {
+     "v": null,
+     "note": "Aucune position : thème laissé « entièrement ouvert aux citoyens » sur son site.",
+     "src": null,
+     "date": null
+    },
+    "q31": {
+     "v": null,
+     "note": "Aucune position : thème laissé « entièrement ouvert aux citoyens » sur son site.",
+     "src": null,
+     "date": null
+    },
+    "q32": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q33": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q34": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q35": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q36": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q37": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q38": {
+     "v": null,
+     "note": "Aucune position : renvoie les changements de la Constitution à une convention citoyenne.",
+     "src": null,
+     "date": null
+    },
+    "q39": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q40": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    },
+    "q41": {
+     "v": null,
+     "note": "Aucune position publique trouvée.",
+     "src": null,
+     "date": null
+    }
+   },
+   "slug": "tristan-samis"
   },
   {
    "id": "villepin",
