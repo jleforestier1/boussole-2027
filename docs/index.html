@@ -2147,7 +2147,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
   const VUES = { "v-q": "questionnaire", "v-res": "resultat", "v-battle": "duel", "v-defi": "defi", "v-cands": "candidats", "v-myst": "mystere", "v-classe": "classe", "v-debat": "debat", "v-t2": "second-tour", "v-cand": "fiche-candidat", "v-qq": "qui-pense-quoi", "v-method": "methode", "v-acc": "accords", "v-prog": "programme" };
   const vuesComptees = new Set();
   if (AUD) {
-    document.getElementById("privCollecte").innerHTML = "<b>Aucune donnée personnelle</b> : pas de compte, pas de cookie, pas de publicité, aucune revente de données. Une mesure d'audience anonyme (GoatCounter, sans cookie ni identifiant) compte les visites : elle reçoit l'adresse de la page sans ce qui suit le « # », son titre, le site d'où vous venez (ou le type du lien reçu : défi, groupe, duel), la taille de l'écran et les écrans ouverts (questionnaire, résultat, duel…), jamais vos réponses. Elle ne compte rien si votre navigateur demande à ne pas être suivi.";
+    document.getElementById("privCollecte").innerHTML = "<b>Aucune donnée personnelle</b> : pas de compte, pas de cookie, pas de publicité, aucune revente de données. Une mesure d'audience anonyme (GoatCounter, sans cookie ni identifiant) compte les visites : elle reçoit l'adresse de la page sans ce qui suit le « # », son titre, le site d'où vous venez (ou le type du lien reçu : défi, groupe, duel), la taille de l'écran, les écrans ouverts (questionnaire, résultat, duel…) et le bouton choisi sur l'accueil (test ou défi), jamais vos réponses. Elle ne compte rien si votre navigateur demande à ne pas être suivi.";
     document.getElementById("privTiers").innerHTML = "<b>Un seul service tiers</b> : le compteur de visites décrit ci-dessus. Les polices de caractères et les photos sont hébergées sur le site. L'hébergeur (GitHub) peut conserver des journaux techniques de connexion pour la sécurité de son service.";
     document.getElementById("vdServ").textContent = "Les photos et les polices de caractères sont hébergées sur le site lui-même ; seul un compteur de visites anonyme, sans cookie, est appelé, et il ne reçoit jamais vos réponses.";
   }
@@ -3567,6 +3567,9 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     if (m === 11 || (m === 0 && j <= 6)) { $("dfSeason").hidden = false; $("heroSeason").hidden = false; }
   }
   $("heroDefi").onclick = () => $("toDefi").click();
+  // Bouton choisi sur l'accueil (défi ou test) : compté une fois par visite, sans autre information.
+  [["heroDefi", "depart-defi"], ["start", "depart-test"], ["express", "depart-test"], ["deep", "depart-test"]].forEach(([id, n]) =>
+    $(id).addEventListener("click", () => { if (!vuesComptees.has(n)) { vuesComptees.add(n); compter("vue/" + n, n, true); } }));
   $("toDefi").onclick = () => {
     if (myDone()) { state.wantDefi = true; showResults(true); return; }
     const f = state.friend; state = fresh(true); state.friend = f; state.wantDefi = true; save(); renderQ(); show("v-q");
