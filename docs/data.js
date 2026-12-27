@@ -4,6 +4,11 @@ window.QUIZ_DATA = {
  "journal": [
   {
    "date": "2026-12-27",
+   "texte": "Photos : la règle est élargie, pour tous. À défaut d'article Wikipédia illustré, le site utilise le premier portrait de l'espace presse du candidat si sa réutilisation est explicitement autorisée. Les sites des candidats sans photo ont été consultés : deux remplissent cette condition, Benoit Mathieu et Tristan Samis. Les autres gardent leurs initiales.",
+   "h": "7242ee6b19fff35688cac5cfadfc3cbeee5dfaa34c63915eb48fe104bcd21b95"
+  },
+  {
+   "date": "2026-12-27",
    "texte": "Ajout de Tristan Samis (sans étiquette, démarche « Une Autre Voix 2027 »), candidat déclaré : candidature vérifiée sur son site, même règle d'inclusion que pour tous. 3 positions sourcées (retraite à 62 ans, impôt sur les très hauts patrimoines, référendum d'initiative citoyenne) ; il renvoie la plupart des autres sujets à des conventions citoyennes.",
    "h": "fa0e69bb5cdbb24bdb7c157a252052908bf3ba5c6c08c3339d6423ad7b86886a"
   },
@@ -7215,7 +7220,17 @@ window.QUIZ_DATA = {
    "parti": "Cap 500 Signatures",
    "programme_url": "https://benoitmathieu2027.fr/programme",
    "statut": null,
-   "photo": null,
+   "photo": {
+    "fichier": "img/mathieu.jpg",
+    "auteur": "Oscar Chuberre",
+    "licence": "CC BY 4.0",
+    "source": "https://benoitmathieu2027.fr/espace-presse",
+    "pos": "64% 33%",
+    "zoom": 1.35,
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/deed.fr",
+    "modif": "redimensionnée, recadrée et affichée en noir et blanc",
+    "mini": "img/s/mathieu.jpg"
+   },
    "positions": {
     "q1": {
      "v": null,
@@ -10806,7 +10821,15 @@ window.QUIZ_DATA = {
    "parti": "Sans étiquette",
    "programme_url": "https://uneautrevoix2027.fr/themes.html",
    "statut": null,
-   "photo": null,
+   "photo": {
+    "fichier": "img/samis.jpg",
+    "auteur": "Une Autre Voix 2027",
+    "licence": "« à reprendre librement »",
+    "source": "https://uneautrevoix2027.fr/presse.html",
+    "pos": "43% 8%",
+    "zoom": 1.4,
+    "mini": "img/s/samis.jpg"
+   },
    "positions": {
     "q1": {
      "v": 2,

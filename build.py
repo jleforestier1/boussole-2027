@@ -25,7 +25,7 @@ OUT = ROOT / "docs" / "data.js"
 
 
 def photo_of(cid: str, ph: dict | None, errors: list) -> dict | None:
-    """Photo libre (Wikimedia Commons) avec ses crédits ; None si le candidat n'en a pas."""
+    """Photo réutilisable (Wikimedia Commons ou espace presse du candidat) avec ses crédits ; None sinon."""
     if not ph:
         return None
     if not (ROOT / "docs" / ph["fichier"]).exists():
@@ -35,6 +35,7 @@ def photo_of(cid: str, ph: dict | None, errors: list) -> dict | None:
         if not ph.get(k):
             errors.append(f"photos.json: {cid} crédit incomplet ({k})")
     out = {k: ph.get(k) for k in ("fichier", "auteur", "licence", "source", "pos", "zoom")}
+    out.update({k: ph[k] for k in ("licence_url", "modif") if ph.get(k)})
     # Vignette carrée 160 px déjà recadrée (pos et zoom appliqués), pour les petits portraits : img/s/<fichier>.
     mini = re.sub(r"^img/", "img/s/", ph["fichier"])
     if mini != ph["fichier"] and (ROOT / "docs" / mini).exists():

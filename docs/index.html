@@ -1873,7 +1873,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
       <button class="btn sm ghost" id="toAcc3">Accords inattendus</button>
     </div>
     <ul class="cgrid" id="cGrid"></ul>
-    <p class="small" style="margin-top:18px">Par ordre alphabétique du nom de famille. Photos : image de l'article Wikipédia de chaque candidat, sous licence libre ; à défaut, ses initiales.</p>
+    <p class="small" style="margin-top:18px">Par ordre alphabétique du nom de famille. Photos : image de l'article Wikipédia de chaque candidat ; à défaut, photo de son espace presse si sa réutilisation est explicitement autorisée ; sinon, ses initiales.</p>
     <p class="small" id="retraitsNote" hidden></p>
   </section>
 
@@ -1994,7 +1994,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     <div class="palette-note" id="paletteNote"></div>
 
     <h2>Les photos</h2>
-    <p>Une seule règle pour tous : la photo est celle que Wikipédia a choisie pour l'article du candidat, hébergée sur Wikimedia Commons, qui n'accepte que des images sous licence libre. Un candidat sans article Wikipédia illustré est représenté par ses initiales. Toutes les photos sont affichées en noir et blanc, dans le même cercle et à la même taille, pour qu'aucune couleur n'évoque un parti.</p>
+    <p>Une seule règle pour tous : la photo est celle que Wikipédia a choisie pour l'article du candidat, hébergée sur Wikimedia Commons, qui n'accepte que des images sous licence libre. À défaut d'article illustré, c'est le premier portrait de l'espace presse du candidat dont la réutilisation est explicitement autorisée. Sans l'un ni l'autre, le candidat est représenté par ses initiales. Toutes les photos sont affichées en noir et blanc, dans le même cercle et à la même taille, pour qu'aucune couleur n'évoque un parti.</p>
     <details class="credits"><summary>Crédits des photos</summary><ul id="photoCredits"></ul></details>
 
     <h2>Comment le score est calculé</h2>
@@ -2055,7 +2055,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
       <li><b>Nom de domaine</b> : avote2027.fr, enregistré auprès d'IONOS SE.</li>
       <li><b>Contact</b> : <a href="mailto:contact@avote2027.fr">contact@avote2027.fr</a>, ou par un <a href="https://github.com/jleforestier1/boussole-2027/issues/new" target="_blank" rel="noopener noreferrer">ticket public sur le dépôt du projet</a>.</li>
       <li><b>Nature du service</b> : un questionnaire d'information. Il ne publie aucun résultat agrégé et n'est pas un sondage au sens de la loi n° 77-808 du 19 juillet 1977. Ce n'est pas une consigne de vote.</li>
-      <li><b>Contenus</b> : les positions renvoient à leurs sources publiques ; les photos sont des images sous licence libre (crédits ci-dessus).</li>
+      <li><b>Contenus</b> : les positions renvoient à leurs sources publiques ; les photos sont des images dont la réutilisation est autorisée (crédits ci-dessus).</li>
     </ul>
 
     <h2 id="t-privacy">Confidentialité</h2>
@@ -2149,7 +2149,12 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
   const tColor = id => `var(--c-${id}, var(--mute))`;
   const tIcon = (id, extra = "") => `<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" ${extra}>${ICONS[id] || '<circle cx="12" cy="12" r="8"/>'}</svg>`;
   const initials = nom => nom.replace(/^(de|du|le|la)\s+/i, "").split(/[\s-]+/).filter(w => /^[A-ZÀ-ÖØ-Þ]/.test(w)).map(w => w[0]).join("").slice(0, 2) || nom[0];
-  // Portrait : photo libre (même traitement pour tous) ou, à défaut, initiales.
+  // Crédit d'une photo : auteur, licence, page d'origine (Wikimedia Commons ou espace presse du candidat).
+  const photoCredit = ph => {
+    const lk = (u, t) => safeUrl(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t)}</a>` : esc(t);
+    return `${esc(ph.auteur)}, ${lk(ph.licence_url, ph.licence)}, ${lk(ph.source, /^https:\/\/commons\.wikimedia\.org\//.test(ph.source || "") ? "Wikimedia Commons" : "espace presse du candidat")}${ph.modif ? ` (${esc(ph.modif)})` : ""}`;
+  };
+  // Portrait : photo réutilisable (même traitement pour tous) ou, à défaut, initiales.
   const avatar = (c, cls = "") => {
     const ph = c.photo;
     if (!ph || !ph.fichier) return `<span class="avatar ${cls}" aria-hidden="true">${esc(initials(c.nom))}</span>`;
@@ -3135,7 +3140,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
         ${r && reliable(r) ? `<div class="gwrap">${gauge(r.score, "sm")}<span>d'accord avec vous</span></div>` : ""}</div>
       ${c.statut ? `<p class="cstatut">${esc(c.statut)}</p>` : ""}
       ${candFil(c.id)}
-      ${ph ? `<p class="credit">Photo : ${esc(ph.auteur)}, ${esc(ph.licence)}, ${safeUrl(ph.source) ? `<a href="${esc(ph.source)}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>` : "Wikimedia Commons"}.</p>` : ""}
+      ${ph ? `<p class="credit">Photo : ${photoCredit(ph)}.</p>` : ""}
       <div class="vsbar"><label for="vsSel">Face-à-face</label><select class="select" id="vsSel"><option value="">Choisir un candidat…</option>${opts}</select>${vs}</div>
       <div class="legend"><span>${avatar(c, "mk a")}${esc(c.nom)}</span>${b ? `<span>${avatar(b, "mk b")}${esc(b.nom)}</span>` : ""}${hasMe ? `<span>${youMk()}Vos réponses</span>` : ""}</div>
       ${nAcc + nDiv ? `<div class="cfilt" role="group" aria-label="Afficher les affirmations"><button class="chip" data-f="all">Tout</button><button class="chip" data-f="acc">Où vous êtes d'accord (${nAcc})</button><button class="chip" data-f="div">Où vous divergez (${nDiv})</button></div>` : ""}
@@ -3993,7 +3998,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     const prog = safeUrl(c.programme_url);
     return `<tr><td>${prog ? `<a href="${esc(prog)}" target="_blank" rel="noopener noreferrer">${esc(c.nom)}</a>` : esc(c.nom)}${c.statut ? `<br><span class="small">${esc(c.statut)}</span>` : ""}</td><td>${esc(c.parti)}</td><td>${n} / ${Q.length}</td></tr>`;
   }).join("");
-  $("photoCredits").innerHTML = BY_NAME.filter(c => c.photo).map(c => `<li><b>${esc(c.nom)}</b> : ${esc(c.photo.auteur)}, ${esc(c.photo.licence)}, ${safeUrl(c.photo.source) ? `<a href="${esc(c.photo.source)}" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a>` : "Wikimedia Commons"}</li>`).join("");
+  $("photoCredits").innerHTML = BY_NAME.filter(c => c.photo).map(c => `<li><b>${esc(c.nom)}</b> : ${photoCredit(c.photo)}</li>`).join("");
   $("toMethod").onclick = () => show("v-method");
   const EMBED = `<iframe src="https://avote2027.fr/" title="A voté ! Quel candidat partage vos idées ?" width="100%" height="760" style="border:0;border-radius:16px" loading="lazy"></iframe>`;
   $("embedCode").textContent = EMBED;

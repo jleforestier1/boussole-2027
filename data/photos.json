@@ -152,6 +152,16 @@
   "pos": "50% 28%",
   "zoom": 1.1
  },
+ "mathieu": {
+  "fichier": "img/mathieu.jpg",
+  "auteur": "Oscar Chuberre",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/deed.fr",
+  "modif": "redimensionnée, recadrée et affichée en noir et blanc",
+  "source": "https://benoitmathieu2027.fr/espace-presse",
+  "pos": "64% 33%",
+  "zoom": 1.35
+ },
  "melenchon": {
   "fichier": "img/melenchon.jpg",
   "auteur": "jlm2017.fr",
@@ -223,6 +233,14 @@
   "article": "https://fr.wikipedia.org/wiki/Fabien_Roussel",
   "pos": "50% 28%",
   "zoom": 1.1
+ },
+ "samis": {
+  "fichier": "img/samis.jpg",
+  "auteur": "Une Autre Voix 2027",
+  "licence": "« à reprendre librement »",
+  "source": "https://uneautrevoix2027.fr/presse.html",
+  "pos": "43% 8%",
+  "zoom": 1.4
  },
  "tondelier": {
   "fichier": "img/tondelier.jpg",

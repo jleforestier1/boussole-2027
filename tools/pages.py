@@ -73,6 +73,14 @@ def avatar(c: dict, prefix: str, cls: str = "") -> str:
             f'style="object-position:{pos};transform-origin:{pos};transform:scale({z:g})"></span>')
 
 
+def photo_credit(ph: dict) -> str:
+    """Auteur, licence et page d'origine (Wikimedia Commons ou espace presse du candidat)."""
+    lk = lambda u, t: f'<a href="{e(u)}" rel="noopener nofollow" target="_blank">{e(t)}</a>'
+    lic = lk(ph["licence_url"], ph["licence"]) if ph.get("licence_url") else e(ph["licence"])
+    lieu = "Wikimedia Commons" if ph["source"].startswith("https://commons.wikimedia.org/") else "espace presse du candidat"
+    return f'{e(ph["auteur"])}, {lic}, {lk(ph["source"], lieu)}' + (f' ({e(ph["modif"])})' if ph.get("modif") else "")
+
+
 DON = ""  # lien de dons, fixé par generate() depuis data/site.json
 RESEAUX: dict = {}  # comptes où le fil est publié
 CONTACT = ""  # adresse de contact (data/site.json), pour signaler une erreur sans compte
@@ -666,7 +674,7 @@ def generate(data: dict, docs, fil: list = ()) -> list[str]:
 {cand_fil(data.get("filc", {}).get(c["id"], []))}
 {"".join(sections) or '<p class="empty">Aucune position sourcée pour l’instant. Cette page sera complétée dès qu’une source sera publiée.</p>'}
 {f'<details class="unknown"><summary>{len(unknown)} sujet{"s" if len(unknown) > 1 else ""} sans position connue</summary><ul>' + "".join(f'<li><a href="../sujets/{q["slug"]}.html">{e(q["texte"])}</a></li>' for q in unknown) + '</ul></details>' if unknown and n else ""}
-{f'<p class="credit">Photo : {e(ph["auteur"])}, {e(ph["licence"])}, <a href="{e(ph["source"])}" rel="noopener nofollow" target="_blank">Wikimedia Commons</a>.</p>' if ph else ""}
+{f'<p class="credit">Photo : {photo_credit(ph)}.</p>' if ph else ""}
 {f'<section class="others"><h2>Face-à-face</h2><ul class="links">' + "".join(f'<li><a href="../face-a-face/{s_}.html">{e(c["nom"])} ou {e(o["nom"])}</a></li>' for o, s_ in faf.get(c["id"], [])) + '</ul></section>' if faf.get(c["id"]) else ""}
 <section class="others"><h2>Les autres candidats</h2><ul class="links">{others}</ul></section>"""
         desc = (f"Le programme de {c['nom']} ({c['parti']}) pour la présidentielle 2027, position par position : retraites, salaires, "

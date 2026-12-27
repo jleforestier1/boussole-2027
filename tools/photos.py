@@ -3,7 +3,8 @@
 
 Règle unique, la même pour tous : on prend la photo choisie par Wikipédia pour l'article
 du candidat (hébergée sur Wikimedia Commons), seulement si sa licence est libre
-(Wikimedia Commons n'accepte que des fichiers libres). Sinon, pas de photo : le site affiche les initiales.
+(Wikimedia Commons n'accepte que des fichiers libres). À défaut, premier portrait de l'espace presse du candidat
+si sa réutilisation est explicitement autorisée (ajout à la main, voir UPDATE.md). Sinon : ses initiales.
 
 Usage :
   python3 tools/photos.py --check                    # affiche, pour chaque candidat, l'article trouvé
