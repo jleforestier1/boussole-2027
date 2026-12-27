@@ -4,6 +4,11 @@ window.QUIZ_DATA = {
  "journal": [
   {
    "date": "2026-12-27",
+   "texte": "Natacha Polony : 2 positions ajoutées d'après ses « 15 mesures » (immigration, déficit public), après relecture de l'ensemble de son site de campagne à la suite d'un message reçu. Trois autres sujets restent « inconnus », avec une note précisée (âge de la retraite, travailleurs sans papiers, aide militaire à l'Ukraine).",
+   "h": "b4a284d4a9b2722701c45f61d444de3ce089e24fe8cc61898171e64ee98e4580"
+  },
+  {
+   "date": "2026-12-27",
    "texte": "Nouvelle page « Candidats et équipes de campagne » : comment figurer sur le site, compléter une fiche ou corriger une erreur, avec les mêmes règles pour tous. Chaque fiche de candidat y renvoie.",
    "h": "706f00b91261e7e3f681d717b170e161b0d7aeed1f91598fb7a19bae174fa368"
   },
@@ -263,7 +268,7 @@ window.QUIZ_DATA = {
    "h": "95312576474d9ec290a9ec1ec83c690c2b19c100d970d9f22872f1d939b45e88"
   }
  ],
- "empreinte": "1d3ae7b1de5b028a5bd5565201d4337d4a8c816a4f775c4835685fdec1e6eab7",
+ "empreinte": "0cabd10843f472311da14ec044dc873ef4a567773feb353199c8951d1376ca3e",
  "themes": [
   {
    "id": "eco",
@@ -9451,7 +9456,7 @@ window.QUIZ_DATA = {
    "positions": {
     "q1": {
      "v": null,
-     "note": "Aucune position publique vérifiable trouvée.",
+     "note": "Pas de position sur l'âge légal ; propose de ne plus indexer les pensions supérieures à 2 500 € par mois (15 mesures, 12/2026).",
      "src": null,
      "date": null
     },
@@ -9495,10 +9500,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q8": {
-     "v": null,
-     "note": "Aucun objectif de niveau ; estime que ceux qui « enfreignent les règles » et ne sont pas Français doivent quitter le territoire (Sud Radio).",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Mesure 11 : « maîtriser les flux migratoires », regroupement familial restreint, asile externalisé ; pas d'objectif chiffré de baisse.",
+     "src": "https://www.npolony.fr/projet/mesures",
+     "date": "2026-12",
+     "cite": "Inspiré de la méthode danoise, ce grand plan reposera sur le conditionnement du regroupement familial à cinq années de résidence et à des revenus professionnels équivalents à 2 SMIC bruts, l’externalisation des demandes d’asile"
     },
     "q9": {
      "v": null,
@@ -9514,7 +9520,7 @@ window.QUIZ_DATA = {
     },
     "q11": {
      "v": null,
-     "note": "Aucune position publique vérifiable trouvée.",
+     "note": "Rétablirait le délit de séjour irrégulier (mesure 11) ; pas de position sur les métiers qui recrutent difficilement.",
      "src": null,
      "date": null
     },
@@ -9563,7 +9569,7 @@ window.QUIZ_DATA = {
     },
     "q19": {
      "v": null,
-     "note": "Aucune position publique vérifiable trouvée.",
+     "note": "Refuse « l'escalade militaire » et plaide pour la diplomatie (vidéo, 29/10/2026) ; ne se prononce pas sur l'aide militaire à l'Ukraine.",
      "src": null,
      "date": null
     },
@@ -9675,10 +9681,11 @@ window.QUIZ_DATA = {
      "date": null
     },
     "q37": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Vise un déficit sous 3 % du PIB d'ici 2032, avec notamment 30 Md€ d'économies sur les niches fiscales ; chiffrage complet annoncé en janvier.",
+     "src": "https://www.npolony.fr/projet/mesures",
+     "date": "2026-12",
+     "cite": "Ces engagements s’inscrivent dans une trajectoire budgétaire visant à ramener le déficit public sous les 3 % du PIB d’ici 2032."
     },
     "q38": {
      "v": null,
