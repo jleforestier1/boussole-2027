@@ -4,6 +4,11 @@ window.QUIZ_DATA = {
  "journal": [
   {
    "date": "2026-12-27",
+   "texte": "Nouvelle page « Candidats et équipes de campagne » : comment figurer sur le site, compléter une fiche ou corriger une erreur, avec les mêmes règles pour tous. Chaque fiche de candidat y renvoie.",
+   "h": "706f00b91261e7e3f681d717b170e161b0d7aeed1f91598fb7a19bae174fa368"
+  },
+  {
+   "date": "2026-12-27",
    "texte": "Photos : la règle est élargie, pour tous. À défaut d'article Wikipédia illustré, le site utilise le premier portrait de l'espace presse du candidat si sa réutilisation est explicitement autorisée. Les sites des candidats sans photo ont été consultés : deux remplissent cette condition, Benoit Mathieu et Tristan Samis. Les autres gardent leurs initiales.",
    "h": "7242ee6b19fff35688cac5cfadfc3cbeee5dfaa34c63915eb48fe104bcd21b95"
   },

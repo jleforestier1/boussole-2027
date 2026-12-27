@@ -140,7 +140,7 @@ def page(*, title: str, desc: str, path: str, prefix: str, body: str, crumbs: li
 </main>
 <footer>
 <p>« A voté ! » est un outil indépendant et gratuit, sans affiliation politique. Chaque position est établie d'après une source publique (programme, déclaration, vote) ; sans source, elle est indiquée comme inconnue. <a href="{prefix}#v=methode">Méthode</a>.</p>
-<p class="flinks"><a href="{prefix}#v=mentions">Mentions légales</a><a href="{prefix}#v=confidentialite">Confidentialité</a>{f'<a href="mailto:{e(CONTACT)}?subject=' + quote("Erreur à signaler") + '">Signaler une erreur</a>' if CONTACT else '<a href="https://github.com/jleforestier1/boussole-2027/issues/new" rel="noopener" target="_blank">Signaler une erreur</a>'}<a href="{prefix}calendrier/">Calendrier</a><a href="{prefix}enseignants/">Enseignants</a><a href="{prefix}presse/">Presse</a>{f'<a href="{e(DON)}" rel="noopener" target="_blank">Soutenir</a>' if DON else ""}{"".join(f'<a href="{e(u)}" rel="me noopener" target="_blank">{e(n)}</a>' for n, u in RESEAUX.items())}</p>
+<p class="flinks"><a href="{prefix}#v=mentions">Mentions légales</a><a href="{prefix}#v=confidentialite">Confidentialité</a>{f'<a href="mailto:{e(CONTACT)}?subject=' + quote("Erreur à signaler") + '">Signaler une erreur</a>' if CONTACT else '<a href="https://github.com/jleforestier1/boussole-2027/issues/new" rel="noopener" target="_blank">Signaler une erreur</a>'}<a href="{prefix}calendrier/">Calendrier</a><a href="{prefix}enseignants/">Enseignants</a><a href="{prefix}presse/">Presse</a>{f'<a href="{prefix}equipes/">Équipes de campagne</a>' if CONTACT else ""}{f'<a href="{e(DON)}" rel="noopener" target="_blank">Soutenir</a>' if DON else ""}{"".join(f'<a href="{e(u)}" rel="me noopener" target="_blank">{e(n)}</a>' for n, u in RESEAUX.items())}</p>
 </footer>
 </div>
 </body>
@@ -446,6 +446,58 @@ def enseignants_page(data: dict, docs) -> list[str]:
     return ["enseignants/"]
 
 
+def mail_equipe() -> str:
+    """Lien courriel pré-rempli pour compléter ou corriger une fiche : le même modèle pour tous les candidats."""
+    corps = ("Candidat :\n\nAffirmation du questionnaire :\n\nLien public (site, vidéo, article) :\n\n"
+             "Phrase exacte qui répond à l'affirmation :\n\nDate de publication :\n")
+    return f"mailto:{CONTACT}?subject=" + quote("Compléter une fiche") + "&body=" + quote(corps)
+
+
+def equipes_page(data: dict, docs) -> list[str]:
+    """Page pour les candidats et leurs équipes : comment figurer sur le site, compléter ou corriger une fiche."""
+    if not CONTACT:
+        return []
+    (docs / "equipes").mkdir(parents=True, exist_ok=True)
+    qs = data["questions"]
+    listes = "".join(
+        f'<section class="theme" style="--c:var(--c-{t["id"]})"><h2>{e(t["nom"])}</h2><ul class="plist">'
+        + "".join(f'<li><a href="../sujets/{q["slug"]}.html">{e(q["texte"])}</a></li>' for q in qs if q["theme"] == t["id"])
+        + '</ul></section>' for t in data["themes"])
+    body = f"""<h1>Candidats et équipes de campagne</h1>
+<p class="lead">Comment figurer sur « A voté ! », compléter une fiche ou corriger une erreur. C'est gratuit, et les règles sont les mêmes pour tous.</p>
+<p><a class="btn" href="{e(mail_equipe())}">Écrire à l'équipe</a></p>
+<p>Ou directement à <a href="mailto:{e(CONTACT)}">{e(CONTACT)}</a>.</p>
+<h2>Figurer sur le site</h2>
+<p>Toute personne qui a annoncé publiquement sa candidature et ne l'a pas retirée est ajoutée, quels que soient sa notoriété ou ses soutiens. Il suffit d'un lien public vers cette annonce. Une fois publiée la liste officielle du Conseil constitutionnel, en mars 2027, seuls les candidats qui y figurent resteront dans l'outil.</p>
+<h2>Ajouter ou modifier une position</h2>
+<p>Envoyez, pour chaque affirmation :</p>
+<ol>
+<li><b>Un lien public</b> : votre site, votre programme, une vidéo, un article ou un vote. Une réponse donnée seulement par courriel ne peut pas servir de source, car les lecteurs ne pourraient pas la vérifier.</li>
+<li><b>La phrase exacte</b> qui répond à l'affirmation, ou la minute dans une vidéo. Elle sera citée telle quelle.</li>
+<li><b>La date</b> de publication. La position la plus récente fait foi.</li>
+</ol>
+<p>La phrase doit répondre à l'affirmation elle-même. Un principe général ou une étiquette politique ne suffit pas : dans ce cas, la position reste « inconnue », et l'affirmation ne compte pas pour ce candidat.</p>
+<h2>Corriger une erreur</h2>
+<p>Indiquez la position concernée et la source qui la contredit. La correction suit les mêmes règles.</p>
+<h2>La photo</h2>
+<p>C'est celle de l'article Wikipédia du candidat. À défaut, c'est le premier portrait de son espace presse, si la page autorise explicitement sa réutilisation (« à reprendre librement », licence Creative Commons…). Sinon, la fiche affiche ses initiales.</p>
+<h2>Ce que nous ne faisons pas</h2>
+<ul>
+<li>Aucune position n'est ajoutée, retirée ou reformulée sans source publique, même à la demande du candidat.</li>
+<li>Aucune mise en avant, payante ou non : les candidats sont présentés par ordre alphabétique, sauf dans les résultats du test, où l'ordre dépend des réponses de chacun.</li>
+<li>Les affirmations du questionnaire ne sont pas adaptées à un candidat.</li>
+</ul>
+<p>Le détail des règles est dans la <a href="../#v=methode">méthode</a>, avec le journal public des modifications.</p>
+<h2>Les {len(qs)} affirmations du questionnaire</h2>
+<p>Ouvrez une affirmation pour lire l'explication et les positions déjà sourcées.</p>
+{listes}"""
+    (docs / "equipes" / "index.html").write_text(page(
+        title="Candidats et équipes de campagne : figurer sur A voté !, compléter une fiche", path="equipes/", prefix="../",
+        desc="Candidat à la présidentielle 2027 ou membre d'une équipe : comment figurer sur A voté !, ajouter une position sourcée ou corriger une erreur. Gratuit, mêmes règles pour tous.",
+        body=body, crumbs=[("A voté !", "../"), ("Équipes de campagne", None)]), encoding="utf-8")
+    return ["equipes/"]
+
+
 def widget_page(data: dict, docs) -> None:
     """Encart à intégrer (iframe) : l'affirmation du jour, la même pour tous ce jour-là. Aucun cookie, aucune mesure d'audience,
     aucune ressource extérieure. Répondre ouvre le test sur le site avec cette première réponse."""
@@ -675,6 +727,7 @@ def generate(data: dict, docs, fil: list = ()) -> list[str]:
 {"".join(sections) or '<p class="empty">Aucune position sourcée pour l’instant. Cette page sera complétée dès qu’une source sera publiée.</p>'}
 {f'<details class="unknown"><summary>{len(unknown)} sujet{"s" if len(unknown) > 1 else ""} sans position connue</summary><ul>' + "".join(f'<li><a href="../sujets/{q["slug"]}.html">{e(q["texte"])}</a></li>' for q in unknown) + '</ul></details>' if unknown and n else ""}
 {f'<p class="credit">Photo : {photo_credit(ph)}.</p>' if ph else ""}
+{f'<p class="more">Vous faites partie de cette campagne ? <a href="../equipes/">Compléter ou corriger cette fiche</a></p>' if CONTACT else ""}
 {f'<section class="others"><h2>Face-à-face</h2><ul class="links">' + "".join(f'<li><a href="../face-a-face/{s_}.html">{e(c["nom"])} ou {e(o["nom"])}</a></li>' for o, s_ in faf.get(c["id"], [])) + '</ul></section>' if faf.get(c["id"]) else ""}
 <section class="others"><h2>Les autres candidats</h2><ul class="links">{others}</ul></section>"""
         desc = (f"Le programme de {c['nom']} ({c['parti']}) pour la présidentielle 2027, position par position : retraites, salaires, "
@@ -757,6 +810,7 @@ def generate(data: dict, docs, fil: list = ()) -> list[str]:
     paths += presse_page(data, list(fil), docs, data.get("contact") or "")
     paths += calendrier_page(data.get("calendrier") or {}, docs)
     paths += enseignants_page(data, docs)
+    paths += equipes_page(data, docs)
     paths += accords_page(cands, qs, themes, docs, known)
     widget_page(data, docs)
 
