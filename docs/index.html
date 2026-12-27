@@ -325,6 +325,13 @@ p { margin: 0 0 14px; max-width: 38rem; }
 .weak-head { padding: 26px 0 16px; border-bottom: 1px solid var(--rule); }
 .weak-head h3 { font-size: 1.15rem; margin: 0 0 4px; font-weight: 700; }
 .weak-head p { margin: 0 0 12px; }
+.weak-head h3:focus { outline: none; }
+.wnames { display: flex; flex-wrap: wrap; gap: 2px 14px; }
+.wnames .linkbtn { font-size: .88rem; padding: 5px 0; }
+.cpct.wk { font-size: 1.1rem; color: var(--graphite); }
+.cpct.wk small { font-family: var(--font); font-weight: 400; font-size: .8rem; }
+.linkbtn.subl { font: inherit; padding: 0; color: inherit; }
+.unk { margin: 12px 0; }
 .crow {
   width: 100%; background: none; border: 0; padding: 14px 0; text-align: left;
   display: grid; grid-template-columns: 1.6rem 46px 1fr auto; gap: 6px 12px; align-items: center;
@@ -2001,7 +2008,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     <div class="formula">
       <p>Pour chaque affirmation où vous avez donné un avis et où la position du candidat est connue, l'accord vaut 100 % si vos positions sont identiques, puis perd 25 points par cran d'écart (0 % pour deux positions opposées).</p>
       <p>Le score est la moyenne de ces accords. Les affirmations de vos thèmes prioritaires comptent double, et celles que vous marquez comme décisives dans « Départagez-les » comptent double à nouveau.</p>
-      <p style="margin:0">Si un candidat n'a de position connue que sur moins de 60 % de vos réponses aux 25 affirmations du questionnaire, il n'est pas classé : son score est affiché à part, car il repose sur trop peu de sujets.</p>
+      <p style="margin:0">Si un candidat n'a de position connue que sur moins de 60 % de vos réponses aux 25 affirmations du questionnaire, il n'est pas classé, car la comparaison reposerait sur trop peu de sujets (les affirmations comptées double le sont aussi dans ce calcul). Il figure à part, par ordre alphabétique, avec le nombre de vos réponses comparées ; son pourcentage n'est donné qu'à partir de 3.</p>
     </div>
     <h3>La version express</h3>
     <p>Elle compte 10 affirmations, choisies par une règle mécanique appliquée à toutes de la même façon : on mesure à quel point chaque affirmation départage les candidats (dispersion de leurs positions connues, multipliée par la part de candidats dont la position est connue). On retient la plus départageante de chaque thème, puis les plus départageantes parmi les autres. La sélection est recalculée à chaque mise à jour des données. Le résultat express peut ensuite être affiné avec les 15 autres affirmations.</p>
@@ -2114,11 +2121,14 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
   // Mesure d'audience anonyme (GoatCounter, sans cookie ni identifiant), active seulement si un code est réglé dans data/site.json.
   // N'envoie que le chemin de la page (jamais la partie après #, qui contient les réponses des liens de défi), le titre, la provenance et la taille d'écran.
   const AUD = /^[a-z0-9-]{2,40}$/.test(D.audience || "") ? D.audience : "";
+  // Visite arrivée par un lien partagé : seul le type du lien est transmis, comme provenance, jamais son contenu.
+  const LIEN = ((location.hash.match(/[#&](r|gp|b)=/) || [])[1]);
   const compter = (p, t, ev) => {
     try {
       if (!AUD || navigator.doNotTrack === "1" || /^(localhost|127\.|\[::1\])/.test(location.hostname)) return;
       const q = new URLSearchParams({ p, t: t || document.title, s: `${screen.width},${screen.height},${devicePixelRatio || 1}`, rnd: Math.random().toString(36).slice(2) });
       if (ev) q.set("e", "true");
+      else if (LIEN) q.set("r", { r: "Lien de défi", gp: "Lien de groupe", b: "Lien de duel" }[LIEN]);
       else if (document.referrer && !document.referrer.startsWith(location.origin)) q.set("r", document.referrer.split("#")[0]);
       new Image().src = `https://${AUD}.goatcounter.com/count?${q}`;
     } catch (e) {}
@@ -2128,7 +2138,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
   const VUES = { "v-themes": "questionnaire", "v-res": "resultat", "v-battle": "duel", "v-defi": "defi", "v-cands": "candidats", "v-myst": "mystere", "v-classe": "classe", "v-debat": "debat", "v-t2": "second-tour", "v-cand": "fiche-candidat", "v-qq": "qui-pense-quoi", "v-method": "methode", "v-acc": "accords", "v-prog": "programme" };
   const vuesComptees = new Set();
   if (AUD) {
-    document.getElementById("privCollecte").innerHTML = "<b>Aucune donnée personnelle</b> : pas de compte, pas de cookie, pas de publicité, aucune revente de données. Une mesure d'audience anonyme (GoatCounter, sans cookie ni identifiant) compte les visites : elle reçoit l'adresse de la page sans ce qui suit le « # », son titre, le site d'où vous venez, la taille de l'écran et les écrans ouverts (questionnaire, résultat, duel…), jamais vos réponses. Elle ne compte rien si votre navigateur demande à ne pas être suivi.";
+    document.getElementById("privCollecte").innerHTML = "<b>Aucune donnée personnelle</b> : pas de compte, pas de cookie, pas de publicité, aucune revente de données. Une mesure d'audience anonyme (GoatCounter, sans cookie ni identifiant) compte les visites : elle reçoit l'adresse de la page sans ce qui suit le « # », son titre, le site d'où vous venez (ou le type du lien reçu : défi, groupe, duel), la taille de l'écran et les écrans ouverts (questionnaire, résultat, duel…), jamais vos réponses. Elle ne compte rien si votre navigateur demande à ne pas être suivi.";
     document.getElementById("privTiers").innerHTML = "<b>Un seul service tiers</b> : le compteur de visites décrit ci-dessus. Les polices de caractères et les photos sont hébergées sur le site. L'hébergeur (GitHub) peut conserver des journaux techniques de connexion pour la sécurité de son service.";
     document.getElementById("vdServ").textContent = "Les photos et les polices de caractères sont hébergées sur le site lui-même ; seul un compteur de visites anonyme, sans cookie, est appelé, et il ne reçoit jamais vos réponses.";
   }
@@ -2690,7 +2700,9 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     const V = $("verdict");
     const STAMP = `<span class="vstamp${reveal ? " late" : ""}" aria-hidden="true">A voté&nbsp;!</span>`;
     $("avote").classList.toggle("counting", reveal);
-    $("avoteSub").textContent = reveal ? "Dépouillement de vos réponses…" : `${nAnswered} réponse${nAnswered > 1 ? "s" : ""} comparée${nAnswered > 1 ? "s" : ""} aux positions de ${CANDS.length} candidats.`;
+    const nRel = res.filter(reliable).length;
+    const subHtml = `${plural(nAnswered, "réponse")} comparée${nAnswered > 1 ? "s" : ""} aux positions connues de ${CANDS.length} candidats.${nAnswered >= MIN_ANSWERS && nRel < res.length ? ` ${nRel} ${nRel > 1 ? "sont classés" : "est classé"} ; <button class="linkbtn subl" data-weak>${res.length - nRel} ne le ${res.length - nRel > 1 ? "sont" : "est"} pas</button>.` : ""}`;
+    if (reveal) $("avoteSub").textContent = "Dépouillement de vos réponses…"; else $("avoteSub").innerHTML = subHtml;
     $("tie").innerHTML = ""; $("friendRes").innerHTML = ""; $("refine").innerHTML = ""; $("bref").innerHTML = "";
     $("duel").hidden = nAnswered < MIN_ANSWERS;
     renderFriend(); renderBoard(); bindNames($("duel"));
@@ -2740,7 +2752,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
       V.classList.add("shown");
       requestAnimationFrame(() => animateGauges(V));
       $("avote").classList.remove("counting");
-      $("avoteSub").textContent = `${nAnswered} réponse${nAnswered > 1 ? "s" : ""} comparée${nAnswered > 1 ? "s" : ""} aux positions de ${CANDS.length} candidats.`;
+      $("avoteSub").innerHTML = subHtml;
     };
     if (reveal) { V.classList.remove("shown"); setTimeout(finish, 1150); } else finish();
   }
@@ -2846,7 +2858,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     const close = both.filter(x => x.gap <= 1).sort((a, b) => a.gap - b.gap);
     let verdict;
     if (both.length < 3) verdict = `La position de ${esc(h.nom)} n'est connue que sur ${both.length} de vos réponses : impossible de conclure pour l'instant.`;
-    else if (!reliable(r)) verdict = `Sur les ${both.length} sujets où sa position est connue, vous êtes d'accord à <b>${pct(r.score)} %</b>. C'est trop peu de sujets pour que ${esc(h.nom)} soit classé parmi les autres candidats.`;
+    else if (!reliable(r)) verdict = `Sur les ${both.length} sujets où sa position est connue, vous êtes d'accord à <b>${pct(r.score)} %</b>. C'est trop peu de sujets pour faire figurer ${esc(h.nom)} dans le classement.`;
     else if (rank === 1) verdict = `Vous êtes d'accord à <b>${pct(r.score)} %</b> avec ${esc(h.nom)}, qui est aussi le candidat le plus proche de vos réponses.`;
     else verdict = `Vous êtes d'accord à <b>${pct(r.score)} %</b> avec ${esc(h.nom)}, ${ordinal(rank)} sur ${rel.length} candidats classés. Le plus proche de vos réponses est ${esc(top.c.nom)} (${pct(top.score)} %).`;
     const row = x => `<li style="--c:${tColor(x.q.theme)}">${tIcon(x.q.theme)}<span>${esc(x.q.texte)}<small>Vous : ${esc(USER_LABEL[x.u].toLowerCase())} ; ${esc(h.nom)} : ${esc(CAND_LABEL[x.v].toLowerCase())}</small></span></li>`;
@@ -2854,6 +2866,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
       <p class="lab">Votre candidat de cœur</p>
       <div class="hhead">${avatar(h, "lg")}<div><b class="hn">${esc(h.nom)}</b><span class="small">${esc(h.parti)}</span></div>${both.length >= 3 ? gauge(r.score, "sm") : ""}</div>
       <p class="hv">${verdict}</p>
+      ${unknownNote(h)}
       ${both.length ? `<div class="hcols"><div><h4>D'accord sur ${plural(close.length, "sujet")}</h4>${close.length ? `<ul>${close.slice(0, 4).map(row).join("")}</ul>` : `<p class="small">Aucun.</p>`}</div>
       <div><h4>En désaccord sur ${plural(far.length, "sujet")}</h4>${far.length ? `<ul>${far.slice(0, 4).map(row).join("")}</ul>` : `<p class="small">Aucun.</p>`}</div></div>` : ""}
       <div class="hact"><button class="btn sm ghost" data-cand="${esc(h.id)}">Toutes ses positions et ses sources</button><label class="small">Changer : <select class="select" id="heartSel2">${heartOptions(h.id)}</select></label></div>
@@ -2942,43 +2955,70 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
     });
   }
 
+  // Candidats non classés : par ordre alphabétique (un pourcentage sur une ou deux réponses ne se compare pas),
+  // avec le nombre de réponses comparées à la place du score.
   let weakOpen = false;
+  const WEAK_MIN = 3; // en dessous, aucun pourcentage n'est affiché (même seuil que le candidat de cœur)
   function renderRanking(res, topIds) {
     const prev = {};
-    $("ranking").querySelectorAll(".cand").forEach(li => prev[li.dataset.id] = li.querySelector(".bar i").style.width);
-    const firstWeak = res.findIndex(r => !reliable(r));
-    const nWeak = firstWeak < 0 ? 0 : res.length - firstWeak;
-    $("ranking").innerHTML = res.map((r, i) => `${i === firstWeak ? `<li class="weak-head"><h3>Non classés</h3><p class="small">Pour ${nWeak} candidat${nWeak > 1 ? "s" : ""}, trop peu de positions publiques sont connues sur les sujets où vous avez répondu pour établir un score fiable.</p><button class="btn sm ghost" id="showWeak" aria-expanded="${weakOpen}">${weakOpen ? "Masquer" : "Afficher"} ces ${nWeak} candidat${nWeak > 1 ? "s" : ""}</button></li>` : ""}<li class="cand ${topIds.includes(r.c.id) ? "top" : ""}${!reliable(r) ? " weak" : ""}" style="--k:${Math.min(i, 16)}" data-id="${esc(r.c.id)}" ${!reliable(r) && !weakOpen ? "hidden" : ""}>
+    $("ranking").querySelectorAll(".cand").forEach(li => { const b = li.querySelector(".bar i"); if (b) prev[li.dataset.id] = b.style.width; });
+    const rel = res.filter(reliable), weak = BY_NAME.map(c => res.find(r => r.c === c)).filter(r => r && !reliable(r));
+    const list = rel.concat(weak), nWeak = weak.length, s = nWeak > 1 ? "s" : "";
+    const nAns = Q.filter(q => isNum(state.answers[q.id])).length;
+    const label = () => `${weakOpen ? "Masquer" : "Afficher"} ${nWeak > 1 ? "ces " + nWeak + " candidats" : "ce candidat"}`;
+    const head = `<li class="weak-head" id="weakHead"><h3 tabindex="-1">Non classés</h3><p class="small">Nous connaissons la position de ${nWeak > 1 ? `ces ${nWeak} candidats` : "ce candidat"} sur moins de 60 % de vos réponses&nbsp;: trop peu pour ${nWeak > 1 ? "les" : "le"} comparer aux autres. Une position inconnue ne compte ni pour ni contre un candidat.</p>
+        <p class="small wnames">${weak.map(r => `<button class="linkbtn" data-w="${esc(r.c.id)}">${esc(r.c.nom)}</button>`).join("")}</p>
+        <button class="btn sm ghost" id="showWeak" aria-expanded="${weakOpen}">${label()}</button></li>`;
+    $("ranking").innerHTML = list.map((r, i) => { const ok = reliable(r); return `${i === rel.length ? head : ""}<li class="cand ${topIds.includes(r.c.id) ? "top" : ""}${ok ? "" : " weak"}" style="--k:${Math.min(i, 16)}" data-id="${esc(r.c.id)}" ${!ok && !weakOpen ? "hidden" : ""}>
         <button class="crow" aria-expanded="false" data-i="${i}">
-          <span class="rank">${reliable(r) ? i + 1 : "–"}</span>
+          <span class="rank">${ok ? i + 1 : "–"}</span>
           ${avatar(r.c)}
           <span class="cname">${esc(r.c.nom.replace(/\s+\S+$/, ""))}${/\s/.test(r.c.nom) ? " " : ""}<span class="nw">${esc(r.c.nom.match(/\S+$/)[0])}<span class="chev" aria-hidden="true">›</span></span><small>${esc(r.c.parti)}</small></span>
-          <span class="cpct">${pct(r.score)} %</span>
-          <span class="bar" aria-hidden="true"><i style="width:${prev[r.c.id] || 0}"></i></span>
+          ${ok ? `<span class="cpct">${pct(r.score)} %</span>
+          <span class="bar" aria-hidden="true"><i style="width:${prev[r.c.id] || 0}"></i></span>` : `<span class="cpct wk" title="Réponses comparées">${r.n}<small> sur ${nAns}</small></span>`}
           <span class="cflags">
-            ${!reliable(r) ? `<span class="warn">Position connue sur ${r.n} de vos réponses seulement</span>` : `<span>Comparé sur ${r.n} affirmation${r.n > 1 ? "s" : ""}</span>`}
+            ${ok ? `<span>Comparé sur ${r.n} affirmation${r.n > 1 ? "s" : ""}</span>`
+              : `<span>${!r.n ? "Aucune position connue sur vos réponses" : r.n < WEAK_MIN ? "Trop peu pour donner un pourcentage" : `D'accord à ${pct(r.score)} % sur ces ${r.n} réponses`}</span>`}
             ${r.c.statut ? `<span>${esc(r.c.statut)}</span>` : ""}
             ${r.c.id === state.heart ? `<span class="hb">Votre candidat de cœur</span>` : ""}
           </span>
         </button>
         <div class="detail" hidden></div>
-      </li>`).join("");
+      </li>`; }).join("");
     requestAnimationFrame(() => requestAnimationFrame(() => {
-      $("ranking").querySelectorAll(".bar i").forEach((el, i) => el.style.width = pct(res[i].score) + "%");
+      $("ranking").querySelectorAll(".bar i").forEach((el, i) => el.style.width = pct(rel[i].score) + "%");
     }));
-    if ($("showWeak")) $("showWeak").onclick = () => {
-      weakOpen = !weakOpen;
+    const setWeak = on => {
+      weakOpen = on;
       $("ranking").querySelectorAll(".cand.weak").forEach(li => li.hidden = !weakOpen);
       $("showWeak").setAttribute("aria-expanded", weakOpen);
-      $("showWeak").textContent = `${weakOpen ? "Masquer" : "Afficher"} ces ${nWeak} candidat${nWeak > 1 ? "s" : ""}`;
+      $("showWeak").textContent = label();
     };
+    if ($("showWeak")) $("showWeak").onclick = () => setWeak(!weakOpen);
+    $("ranking").querySelectorAll("[data-w]").forEach(b => b.onclick = () => {
+      setWeak(true);
+      const row = $("ranking").querySelector(`.cand[data-id="${b.dataset.w}"] .crow`);
+      if (row.getAttribute("aria-expanded") !== "true") row.click();
+      row.focus({ preventScroll: true });
+      row.scrollIntoView({ block: "center", behavior: reduced ? "auto" : "smooth" });
+    });
     $("ranking").querySelectorAll(".crow").forEach(btn => btn.onclick = () => {
       const d = btn.nextElementSibling, open = btn.getAttribute("aria-expanded") === "true";
       btn.setAttribute("aria-expanded", !open);
-      if (!open && !d.dataset.built) { renderDetail(d, res[Number(btn.dataset.i)].c); d.dataset.built = 1; }
+      if (!open && !d.dataset.built) { renderDetail(d, list[Number(btn.dataset.i)].c); d.dataset.built = 1; }
       d.hidden = open;
     });
   }
+  document.addEventListener("click", e => {
+    if (!e.target.closest("[data-weak]")) return;
+    const h = $("weakHead");
+    if (h) { h.querySelector("h3").focus({ preventScroll: true }); h.scrollIntoView({ block: "center", behavior: reduced ? "auto" : "smooth" }); }
+  });
+  // Combien de vos réponses ne peuvent pas être comparées, et comment signaler une source : même texte pour tous les candidats.
+  const unknownNote = c => {
+    const n = Q.filter(q => isNum(state.answers[q.id]) && !known(c, q.id)).length;
+    return n ? `<p class="small unk">Position inconnue sur ${n} de vos réponses&nbsp;: nous n'avons pas trouvé de source publique explicite. Elle${n > 1 ? "s ne comptent" : " ne compte"} ni pour ni contre ${esc(c.nom)}. <a href="equipes/">Vous connaissez une source&nbsp;?</a></p>` : "";
+  };
 
   function renderDetail(el, c) {
     const prog = safeUrl(c.programme_url);
@@ -3012,6 +3052,7 @@ header.top { padding-top: 8px; padding-bottom: 8px; }
         <div><h4>Ce qui vous rapproche</h4>${li(close)}</div>
         <div><h4>Ce qui vous sépare</h4>${li(far)}</div>
       </div>
+      ${unknownNote(c)}
       ${prog ? `<p class="plink"><a href="${esc(prog)}" target="_blank" rel="noopener noreferrer">Lire le programme de ${esc(c.nom)}</a></p>` : ""}
       <div class="filter" role="group" aria-label="Filtrer les affirmations">
         <button class="chip" data-f="all">Toutes</button><button class="chip" data-f="same">Proches</button><button class="chip" data-f="diff">Éloignées</button>

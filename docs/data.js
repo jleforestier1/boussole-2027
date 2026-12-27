@@ -4,6 +4,11 @@ window.QUIZ_DATA = {
  "journal": [
   {
    "date": "2026-12-27",
+   "texte": "Résultats du test : le nombre de candidats classés et non classés est indiqué dès le début. Les non classés sont nommés, par ordre alphabétique et non plus par pourcentage, avec le nombre de réponses comparées ; aucun pourcentage n'est donné en dessous de 3 réponses. Le calcul et la règle des 60 % ne changent pas.",
+   "h": "837b312f94a4c03caf2fa25db26f5279e0b643d165f59ffd70e1fe92ca635ae7"
+  },
+  {
+   "date": "2026-12-27",
    "texte": "Natacha Polony : 2 positions ajoutées d'après ses « 15 mesures » (immigration, déficit public), après relecture de l'ensemble de son site de campagne à la suite d'un message reçu. Trois autres sujets restent « inconnus », avec une note précisée (âge de la retraite, travailleurs sans papiers, aide militaire à l'Ukraine).",
    "h": "b4a284d4a9b2722701c45f61d444de3ce089e24fe8cc61898171e64ee98e4580"
   },
