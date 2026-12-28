@@ -1,6 +1,6 @@
 // Fichier généré par build.py — ne pas modifier à la main.
 window.QUIZ_DATA = {
- "maj": "2026-12-27",
+ "maj": "2026-12-28",
  "journal": [
   {
    "date": "2026-12-27",
@@ -11677,6 +11677,17 @@ window.QUIZ_DATA = {
  ],
  "fil": [
   {
+   "date": "2026-12-27",
+   "type": "proposition",
+   "candidats": [
+    "attal"
+   ],
+   "theme": "societe",
+   "titre": "Gabriel Attal propose une Banque nationale pour le logement qui finance jusqu'à 50 % du prix d'un logement",
+   "cite": "Sur le modèle de Bpifrance, cette banque publique pourrait financer jusqu'à 50 % du prix d'un logement aux côtés de l'acheteur.",
+   "src": "https://attalpresident.fr/actualites/banque-nationale-logement-bnl-gabriel-attal"
+  },
+  {
    "date": "2026-12-25",
    "type": "proposition",
    "candidats": [
@@ -11748,21 +11759,16 @@ window.QUIZ_DATA = {
    "titre": "David Lisnard propose de revenir à la loi Claeys-Leonetti sur la fin de vie",
    "cite": "Je pense donc qu’il faudrait revenir à cette loi.",
    "src": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/"
-  },
-  {
-   "date": "2026-12-18",
-   "type": "ralliement",
-   "candidats": [
-    "cazeneuve",
-    "glucksmann"
-   ],
-   "titre": "Bernard Cazeneuve apporte son soutien à Raphaël Glucksmann",
-   "cite": "Je suis en soutien, en aide d'un candidat qui est sur la bonne orientation",
-   "src": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html"
   }
  ],
  "filc": {
   "attal": [
+   {
+    "date": "2026-12-27",
+    "type": "proposition",
+    "titre": "Gabriel Attal propose une Banque nationale pour le logement qui finance jusqu'à 50 % du prix d'un logement",
+    "a": "f-2026-12-27-0"
+   },
    {
     "date": "2026-12-25",
     "type": "proposition",
@@ -11774,12 +11780,6 @@ window.QUIZ_DATA = {
     "type": "proposition",
     "titre": "Gabriel Attal propose un tuteur numérique gratuit et souverain pour chaque élève",
     "a": "f-2026-12-19-0"
-   },
-   {
-    "date": "2026-12-19",
-    "type": "proposition",
-    "titre": "Gabriel Attal propose un assistant médical fondé sur l'intelligence artificielle pour chaque Français",
-    "a": "f-2026-12-19-1"
    }
   ],
   "polony": [

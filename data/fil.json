@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-27",
+  "type": "proposition",
+  "candidats": [
+   "attal"
+  ],
+  "theme": "societe",
+  "titre": "Gabriel Attal propose une Banque nationale pour le logement qui finance jusqu'à 50 % du prix d'un logement",
+  "cite": "Sur le modèle de Bpifrance, cette banque publique pourrait financer jusqu'à 50 % du prix d'un logement aux côtés de l'acheteur.",
+  "src": "https://attalpresident.fr/actualites/banque-nationale-logement-bnl-gabriel-attal"
+ },
+ {
   "date": "2026-12-25",
   "type": "proposition",
   "candidats": [
