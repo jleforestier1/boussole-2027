@@ -1,6 +1,6 @@
 // Fichier généré par build.py — ne pas modifier à la main.
 window.QUIZ_DATA = {
- "maj": "2026-12-28",
+ "maj": "2026-12-29",
  "journal": [
   {
    "date": "2026-12-28",
@@ -11718,6 +11718,17 @@ window.QUIZ_DATA = {
  ],
  "fil": [
   {
+   "date": "2026-12-29",
+   "type": "proposition",
+   "candidats": [
+    "lisnard"
+   ],
+   "theme": "instit",
+   "titre": "David Lisnard propose de rétablir le septennat, renouvelable une fois",
+   "cite": "Parce que le quinquennat a dénaturé la présidence, je rétablirai le septennat, renouvelable une fois.",
+   "src": "https://www.unenouvelleenergie.fr/comment-david-lisnard-veut-presider-la-france/"
+  },
+  {
    "date": "2026-12-27",
    "type": "proposition",
    "candidats": [
@@ -11789,20 +11800,29 @@ window.QUIZ_DATA = {
    "titre": "David Lisnard propose d'instaurer un examen de passage en sixième",
    "cite": "nous instaurerons un examen de passage en sixième",
    "src": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/"
-  },
-  {
-   "date": "2026-12-18",
-   "type": "proposition",
-   "candidats": [
-    "lisnard"
-   ],
-   "theme": "societe",
-   "titre": "David Lisnard propose de revenir à la loi Claeys-Leonetti sur la fin de vie",
-   "cite": "Je pense donc qu’il faudrait revenir à cette loi.",
-   "src": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/"
   }
  ],
  "filc": {
+  "lisnard": [
+   {
+    "date": "2026-12-29",
+    "type": "proposition",
+    "titre": "David Lisnard propose de rétablir le septennat, renouvelable une fois",
+    "a": "f-2026-12-29-0"
+   },
+   {
+    "date": "2026-12-18",
+    "type": "proposition",
+    "titre": "David Lisnard propose d'instaurer un examen de passage en sixième",
+    "a": "f-2026-12-18-1"
+   },
+   {
+    "date": "2026-12-18",
+    "type": "proposition",
+    "titre": "David Lisnard propose de revenir à la loi Claeys-Leonetti sur la fin de vie",
+    "a": "f-2026-12-18-2"
+   }
+  ],
   "attal": [
    {
     "date": "2026-12-27",
@@ -11841,26 +11861,6 @@ window.QUIZ_DATA = {
     "type": "proposition",
     "titre": "Natacha Polony propose un service territorial obligatoire de trois ans pour 20 000 médecins dans les déserts médicaux",
     "a": "f-2026-12-09-5"
-   }
-  ],
-  "lisnard": [
-   {
-    "date": "2026-12-18",
-    "type": "proposition",
-    "titre": "David Lisnard propose d'instaurer un examen de passage en sixième",
-    "a": "f-2026-12-18-1"
-   },
-   {
-    "date": "2026-12-18",
-    "type": "proposition",
-    "titre": "David Lisnard propose de revenir à la loi Claeys-Leonetti sur la fin de vie",
-    "a": "f-2026-12-18-2"
-   },
-   {
-    "date": "2026-12-16",
-    "type": "proposition",
-    "titre": "David Lisnard propose d'étendre la déchéance de nationalité à des actes criminels et délictuels répétitifs et graves",
-    "a": "f-2026-12-16-0"
    }
   ],
   "cazeneuve": [
