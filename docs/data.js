@@ -1,7 +1,12 @@
 // Fichier généré par build.py — ne pas modifier à la main.
 window.QUIZ_DATA = {
- "maj": "2026-12-29",
+ "maj": "2026-12-30",
  "journal": [
+  {
+   "date": "2026-12-30",
+   "texte": "Édouard Philippe : 1 position complétée (règles budgétaires), avec citation exacte et source (programme officiel).",
+   "h": "1b15f3839667c24c84a0522bd7bb3da1c63c0cae89d78839bd7d5dbe38f44488"
+  },
   {
    "date": "2026-12-28",
    "texte": "Tristan Samis : 36 positions ajoutées et une note mise à jour (âge de la retraite), d'après les pages de son site publiées le 28 décembre. Le candidat nous a signalé ces pages ; chaque phrase y a été vérifiée et codée selon les mêmes règles que pour tous. Il indique que la plupart de ces sujets seraient tranchés par des conventions citoyennes : les notes le précisent. Deux sujets restent « inconnus » (niveau d'immigration, uniforme à l'école).",
@@ -278,7 +283,7 @@ window.QUIZ_DATA = {
    "h": "95312576474d9ec290a9ec1ec83c690c2b19c100d970d9f22872f1d939b45e88"
   }
  ],
- "empreinte": "c7067879cbc730c1e9a2a628b2a34bdf99f9c02d35ef4b8d89aebfdada86a202",
+ "empreinte": "f2a2c98bbd03313a6c4279f08a15420e925025dae31db63349320694b46013af",
  "themes": [
   {
    "id": "eco",
@@ -8853,10 +8858,11 @@ window.QUIZ_DATA = {
      "cite": "Édouard Philippe veut rétablir un service national obligatoire et universel, à ne pas confondre avec un service militaire."
     },
     "q37": {
-     "v": null,
-     "note": "Aucune position publique trouvée pour l'instant.",
-     "src": null,
-     "date": null
+     "v": 1,
+     "note": "Programme : ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat, avec près de 150 Md€ d'économies.",
+     "src": "https://www.edouardphilippe.fr/programme/comptes-publics",
+     "date": "2026-12",
+     "cite": "Édouard Philippe veut ramener le déficit sous 2,5 % de la richesse nationale à la fin du quinquennat"
     },
     "q38": {
      "v": -2,
@@ -11721,6 +11727,17 @@ window.QUIZ_DATA = {
    "date": "2026-12-29",
    "type": "proposition",
    "candidats": [
+    "attal"
+   ],
+   "theme": "monde",
+   "titre": "Gabriel Attal propose une politique européenne commune de l'intelligence artificielle, financée en partie par un endettement commun",
+   "cite": "Gabriel Attal propose une politique européenne commune de l'intelligence artificielle, la PIAC, bâtie sur le modèle de la politique agricole commune. Elle serait financée par le budget européen et par un endettement commun.",
+   "src": "https://attalpresident.fr/actualites/pac-de-l-ia-gabriel-attal-explication"
+  },
+  {
+   "date": "2026-12-29",
+   "type": "proposition",
+   "candidats": [
     "lisnard"
    ],
    "theme": "instit",
@@ -11789,26 +11806,35 @@ window.QUIZ_DATA = {
    "titre": "Natacha Polony propose d'instaurer des certifications nationales anonymes pour les élèves de la sixième à la terminale",
    "cite": "Instaurer des certifications nationales anonymes pour mesurer objectivement le niveau de chaque élève",
    "src": "https://www.npolony.fr/projet/mesures"
-  },
-  {
-   "date": "2026-12-18",
-   "type": "proposition",
-   "candidats": [
-    "lisnard"
-   ],
-   "theme": "societe",
-   "titre": "David Lisnard propose d'instaurer un examen de passage en sixième",
-   "cite": "nous instaurerons un examen de passage en sixième",
-   "src": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/"
   }
  ],
  "filc": {
+  "attal": [
+   {
+    "date": "2026-12-29",
+    "type": "proposition",
+    "titre": "Gabriel Attal propose une politique européenne commune de l'intelligence artificielle, financée en partie par un endettement commun",
+    "a": "f-2026-12-29-0"
+   },
+   {
+    "date": "2026-12-27",
+    "type": "proposition",
+    "titre": "Gabriel Attal propose une Banque nationale pour le logement qui finance jusqu'à 50 % du prix d'un logement",
+    "a": "f-2026-12-27-0"
+   },
+   {
+    "date": "2026-12-25",
+    "type": "proposition",
+    "titre": "Gabriel Attal propose une voiture électrique française vendue autour de 10 000 €",
+    "a": "f-2026-12-25-0"
+   }
+  ],
   "lisnard": [
    {
     "date": "2026-12-29",
     "type": "proposition",
     "titre": "David Lisnard propose de rétablir le septennat, renouvelable une fois",
-    "a": "f-2026-12-29-0"
+    "a": "f-2026-12-29-1"
    },
    {
     "date": "2026-12-18",
@@ -11821,26 +11847,6 @@ window.QUIZ_DATA = {
     "type": "proposition",
     "titre": "David Lisnard propose de revenir à la loi Claeys-Leonetti sur la fin de vie",
     "a": "f-2026-12-18-2"
-   }
-  ],
-  "attal": [
-   {
-    "date": "2026-12-27",
-    "type": "proposition",
-    "titre": "Gabriel Attal propose une Banque nationale pour le logement qui finance jusqu'à 50 % du prix d'un logement",
-    "a": "f-2026-12-27-0"
-   },
-   {
-    "date": "2026-12-25",
-    "type": "proposition",
-    "titre": "Gabriel Attal propose une voiture électrique française vendue autour de 10 000 €",
-    "a": "f-2026-12-25-0"
-   },
-   {
-    "date": "2026-12-19",
-    "type": "proposition",
-    "titre": "Gabriel Attal propose un tuteur numérique gratuit et souverain pour chaque élève",
-    "a": "f-2026-12-19-0"
    }
   ],
   "polony": [

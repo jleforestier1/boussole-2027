@@ -3,6 +3,17 @@
   "date": "2026-12-29",
   "type": "proposition",
   "candidats": [
+   "attal"
+  ],
+  "theme": "monde",
+  "titre": "Gabriel Attal propose une politique européenne commune de l'intelligence artificielle, financée en partie par un endettement commun",
+  "cite": "Gabriel Attal propose une politique européenne commune de l'intelligence artificielle, la PIAC, bâtie sur le modèle de la politique agricole commune. Elle serait financée par le budget européen et par un endettement commun.",
+  "src": "https://attalpresident.fr/actualites/pac-de-l-ia-gabriel-attal-explication"
+ },
+ {
+  "date": "2026-12-29",
+  "type": "proposition",
+  "candidats": [
    "lisnard"
   ],
   "theme": "instit",
