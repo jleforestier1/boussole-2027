@@ -1,6 +1,6 @@
 // Fichier généré par build.py — ne pas modifier à la main.
 window.QUIZ_DATA = {
- "maj": "2026-12-30",
+ "maj": "2027-01-01",
  "journal": [
   {
    "date": "2026-12-30",
@@ -11746,6 +11746,17 @@ window.QUIZ_DATA = {
    "src": "https://www.unenouvelleenergie.fr/comment-david-lisnard-veut-presider-la-france/"
   },
   {
+   "date": "2026-12-28",
+   "type": "proposition",
+   "candidats": [
+    "attal"
+   ],
+   "theme": "eco",
+   "titre": "Gabriel Attal propose que l'État se porte garant des loyers de tous les locataires",
+   "cite": "Je propose que pour tous les Français qui veulent être locataires, l'État se porte garant",
+   "src": "https://attalpresident.fr/actualites/gabriel-attal-video-bail-garantie-loyers"
+  },
+  {
    "date": "2026-12-27",
    "type": "proposition",
    "candidats": [
@@ -11755,6 +11766,28 @@ window.QUIZ_DATA = {
    "titre": "Gabriel Attal propose une Banque nationale pour le logement qui finance jusqu'à 50 % du prix d'un logement",
    "cite": "Sur le modèle de Bpifrance, cette banque publique pourrait financer jusqu'à 50 % du prix d'un logement aux côtés de l'acheteur.",
    "src": "https://attalpresident.fr/actualites/banque-nationale-logement-bnl-gabriel-attal"
+  },
+  {
+   "date": "2026-12-27",
+   "type": "proposition",
+   "candidats": [
+    "attal"
+   ],
+   "theme": "societe",
+   "titre": "Gabriel Attal propose de remplacer 100 % des absences de professeurs",
+   "cite": "100 % des absences remplacées",
+   "src": "https://attalpresident.fr/actualites/gabriel-attal-video-prof-absences-remplacement"
+  },
+  {
+   "date": "2026-12-26",
+   "type": "proposition",
+   "candidats": [
+    "attal"
+   ],
+   "theme": "eco",
+   "titre": "Gabriel Attal propose que l'État verse 1 000 € sur un plan d'épargne retraite à chaque naissance",
+   "cite": "À la naissance de chaque enfant, l'État ouvrirait un plan d'épargne retraite abondé de 1 000 €",
+   "src": "https://attalpresident.fr/actualites/retraite-capitalisation-gabriel-attal-explications"
   },
   {
    "date": "2026-12-25",
@@ -11773,39 +11806,6 @@ window.QUIZ_DATA = {
    "candidats": [],
    "titre": "L'Élysée avance l'élection présidentielle aux 11 et 25 avril 2027, avec les parrainages au 5 mars",
    "src": "https://www.franceinfo.fr/elections/les-dates-de-l-election-presidentielle-avancees-d-une-semaine-le-scrutin-aura-lieu-les-11-et-25-avril-annonce-l-elysee_8341496.html"
-  },
-  {
-   "date": "2026-12-19",
-   "type": "proposition",
-   "candidats": [
-    "attal"
-   ],
-   "theme": "societe",
-   "titre": "Gabriel Attal propose un tuteur numérique gratuit et souverain pour chaque élève",
-   "cite": "chaque élève recevrait un tuteur numérique gratuit et souverain, validé par l'Éducation nationale, qui réexplique une notion mal comprise et repère les lacunes.",
-   "src": "https://attalpresident.fr/actualites/gabriel-attal-intelligence-artificielle-service-francais"
-  },
-  {
-   "date": "2026-12-19",
-   "type": "proposition",
-   "candidats": [
-    "attal"
-   ],
-   "theme": "societe",
-   "titre": "Gabriel Attal propose un assistant médical fondé sur l'intelligence artificielle pour chaque Français",
-   "cite": "Gabriel Attal propose un assistant médical IA pour chaque Français, en appui des médecins et sans les remplacer, pour obtenir un premier conseil et être mieux orienté.",
-   "src": "https://attalpresident.fr/actualites/gabriel-attal-intelligence-artificielle-service-francais"
-  },
-  {
-   "date": "2026-12-18",
-   "type": "proposition",
-   "candidats": [
-    "polony"
-   ],
-   "theme": "societe",
-   "titre": "Natacha Polony propose d'instaurer des certifications nationales anonymes pour les élèves de la sixième à la terminale",
-   "cite": "Instaurer des certifications nationales anonymes pour mesurer objectivement le niveau de chaque élève",
-   "src": "https://www.npolony.fr/projet/mesures"
   }
  ],
  "filc": {
@@ -11817,16 +11817,16 @@ window.QUIZ_DATA = {
     "a": "f-2026-12-29-0"
    },
    {
+    "date": "2026-12-28",
+    "type": "proposition",
+    "titre": "Gabriel Attal propose que l'État se porte garant des loyers de tous les locataires",
+    "a": "f-2026-12-28-0"
+   },
+   {
     "date": "2026-12-27",
     "type": "proposition",
     "titre": "Gabriel Attal propose une Banque nationale pour le logement qui finance jusqu'à 50 % du prix d'un logement",
     "a": "f-2026-12-27-0"
-   },
-   {
-    "date": "2026-12-25",
-    "type": "proposition",
-    "titre": "Gabriel Attal propose une voiture électrique française vendue autour de 10 000 €",
-    "a": "f-2026-12-25-0"
    }
   ],
   "lisnard": [

@@ -22,6 +22,17 @@
   "src": "https://www.unenouvelleenergie.fr/comment-david-lisnard-veut-presider-la-france/"
  },
  {
+  "date": "2026-12-28",
+  "type": "proposition",
+  "candidats": [
+   "attal"
+  ],
+  "theme": "eco",
+  "titre": "Gabriel Attal propose que l'État se porte garant des loyers de tous les locataires",
+  "cite": "Je propose que pour tous les Français qui veulent être locataires, l'État se porte garant",
+  "src": "https://attalpresident.fr/actualites/gabriel-attal-video-bail-garantie-loyers"
+ },
+ {
   "date": "2026-12-27",
   "type": "proposition",
   "candidats": [
@@ -31,6 +42,28 @@
   "titre": "Gabriel Attal propose une Banque nationale pour le logement qui finance jusqu'à 50 % du prix d'un logement",
   "cite": "Sur le modèle de Bpifrance, cette banque publique pourrait financer jusqu'à 50 % du prix d'un logement aux côtés de l'acheteur.",
   "src": "https://attalpresident.fr/actualites/banque-nationale-logement-bnl-gabriel-attal"
+ },
+ {
+  "date": "2026-12-27",
+  "type": "proposition",
+  "candidats": [
+   "attal"
+  ],
+  "theme": "societe",
+  "titre": "Gabriel Attal propose de remplacer 100 % des absences de professeurs",
+  "cite": "100 % des absences remplacées",
+  "src": "https://attalpresident.fr/actualites/gabriel-attal-video-prof-absences-remplacement"
+ },
+ {
+  "date": "2026-12-26",
+  "type": "proposition",
+  "candidats": [
+   "attal"
+  ],
+  "theme": "eco",
+  "titre": "Gabriel Attal propose que l'État verse 1 000 € sur un plan d'épargne retraite à chaque naissance",
+  "cite": "À la naissance de chaque enfant, l'État ouvrirait un plan d'épargne retraite abondé de 1 000 €",
+  "src": "https://attalpresident.fr/actualites/retraite-capitalisation-gabriel-attal-explications"
  },
  {
   "date": "2026-12-25",
@@ -317,17 +350,6 @@
   "src": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-remettre-la-laicite-au-service-de-lemancipation/"
  },
  {
-  "date": "2026-12-08",
-  "type": "proposition",
-  "candidats": [
-   "roussel"
-  ],
-  "theme": "eco",
-  "titre": "Fabien Roussel propose de construire deux millions de logements en cinq ans",
-  "cite": "deux millions de logements",
-  "src": "https://www.fabienroussel2027.fr/posts"
- },
- {
   "date": "2026-12-09",
   "type": "proposition",
   "candidats": [
@@ -348,6 +370,17 @@
   "titre": "Natacha Polony propose un service territorial obligatoire de trois ans pour 20 000 médecins dans les déserts médicaux",
   "cite": "Déployer 20 000 médecins dans les déserts médicaux grâce à un service territorial obligatoire de trois ans",
   "src": "https://www.npolony.fr/projet"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "proposition",
+  "candidats": [
+   "roussel"
+  ],
+  "theme": "eco",
+  "titre": "Fabien Roussel propose de construire deux millions de logements en cinq ans",
+  "cite": "deux millions de logements",
+  "src": "https://www.fabienroussel2027.fr/posts"
  },
  {
   "date": "2026-12-08",
